@@ -1,0 +1,128 @@
+{
+  "active_tracks": [
+    "Right",
+    "Left",
+    "Trial"
+  ],
+  "excluded_tracks": [
+    "NeoPiano",
+    "Source",
+    "Right Cello",
+    "Left Violin",
+    "Trial"
+  ],
+  "notes": 1921,
+  "source_sha256": "b0ee1bbae9868eb8575ef688c689ead07b0497f8774da4cd60aeea7d807981e4",
+  "project_sha256": "79a2ce866699b76d5fc85dea22a4774dae8ffdbec871505341224fc5747b214e",
+  "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/BBY_A/bby_a1.mmpz",
+  "project": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-resonance-v4/project.mmp",
+  "sfz": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/articulate-resonance/PianoIn162-Calibrated.sfz",
+  "sfz_sha256": "b1d15ade3b3c9b1c64fa40bb866197a342396abf1a0f180a39a4e329e6a86481",
+  "musical_data_verified": true,
+  "engine": "LMMS 1.2.2 native song renderer + BBY SFZ adapter + sfizz 1.2.3",
+  "voices_per_track": 512,
+  "sample_quality": 10,
+  "freewheeling": true,
+  "instrument_manifest": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/articulate-resonance/manifest.json",
+  "instrument_manifest_sha256": "ccfe0dd9e1bf830d48dce613cc997d46980ac69d3230fff25fc4106f6c31a5b3",
+  "instrument_edition": "Ivy Audio Piano in 162, Purgatory Creek Korg edition",
+  "instrument_differences": [
+    "One recorded variant per note/layer; no round robin in this edition.",
+    "Full-duration samples played without loops; KSF start offsets retained.",
+    "KMP gain/pan/filter and PCG synthesis settings are not applied.",
+    "Close pedal-up and pedal-down samples available; ambient samples retained in original archive.",
+    "Recalibrated velocity layers; linear rather than squared velocity amplitude.",
+    "650 ms damping release; optional quiet pedal-down sampled resonance blend."
+  ],
+  "instrument_profile": "calibrated-single-attack",
+  "instrument_settings": {
+    "velocity_layer_centers": {
+      "pianissimo": 12,
+      "piano": 30,
+      "mezzopiano": 46,
+      "mezzoforte": 66,
+      "forte": 108
+    },
+    "amp_veltrack": 50,
+    "velocity_band_upper_limits": [
+      21,
+      38,
+      56,
+      87,
+      127
+    ],
+    "crossfade": "disabled: one recorded attack per note",
+    "release_seconds": 0.65,
+    "resonance": {
+      "enabled": true,
+      "source": "same-pitch pedal-down recording",
+      "gain_db": -18,
+      "skip_seconds": 0.3,
+      "attack_seconds": 0.08,
+      "release_seconds": 1.2,
+      "limitation": "Recorded resonance blend, not a physical cross-string or repedaling model."
+    }
+  },
+  "command": [
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/.tools/lmms-app/lmms",
+    "-c",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-resonance-v4/lmmsrc.xml",
+    "render",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-resonance-v4/project.mmp",
+    "-o",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-resonance-v4/raw-float.wav",
+    "-s",
+    "48000",
+    "-a",
+    "-i",
+    "sincbest",
+    "-x",
+    "1"
+  ],
+  "lmms_binary_sha256": "5f6faa847e0b4eddf2f47b902f73ed74199cc6c0e86ba1b2a79c6703a7bf9548",
+  "adapter_sha256": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+  "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+  "native_events": [
+    {
+      "track": "Right",
+      "note_on": 837,
+      "note_off": 837,
+      "rendered_frames": 15578368,
+      "active_voices": 0
+    },
+    {
+      "track": "Left",
+      "note_on": 841,
+      "note_off": 841,
+      "rendered_frames": 15578368,
+      "active_voices": 0
+    },
+    {
+      "track": "Trial",
+      "note_on": 243,
+      "note_off": 243,
+      "rendered_frames": 15578368,
+      "active_voices": 0
+    }
+  ],
+  "unsupported_opcodes": [],
+  "render_wall_seconds": 102.18892735615373,
+  "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-resonance-v4/lmms.log",
+  "raw_audio": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-resonance-v4/raw-float.wav",
+  "raw_final_second_peak_dbfs": -240.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_seconds": 296.4104791666667,
+  "raw_duration_seconds": 324.512,
+  "raw_peak": 0.45943066477775574,
+  "master_gain_db": 5.755600422292325,
+  "peak_dbfs": -1.0,
+  "tail_trim_db_below_peak": 80,
+  "rms_dbfs": -20.278086994271185,
+  "mastering": "constant peak gain only; no compressor, limiter, added reverb or chorus",
+  "audio_sha256": "2907a0cd45b78c26dbaab085c3ed83e19fd5044cbfa4cf63234b8aadbfac1d6d",
+  "engine_corrections": {
+    "sfizz": "ADSR note-off accepts expired zero delay; regression covers same-offset retrigger release",
+    "lmms": "offline mixer bounded to four threads"
+  }
+}

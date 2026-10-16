@@ -135,6 +135,9 @@ def main():
         report["instrument_manifest_sha256"] = sha256(instrument_manifest)
         report["instrument_edition"] = description.get("edition")
         report["instrument_differences"] = description.get("differences", [])
+        if "settings" in description:
+            report["instrument_profile"] = description.get("profile")
+            report["instrument_settings"] = description["settings"]
     manifest = args.output.with_suffix(".render.json")
     if args.prepare_only:
         print(json.dumps(report, indent=2))
@@ -175,7 +178,6 @@ def main():
             for name, on, off, _, _ in stats):
         raise SystemExit(f"Native LMMS note counts differ from source; see {log}")
     report["unsupported_opcodes"] = re.findall(r"BBY SFZ unsupported opcodes: (.*)", text)
-    report.update(finish(raw, args.output))
     report["render_wall_seconds"] = time.monotonic()-started
     report["log"] = str(log)
     report["raw_audio"] = str(raw)
@@ -187,6 +189,9 @@ def main():
         raise SystemExit(f"Render ended with audible sound; extend the native project tail and rerender: {log}")
     if sha256(source) != report["source_sha256"]:
         raise SystemExit("Canonical source changed during render")
+    # Accept the raw render before writing a delivery master. Failed tail or
+    # source checks must not leave an apparently finished WAV at the output.
+    report.update(finish(raw, args.output))
     manifest.parent.mkdir(parents=True, exist_ok=True)
     manifest.write_text(json.dumps(report, indent=2)+"\n")
     print(json.dumps(report, indent=2))

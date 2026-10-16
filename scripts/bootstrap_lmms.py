@@ -85,11 +85,25 @@ def prepare_source() -> None:
     rpmalloc = LMMS_SOURCE / "src/3rdparty/rpmalloc/rpmalloc"
     if not (rpmalloc / "rpmalloc.c").is_file():
         run(["git", "-C", str(LMMS_SOURCE), "submodule", "update", "--init", "src/3rdparty/rpmalloc/rpmalloc"])
+    mixer = LMMS_SOURCE / "src/core/Mixer.cpp"
+    original = "m_numWorkers( QThread::idealThreadCount()-1 )"
+    patched = "m_numWorkers( renderOnly ? qMin(3, QThread::idealThreadCount()-1) : QThread::idealThreadCount()-1 )"
+    text = mixer.read_text()
+    if original in text:
+        mixer.write_text(text.replace(original, patched))
+    elif patched not in text:
+        raise SystemExit("Pinned LMMS offline worker patch no longer matches")
 
 
 def prepare_lmms_headers() -> None:
     env = os.environ.copy()
     env["PKG_CONFIG_PATH"] = str(DEV_ROOT / "usr/lib/x86_64-linux-gnu/pkgconfig")
+    link_dir = TOOLS / "lmms-link-libs"
+    link_dir.mkdir(exist_ok=True)
+    for name, version in (("samplerate", "0"), ("sndfile", "1")):
+        link = link_dir / f"lib{name}.so"
+        if not link.exists():
+            link.symlink_to(f"/usr/lib/x86_64-linux-gnu/lib{name}.so.{version}")
     options = [
         "-DWANT_QT5=ON", "-DWANT_ALSA=OFF", "-DWANT_CALF=OFF", "-DWANT_CAPS=OFF",
         "-DWANT_CARLA=OFF", "-DWANT_CMT=OFF", "-DWANT_JACK=OFF", "-DWANT_MP3LAME=OFF",
@@ -100,7 +114,9 @@ def prepare_lmms_headers() -> None:
     ]
     run([
         "cmake", "-S", str(LMMS_SOURCE), "-B", str(LMMS_BUILD),
-        f"-DCMAKE_INSTALL_PREFIX={LMMS_ROOT / 'usr'}", "-DCMAKE_BUILD_TYPE=Release", *options,
+        f"-DCMAKE_INSTALL_PREFIX={LMMS_ROOT / 'usr'}", "-DCMAKE_BUILD_TYPE=Release",
+        f"-DCMAKE_CXX_FLAGS=-I{DEV_ROOT / 'usr/include'}",
+        f"-DCMAKE_EXE_LINKER_FLAGS=-L{link_dir}", *options,
     ], env=env)
 
 
@@ -113,7 +129,7 @@ def build_plugin() -> None:
     # Keep the plugin search path private. LMMS also scans ../lib/lmms beside
     # its executable, so a project-local launcher location avoids unrelated
     # optional plugins and their missing-dependency warnings.
-    shutil.copy2(LMMS_ROOT / "usr/bin/lmms", LMMS_APP / "lmms")
+    shutil.copy2(LMMS_BUILD / "lmms", LMMS_APP / "lmms")
     cflags = subprocess.check_output(["pkg-config", "--cflags", "Qt5Widgets", "Qt5Xml"], text=True).split()
     source = ROOT / "plugins/lmms_sfizz/BbySfizz.cpp"
     object_file = LMMS_BUILD / "BbySfizz.o"
@@ -156,6 +172,10 @@ def main() -> None:
         prepare_packages()
     prepare_source()
     prepare_lmms_headers()
+    # The machine can expose dozens of cores, but this score has only three
+    # independent instrument streams. Bound offline mixer workers to avoid
+    # waking a machine-sized pool for every 512-frame block.
+    run(["cmake", "--build", str(LMMS_BUILD), "--target", "lmms", "--parallel", "8"])
     build_plugin()
 
 

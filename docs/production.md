@@ -1,10 +1,16 @@
 # Production piano rendering
 
-Completed A1 output: `build/audio/bby_a1-piano162-lmms.wav` and `.mp3`,
-296.022 seconds, stereo 48 kHz/24-bit WAV, -1 dBFS sample peak. The native LMMS
-log confirms 837 right-hand, 841 left-hand and 243 prelude note-ons and matching
-note-offs, with no unsupported SFZ opcodes. The render manifest and raw float
-audio are retained. No listening-based quality comparison is claimed.
+Revised A1 output: `build/audio/bby_a1-piano162-resonance-v4.wav` and `.mp3`,
+stereo 48 kHz/24-bit WAV, -1 dBFS sample peak. The earlier
+`bby_a1-piano162-lmms` output remains available for comparison. Render manifests
+and raw float audio are retained. No listening-based quality comparison is claimed.
+V4 lasts 296.410 seconds and took 102.189 seconds to render. All 1,921 note-ons
+and note-offs match; each track ends with zero active voices and exact silence.
+The level-matched `build/auditions/at-224-v2-then-v4.mp3` contains 2:20–2:28
+from v2, a one-second gap, then the same passage from v4. The reported rough
+attack at 2:24 is not proven resolved by these numerical checks; v4 removes the
+two-recording velocity blend as a possible source of roughness. Neither v2 nor
+v4 clips the float master. The original samples remain unchanged.
 
 The canonical composition is `BBY_A/bby_a1.mmpz`. The submodule is read-only.
 Runtime binaries, sources for build headers, downloaded instruments and outputs
@@ -13,7 +19,8 @@ stay in the parent checkout's ignored `.tools/`, `instruments/` and `build/`.
 ## Engine
 
 The production path uses **LMMS 1.2.2 itself**, with a native `bbysfizz`
-instrument plugin embedding **sfizz 1.2.3**. There is no conversion to SF2 and
+instrument plugin embedding **sfizz 1.2.3**, with two local corrections described
+below. There is no conversion to SF2 and
 no standalone FluidSynth stage. LMMS retains the original piano note lengths,
 overlap behavior, tempo automation, and connected gain automation.
 
@@ -33,15 +40,48 @@ uv run python scripts/bootstrap_lmms.py
 ```
 
 The current native bootstrap targets Ubuntu 24.04 x86_64, using checksum-pinned
-Ubuntu LMMS 1.2.2 packages and build headers from the matching official source
-tag. It requires the host C++ compiler, CMake, pkg-config, Qt5 development files,
+Ubuntu packages for LMMS data and development headers, and compiling LMMS from
+the pinned official source tag. It requires the host C++ compiler, CMake,
+pkg-config, Qt5 development files,
 and the normal LMMS shared-library dependencies. It extracts packages locally
 and does not install or reconfigure any global service.
 
 The private plugin directory contains only the adapter, avoiding unused plugin
-dependencies. A copied LMMS executable, per-render config, and `LMMS_DATA_DIR`
+dependencies. A locally built LMMS executable, per-render config, and `LMMS_DATA_DIR`
 keep execution within this project. Bootstrap instructions and exact version
 pins are in the two scripts.
+
+The sfizz bootstrap copies the pinned submodule into `.tools/sfizz-src` and fixes
+an ADSR boundary condition: a note-off exactly at a delayed voice's start could
+leave its delay counter at zero, preventing release forever. The fix accepts
+zero as an expired delay. A native regression reproduces the fault at eight
+nonzero event offsets with the old library and passes with the patched library.
+The unpatched full prelude probe left 12 voices and constant DC after the ending;
+the corrected probe leaves zero voices and exact silence. The sfizz submodule
+stays clean. This is unrelated to adding a soft-pedal controller.
+
+LMMS's offline mixer is bounded to four threads instead of automatically using
+all 64 host cores. This changes only the render worker count. sfizz still uses
+its 72-tap interpolation (quality 10), 512 voice capacity per track and the full
+recordings. Background sample-loader priority warnings indicate an unsuccessful
+request for real-time scheduling; playback does not require that privilege.
+
+A sequential 32-second prelude comparison used the same prepared project,
+patched sfizz, adapter and frozen crossfade SFZ. The source-built executable
+completed in 14.96 s (23.60 CPU seconds, 33,186 voluntary context switches);
+the Ubuntu executable took 35.79 s (134.84 CPU seconds, 969,299 voluntary
+context switches). Each had 243 matching note events, zero final voices and
+948 loader-priority warnings. This points toward mixer scheduling overhead,
+but the compiler/build configurations also differ, so it does not isolate
+worker count. Outputs are not bit-identical (maximum absolute difference
+0.006847); see [compact measurements](renders/prelude-performance.json).
+
+The full crossfade render took 195.98 s; selecting one recorded attack per note
+reduced the subsequent full run to 102.19 s with the same engine binaries and
+interpolation quality. Host load was not controlled, so these are observed run
+times rather than a general speed guarantee. Loading the full sample bank into
+RAM did not materially improve the standalone prelude probe (8.22 vs 8.61 s);
+the normal streaming setup is retained.
 
 ## Render
 
@@ -67,15 +107,45 @@ PCG settings or a claim to reproduce Ivy's original SFZ mapping. KMP gain/pan/
 filter and PCG synthesis settings are not applied. No pedal events are added
 to A1. The ambient sample family remains in the original download.
 
-Render the installed instrument:
+The original mapping selected almost exclusively mezzo-piano recordings for the
+prelude's normal velocities of 61–63, then applied squared velocity amplitude.
+Together with the short release and dry pedal-up samples, this provides a
+concrete explanation for the subdued attack and rapid damping. No soft-pedal
+controller was added.
+
+Generate the revised playback profile from the same unmodified samples:
+
+```sh
+uv run python -m bby_compose.piano_profile \
+  instruments/piano-in-162/sfz-custom \
+  --output instruments/piano-in-162/articulate-resonance
+```
+
+The five recorded dynamics use velocity bands 1–21, 22–38, 39–56, 57–87 and
+88–127. Each note selects one recorded hammer attack. The experimental v2/v3
+profile blended separate recorded dynamics, which could produce rough or phasey
+attacks in chords; those files remain for comparison. Ordinary LMMS velocities
+favor the brighter mezzo-forte recordings, while quiet accents retain the
+pianissimo layer. `amp_veltrack=50`
+uses linear velocity amplitude, and the damping release is 650 ms.
+
+For notes played with CC64 below 64, an additional pedal-down recording supplies
+a quiet resonance blend at -18 dB. It skips the first 300 ms, fades in over
+80 ms, and releases over 1.2 seconds; repeated resonance voices are bounded to
+four per pitch. This is recorded same-pitch resonance, not a physical cross-string
+sympathetic or repedaling model. No sustain events are injected into the score.
+Use `--dry` with a separate output directory to omit this layer. Generated SFZs
+refer to the original WAVs by absolute path; regenerate after relocating samples.
+
+Render the revised instrument:
 
 ```sh
 uv run bby-production BBY_A/bby_a1.mmpz \
-  --sfz instruments/piano-in-162/sfz-custom/PianoIn162-Close-Custom.sfz \
-  -o build/audio/bby_a1-piano162-lmms.wav
+  --sfz instruments/piano-in-162/articulate-resonance/PianoIn162-Calibrated.sfz \
+  -o build/audio/bby_a1-piano162-resonance-v4.wav
 ```
 
-Preserve the SFZ's sample-relative directory tree. `--prepare-only` writes and validates the derived MMP without
+Keep the WAVs available at the paths recorded by the SFZ. `--prepare-only` writes and validates the derived MMP without
 launching LMMS. Each full run records an MMP, LMMS log, per-run config, original
 32-bit float WAV and render manifest under `build/production/<output-stem>/`.
 

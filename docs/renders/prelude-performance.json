@@ -1,0 +1,39 @@
+{
+  "test": "32-second prelude, 243 notes, frozen crossfade SFZ, same patched sfizz and adapter",
+  "limitations": "One run each. Package and source builds differ beyond worker count; timings do not isolate its causal contribution.",
+  "hashes": {
+    "prepared": "5daf481999ae705fdda74dc294adba448ea3a55aee84a94744ee7c62904d8eb7",
+    "sfz": "faf0ba800fe64bb35fb4deac016eda2ae2d71ea1debad013140ead6d7ca9bf33",
+    "adapter": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+    "sfizz": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5"
+  },
+  "audio_max_abs_difference": 0.006847001612186432,
+  "runs": [
+    {
+      "label": "four_thread_source",
+      "binary_sha256": "5f6faa847e0b4eddf2f47b902f73ed74199cc6c0e86ba1b2a79c6703a7bf9548",
+      "returncode": 0,
+      "wall_seconds": 14.95800116751343,
+      "raw_bytes": 12288132,
+      "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/performance/four_thread_source/lmms.log",
+      "cpu_user_seconds": 22.07,
+      "cpu_system_seconds": 1.53,
+      "max_rss_kib": 851632.0,
+      "voluntary_context_switches": 33186.0,
+      "scheduling_warnings": 948
+    },
+    {
+      "label": "package_64thread",
+      "binary_sha256": "9fe000247a7fbdfba535fb90b5b2932bd2390582ef4f2fbbde788f00f5655a92",
+      "returncode": 0,
+      "wall_seconds": 35.78569837193936,
+      "raw_bytes": 12288132,
+      "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/performance/package_64thread/lmms.log",
+      "cpu_user_seconds": 74.32,
+      "cpu_system_seconds": 60.52,
+      "max_rss_kib": 835004.0,
+      "voluntary_context_switches": 969299.0,
+      "scheduling_warnings": 948
+    }
+  ]
+}
