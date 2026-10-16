@@ -11,7 +11,12 @@ LAYERS = [("pianissimo", 12), ("piano", 30), ("mezzopiano", 46),
           ("mezzoforte", 66), ("forte", 108)]
 
 
-def profile(source, destination, resonance=True, crossfade=False):
+def profile(source, destination, resonance=True, crossfade=False, gentle_attacks=False,
+            max_layer="forte"):
+    names = [name for name, _ in LAYERS]
+    if max_layer not in names:
+        raise ValueError(f"Unknown maximum sample dynamic: {max_layer}")
+    layers = LAYERS[:names.index(max_layer)+1]
     data = json.loads((source/"manifest.json").read_text())
     samples = {(s["file"].split("/")[-1].split("-")[0],
                 s["file"].split("/")[-1].split("-")[1],
@@ -20,18 +25,27 @@ def profile(source, destination, resonance=True, crossfade=False):
     lines = ["// Calibrated custom Piano in 162 profile; original samples unchanged.",
              "// Sampled pedal-down resonance blend; not a physical sympathetic-string model.",
              "<global> amp_veltrack=50 ampeg_release=0.65 xf_velcurve=power"]
-    boundaries = [21, 38, 56, 87, 127]
-    for i, (layer, center) in enumerate(LAYERS):
+    boundaries = [21, 38, 56, 87, 127][:len(layers)]
+    boundaries[-1] = 127
+    for i, (layer, center) in enumerate(layers):
         low = boundaries[i-1]+1 if i else 1
         high = boundaries[i]
         fade = ""
         if crossfade:
-            low = LAYERS[i-1][1] if i else 1
-            high = LAYERS[i+1][1] if i+1 < len(LAYERS) else 127
+            low = layers[i-1][1] if i else 1
+            high = layers[i+1][1] if i+1 < len(layers) else 127
             fade = (f" xfin_lovel={low} xfin_hivel={center}" if i else "")
-            fade += (f" xfout_lovel={center} xfout_hivel={high}" if i+1 < len(LAYERS) else "")
+            fade += (f" xfout_lovel={center} xfout_hivel={high}" if i+1 < len(layers) else "")
         for pedal, cc_low, cc_high in [("close", 0, 63), ("pedal", 64, 127)]:
-            lines.append(f"<group> lovel={low} hivel={high}{fade} locc64={cc_low} hicc64={cc_high}")
+            shaping = ""
+            if gentle_attacks and layer in ("mezzoforte", "forte"):
+                # sfizz's linear attack step describes a full 0-to-1 ramp.
+                # Starting at 70/60 percent reaches unity in 50 ms with these
+                # attack settings, reducing the hammer tip without filtering.
+                start = 70 if layer == "mezzoforte" else 60
+                attack = .05 / (1-start/100)
+                shaping = f" ampeg_start={start} ampeg_attack={attack:.9f}"
+            lines.append(f"<group> lovel={low} hivel={high}{fade} locc64={cc_low} hicc64={cc_high}{shaping}")
             for key in range(21, 109):
                 sample = samples[(pedal, layer, key)]
                 file = (source/sample["file"]).resolve().as_posix()
@@ -50,20 +64,33 @@ def profile(source, destination, resonance=True, crossfade=False):
                              f"group={1000+key} note_polyphony=4 off_mode=normal off_time=0.15")
     sfz = destination/"PianoIn162-Calibrated.sfz"
     sfz.write_text("\n".join(lines)+"\n")
-    settings = dict(velocity_layer_centers=dict(LAYERS), amp_veltrack=50,
+    settings = dict(velocity_layer_centers=dict(layers), amp_veltrack=50,
+                    maximum_sample_dynamic=max_layer,
                     velocity_band_upper_limits=boundaries if not crossfade else None,
                     crossfade="equal-power adjacent recorded dynamics" if crossfade else "disabled: one recorded attack per note",
                     release_seconds=.65,
+                    gentle_attacks=dict(enabled=gentle_attacks, rise_seconds=.05,
+                                        mezzoforte_start_percent=70, forte_start_percent=60,
+                                        scope="main recorded attacks only; resonance unchanged"),
                     resonance=dict(enabled=resonance, source="same-pitch pedal-down recording",
                                    gain_db=-18, skip_seconds=.3, attack_seconds=.08,
                                    release_seconds=1.2,
                                    limitation="Recorded resonance blend, not a physical cross-string or repedaling model."))
-    result = dict(edition=data["edition"], profile="calibrated-crossfade" if crossfade else "calibrated-single-attack", settings=settings,
+    name = "calibrated-crossfade" if crossfade else "calibrated-single-attack"
+    if gentle_attacks:
+        name += "-gentle"
+    if max_layer != "forte":
+        name += f"-max-{max_layer}"
+    result = dict(edition=data["edition"], profile=name, settings=settings,
                   source_manifest=str((source/"manifest.json").resolve()),
                   source_manifest_sha256=sha256(source/"manifest.json"), sfz_sha256=sha256(sfz),
                   differences=[s for s in data["differences"] if not s.startswith("Custom equal-width")]+[
                       "Recalibrated velocity layers; linear rather than squared velocity amplitude.",
                       "650 ms damping release; optional quiet pedal-down sampled resonance blend."])
+    if gentle_attacks:
+        result["differences"].append("MF/forte hammer tips attenuated, returning to full level over 50 ms; no added EQ.")
+    if max_layer != "forte":
+        result["differences"].append(f"Main and resonance samples capped at {max_layer}; higher velocities retain amplitude expression using that dynamic.")
     (destination/"manifest.json").write_text(json.dumps(result, indent=2)+"\n")
     return sfz, result
 
@@ -74,9 +101,13 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--dry", action="store_true")
     parser.add_argument("--crossfade", action="store_true", help="experimental blend of separate recorded attacks")
+    parser.add_argument("--gentle-attacks", action="store_true", help="reduce mf/forte hammer tips, restoring full level within 50 ms")
+    parser.add_argument("--max-layer", choices=[name for name, _ in LAYERS], default="forte",
+                        help="highest recorded dynamic for main and resonance samples")
     args = parser.parse_args()
     sfz, _ = profile(args.source.resolve(), args.output.resolve(), resonance=not args.dry,
-                     crossfade=args.crossfade)
+                     crossfade=args.crossfade, gentle_attacks=args.gentle_attacks,
+                     max_layer=args.max_layer)
     print(sfz)
 
 

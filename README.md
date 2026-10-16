@@ -2,11 +2,12 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
-The revised production render is [Piano in 162 MP3](build/audio/bby_a1-piano162-resonance-v4.mp3)
-or [24-bit WAV](build/audio/bby_a1-piano162-resonance-v4.wav), made with native LMMS and a
+The current duller render is [Piano in 162 MP3](build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3)
+or [24-bit WAV](build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav), made with native LMMS and a
 pinned sfizz adapter. It uses the Ivy-authorized Purgatory Creek Korg sample
 edition, privately converted to a custom SFZ mapping, with calibrated velocity
-bands, longer damping release and a quiet sampled pedal-resonance layer. See
+bands capped at mezzo-forte, longer damping release and a quiet sampled
+pedal-resonance layer. Forte recordings are excluded from every sample bank. See
 [production setup](docs/production.md) for the build, provenance, edition limits
 and render commands. The FluidSynth workflow below remains the TimGM preview path.
 

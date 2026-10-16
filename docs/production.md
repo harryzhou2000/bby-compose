@@ -1,6 +1,21 @@
 # Production piano rendering
 
-Revised A1 output: `build/audio/bby_a1-piano162-resonance-v4.wav` and `.mp3`,
+Current duller A1 output: `build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav`
+and `.mp3`. This caps every sample bank at mezzo-forte, including pedal-down
+and the added resonance layer. Velocities 57–127 all select mezzo-forte;
+quieter layers, source velocities and gain automation are retained. There are
+no forte sample references in this profile. Resonance remains enabled with the
+same settings; optional gentle-attack shaping is disabled. No EQ was added.
+V5 lasts 296.399 seconds, rendered in 105.886 seconds at 48 kHz/24-bit stereo.
+All 1,921 note-ons/offs match, all tracks finish with zero active voices, and the
+raw tail ends in exact silence. Its [render manifest](renders/bby_a1-piano162-mf-cap-resonance-v5.json)
+records the cap, resonance settings and source/instrument/audio hashes.
+The composer accepted v5 after comparing raw recorded dynamics: the forte
+recordings were judged too hard/noisy for this arrangement. This is the current
+playback preference; it does not assert that the library's forte recordings are
+digitally corrupt.
+
+Earlier A1 output: `build/audio/bby_a1-piano162-resonance-v4.wav` and `.mp3`,
 stereo 48 kHz/24-bit WAV, -1 dBFS sample peak. The earlier
 `bby_a1-piano162-lmms` output remains available for comparison. Render manifests
 and raw float audio are retained. No listening-based quality comparison is claimed.
@@ -129,6 +144,15 @@ favor the brighter mezzo-forte recordings, while quiet accents retain the
 pianissimo layer. `amp_veltrack=50`
 uses linear velocity amplitude, and the damping release is 650 ms.
 
+An optional `--gentle-attacks` variant starts the main mezzo-forte recordings at
+70% amplitude and forte at 60%, rising to full amplitude over 50 ms. It leaves
+the quieter layers and resonance envelope unchanged and applies no EQ. Generate
+it into a separate directory, for example `instruments/piano-in-162/gentle-resonance`,
+to keep the v4 profile available. The short
+`build/diagnostics-220/220-original-then-gentle.mp3` compares the original and
+gentler attacks at identical gain. This is a touch preference, not an additional
+confirmed engine repair; the earlier full production render v4 remains available.
+
 For notes played with CC64 below 64, an additional pedal-down recording supplies
 a quiet resonance blend at -18 dB. It skips the first 300 ms, fades in over
 80 ms, and releases over 1.2 seconds; repeated resonance voices are bounded to
@@ -137,12 +161,16 @@ sympathetic or repedaling model. No sustain events are injected into the score.
 Use `--dry` with a separate output directory to omit this layer. Generated SFZs
 refer to the original WAVs by absolute path; regenerate after relocating samples.
 
-Render the revised instrument:
+Generate the current capped profile and render it:
 
 ```sh
+uv run python -m bby_compose.piano_profile \
+  instruments/piano-in-162/sfz-custom \
+  --output instruments/piano-in-162/mf-cap-resonance --max-layer mezzoforte
+
 uv run bby-production BBY_A/bby_a1.mmpz \
-  --sfz instruments/piano-in-162/articulate-resonance/PianoIn162-Calibrated.sfz \
-  -o build/audio/bby_a1-piano162-resonance-v4.wav
+  --sfz instruments/piano-in-162/mf-cap-resonance/PianoIn162-Calibrated.sfz \
+  -o build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav
 ```
 
 Keep the WAVs available at the paths recorded by the SFZ. `--prepare-only` writes and validates the derived MMP without
