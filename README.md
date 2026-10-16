@@ -2,6 +2,10 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
+The production engine setup uses native LMMS with a pinned sfizz SFZ adapter
+for Piano in 162. See [production setup](docs/production.md) for the build and
+render commands. The FluidSynth workflow below remains the TimGM preview path.
+
 The canonical source for **BBY_A is `BBY_A/bby_a1.mmpz`**, as selected by the
 composer. `BBY_A` is a source submodule, kept unchanged. `bby_main.mmpz` and its
 derived scores and renders are retained as historical versions.

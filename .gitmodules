@@ -1,3 +1,6 @@
 [submodule "BBY_A"]
 	path = BBY_A
 	url = https://github.com/harryzhou2000/BBY_A.git
+[submodule "vendor/sfizz"]
+	path = vendor/sfizz
+	url = https://github.com/sfztools/sfizz.git
