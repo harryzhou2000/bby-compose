@@ -1,0 +1,50 @@
+{
+  "instrument": "Ivy Audio Piano in 162",
+  "acquisition": {
+    "format": "Korg Kronos/Nautilus package, not the original SFZ ZIP",
+    "landing_page": "https://www.purgatorycreek.com/index.php/acoustic-piano-collection/",
+    "download_url": "https://purgatorycreek.com/PCS-xtras/downloads/FreePianos/PianoIn162.zip",
+    "authorization_note": "Purgatory Creek states that it made a special arrangement with Ivy Audio to provide Piano in 162 in Korg Kronos format.",
+    "verified_archive": "../instruments/downloads/PurgatoryCreek-PianoIn162-validated.zip",
+    "archive_bytes": 1599022513,
+    "archive_sha256": "ae0927b9fd9a54120d5ed0bc4df04074cf18557c98ea1ae5d498c22fe45f65ac",
+    "integrity": {
+      "tool": "7-Zip 23.01",
+      "result": "Everything is Ok",
+      "entries": 2680,
+      "uncompressed_bytes": 3722035705
+    },
+    "extracted_path": "../instruments/piano-in-162/korg-original",
+    "acquisition_script": "../scripts/download_piano162.py"
+  },
+  "rights": {
+    "source": "Purgatory Creek Acoustic Piano Collection",
+    "url": "https://www.purgatorycreek.com/index.php/acoustic-piano-collection/",
+    "statement": "Ivy Audio retains all rights to sample ownership. The package is free of charge, but repackaging or modifying the library for redistribution is prohibited.",
+    "local_use": "Stored locally for authorized playback and conversion. Do not redistribute samples or converted sample files."
+  },
+  "original_sfz": {
+    "official_page": "https://ivyaudio.com/Piano-in-162",
+    "official_magnet": "magnet:?xt=urn:btih:4c1609b3098a309a32b6ce848dc3711b5182d9c9&dn=Ivy%20Audio%20-%20Piano%20in%20162%20sfz.zip&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce",
+    "infohash_sha1": "4c1609b3098a309a32b6ce848dc3711b5182d9c9",
+    "torrent_metadata": {
+      "source": "https://itorrents.org/torrent/4c1609b3098a309a32b6ce848dc3711b5182d9c9.torrent",
+      "infohash_verified": true,
+      "archive_name": "Ivy Audio - Piano in 162 sfz.zip",
+      "archive_bytes": 4919223206
+    },
+    "status": "Original SFZ archive unavailable during this run. Direct UDP and HTTP tracker attempts produced no peers. Proxy-assisted HTTPS trackers briefly returned one peer, but it did not provide data. The configured SOCKS5 endpoint refused connections and HTTP-proxy TLS tracker announces failed. No SFZ payload or SFZ archive checksum is present.",
+    "historical_direct_url_candidate": "http://simon.dalzell.net/Portfolio/PianoIn162/IvyAudio-PianoIn162.zip",
+    "historical_url_status": "Now serves the dalzell.net domain-for-sale landing page, not the archive."
+  },
+  "mapping_reference": {
+    "project": "FrnchFrgg PianoIn162 remapping project",
+    "url": "https://gitlab.com/frnchfrgg-instruments/PianoIn162",
+    "source_archive": "../instruments/downloads/PianoIn162-GitLab-mapping.tar.gz",
+    "source_archive_sha256": "de4ebaf7a63b77978cbb5084fd62b90374253a8f9b6e93cc0005b5ee31b45151",
+    "local_files": "../instruments/piano-in-162/mapping-reference",
+    "mapping_license": "GPL-3.0",
+    "sample_license": "Separate Ivy Audio sample rights apply; the mapping project README states that sample files remain from Ivy Audio and must be acquired from Ivy Audio separately.",
+    "scope": "Third-party aligned/layer-mixed SFZ rewrite, not Ivy Audio's original SFZ. Five velocity layers, two round robins, pedal-on/off samples, CC64 crossfade, 5 ms attack, and 0.95 s release are represented in the mapping."
+  }
+}

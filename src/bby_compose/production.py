@@ -5,6 +5,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import subprocess
 import time
 import xml.etree.ElementTree as ET
@@ -87,8 +88,9 @@ def finish(raw, output, peak_db=-1.0):
     peak = float(np.max(np.abs(audio)))
     if peak < 1e-7:
         raise ValueError("Production render is silent")
-    # Retain release tail through -100 dBFS and another half-second of silence.
-    audible = np.flatnonzero(np.max(np.abs(audio), axis=1) > 1e-5)
+    # Retain release through 80 dB below the peak, then half a second. Old
+    # sample-library noise must not turn into tens of seconds of empty tail.
+    audible = np.flatnonzero(np.max(np.abs(audio), axis=1) > peak*1e-4)
     last = min(len(audio), int(audible[-1])+1+int(.5*rate))
     audio = audio[:last]
     gain = 10**(peak_db/20)/peak
@@ -98,6 +100,7 @@ def finish(raw, output, peak_db=-1.0):
     return dict(sample_rate=rate, channels=2, duration_seconds=len(audio)/rate,
                 raw_duration_seconds=sf.info(raw).duration, raw_peak=peak,
                 master_gain_db=20*math.log10(gain), peak_dbfs=peak_db,
+                tail_trim_db_below_peak=80,
                 rms_dbfs=20*math.log10(float(np.sqrt(np.mean(audio.astype(np.float64)**2)))),
                 mastering="constant peak gain only; no compressor, limiter, added reverb or chorus",
                 audio_sha256=sha256(output))
@@ -115,12 +118,23 @@ def main():
     work.mkdir(parents=True, exist_ok=True)
     source = args.source.resolve()
     instrument = args.sfz.resolve()
+    source_submodule = ROOT / "BBY_A"
+    for destination in (work.resolve(), args.output.resolve()):
+        if destination.is_relative_to(source_submodule.resolve()):
+            parser.error("Production files must stay outside the BBY_A source submodule")
     if not instrument.is_file():
         parser.error(f"SFZ instrument not found: {instrument}")
     project = work / "project.mmp"
     report = prepare(source, instrument, project)
     report.update(engine="LMMS 1.2.2 native song renderer + BBY SFZ adapter + sfizz 1.2.3",
                   voices_per_track=512, sample_quality=10, freewheeling=True)
+    instrument_manifest = instrument.parent / "manifest.json"
+    if instrument_manifest.is_file():
+        description = json.loads(instrument_manifest.read_text())
+        report["instrument_manifest"] = str(instrument_manifest)
+        report["instrument_manifest_sha256"] = sha256(instrument_manifest)
+        report["instrument_edition"] = description.get("edition")
+        report["instrument_differences"] = description.get("differences", [])
     manifest = args.output.with_suffix(".render.json")
     if args.prepare_only:
         print(json.dumps(report, indent=2))
@@ -138,6 +152,9 @@ def main():
     command = [str(executable), "-c", str(config), "render", str(project),
                "-o", str(raw), "-s", str(args.rate), "-a", "-i", "sincbest", "-x", "1"]
     report["command"] = command
+    report["lmms_binary_sha256"] = sha256(executable)
+    report["adapter_sha256"] = sha256(ROOT / ".tools/lmms-plugin-dir/libbbysfizz.so")
+    report["sfizz_binary_sha256"] = sha256(ROOT / ".tools/sfizz/lib/libsfizz.so")
     log = work / "lmms.log"
     started = time.monotonic()
     with log.open("w") as stream:
@@ -148,10 +165,26 @@ def main():
     text = log.read_text(errors="replace")
     if text.count("BBY SFZ loaded:") != len(report["active_tracks"]):
         raise SystemExit(f"LMMS did not confirm all SFZ instruments loaded; see {log}")
+    stats = re.findall(r"BBY SFZ events: track=(.*?); note_on=(\d+); note_off=(\d+); rendered_frames=(\d+); active_voices=(\d+)", text)
+    report["native_events"] = [dict(track=n, note_on=int(on), note_off=int(off),
+                                    rendered_frames=int(frames), active_voices=int(voices))
+                               for n, on, off, frames, voices in stats]
+    expected_notes = {t["name"]: len(t["notes"]) for t in extract(source)["tracks"]}
+    if len(stats) != len(report["active_tracks"]) or any(
+            expected_notes.get(name) != int(on) or int(on) != int(off)
+            for name, on, off, _, _ in stats):
+        raise SystemExit(f"Native LMMS note counts differ from source; see {log}")
+    report["unsupported_opcodes"] = re.findall(r"BBY SFZ unsupported opcodes: (.*)", text)
     report.update(finish(raw, args.output))
     report["render_wall_seconds"] = time.monotonic()-started
     report["log"] = str(log)
     report["raw_audio"] = str(raw)
+    with sf.SoundFile(raw) as stream:
+        stream.seek(max(0, len(stream)-args.rate))
+        ending = stream.read(dtype="float32", always_2d=True)
+    report["raw_final_second_peak_dbfs"] = 20*math.log10(max(float(np.max(np.abs(ending))), 1e-12))
+    if report["raw_final_second_peak_dbfs"] > -60:
+        raise SystemExit(f"Render ended with audible sound; extend the native project tail and rerender: {log}")
     if sha256(source) != report["source_sha256"]:
         raise SystemExit("Canonical source changed during render")
     manifest.parent.mkdir(parents=True, exist_ok=True)

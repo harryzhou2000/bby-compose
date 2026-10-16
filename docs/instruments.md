@@ -1,5 +1,9 @@
 # Audio engines and instrument libraries
 
+Production setup now uses native LMMS plus a pinned sfizz adapter and an
+Ivy-authorized Piano in 162 Korg edition converted privately to SFZ. See
+[production notes](production.md) for the installed edition and its limits.
+
 Research checked 2026-10-17. These are candidates to audition, not claims that
 we have compared their sound. Engine source licenses and sample licenses are
 separate. Large instruments belong in ignored `instruments/`, with source,
@@ -17,7 +21,8 @@ version, checksum and license recorded when acquired.
   repository is archived as of June 21, 2026, so evaluate maintenance or a fork
   before making it a long-term dependency. Compatibility depends on each
   library's SFZ opcodes, particularly ARIA extensions. No SFZ backend has been
-  installed or validated here.
+  installed or validated when this initial research was written; the production
+  setup above now validates the pinned engine and custom mapping.
   [Source and status](https://github.com/sfztools/sfizz),
   [renderer build](https://sfztools.github.io/sfizz/development/build/).
 
@@ -60,7 +65,8 @@ Sources:
 My suggested audition order is Piano in 162 for a detailed free Steinway, then
 Splendid Grand for a lightweight Steinway. Salamander is an open alternative
 when the exact piano brand is flexible. None of these large libraries has been
-downloaded automatically.
+downloaded during this initial comparison; Piano in 162 was subsequently
+selected and acquired as described in the production notes.
 
 ## Beyond piano
 

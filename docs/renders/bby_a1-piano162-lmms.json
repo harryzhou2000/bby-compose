@@ -1,0 +1,94 @@
+{
+  "active_tracks": [
+    "Right",
+    "Left",
+    "Trial"
+  ],
+  "excluded_tracks": [
+    "NeoPiano",
+    "Source",
+    "Right Cello",
+    "Left Violin",
+    "Trial"
+  ],
+  "notes": 1921,
+  "source_sha256": "b0ee1bbae9868eb8575ef688c689ead07b0497f8774da4cd60aeea7d807981e4",
+  "project_sha256": "022ec5790db53b292b5423af2320d936eef47678eaaff209f99b662e3f51bf90",
+  "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/BBY_A/bby_a1.mmpz",
+  "project": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-lmms/project.mmp",
+  "sfz": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/sfz-custom/PianoIn162-Close-Custom.sfz",
+  "sfz_sha256": "209aa035b183f9ce540934b168bd3f3883ac66266050f632ccd416ccd0ddeafd",
+  "musical_data_verified": true,
+  "engine": "LMMS 1.2.2 native song renderer + BBY SFZ adapter + sfizz 1.2.3",
+  "voices_per_track": 512,
+  "sample_quality": 10,
+  "freewheeling": true,
+  "command": [
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/.tools/lmms-app/lmms",
+    "-c",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-lmms/lmmsrc.xml",
+    "render",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-lmms/project.mmp",
+    "-o",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-lmms/raw-float.wav",
+    "-s",
+    "48000",
+    "-a",
+    "-i",
+    "sincbest",
+    "-x",
+    "1"
+  ],
+  "lmms_binary_sha256": "9fe000247a7fbdfba535fb90b5b2932bd2390582ef4f2fbbde788f00f5655a92",
+  "adapter_sha256": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+  "sfizz_binary_sha256": "d5276dff3543fe275756862858e6aba5c8ea573eba7e00cf364387416d0ee82f",
+  "native_events": [
+    {
+      "track": "Right",
+      "note_on": 837,
+      "note_off": 837,
+      "rendered_frames": 15578880,
+      "active_voices": 0
+    },
+    {
+      "track": "Left",
+      "note_on": 841,
+      "note_off": 841,
+      "rendered_frames": 15578880,
+      "active_voices": 1
+    },
+    {
+      "track": "Trial",
+      "note_on": 243,
+      "note_off": 243,
+      "rendered_frames": 15578880,
+      "active_voices": 0
+    }
+  ],
+  "unsupported_opcodes": [],
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_seconds": 296.02229166666666,
+  "raw_duration_seconds": 324.512,
+  "raw_peak": 0.3973199129104614,
+  "master_gain_db": 7.017193367887651,
+  "peak_dbfs": -1.0,
+  "rms_dbfs": -26.39143854939408,
+  "mastering": "constant peak gain only; no compressor, limiter, added reverb or chorus",
+  "audio_sha256": "d05a2f4e49d38f687a447466608918e37d579aeb6b3b88d2eded4777286e82da",
+  "render_wall_seconds": 57.62526586651802,
+  "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-lmms/lmms.log",
+  "raw_audio": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1-piano162-lmms/raw-float.wav",
+  "raw_final_second_peak_dbfs": -99.37857863623128,
+  "instrument_manifest": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/sfz-custom/manifest.json",
+  "instrument_manifest_sha256": "a87a7908d528050f2184e25f219961c23a5a7cec6307aea35af5eed88f540130",
+  "instrument_edition": "Ivy Audio Piano in 162, Purgatory Creek Korg edition",
+  "instrument_differences": [
+    "One recorded variant per note/layer; no round robin in this edition.",
+    "Custom equal-width velocity bands and 250 ms release, not original SFZ/PCG behavior.",
+    "Full-duration samples played without loops; KSF start offsets retained.",
+    "KMP gain/pan/filter and PCG synthesis settings are not applied.",
+    "Close pedal-up and pedal-down samples available; ambient samples retained in original archive."
+  ],
+  "tail_trim_db_below_peak": 80
+}

@@ -43,6 +43,9 @@ public:
     ~BbySfizz() override {
         Engine::mixer()->removePlayHandlesOfTypes(instrumentTrack(),
             PlayHandle::TypeNotePlayHandle | PlayHandle::TypeInstrumentPlayHandle);
+        qInfo("BBY SFZ events: track=%s; note_on=%llu; note_off=%llu; rendered_frames=%llu; active_voices=%d",
+              instrumentTrack()->name().toUtf8().constData(), noteOn_, noteOff_, rendered_,
+              sfizz_get_num_active_voices(synth_));
         sfizz_free(synth_);
     }
 
@@ -56,6 +59,8 @@ public:
         if (file_.isEmpty() || !sfizz_load_file(synth_, file_.toUtf8().constData())) {
             qFatal("BBY SFZ: failed to load %s", file_.toUtf8().constData());
         }
+        if (sfizz_get_num_regions(synth_) <= 0 || sfizz_get_num_preloaded_samples(synth_) == 0)
+            qFatal("BBY SFZ: instrument has no playable sample regions");
         qInfo("BBY SFZ loaded: %s; regions=%d; preloaded=%zu; voices=512; quality=10; freewheeling=1",
               file_.toUtf8().constData(), sfizz_get_num_regions(synth_),
               sfizz_get_num_preloaded_samples(synth_));
@@ -92,10 +97,18 @@ public:
             const int delay = pending.offset;
             switch (e.type()) {
             case MidiNoteOn:
-                if (e.velocity()) sfizz_send_note_on(synth_, delay, e.key(), e.velocity());
-                else sfizz_send_note_off(synth_, delay, e.key(), 0);
+                if (e.velocity()) {
+                    sfizz_send_note_on(synth_, delay, e.key(), e.velocity());
+                    ++noteOn_;
+                } else {
+                    sfizz_send_note_off(synth_, delay, e.key(), 0);
+                    ++noteOff_;
+                }
                 break;
-            case MidiNoteOff: sfizz_send_note_off(synth_, delay, e.key(), e.velocity()); break;
+            case MidiNoteOff:
+                sfizz_send_note_off(synth_, delay, e.key(), e.velocity());
+                ++noteOff_;
+                break;
             case MidiControlChange: sfizz_send_cc(synth_, delay, e.param(0), e.param(1)); break;
             case MidiPitchBend: sfizz_send_pitch_wheel(synth_, delay, e.pitchBend()-8192); break;
             case MidiKeyPressure:
@@ -106,6 +119,7 @@ public:
         pending_.clear();
         float* channels[] = {left_.data(), right_.data()};
         sfizz_render_block(synth_, channels, 2, frames);
+        rendered_ += frames;
         for (int i = 0; i < frames; ++i) {
             output[i][0] = left_[i];
             output[i][1] = right_[i];
@@ -139,6 +153,7 @@ private:
     std::vector<float> left_, right_;
     int block_ = 0;
     float rate_ = 0;
+    unsigned long long noteOn_ = 0, noteOff_ = 0, rendered_ = 0;
 };
 
 extern "C" Plugin* PLUGIN_EXPORT lmms_plugin_main(Model* parent, void*) {

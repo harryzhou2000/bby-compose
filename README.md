@@ -2,9 +2,12 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
-The production engine setup uses native LMMS with a pinned sfizz SFZ adapter
-for Piano in 162. See [production setup](docs/production.md) for the build and
-render commands. The FluidSynth workflow below remains the TimGM preview path.
+The production render is [Piano in 162 MP3](build/audio/bby_a1-piano162-lmms.mp3)
+or [24-bit WAV](build/audio/bby_a1-piano162-lmms.wav), made with native LMMS and a
+pinned sfizz adapter. It uses the Ivy-authorized Purgatory Creek Korg sample
+edition, privately converted to a custom SFZ mapping. See
+[production setup](docs/production.md) for the build, provenance, edition limits
+and render commands. The FluidSynth workflow below remains the TimGM preview path.
 
 The canonical source for **BBY_A is `BBY_A/bby_a1.mmpz`**, as selected by the
 composer. `BBY_A` is a source submodule, kept unchanged. `bby_main.mmpz` and its
