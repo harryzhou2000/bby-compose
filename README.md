@@ -15,7 +15,7 @@ The canonical source for **BBY_A is `BBY_A/bby_a1.mmpz`**, as selected by the
 composer. `BBY_A` is a source submodule, kept unchanged. `bby_main.mmpz` and its
 derived scores and renders are retained as historical versions.
 
-`scores/bby_a1.ly` is the editable piano-only LilyPond working score derived from
+`compose/bby_a1/bby_a1.ly` is the editable piano-only LilyPond working score derived from
 the canonical project. Its sibling `bby_a1.performance.json` records source hash,
 note velocities, MIDI voice assignments, and LMMS volume automation. Future
 composition edits go into `.ly`; reimporting requires a different destination
@@ -45,10 +45,10 @@ for `--help`. The actual render uses `-ni -F` and creates no playback driver.
 ## Audio workflow
 
 ```sh
-uv run bby render scores/bby_a1.ly -o build/audio/bby_a1.wav
+uv run bby render compose/bby_a1/bby_a1.ly -o build/audio/bby_a1.wav
 
 # Substitute a higher-quality SF2/SF3; keep large libraries outside Git.
-uv run bby render scores/bby_a1.ly \
+uv run bby render compose/bby_a1/bby_a1.ly \
   --soundfont instruments/piano.sf2 -o build/audio/bby_a1-piano.wav
 ```
 
@@ -112,13 +112,13 @@ general-purpose LMMS project converter.
 
 ## A1 piano-only render
 
-`scores/bby_a1.ly` is the piano-only working import of the canonical
+`compose/bby_a1/bby_a1.ly` is the piano-only working import of the canonical
 `BBY_A/bby_a1.mmpz`. It contains the active `Right`,
 `Left`, and `Trial` piano tracks (1,921 notes, including the prelude), excluding
 muted tracks and patterns. The cello and violin tracks remain excluded.
 
 ```sh
-uv run bby render scores/bby_a1.ly \
+uv run bby render compose/bby_a1/bby_a1.ly \
   --soundfont /usr/share/sounds/sf2/TimGM6mb.sf2 \
   -o build/audio/bby_a1-timgm.wav
 ```

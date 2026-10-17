@@ -48,7 +48,7 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(np.isfinite(left).all())
 
     def test_stored_performance_is_from_canonical_source(self):
-        stored = json.loads((ROOT / "scores/bby_a1.performance.json").read_text())
+        stored = json.loads((ROOT / "compose/bby_a1/bby_a1.performance.json").read_text())
         fresh = extract(ROOT / "BBY_A/bby_a1.mmpz")
         lily_source(fresh)  # Assign deterministic per-voice MIDI channels.
         # Source path can be relative or absolute; compare the actual content instead.
