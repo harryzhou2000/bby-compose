@@ -1,4 +1,4 @@
-# BBY A1 X — continuous v7
+# BBY A1 X — continuous v8
 
 An intimate solo-piano variation of [A1](../bby_a1/README.md), in C minor.
 The editable pitch/rhythm/tempo authority is [bby_a1_x.ly](bby_a1_x.ly); the
@@ -7,20 +7,36 @@ Original A1 and accepted X continuous v5 remain available as checkpoints.
 
 ## Current changes
 
+**Interwoven late march, bars 158–165.** The composer intended the repeated C
+and E♭–G continuation to merge with the accompaniment. Inner figures now sit
+closer to the melody and enter between its attacks. Together they form a steady
+eighth-note line; two sixteenths at the end of bar 165 prepare the coming run.
+Selected high answers fold into the shared register. X keeps light two-beat bass support.
+
+**A supported scale handoff.** At bar 166, the scale begins in that shared
+register over G2–D3–G3 bass motion. The left hand receives the final four scale
+notes on beat 4 while G3 continues below them; the right hand holds G5. Bar 167
+keeps the original turn over G2–D3–B2, leading into the next C. Bass keys are
+held for 174 of 192 ticks in bar 166, instead of only 18 ticks. No pedal or
+release changes are used to conceal a gap.
+
+This revision changes only bars **158–167**. All main melody notes and touch,
+the entire tempo map and all other note events remain unchanged.
+See [the voicing and hand-assignment record](interwoven-return-changes.json).
+
 The composer reported abrupt loss of accompaniment through the long transition
 notes, particularly before the tenor statement and in the D–B♭–C tails.
-Continuous v7 gives those passages a continuing inner line and stronger support,
+Continuous v8 gives those passages a continuing inner line and stronger support,
 so the sound does not depend on one decaying attack. The three D–B♭–C tails
 retain their connected F♯–F–E♭ guide tones, now over a flowing quarter-note
 figure. Other active cadences taper gradually into the next section. This
 retains the earlier request to use delayed bass-then-chord replies selectively.
 
-Selected **original A1 runs return**. Bar 157 restores the full twelve-note
-ascent across the two hands; bars 166–167 restore the source's fourteen-note
-scalar figure and seven-note turn. The existing 64 running notes at bars
-139–144 recover their original 24/12-tick articulation and a clearer touch.
-Source pitches, onsets and durations are checked against A1. The bass releases
-before the left hand takes the lower run notes at bar 166.
+The original A1 runs at bars 139–144 and the full twelve-note rising handoff
+at bar 157 remain. The descent at 166 is now an adaptation: its first six
+pitches make a connected upper arch, and the original final eight pitches/onsets
+lead into the unchanged turn at bar 167. This responds to the composer's request
+to smooth the entrance while retaining the character of their running passage.
 
 The short **G–G–C recollection at bars 125–138 slows to 112–118 BPM**, matching
 Scarlet Scarf's lyrical pace. The running transition then gathers speed from
@@ -28,7 +44,7 @@ Scarlet Scarf's lyrical pace. The running transition then gathers speed from
 
 All 439 main melody pitches, onsets, durations and touch remain unchanged.
 The complete prelude, Scarlet Scarf and coda note events and touch are preserved.
-There are **1,795 notes**, with 1,769 (**98.55%**) in the approved mp–mf range;
+There are **1,794 notes**, with 1,768 (**98.55%**) in the approved mp–mf range;
 the same fourteen crest and twelve fading-coda excursions remain.
 
 ## Form
@@ -61,22 +77,30 @@ blends use the approved attack-level matching. Most notes use mp–mf; other
 recorded colours are reserved for the existing crest and coda exceptions.
 This creates intermediate samples, not physically synthesized hammer strikes.
 
-The v5 half-step velocity-boundary fix remains. All **763 used pitch/velocity
+The v5 half-step velocity-boundary fix remains. All **771 used pitch/velocity
 pairs** produce exactly one intended main sample with finite, nonzero output
 in actual sfizz probes with resonance removed. All 127 boundary checks pass.
 Register-dependent main releases and −24 dB sampled resonance are unchanged.
 There is no sustain-controller use, added reverb, EQ, compression or limiting;
 mastering applies constant gain.
 
-[score-comparison.json](score-comparison.json) verifies source runs, melody,
-unchanged sections, note/velocity conversion and absence of same-key overlaps.
-Three inherited simultaneous spreads exceed the conservative octave-per-hand
-screen; this revision adds none. Full fingering/engraving remains deferred.
-[continuity-measurements.json](continuity-measurements.json) measures the
-actual render: the worst late-half-bar level drop in the targeted cadences
-falls from **14.17 to 4.98 dB**. Comparisons remove constant mastering-gain
-differences using an unchanged reference passage. They do not flatten dynamics
-or establish listening approval; v7 awaits composer audition.
+[score-comparison.json](score-comparison.json) verifies the 439-note main line,
+all notes outside bars 158–167, exact compiled note/velocity events, the unchanged
+tempo map, and the interwoven eighth-note sequence. There are no duplicate keys
+or same-key overlaps. In the edited passage, explicit hand assignments include
+held notes: maximum span is ten semitones left and twelve right, with at most
+two keys held by either hand. This is a reach screen, not a full fingering review.
+Three inherited attack-spread exceptions elsewhere in X remain unchanged.
+
+[interwoven-return-measurements.json](interwoven-return-measurements.json)
+compares the rendered passage and bass-register energy; the measurements do not
+substitute for listening approval. The earlier wider transition measurements
+are retained in [the v7 checkpoint](history/continuous-v7/README.md).
+
+The second half of bar 166 has **4.75 dB more bass-register energy** in
+the comparison below 240 Hz after matching the unchanged reference passage.
+That band includes partials from other notes; it is not an isolated hand stem.
+The delivered audio has no measurement filter applied.
 
 ## Delivery and editing
 
@@ -84,12 +108,13 @@ or establish listening approval; v7 awaits composer audition.
 uv run python compose/bby_a1_x/render.py
 ```
 
-- `build/audio/bby_a1_x-continuous-v7.mp3` — stereo, 320 kbps.
-- `build/audio/bby_a1_x-continuous-v7.wav` — stereo, 48 kHz, 24-bit.
-- `build/audio/bby_a1-x-v6-v7-continuity-comparison.mp3` — previous/current excerpt pairs.
+- `build/audio/bby_a1_x-continuous-v8.mp3` — stereo, 320 kbps.
+- `build/audio/bby_a1_x-continuous-v8.wav` — stereo, 48 kHz, 24-bit.
+- `build/audio/bby_a1_x-v7-v8-interwoven-comparison.mp3` — previous/current excerpt pairs.
 - [delivery.json](delivery.json) — delivery measurements and comparison chapters.
 - [render-report.json](render-report.json) — engine and sample-trigger evidence.
-- [continuity-and-runs-changes.json](continuity-and-runs-changes.json) — actual edits.
+- [interwoven-return-changes.json](interwoven-return-changes.json) — current edits.
+- [continuous-v7 checkpoint](history/continuous-v7/README.md).
 - [continuous-v6 checkpoint](history/continuous-v6/README.md).
 - [accepted continuous-v5 checkpoint](history/continuous-v5/README.md).
 
@@ -99,6 +124,7 @@ Private recordings and rendered audio stay outside Git.
 See the [engine-specific attack preference](../../notes/piano-attack-preferences.md)
 and the [historical accepted-X structure report](../../notes/bby-a1-x-structure-and-style.md).
 
+
 Current delivery: **5:45.83**, -15.9 LUFS integrated,
--1.0 dBFS true peak measured from the MP3. All 1,795 native note-on/off
+-1.0 dBFS true peak measured from the MP3. All 1,794 native note-on/off
 pairs match and every track finishes with zero active voices.

@@ -1,4 +1,4 @@
-# BBY A1 X1 — Marcia ibrida, hybrid v4
+# BBY A1 X1 — Marcia ibrida, hybrid v5
 
 A solo-piano march with fuller melody chords and metal-inspired syncopation in
 later repetitions. The editable pitch/rhythm/tempo authority is
@@ -6,6 +6,24 @@ later repetitions. The editable pitch/rhythm/tempo authority is
 supplies touch and voice mapping. The five named layers all represent one piano.
 
 ## Current changes
+
+**Interwoven late march, bars 158–165.** The composer intended the repeated C
+and E♭–G continuation to merge with the accompaniment. Inner figures now sit
+closer to the melody and enter between its attacks. Together they form a steady
+eighth-note line; two sixteenths at the end of bar 165 prepare the coming run.
+Selected high answers fold into the shared register. X1 keeps selective chordal weight
+and a firm quarter-note bass pulse.
+
+**A supported scale handoff.** At bar 166, the scale begins in that shared
+register over G2–D3–G3 bass motion. The left hand receives the final four scale
+notes on beat 4 while G3 continues below them; the right hand holds G5. Bar 167
+keeps the original turn over G2–D3–B2, leading into the next C. Bass keys are
+held for 174 of 192 ticks in bar 166, instead of only 18 ticks. No pedal or
+release changes are used to conceal a gap.
+
+This revision changes only bars **158–167**. All main melody notes and touch,
+the entire tempo map and all other note events remain unchanged.
+See [the voicing and hand-assignment record](interwoven-return-changes.json).
 
 **Continuous support through long notes.** The previous sustained chords died
 away too far during several transitions. Moving inner notes now carry the
@@ -22,12 +40,10 @@ Supporting harmony moves and softens around it; redundant upper octave doubling
 gives way. The hands may exchange melodic responsibility. The earlier low
 opening at 1:34 is not transposed again. The requested E-flat remains prominent.
 
-**Original A1 runs restored.** Bar 157 regains the complete twelve-note rising
-handoff, including its left-hand beginning. Bars 166–167 restore A1's fourteen-note
-scalar figure and seven-note turn. The bass releases before the low run notes
-so the left hand can help while the upper melody sustains. The existing 64 runs
-at bars 139–144 regain their original note lengths. Pitches, onsets and durations
-are checked against A1, rather than replacing these figures with a generic scale.
+**Original runs and a smoother scale entrance.** Bars 139–144 and the complete
+rising handoff at 157 retain A1's notes and durations. The descent at 166 now
+adapts its first six pitches into an upper arch; the final eight pitches/onsets
+and the turn at 167 remain from A1. Bass support continues throughout the handoff.
 
 **Slower lyrical recollection.** The short G–G–C recurrence at bars 125–138,
 starting near **3:10**, now stays at **112–118 BPM**, like Scarlet Scarf.
@@ -67,28 +83,36 @@ Times follow score tempo; native block scheduling can differ slightly.
 
 ## Sound and verification
 
-There are **2,912 notes**. **2,886 (99.11%)** use the approved mp–mf recorded
+There are **2,860 notes**. **2,834 (99.09%)** use the approved mp–mf recorded
 colours. Fourteen modest crest attacks and twelve fading-coda notes remain the
 only exceptions. This preference is specific to LMMS 1.2.2, the BBY SFZ adapter,
 patched sfizz 1.2.3 and Piano in 162's Purgatory Creek Korg edition.
 
-All **853 used pitch/velocity pairs** trigger the intended main sample with
+All **856 used pitch/velocity pairs** trigger the intended main sample with
 finite, nonzero output in actual sfizz probes with resonance removed. All 127
 velocity-boundary checks pass. The continuous blends, register-dependent
 releases and −24 dB sampled resonance are unchanged. No added reverb, EQ,
 distortion, compression, limiting or sustain presses are used; mastering is
 constant gain.
 
-[score-comparison.json](score-comparison.json) verifies the octave scope,
-restored source runs, retained melody rhythm, unchanged sections and exact
-compiled events. There are no same-key overlaps or duplicate simultaneous keys.
-All simultaneous attacks fit two groups of at most five notes within an octave;
-this is a reach screen, not a complete fingering proof.
-[continuity-measurements.json](continuity-measurements.json) measures the
-render: the worst late-half-bar drop in the targeted transitions falls from
-**17.03 to 5.10 dB**. An unchanged reference passage removes constant mastering
-gain from the comparison. Musical contrast remains; no loudness flattening is
-applied. Hybrid v4 awaits composer audition.
+[score-comparison.json](score-comparison.json) verifies that all 439 main
+melody events and touch, all notes outside bars 158–167 and the complete tempo
+map are unchanged from hybrid v4. Exact compiled events match the sidecar;
+there are no same-key overlaps or duplicate simultaneous keys. All simultaneous
+attacks pass the two-hand screen. Explicit held-key assignments in the edited
+passage have maximum spans of ten semitones left and twelve right, with at most
+two left-hand and four right-hand keys held. Full fingering and audition remain
+separate from this reach check.
+
+[interwoven-return-measurements.json](interwoven-return-measurements.json)
+compares the new render's transition and bass-register energy. Earlier broad
+transition improvements are documented in [the v4 checkpoint](history/hybrid-v4/README.md).
+Hybrid v5 awaits composer audition.
+
+The second half of bar 166 has **5.72 dB more bass-register energy** in
+the comparison below 240 Hz after matching the unchanged reference passage.
+That band includes partials from other notes; it is not an isolated hand stem.
+The delivered audio has no measurement filter applied.
 
 ## Delivery and editing
 
@@ -96,18 +120,20 @@ applied. Hybrid v4 awaits composer audition.
 uv run python compose/bby_a1_x1/render.py
 ```
 
-- `build/audio/bby_a1_x1-hybrid-v4.mp3` — stereo, 320 kbps.
-- `build/audio/bby_a1_x1-hybrid-v4.wav` — stereo, 48 kHz, 24-bit.
-- `build/audio/bby_a1_x1-v3-v4-continuity-comparison.mp3` — previous/current excerpt pairs.
+- `build/audio/bby_a1_x1-hybrid-v5.mp3` — stereo, 320 kbps.
+- `build/audio/bby_a1_x1-hybrid-v5.wav` — stereo, 48 kHz, 24-bit.
+- `build/audio/bby_a1_x1-v4-v5-interwoven-comparison.mp3` — previous/current excerpt pairs.
 - [delivery.json](delivery.json) — measured delivery and comparison chapters.
 - [render-report.json](render-report.json) — score, sampler and engine evidence.
-- [continuity-and-runs-changes.json](continuity-and-runs-changes.json) — actual edits.
+- [interwoven-return-changes.json](interwoven-return-changes.json) — current edits.
+- [hybrid-v4 checkpoint](history/hybrid-v4/README.md).
 - [hybrid-v3 checkpoint](history/hybrid-v3/README.md).
 - [hybrid-v2 checkpoint](history/hybrid-v2/README.md).
 
 Original A1 and earlier audio remain available. Private samples and generated
 renders stay outside Git. Scores and performance data are the editable sources.
 
+
 Current delivery: **5:31.62**, -16.6 LUFS integrated,
--1.0 dBFS true peak measured from the MP3. All 2,912 native note-on/off
+-1.0 dBFS true peak measured from the MP3. All 2,860 native note-on/off
 pairs match and every track finishes with zero active voices.

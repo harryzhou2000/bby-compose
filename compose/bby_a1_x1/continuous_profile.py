@@ -17,7 +17,7 @@ from bby_compose.production import sha256
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'instruments/piano-in-162/sfz-custom'
-DESTINATION = ROOT / 'build/instruments/bby_a1_x1-hybrid-v4'
+DESTINATION = ROOT / 'build/instruments/bby_a1_x1-hybrid-v5'
 LAYERS = ['pianissimo', 'piano', 'mezzopiano', 'mezzoforte', 'forte']
 # The broad central range is exclusively mp--mf. Higher velocities retain mf
 # until 78; only the final crest reaches a small amount of the forte recording.
@@ -101,7 +101,7 @@ def build_profile(events):
             worst_bound = max(worst_bound, max(np.max(np.abs(a)), np.max(np.abs(b)))/minimum_rms_ratio)
         banks[key] = arrays, target
     common = min(1., 10**(-3/20)/worst_bound)
-    lines = ['// X1 hybrid v3: full-length derived attacks; source recordings unchanged.',
+    lines = ['// bby_a1_x1 hybrid-v5: full-length derived attacks; source recordings unchanged.',
              '// Generated for the compiled score; no sustain-pedal controller support.',
              '<global> amp_veltrack=50 ampeg_release=0.65',
              '<group> locc64=0 hicc64=63']
@@ -142,7 +142,7 @@ def build_profile(events):
     sfz.write_text('\n'.join(lines)+'\n')
     counts = Counter('below_mp' if v < 18 else 'above_mf' if v > 78 else 'mp_to_mf'
                      for _, _, _, _, v in events)
-    result = dict(profile='bby-a1-x1-hybrid-v4', build_signature=signature,
+    result = dict(profile='bby-a1-x1-hybrid-v5', build_signature=signature,
         edition=metadata['edition'], anchors=ANCHORS, layer_names=LAYERS,
         method='Smoothstep-weighted linear waveform blend; first 250 ms RMS matching before and after mixing; full post-offset source lengths',
         common_gain_db=20*math.log10(common), amp_veltrack=50,

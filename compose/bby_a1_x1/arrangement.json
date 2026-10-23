@@ -2,9 +2,9 @@
   "title": "BBY A1 X1 \u2014 Marcia ibrida",
   "based_on": "../bby_a1_x/bby_a1_x.ly",
   "source_performance_sha256": "0035c78c497cc26aec1c1f02cf4832656c8c8f2d6031bfe9b5f7850a836d7a24",
-  "intent": "Sustained accompaniment through transition gaps; original A1 fast runs; lower second-repeat melody; lyrical slow recollection",
+  "intent": "Interwoven late melodic march and continuous bass under an adapted scale entrance; retain earlier transition, tempo and register refinements",
   "bars": 202,
-  "notes": 2912,
+  "notes": 2860,
   "source_x_notes": 1738,
   "melody_notes": 439,
   "melody_pitch_onset_duration_multiset_unchanged": false,
@@ -19,14 +19,14 @@
     },
     {
       "name": "Melody harmony",
-      "notes": 781,
+      "notes": 738,
       "midi_channels": [
         2
       ]
     },
     {
       "name": "Inner voice",
-      "notes": 351,
+      "notes": 327,
       "midi_channels": [
         3,
         4,
@@ -35,14 +35,14 @@
     },
     {
       "name": "Bass",
-      "notes": 866,
+      "notes": 847,
       "midi_channels": [
         6
       ]
     },
     {
       "name": "Filigree",
-      "notes": 475,
+      "notes": 509,
       "midi_channels": [
         7,
         8
@@ -63,7 +63,7 @@
     "125": "Lyrical recollection: interlude pace, 112-118 BPM",
     "139": "Original running figures gather pace into the next return",
     "145": "Third return: broad hybrid riff, 152 BPM",
-    "158": "Upper melody: full chords, measured tread",
+    "158": "Interwoven melodic march: inner notes join the singing line",
     "168": "Hand exchange: reinforced tenor and treble ostinato",
     "180": "Final statement: heavy riff with broad singing chords",
     "188": "Final crest: strongest pulse",
@@ -506,14 +506,14 @@
     "155": "Connected transition: sustained melodic harmony and broad half-note bass support",
     "156": "Connected transition: sustained melodic harmony and broad half-note bass support",
     "157": "cadence",
-    "158": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "159": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "160": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "161": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "162": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "163": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "164": "broader syncopated eighth-note riff, open fifths on structural beats",
-    "165": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "158": "Interwoven melodic march over warm quarter-note bass",
+    "159": "Interwoven melodic march over warm quarter-note bass",
+    "160": "Interwoven melodic march over warm quarter-note bass",
+    "161": "Interwoven melodic march over warm quarter-note bass",
+    "162": "Interwoven melodic march over warm quarter-note bass",
+    "163": "Interwoven melodic march over warm quarter-note bass",
+    "164": "Interwoven melodic march over warm quarter-note bass",
+    "165": "Interwoven melodic march over warm quarter-note bass",
     "166": "cadence",
     "167": "cadence",
     "168": "exchange",
@@ -894,15 +894,15 @@
     ]
   },
   "dynamics": {
-    "mp_to_mf": 2886,
+    "mp_to_mf": 2834,
     "above_mf": 14,
     "below_mp": 12
   },
   "instrument": "Piano in 162 Purgatory Creek edition, approved continuous blends; inherited v5 boundary fix and trigger probes",
-  "listening_status": "Composer-requested revision; pending audition. Score and render checks do not establish listening approval.",
-  "current_revision": "hybrid-v4",
+  "listening_status": "Composer-requested interleaving and scale-entrance revision; pending audition.",
+  "current_revision": "hybrid-v5",
   "prior_march_v1_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f",
-  "melody_harmony_notes": 781,
+  "melody_harmony_notes": 738,
   "metal_riff_bars": [
     75,
     76,
@@ -934,14 +934,6 @@
     151,
     152,
     153,
-    158,
-    159,
-    160,
-    161,
-    162,
-    163,
-    164,
-    165,
     180,
     181,
     182,
@@ -1057,8 +1049,16 @@
       ],
       "source": "A1 Right scalar run and Left turn",
       "notes": 21,
-      "change": "restore original scale with hand exchange beneath held upper melody"
+      "change": "A1 descent adapted into upper arch at bar 166, with continuous bass and preserved bar-167 turn"
     }
   ],
-  "melody_pitches_unchanged_except_requested_octave_drop_bars_84_110": true
+  "melody_pitches_unchanged_except_requested_octave_drop_bars_84_110": true,
+  "interwoven_return": {
+    "bars": [
+      158,
+      167
+    ],
+    "scope": "Inner voicing and bass/run handoff",
+    "all_main_melody_unchanged": true
+  }
 }

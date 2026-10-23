@@ -1,0 +1,162 @@
+{
+  "revision": "hybrid-v4",
+  "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v4.mp3",
+  "mp3_sha256": "de1dc246d71e93e931eb151bcb43b210e6e6b0c133d7843780e4910b966bf865",
+  "duration_seconds": 331.62347916666664,
+  "mp3_container_duration_seconds": 331.623479,
+  "integrated_lufs": -16.6,
+  "true_peak_dbfs": -1.0,
+  "mp3_bitrate": 320000,
+  "full_render_sample_trigger_checks": {
+    "sfz_sha256": "15c9156fef3740acbb1e9e9733dddd2ea305ef2b5d4064c492aa24bb893f1a19",
+    "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+    "all_127_velocity_boundaries_pass": true,
+    "main_pairs_tested": 853,
+    "missing_or_duplicate_main_attacks": 0,
+    "wrong_sample_zones": 0,
+    "resonance_removed_for_probe": true,
+    "probe_frames": 5120,
+    "sample_rate": 48000,
+    "minimum_attack_peak": 0.016773900017142296,
+    "scope": "Actual sfizz triggering and finite nonzero attack output; not a listening review"
+  },
+  "transition_comparison": {
+    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-v3-v4-continuity-comparison.mp3",
+    "sha256": "9141534174c4530e416558ffba7b987c3ea3bb321b39bd33164569ded931894f",
+    "chapters": [
+      {
+        "start_seconds": 0.0,
+        "passage": "Cadence into tenor statement",
+        "bars": [
+          61,
+          63
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 90.84017499999997,
+        "source_end_seconds": 95.43540699999997
+      },
+      {
+        "start_seconds": 5.595229166666667,
+        "passage": "Cadence into tenor statement",
+        "bars": [
+          61,
+          63
+        ],
+        "gain_db": -1.0826374375613448,
+        "version": "X1 hybrid v4",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v4.wav",
+        "source_start_seconds": 90.84017499999997,
+        "source_end_seconds": 95.43540699999997
+      },
+      {
+        "start_seconds": 11.190458333333334,
+        "passage": "Supported D-Bb-C tail",
+        "bars": [
+          72,
+          75
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 106.86395099999997,
+        "source_end_seconds": 112.51990499999998
+      },
+      {
+        "start_seconds": 17.846416666666666,
+        "passage": "Supported D-Bb-C tail",
+        "bars": [
+          72,
+          75
+        ],
+        "gain_db": -0.8040673445194564,
+        "version": "X1 hybrid v4",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v4.wav",
+        "source_start_seconds": 106.86395099999997,
+        "source_end_seconds": 112.51990499999998
+      },
+      {
+        "start_seconds": 24.502375,
+        "passage": "Lowered second-repeat melody",
+        "bars": [
+          84,
+          86
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 123.43500899999998,
+        "source_end_seconds": 127.62105299999997
+      },
+      {
+        "start_seconds": 29.68841666666667,
+        "passage": "Lowered second-repeat melody",
+        "bars": [
+          84,
+          86
+        ],
+        "gain_db": -1.0687030477340147,
+        "version": "X1 hybrid v4",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v4.wav",
+        "source_start_seconds": 123.43500899999998,
+        "source_end_seconds": 127.62105299999997
+      },
+      {
+        "start_seconds": 34.87445833333334,
+        "passage": "Slower lyrical recollection",
+        "bars": [
+          125,
+          128
+        ],
+        "gain_db": -1.037268308458607,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 189.9671505,
+        "source_end_seconds": 195.6814225
+      },
+      {
+        "start_seconds": 41.58872916666667,
+        "passage": "Slower lyrical recollection",
+        "bars": [
+          125,
+          128
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v4",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v4.wav",
+        "source_start_seconds": 189.9671505,
+        "source_end_seconds": 198.35319449999997
+      },
+      {
+        "start_seconds": 50.97477083333334,
+        "passage": "Restored original scale",
+        "bars": [
+          166,
+          168
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 251.8734245,
+        "source_end_seconds": 256.811288
+      },
+      {
+        "start_seconds": 56.912625000000006,
+        "passage": "Restored original scale",
+        "bars": [
+          166,
+          168
+        ],
+        "gain_db": -1.2844367016712384,
+        "version": "X1 hybrid v4",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v4.wav",
+        "source_start_seconds": 262.5264524999999,
+        "source_end_seconds": 267.4643159999999
+      }
+    ],
+    "method": "Constant RMS matching within each pair, original tempi, 10 ms boundary fades, one second gaps, no compression"
+  },
+  "listening_status": "Composer-requested revision, pending audition",
+  "previous_revision_commit": "4d58e36d839c1d147e56a126a1f14b8db460fd62"
+}

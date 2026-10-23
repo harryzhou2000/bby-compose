@@ -71,3 +71,29 @@ now remain at 112–118 BPM, comparable to Scarlet Scarf. The run transition at
 later timestamps; they do not speed up the previously slowed X1 third return.
 
 Continuous v7 and hybrid v4 are composer-requested revisions awaiting audition.
+
+## Interwoven third march and scale entrance
+
+The composer explained that the C–C–C–C–C–E♭–G passage in the original A1
+should interleave the hands and merge the melody into the accompaniment. The
+corresponding late passage in X should develop that idea; the same approach
+may be used in X1. The previous X scale entrance near 4:35 lost its left-hand
+support too abruptly. Changes to the scale or accompaniment are authorized.
+
+Continuous v8 and hybrid v5 revise only bars 158–167. Inner notes answer
+between main-melody attacks in a shared register, forming a continuous eighth-note
+line. High ornamental answers move inward. X1 keeps more chordal weight on
+structural beats and a firmer quarter-note bass pulse. At the end of bar 165,
+two sixteenth notes prepare the pace of the scale instead of changing texture
+at a single boundary.
+
+Bar 166 adapts A1's first six run pitches into an upper arch, retaining its
+final eight pitches/onsets. The bass moves G2–D3–G3 through the run. On beat 4,
+the left hand takes the lower scale notes while still providing the G3 support;
+the right hand sustains G5. Bar 167 keeps A1's turn, now over G2–D3–B2 leading
+into C at bar 168. The revised passage has an explicit hand assignment and
+passes a held-key reach screen (maximum octave per hand), beyond an attack-only
+check. This does not claim a complete fingering review or listening approval.
+
+All 439 main melody events and touch values, the complete tempo map and every
+event outside bars 158–167 remain unchanged from v7/v4.

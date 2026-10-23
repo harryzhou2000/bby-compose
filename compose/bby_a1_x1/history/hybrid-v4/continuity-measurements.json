@@ -1,0 +1,4130 @@
+{
+  "previous_revision": "hybrid-v3",
+  "revision": "hybrid-v4",
+  "method": "Stereo waveform mean-square energy per musical bar and half-bar, 48 kHz native render. Reference-match unchanged bars 49-60 to remove constant mastering-gain differences. No loudness flattening is applied to the delivery.",
+  "reference_gain_difference_db": 0.021737937506451033,
+  "critical_transitions": [
+    {
+      "bar": 25,
+      "old": {
+        "bar": 25,
+        "start_seconds": 42.205836,
+        "rms_dbfs": -23.138351807892658,
+        "first_half_dbfs": -21.62727476346245,
+        "last_half_dbfs": -25.47520820364889,
+        "late_half_drop_db": 3.8479334401864413
+      },
+      "new": {
+        "bar": 25,
+        "start_seconds": 42.205836,
+        "rms_dbfs": -21.4183429165658,
+        "first_half_dbfs": -20.24362891567094,
+        "last_half_dbfs": -23.03359588834632,
+        "late_half_drop_db": 2.78996697267538
+      },
+      "level_change_after_reference_matching_db": 1.6982709538204084,
+      "last_half_improvement_after_reference_matching_db": 2.41987437779612
+    },
+    {
+      "bar": 26,
+      "old": {
+        "bar": 26,
+        "start_seconds": 43.601183999999996,
+        "rms_dbfs": -21.471301017401686,
+        "first_half_dbfs": -19.66586569781562,
+        "last_half_dbfs": -24.61783716220551,
+        "late_half_drop_db": 4.951971464389892
+      },
+      "new": {
+        "bar": 26,
+        "start_seconds": 43.601183999999996,
+        "rms_dbfs": -19.554659857932265,
+        "first_half_dbfs": -17.982834632873683,
+        "last_half_dbfs": -22.042483572013076,
+        "late_half_drop_db": 4.059648939139393
+      },
+      "level_change_after_reference_matching_db": 1.89490322196297,
+      "last_half_improvement_after_reference_matching_db": 2.553615652685984
+    },
+    {
+      "bar": 27,
+      "old": {
+        "bar": 27,
+        "start_seconds": 44.996532,
+        "rms_dbfs": -22.40515399653441,
+        "first_half_dbfs": -20.47837855567387,
+        "last_half_dbfs": -25.905851235200743,
+        "late_half_drop_db": 5.427472679526872
+      },
+      "new": {
+        "bar": 27,
+        "start_seconds": 44.996532,
+        "rms_dbfs": -20.813390581052765,
+        "first_half_dbfs": -19.417285235789528,
+        "last_half_dbfs": -22.859784363585533,
+        "late_half_drop_db": 3.4424991277960046
+      },
+      "level_change_after_reference_matching_db": 1.570025477975193,
+      "last_half_improvement_after_reference_matching_db": 3.024328934108759
+    },
+    {
+      "bar": 61,
+      "old": {
+        "bar": 61,
+        "start_seconds": 90.84017499999997,
+        "rms_dbfs": -21.382074382403825,
+        "first_half_dbfs": -18.47034980738956,
+        "last_half_dbfs": -34.86113120347112,
+        "late_half_drop_db": 16.390781396081557
+      },
+      "new": {
+        "bar": 61,
+        "start_seconds": 90.84017499999997,
+        "rms_dbfs": -19.794014779935686,
+        "first_half_dbfs": -18.56061764275527,
+        "last_half_dbfs": -21.523122458788826,
+        "late_half_drop_db": 2.962504816033558
+      },
+      "level_change_after_reference_matching_db": 1.5663216649616878,
+      "last_half_improvement_after_reference_matching_db": 13.31627080717584
+    },
+    {
+      "bar": 62,
+      "old": {
+        "bar": 62,
+        "start_seconds": 92.34017499999997,
+        "rms_dbfs": -23.875246330690786,
+        "first_half_dbfs": -20.990325620755485,
+        "last_half_dbfs": -36.32306847813612,
+        "late_half_drop_db": 15.332742857380637
+      },
+      "new": {
+        "bar": 62,
+        "start_seconds": 92.34017499999997,
+        "rms_dbfs": -21.3984140372878,
+        "first_half_dbfs": -21.77578240329408,
+        "last_half_dbfs": -21.051230947494712,
+        "late_half_drop_db": -0.724551455799368
+      },
+      "level_change_after_reference_matching_db": 2.4550943558965344,
+      "last_half_improvement_after_reference_matching_db": 15.250099593134959
+    },
+    {
+      "bar": 72,
+      "old": {
+        "bar": 72,
+        "start_seconds": 106.86395099999997,
+        "rms_dbfs": -21.73267934186114,
+        "first_half_dbfs": -19.62848883119067,
+        "last_half_dbfs": -25.97338715432507,
+        "late_half_drop_db": 6.344898323134402
+      },
+      "new": {
+        "bar": 72,
+        "start_seconds": 106.86395099999997,
+        "rms_dbfs": -20.496766858690776,
+        "first_half_dbfs": -19.083798953377556,
+        "last_half_dbfs": -22.604492876815705,
+        "late_half_drop_db": 3.5206939234381487
+      },
+      "level_change_after_reference_matching_db": 1.2141745456639121,
+      "last_half_improvement_after_reference_matching_db": 3.3471563400029147
+    },
+    {
+      "bar": 73,
+      "old": {
+        "bar": 73,
+        "start_seconds": 108.29251899999997,
+        "rms_dbfs": -21.124339360977483,
+        "first_half_dbfs": -19.12047342343762,
+        "last_half_dbfs": -24.957710791395368,
+        "late_half_drop_db": 5.837237367957748
+      },
+      "new": {
+        "bar": 73,
+        "start_seconds": 108.29251899999997,
+        "rms_dbfs": -19.816808778430104,
+        "first_half_dbfs": -18.118548009868896,
+        "last_half_dbfs": -22.644515519152257,
+        "late_half_drop_db": 4.525967509283362
+      },
+      "level_change_after_reference_matching_db": 1.285792645040928,
+      "last_half_improvement_after_reference_matching_db": 2.291457334736659
+    },
+    {
+      "bar": 74,
+      "old": {
+        "bar": 74,
+        "start_seconds": 109.72108699999997,
+        "rms_dbfs": -21.460748084909657,
+        "first_half_dbfs": -19.49882405439531,
+        "last_half_dbfs": -25.084121113319725,
+        "late_half_drop_db": 5.585297058924414
+      },
+      "new": {
+        "bar": 74,
+        "start_seconds": 109.72108699999997,
+        "rms_dbfs": -20.092737662548362,
+        "first_half_dbfs": -18.476112024706424,
+        "last_half_dbfs": -22.66432797900567,
+        "late_half_drop_db": 4.188215954299245
+      },
+      "level_change_after_reference_matching_db": 1.3462724848548433,
+      "last_half_improvement_after_reference_matching_db": 2.3980551968076043
+    },
+    {
+      "bar": 108,
+      "old": {
+        "bar": 108,
+        "start_seconds": 156.25209699999996,
+        "rms_dbfs": -23.559013467500844,
+        "first_half_dbfs": -20.815974629619816,
+        "last_half_dbfs": -32.79014409193583,
+        "late_half_drop_db": 11.974169462316013
+      },
+      "new": {
+        "bar": 108,
+        "start_seconds": 156.25209699999996,
+        "rms_dbfs": -19.365503467806448,
+        "first_half_dbfs": -17.922265765005893,
+        "last_half_dbfs": -21.542180672647596,
+        "late_half_drop_db": 3.6199149076417036
+      },
+      "level_change_after_reference_matching_db": 4.171772062187944,
+      "last_half_improvement_after_reference_matching_db": 11.226225481781782
+    },
+    {
+      "bar": 154,
+      "old": {
+        "bar": 154,
+        "start_seconds": 232.7650545,
+        "rms_dbfs": -23.329694635434038,
+        "first_half_dbfs": -21.767958068274773,
+        "last_half_dbfs": -25.791945460799923,
+        "late_half_drop_db": 4.02398739252515
+      },
+      "new": {
+        "bar": 154,
+        "start_seconds": 243.4180824999999,
+        "rms_dbfs": -21.23541321059806,
+        "first_half_dbfs": -20.129673450505543,
+        "last_half_dbfs": -22.72259004326979,
+        "late_half_drop_db": 2.5929165927642472
+      },
+      "level_change_after_reference_matching_db": 2.0725434873295256,
+      "last_half_improvement_after_reference_matching_db": 3.047617480023682
+    },
+    {
+      "bar": 155,
+      "old": {
+        "bar": 155,
+        "start_seconds": 234.3757905,
+        "rms_dbfs": -21.431792400423998,
+        "first_half_dbfs": -19.592219921807438,
+        "last_half_dbfs": -24.687125875505835,
+        "late_half_drop_db": 5.094905953698397
+      },
+      "new": {
+        "bar": 155,
+        "start_seconds": 245.02881849999991,
+        "rms_dbfs": -19.628629930203736,
+        "first_half_dbfs": -17.99422888389691,
+        "last_half_dbfs": -22.280110889299056,
+        "late_half_drop_db": 4.285882005402147
+      },
+      "level_change_after_reference_matching_db": 1.7814245327138103,
+      "last_half_improvement_after_reference_matching_db": 2.3852770487003276
+    },
+    {
+      "bar": 156,
+      "old": {
+        "bar": 156,
+        "start_seconds": 235.9865265,
+        "rms_dbfs": -22.653628525580718,
+        "first_half_dbfs": -20.747295177913244,
+        "last_half_dbfs": -26.084115578592424,
+        "late_half_drop_db": 5.33682040067918
+      },
+      "new": {
+        "bar": 156,
+        "start_seconds": 246.63955449999992,
+        "rms_dbfs": -20.6744620019945,
+        "first_half_dbfs": -19.518819855089337,
+        "last_half_dbfs": -22.236564649837653,
+        "late_half_drop_db": 2.7177447947483167
+      },
+      "level_change_after_reference_matching_db": 1.957428586079768,
+      "last_half_improvement_after_reference_matching_db": 3.82581299124832
+    },
+    {
+      "bar": 157,
+      "old": {
+        "bar": 157,
+        "start_seconds": 237.68437699999998,
+        "rms_dbfs": -23.60706729288978,
+        "first_half_dbfs": -22.37672372919228,
+        "last_half_dbfs": -25.330140983590674,
+        "late_half_drop_db": 2.9534172543983956
+      },
+      "new": {
+        "bar": 157,
+        "start_seconds": 248.3374049999999,
+        "rms_dbfs": -20.382169224609534,
+        "first_half_dbfs": -20.94000209151675,
+        "last_half_dbfs": -19.887900069131554,
+        "late_half_drop_db": -1.0521020223851956
+      },
+      "level_change_after_reference_matching_db": 3.203160130773796,
+      "last_half_improvement_after_reference_matching_db": 5.420502976952669
+    },
+    {
+      "bar": 166,
+      "old": {
+        "bar": 166,
+        "start_seconds": 251.8734245,
+        "rms_dbfs": -24.13884685412299,
+        "first_half_dbfs": -21.370199825168356,
+        "last_half_dbfs": -33.79472411144883,
+        "late_half_drop_db": 12.424524286280473
+      },
+      "new": {
+        "bar": 166,
+        "start_seconds": 262.5264524999999,
+        "rms_dbfs": -20.738734030186897,
+        "first_half_dbfs": -20.855281994030257,
+        "last_half_dbfs": -20.625234533244132,
+        "late_half_drop_db": -0.2300474607861247
+      },
+      "level_change_after_reference_matching_db": 3.37837488642964,
+      "last_half_improvement_after_reference_matching_db": 13.147751640698246
+    },
+    {
+      "bar": 167,
+      "old": {
+        "bar": 167,
+        "start_seconds": 253.4841605,
+        "rms_dbfs": -24.24416285638291,
+        "first_half_dbfs": -21.370673951684775,
+        "last_half_dbfs": -35.72090744381393,
+        "late_half_drop_db": 14.350233492129153
+      },
+      "new": {
+        "bar": 167,
+        "start_seconds": 264.13718849999987,
+        "rms_dbfs": -21.772447856049713,
+        "first_half_dbfs": -19.919831539265825,
+        "last_half_dbfs": -25.022171477784756,
+        "late_half_drop_db": 5.102339938518931
+      },
+      "level_change_after_reference_matching_db": 2.449977062826747,
+      "last_half_improvement_after_reference_matching_db": 10.676998028522721
+    },
+    {
+      "bar": 191,
+      "old": {
+        "bar": 191,
+        "start_seconds": 289.230888,
+        "rms_dbfs": -25.043978918334542,
+        "first_half_dbfs": -22.15415166205141,
+        "last_half_dbfs": -37.66465653754507,
+        "late_half_drop_db": 15.510504875493659
+      },
+      "new": {
+        "bar": 191,
+        "start_seconds": 299.8839159999999,
+        "rms_dbfs": -21.05438792486254,
+        "first_half_dbfs": -19.957733631109864,
+        "last_half_dbfs": -22.52506242288526,
+        "late_half_drop_db": 2.5673287917753953
+      },
+      "level_change_after_reference_matching_db": 3.967853055965552,
+      "last_half_improvement_after_reference_matching_db": 15.11785617715336
+    },
+    {
+      "bar": 192,
+      "old": {
+        "bar": 192,
+        "start_seconds": 290.852508,
+        "rms_dbfs": -24.538097483911056,
+        "first_half_dbfs": -21.725855009193005,
+        "last_half_dbfs": -35.03740037838135,
+        "late_half_drop_db": 13.311545369188345
+      },
+      "new": {
+        "bar": 192,
+        "start_seconds": 301.5055359999999,
+        "rms_dbfs": -20.69813145165226,
+        "first_half_dbfs": -19.674530536871693,
+        "last_half_dbfs": -22.039901451060203,
+        "late_half_drop_db": 2.36537091418851
+      },
+      "level_change_after_reference_matching_db": 3.818228094752346,
+      "last_half_improvement_after_reference_matching_db": 12.975760989814695
+    },
+    {
+      "bar": 193,
+      "old": {
+        "bar": 193,
+        "start_seconds": 292.670688,
+        "rms_dbfs": -24.865285147721103,
+        "first_half_dbfs": -21.94019631055791,
+        "last_half_dbfs": -38.9724900943381,
+        "late_half_drop_db": 17.03229378378019
+      },
+      "new": {
+        "bar": 193,
+        "start_seconds": 303.3237159999999,
+        "rms_dbfs": -22.84559892279532,
+        "first_half_dbfs": -22.90174577503946,
+        "last_half_dbfs": -22.790167929492377,
+        "late_half_drop_db": -0.11157784554708172
+      },
+      "level_change_after_reference_matching_db": 1.9979482874193337,
+      "last_half_improvement_after_reference_matching_db": 16.16058422733927
+    }
+  ],
+  "maximum_late_half_drop_before_db": 17.03229378378019,
+  "maximum_late_half_drop_after_db": 5.102339938518931,
+  "mean_last_half_improvement_db": 7.699180293260219,
+  "all_bars": [
+    {
+      "bar": 16,
+      "old": {
+        "bar": 16,
+        "start_seconds": 29.647703999999997,
+        "rms_dbfs": -17.907406134253442,
+        "first_half_dbfs": -16.93373962019573,
+        "last_half_dbfs": -19.16441449245077,
+        "late_half_drop_db": 2.2306748722550402
+      },
+      "new": {
+        "bar": 16,
+        "start_seconds": 29.647703999999997,
+        "rms_dbfs": -17.885668436476433,
+        "first_half_dbfs": -16.91200206351239,
+        "last_half_dbfs": -19.14267656052281,
+        "late_half_drop_db": 2.230674497010419
+      },
+      "level_change_after_reference_matching_db": -2.397294416311979e-07,
+      "last_half_improvement_after_reference_matching_db": -5.5784887820209406e-09
+    },
+    {
+      "bar": 17,
+      "old": {
+        "bar": 17,
+        "start_seconds": 31.043051999999996,
+        "rms_dbfs": -18.13475230691973,
+        "first_half_dbfs": -19.224526696195653,
+        "last_half_dbfs": -17.264290323322054,
+        "late_half_drop_db": -1.9602363728735988
+      },
+      "new": {
+        "bar": 17,
+        "start_seconds": 31.043051999999996,
+        "rms_dbfs": -18.113014349791772,
+        "first_half_dbfs": -19.202788848103644,
+        "last_half_dbfs": -17.24255284272356,
+        "late_half_drop_db": -1.9602360053800858
+      },
+      "level_change_after_reference_matching_db": 1.962150619760905e-08,
+      "last_half_improvement_after_reference_matching_db": -4.569079550265087e-07
+    },
+    {
+      "bar": 18,
+      "old": {
+        "bar": 18,
+        "start_seconds": 32.438399999999994,
+        "rms_dbfs": -19.687464881993332,
+        "first_half_dbfs": -18.718916038623355,
+        "last_half_dbfs": -20.935976240392066,
+        "late_half_drop_db": 2.21706020176871
+      },
+      "new": {
+        "bar": 18,
+        "start_seconds": 32.438399999999994,
+        "rms_dbfs": -18.640522111601314,
+        "first_half_dbfs": -18.69717815476139,
+        "last_half_dbfs": -18.584593917233853,
+        "late_half_drop_db": -0.11258423752753544
+      },
+      "level_change_after_reference_matching_db": 1.0252048328855672,
+      "last_half_improvement_after_reference_matching_db": 2.3296443856517612
+    },
+    {
+      "bar": 19,
+      "old": {
+        "bar": 19,
+        "start_seconds": 33.833748,
+        "rms_dbfs": -17.855101544574225,
+        "first_half_dbfs": -16.586110111093266,
+        "last_half_dbfs": -19.655423258161065,
+        "late_half_drop_db": 3.069313147067799
+      },
+      "new": {
+        "bar": 19,
+        "start_seconds": 33.833748,
+        "rms_dbfs": -17.828158112569568,
+        "first_half_dbfs": -16.55660114709505,
+        "last_half_dbfs": -19.63368466870436,
+        "late_half_drop_db": 3.077083521609307
+      },
+      "level_change_after_reference_matching_db": 0.005205494498206065,
+      "last_half_improvement_after_reference_matching_db": 6.519502555590861e-07
+    },
+    {
+      "bar": 20,
+      "old": {
+        "bar": 20,
+        "start_seconds": 35.229096,
+        "rms_dbfs": -19.12793675362473,
+        "first_half_dbfs": -19.504051702454685,
+        "last_half_dbfs": -18.781814811463512,
+        "late_half_drop_db": -0.7222368909911729
+      },
+      "new": {
+        "bar": 20,
+        "start_seconds": 35.229096,
+        "rms_dbfs": -19.106199437081553,
+        "first_half_dbfs": -19.482314518299088,
+        "last_half_dbfs": -18.760076773264252,
+        "late_half_drop_db": -0.7222377450348354
+      },
+      "level_change_after_reference_matching_db": -6.209632736897674e-07,
+      "last_half_improvement_after_reference_matching_db": 1.0069280875768527e-07
+    },
+    {
+      "bar": 21,
+      "old": {
+        "bar": 21,
+        "start_seconds": 36.624444,
+        "rms_dbfs": -21.75202005834633,
+        "first_half_dbfs": -20.442994247258884,
+        "last_half_dbfs": -23.634794669862224,
+        "late_half_drop_db": 3.1918004226033396
+      },
+      "new": {
+        "bar": 21,
+        "start_seconds": 36.624444,
+        "rms_dbfs": -20.348414225808483,
+        "first_half_dbfs": -20.421256472978108,
+        "last_half_dbfs": -20.276771015587197,
+        "late_half_drop_db": -0.14448545739091045
+      },
+      "level_change_after_reference_matching_db": 1.3818678950313945,
+      "last_half_improvement_after_reference_matching_db": 3.3362857167685753
+    },
+    {
+      "bar": 22,
+      "old": {
+        "bar": 22,
+        "start_seconds": 38.019791999999995,
+        "rms_dbfs": -19.207397512310035,
+        "first_half_dbfs": -18.631976903814728,
+        "last_half_dbfs": -19.870852180578336,
+        "late_half_drop_db": 1.2388752767636078
+      },
+      "new": {
+        "bar": 22,
+        "start_seconds": 38.019791999999995,
+        "rms_dbfs": -19.185980420272266,
+        "first_half_dbfs": -18.610801566299024,
+        "last_half_dbfs": -19.849114048117517,
+        "late_half_drop_db": 1.2383124818184932
+      },
+      "level_change_after_reference_matching_db": -0.00032084546868205166,
+      "last_half_improvement_after_reference_matching_db": 1.9495436731631344e-07
+    },
+    {
+      "bar": 23,
+      "old": {
+        "bar": 23,
+        "start_seconds": 39.415139999999994,
+        "rms_dbfs": -19.449238830778906,
+        "first_half_dbfs": -20.371208804834538,
+        "last_half_dbfs": -18.68913274075966,
+        "late_half_drop_db": -1.6820760640748773
+      },
+      "new": {
+        "bar": 23,
+        "start_seconds": 39.415139999999994,
+        "rms_dbfs": -19.427500967267278,
+        "first_half_dbfs": -20.34947054634077,
+        "last_half_dbfs": -18.667394849292588,
+        "late_half_drop_db": -1.6820756970481803
+      },
+      "level_change_after_reference_matching_db": -7.399482271353008e-08,
+      "last_half_improvement_after_reference_matching_db": -4.603937853175921e-08
+    },
+    {
+      "bar": 24,
+      "old": {
+        "bar": 24,
+        "start_seconds": 40.810488,
+        "rms_dbfs": -22.229452604236663,
+        "first_half_dbfs": -20.779771580701166,
+        "last_half_dbfs": -24.42107993791432,
+        "late_half_drop_db": 3.6413083572131555
+      },
+      "new": {
+        "bar": 24,
+        "start_seconds": 40.810488,
+        "rms_dbfs": -20.850516646575514,
+        "first_half_dbfs": -20.758033162138034,
+        "last_half_dbfs": -20.94501451957274,
+        "late_half_drop_db": 0.186981357434707
+      },
+      "level_change_after_reference_matching_db": 1.3571980201546978,
+      "last_half_improvement_after_reference_matching_db": 3.454327480835129
+    },
+    {
+      "bar": 25,
+      "old": {
+        "bar": 25,
+        "start_seconds": 42.205836,
+        "rms_dbfs": -23.138351807892658,
+        "first_half_dbfs": -21.62727476346245,
+        "last_half_dbfs": -25.47520820364889,
+        "late_half_drop_db": 3.8479334401864413
+      },
+      "new": {
+        "bar": 25,
+        "start_seconds": 42.205836,
+        "rms_dbfs": -21.4183429165658,
+        "first_half_dbfs": -20.24362891567094,
+        "last_half_dbfs": -23.03359588834632,
+        "late_half_drop_db": 2.78996697267538
+      },
+      "level_change_after_reference_matching_db": 1.6982709538204084,
+      "last_half_improvement_after_reference_matching_db": 2.41987437779612
+    },
+    {
+      "bar": 26,
+      "old": {
+        "bar": 26,
+        "start_seconds": 43.601183999999996,
+        "rms_dbfs": -21.471301017401686,
+        "first_half_dbfs": -19.66586569781562,
+        "last_half_dbfs": -24.61783716220551,
+        "late_half_drop_db": 4.951971464389892
+      },
+      "new": {
+        "bar": 26,
+        "start_seconds": 43.601183999999996,
+        "rms_dbfs": -19.554659857932265,
+        "first_half_dbfs": -17.982834632873683,
+        "last_half_dbfs": -22.042483572013076,
+        "late_half_drop_db": 4.059648939139393
+      },
+      "level_change_after_reference_matching_db": 1.89490322196297,
+      "last_half_improvement_after_reference_matching_db": 2.553615652685984
+    },
+    {
+      "bar": 27,
+      "old": {
+        "bar": 27,
+        "start_seconds": 44.996532,
+        "rms_dbfs": -22.40515399653441,
+        "first_half_dbfs": -20.47837855567387,
+        "last_half_dbfs": -25.905851235200743,
+        "late_half_drop_db": 5.427472679526872
+      },
+      "new": {
+        "bar": 27,
+        "start_seconds": 44.996532,
+        "rms_dbfs": -20.813390581052765,
+        "first_half_dbfs": -19.417285235789528,
+        "last_half_dbfs": -22.859784363585533,
+        "late_half_drop_db": 3.4424991277960046
+      },
+      "level_change_after_reference_matching_db": 1.570025477975193,
+      "last_half_improvement_after_reference_matching_db": 3.024328934108759
+    },
+    {
+      "bar": 28,
+      "old": {
+        "bar": 28,
+        "start_seconds": 46.398184,
+        "rms_dbfs": -17.208796938778363,
+        "first_half_dbfs": -17.597179628160372,
+        "last_half_dbfs": -16.852313113492322,
+        "late_half_drop_db": -0.7448665146680504
+      },
+      "new": {
+        "bar": 28,
+        "start_seconds": 46.398184,
+        "rms_dbfs": -17.18930525157149,
+        "first_half_dbfs": -17.58035694412176,
+        "last_half_dbfs": -16.830575137694183,
+        "late_half_drop_db": -0.7497818064275776
+      },
+      "level_change_after_reference_matching_db": -0.002246250299577923,
+      "last_half_improvement_after_reference_matching_db": 3.829168804259098e-08
+    },
+    {
+      "bar": 29,
+      "old": {
+        "bar": 29,
+        "start_seconds": 47.731516,
+        "rms_dbfs": -17.118071000158366,
+        "first_half_dbfs": -16.11468332226697,
+        "last_half_dbfs": -18.42521250146053,
+        "late_half_drop_db": 2.3105291791935585
+      },
+      "new": {
+        "bar": 29,
+        "start_seconds": 47.731516,
+        "rms_dbfs": -17.096332205099987,
+        "first_half_dbfs": -16.092944954037446,
+        "last_half_dbfs": -18.403474381426502,
+        "late_half_drop_db": 2.3105294273890564
+      },
+      "level_change_after_reference_matching_db": 8.575519281350807e-07,
+      "last_half_improvement_after_reference_matching_db": 1.82527575276481e-07
+    },
+    {
+      "bar": 30,
+      "old": {
+        "bar": 30,
+        "start_seconds": 49.064848,
+        "rms_dbfs": -17.391469408706357,
+        "first_half_dbfs": -17.800423777577205,
+        "last_half_dbfs": -17.017732295954016,
+        "late_half_drop_db": -0.7826914816231891
+      },
+      "new": {
+        "bar": 30,
+        "start_seconds": 49.064848,
+        "rms_dbfs": -17.36973165261037,
+        "first_half_dbfs": -17.77868596423631,
+        "last_half_dbfs": -16.995994180575018,
+        "late_half_drop_db": -0.7826917836612921
+      },
+      "level_change_after_reference_matching_db": -1.8141046354003265e-07,
+      "last_half_improvement_after_reference_matching_db": 1.7787254691370435e-07
+    },
+    {
+      "bar": 31,
+      "old": {
+        "bar": 31,
+        "start_seconds": 50.39818,
+        "rms_dbfs": -16.64981024114011,
+        "first_half_dbfs": -15.735477420005195,
+        "last_half_dbfs": -17.80942613278029,
+        "late_half_drop_db": 2.0739487127750937
+      },
+      "new": {
+        "bar": 31,
+        "start_seconds": 50.39818,
+        "rms_dbfs": -16.628072427164522,
+        "first_half_dbfs": -15.713739174355803,
+        "last_half_dbfs": -17.787688528658116,
+        "late_half_drop_db": 2.0739493543023126
+      },
+      "level_change_after_reference_matching_db": -1.2353086376037936e-07,
+      "last_half_improvement_after_reference_matching_db": -3.3338427840590157e-07
+    },
+    {
+      "bar": 32,
+      "old": {
+        "bar": 32,
+        "start_seconds": 51.731512,
+        "rms_dbfs": -16.994274658063063,
+        "first_half_dbfs": -17.467284365126474,
+        "last_half_dbfs": -16.56776000694191,
+        "late_half_drop_db": -0.8995243581845642
+      },
+      "new": {
+        "bar": 32,
+        "start_seconds": 51.731512,
+        "rms_dbfs": -16.972536514967857,
+        "first_half_dbfs": -17.445546153562653,
+        "last_half_dbfs": -16.546021554318088,
+        "late_half_drop_db": -0.8995245992445646
+      },
+      "level_change_after_reference_matching_db": 2.0558875490905848e-07,
+      "last_half_improvement_after_reference_matching_db": 5.151173709805335e-07
+    },
+    {
+      "bar": 33,
+      "old": {
+        "bar": 33,
+        "start_seconds": 53.064844,
+        "rms_dbfs": -16.94586459919128,
+        "first_half_dbfs": -15.922167344512832,
+        "last_half_dbfs": -18.287751882829095,
+        "late_half_drop_db": 2.365584538316263
+      },
+      "new": {
+        "bar": 33,
+        "start_seconds": 53.064844,
+        "rms_dbfs": -16.924127377206858,
+        "first_half_dbfs": -15.900429692680047,
+        "last_half_dbfs": -18.266014017698776,
+        "late_half_drop_db": 2.3655843250187285
+      },
+      "level_change_after_reference_matching_db": -7.155220274057683e-07,
+      "last_half_improvement_after_reference_matching_db": -7.237613175448132e-08
+    },
+    {
+      "bar": 34,
+      "old": {
+        "bar": 34,
+        "start_seconds": 54.398176,
+        "rms_dbfs": -17.34275303445718,
+        "first_half_dbfs": -16.463553939045102,
+        "last_half_dbfs": -18.446321177162318,
+        "late_half_drop_db": 1.9827672381172157
+      },
+      "new": {
+        "bar": 34,
+        "start_seconds": 54.398176,
+        "rms_dbfs": -17.321014875049386,
+        "first_half_dbfs": -16.44181583078639,
+        "last_half_dbfs": -18.42458293700973,
+        "late_half_drop_db": 1.982767106223342
+      },
+      "level_change_after_reference_matching_db": 2.2190134174593368e-07,
+      "last_half_improvement_after_reference_matching_db": 3.026461357080734e-07
+    },
+    {
+      "bar": 35,
+      "old": {
+        "bar": 35,
+        "start_seconds": 55.731508,
+        "rms_dbfs": -17.913780188702347,
+        "first_half_dbfs": -18.40193915173305,
+        "last_half_dbfs": -17.474988554275978,
+        "late_half_drop_db": -0.926950597457072
+      },
+      "new": {
+        "bar": 35,
+        "start_seconds": 55.731508,
+        "rms_dbfs": -17.89204200928809,
+        "first_half_dbfs": -18.38020104479815,
+        "last_half_dbfs": -17.45325054471405,
+        "late_half_drop_db": -0.9269505000841001
+      },
+      "level_change_after_reference_matching_db": 2.4190780578692284e-07,
+      "last_half_improvement_after_reference_matching_db": 7.20554780286875e-08
+    },
+    {
+      "bar": 36,
+      "old": {
+        "bar": 36,
+        "start_seconds": 57.064840000000004,
+        "rms_dbfs": -19.961388995088157,
+        "first_half_dbfs": -18.68550423656432,
+        "last_half_dbfs": -21.75656945531824,
+        "late_half_drop_db": 3.071065218753919
+      },
+      "new": {
+        "bar": 36,
+        "start_seconds": 57.064840000000004,
+        "rms_dbfs": -19.939650803345398,
+        "first_half_dbfs": -18.66376601862254,
+        "last_half_dbfs": -21.734831164687797,
+        "late_half_drop_db": 3.0710651460652585
+      },
+      "level_change_after_reference_matching_db": 2.542363084501176e-07,
+      "last_half_improvement_after_reference_matching_db": 3.5312399049303167e-07
+    },
+    {
+      "bar": 37,
+      "old": {
+        "bar": 37,
+        "start_seconds": 58.403918999999995,
+        "rms_dbfs": -18.374006593109485,
+        "first_half_dbfs": -18.483794245934995,
+        "last_half_dbfs": -18.266929284999655,
+        "late_half_drop_db": -0.21686496093533947
+      },
+      "new": {
+        "bar": 37,
+        "start_seconds": 58.403918999999995,
+        "rms_dbfs": -18.3522685664285,
+        "first_half_dbfs": -18.462056005850876,
+        "last_half_dbfs": -18.245191175042926,
+        "late_half_drop_db": -0.21686483080794972
+      },
+      "level_change_after_reference_matching_db": 8.91745344233641e-08,
+      "last_half_improvement_after_reference_matching_db": 1.7245027805756763e-07
+    },
+    {
+      "bar": 38,
+      "old": {
+        "bar": 38,
+        "start_seconds": 59.767554999999994,
+        "rms_dbfs": -18.08240172833184,
+        "first_half_dbfs": -18.7970217784152,
+        "last_half_dbfs": -17.46892356327902,
+        "late_half_drop_db": -1.3280982151361798
+      },
+      "new": {
+        "bar": 38,
+        "start_seconds": 59.767554999999994,
+        "rms_dbfs": -18.060664012064503,
+        "first_half_dbfs": -18.775283645598268,
+        "last_half_dbfs": -17.447185255012926,
+        "late_half_drop_db": -1.3280983905853425
+      },
+      "level_change_after_reference_matching_db": -2.2123911591620526e-07,
+      "last_half_improvement_after_reference_matching_db": 3.7075964343102896e-07
+    },
+    {
+      "bar": 39,
+      "old": {
+        "bar": 39,
+        "start_seconds": 61.131190999999994,
+        "rms_dbfs": -18.2986393376787,
+        "first_half_dbfs": -18.144377979643373,
+        "last_half_dbfs": -18.45857682196694,
+        "late_half_drop_db": 0.31419884232356665
+      },
+      "new": {
+        "bar": 39,
+        "start_seconds": 61.131190999999994,
+        "rms_dbfs": -18.276900901928098,
+        "first_half_dbfs": -18.12264021186538,
+        "last_half_dbfs": -18.436838825278645,
+        "late_half_drop_db": 0.3141986134132644
+      },
+      "level_change_after_reference_matching_db": 4.982441517142888e-07,
+      "last_half_improvement_after_reference_matching_db": 5.9181843425903935e-08
+    },
+    {
+      "bar": 40,
+      "old": {
+        "bar": 40,
+        "start_seconds": 62.494826999999994,
+        "rms_dbfs": -17.88044809430996,
+        "first_half_dbfs": -17.91936191417077,
+        "last_half_dbfs": -17.841880349484804,
+        "late_half_drop_db": -0.0774815646859679
+      },
+      "new": {
+        "bar": 40,
+        "start_seconds": 62.494826999999994,
+        "rms_dbfs": -17.85871117735922,
+        "first_half_dbfs": -17.897624263134624,
+        "last_half_dbfs": -17.82014219238801,
+        "late_half_drop_db": -0.0774820707466155
+      },
+      "level_change_after_reference_matching_db": -1.0205557110509744e-06,
+      "last_half_improvement_after_reference_matching_db": 2.195903441304381e-07
+    },
+    {
+      "bar": 41,
+      "old": {
+        "bar": 41,
+        "start_seconds": 63.85846299999999,
+        "rms_dbfs": -17.852399617571255,
+        "first_half_dbfs": -18.576205150694793,
+        "last_half_dbfs": -17.232186010594106,
+        "late_half_drop_db": -1.3440191401006878
+      },
+      "new": {
+        "bar": 41,
+        "start_seconds": 63.85846299999999,
+        "rms_dbfs": -17.830661400066386,
+        "first_half_dbfs": -18.55446710565785,
+        "last_half_dbfs": -17.21044779175276,
+        "late_half_drop_db": -1.3440193139050898
+      },
+      "level_change_after_reference_matching_db": 2.7999841734072106e-07,
+      "last_half_improvement_after_reference_matching_db": 2.8133489493598063e-07
+    },
+    {
+      "bar": 42,
+      "old": {
+        "bar": 42,
+        "start_seconds": 65.222099,
+        "rms_dbfs": -18.92483764635271,
+        "first_half_dbfs": -18.21390431539284,
+        "last_half_dbfs": -19.775374983633302,
+        "late_half_drop_db": 1.5614706682404638
+      },
+      "new": {
+        "bar": 42,
+        "start_seconds": 65.222099,
+        "rms_dbfs": -18.903099722855185,
+        "first_half_dbfs": -18.192166596314024,
+        "last_half_dbfs": -19.75363714943319,
+        "late_half_drop_db": 1.5614705531191646
+      },
+      "level_change_after_reference_matching_db": -1.4008925575126341e-08,
+      "last_half_improvement_after_reference_matching_db": -1.0330633770649911e-07
+    },
+    {
+      "bar": 43,
+      "old": {
+        "bar": 43,
+        "start_seconds": 66.585735,
+        "rms_dbfs": -17.22332810050989,
+        "first_half_dbfs": -16.40038528525257,
+        "last_half_dbfs": -18.239580176804782,
+        "late_half_drop_db": 1.8391948915522143
+      },
+      "new": {
+        "bar": 43,
+        "start_seconds": 66.585735,
+        "rms_dbfs": -17.201589895387045,
+        "first_half_dbfs": -16.378647206654616,
+        "last_half_dbfs": -18.21784241377685,
+        "late_half_drop_db": 1.8391952071222342
+      },
+      "level_change_after_reference_matching_db": 2.676163930459552e-07,
+      "last_half_improvement_after_reference_matching_db": -1.7447851874408116e-07
+    },
+    {
+      "bar": 44,
+      "old": {
+        "bar": 44,
+        "start_seconds": 67.949371,
+        "rms_dbfs": -17.167355335563972,
+        "first_half_dbfs": -18.706614227443396,
+        "last_half_dbfs": -16.033186354331207,
+        "late_half_drop_db": -2.673427873112189
+      },
+      "new": {
+        "bar": 44,
+        "start_seconds": 67.949371,
+        "rms_dbfs": -17.14561725822297,
+        "first_half_dbfs": -18.684876424688753,
+        "last_half_dbfs": -16.01144845313733,
+        "late_half_drop_db": -2.6734279715514226
+      },
+      "level_change_after_reference_matching_db": 1.3983455104948916e-07,
+      "last_half_improvement_after_reference_matching_db": -3.63125742808279e-08
+    },
+    {
+      "bar": 45,
+      "old": {
+        "bar": 45,
+        "start_seconds": 69.313007,
+        "rms_dbfs": -18.500394710137613,
+        "first_half_dbfs": -18.206267085398324,
+        "last_half_dbfs": -18.815908583711646,
+        "late_half_drop_db": 0.6096414983133229
+      },
+      "new": {
+        "bar": 45,
+        "start_seconds": 69.313007,
+        "rms_dbfs": -18.478656913622537,
+        "first_half_dbfs": -18.18452911967428,
+        "last_half_dbfs": -18.794170932705686,
+        "late_half_drop_db": 0.6096418130314056
+      },
+      "level_change_after_reference_matching_db": -1.4099137501943915e-07,
+      "last_half_improvement_after_reference_matching_db": -2.8650049088696505e-07
+    },
+    {
+      "bar": 46,
+      "old": {
+        "bar": 46,
+        "start_seconds": 70.676643,
+        "rms_dbfs": -17.71898832400739,
+        "first_half_dbfs": -16.964878210833874,
+        "last_half_dbfs": -18.63214132037105,
+        "late_half_drop_db": 1.6672631095371777
+      },
+      "new": {
+        "bar": 46,
+        "start_seconds": 70.676643,
+        "rms_dbfs": -17.69725058797914,
+        "first_half_dbfs": -16.943140288598297,
+        "last_half_dbfs": -18.610403271740942,
+        "late_half_drop_db": 1.6672629831426455
+      },
+      "level_change_after_reference_matching_db": -2.0147820123384008e-07,
+      "last_half_improvement_after_reference_matching_db": 1.1112365783105815e-07
+    },
+    {
+      "bar": 47,
+      "old": {
+        "bar": 47,
+        "start_seconds": 72.040279,
+        "rms_dbfs": -17.239836490198687,
+        "first_half_dbfs": -18.21113479321874,
+        "last_half_dbfs": -16.446535999254625,
+        "late_half_drop_db": -1.7645987939641152
+      },
+      "new": {
+        "bar": 47,
+        "start_seconds": 72.040279,
+        "rms_dbfs": -17.218097981065466,
+        "first_half_dbfs": -18.189396768743322,
+        "last_half_dbfs": -16.424798170964504,
+        "late_half_drop_db": -1.764598597778818
+      },
+      "level_change_after_reference_matching_db": 5.71626770806688e-07,
+      "last_half_improvement_after_reference_matching_db": -1.0921633020188892e-07
+    },
+    {
+      "bar": 48,
+      "old": {
+        "bar": 48,
+        "start_seconds": 73.403915,
+        "rms_dbfs": -19.125111246538523,
+        "first_half_dbfs": -18.324509093605407,
+        "last_half_dbfs": -20.097791534311597,
+        "late_half_drop_db": 1.7732824407061898
+      },
+      "new": {
+        "bar": 48,
+        "start_seconds": 73.403915,
+        "rms_dbfs": -19.103373226423866,
+        "first_half_dbfs": -18.30277107949032,
+        "last_half_dbfs": -20.076053824931954,
+        "late_half_drop_db": 1.7732827454416338
+      },
+      "level_change_after_reference_matching_db": 8.260820649752532e-08,
+      "last_half_improvement_after_reference_matching_db": -2.2812680811057362e-07
+    },
+    {
+      "bar": 49,
+      "old": {
+        "bar": 49,
+        "start_seconds": 74.77356699999999,
+        "rms_dbfs": -16.64711139957704,
+        "first_half_dbfs": -17.68440569015771,
+        "last_half_dbfs": -15.810423575469258,
+        "late_half_drop_db": -1.8739821146884523
+      },
+      "new": {
+        "bar": 49,
+        "start_seconds": 74.77356699999999,
+        "rms_dbfs": -16.62537329510943,
+        "first_half_dbfs": -17.662668029760475,
+        "last_half_dbfs": -15.788685184102178,
+        "late_half_drop_db": -1.873982845658297
+      },
+      "level_change_after_reference_matching_db": 1.6696115778813692e-07,
+      "last_half_improvement_after_reference_matching_db": 4.538606290793723e-07
+    },
+    {
+      "bar": 50,
+      "old": {
+        "bar": 50,
+        "start_seconds": 76.10689899999998,
+        "rms_dbfs": -16.26640245847468,
+        "first_half_dbfs": -15.651701081772789,
+        "last_half_dbfs": -16.98268383759461,
+        "late_half_drop_db": 1.3309827558218217
+      },
+      "new": {
+        "bar": 50,
+        "start_seconds": 76.10689899999998,
+        "rms_dbfs": -16.244664198236553,
+        "first_half_dbfs": -15.629963374331112,
+        "last_half_dbfs": -16.960945629914008,
+        "late_half_drop_db": 1.3309822555828958
+      },
+      "level_change_after_reference_matching_db": 3.227316760501253e-07,
+      "last_half_improvement_after_reference_matching_db": 2.701741514954392e-07
+    },
+    {
+      "bar": 51,
+      "old": {
+        "bar": 51,
+        "start_seconds": 77.44023099999998,
+        "rms_dbfs": -16.024704713790076,
+        "first_half_dbfs": -16.187553888089624,
+        "last_half_dbfs": -15.867742215193957,
+        "late_half_drop_db": -0.3198116728956677
+      },
+      "new": {
+        "bar": 51,
+        "start_seconds": 77.44023099999998,
+        "rms_dbfs": -16.002966579886614,
+        "first_half_dbfs": -16.16581597753962,
+        "last_half_dbfs": -15.846003872233956,
+        "late_half_drop_db": -0.3198121053056635
+      },
+      "level_change_after_reference_matching_db": 1.963970106544366e-07,
+      "last_half_improvement_after_reference_matching_db": 4.05453549845447e-07
+    },
+    {
+      "bar": 52,
+      "old": {
+        "bar": 52,
+        "start_seconds": 78.77356299999998,
+        "rms_dbfs": -16.55037641370795,
+        "first_half_dbfs": -16.143550843116422,
+        "last_half_dbfs": -16.999288525794068,
+        "late_half_drop_db": 0.8557376826776455
+      },
+      "new": {
+        "bar": 52,
+        "start_seconds": 78.77356299999998,
+        "rms_dbfs": -16.528638743040066,
+        "first_half_dbfs": -16.12181325965019,
+        "last_half_dbfs": -16.977550341546458,
+        "late_half_drop_db": 0.8557370818962688
+      },
+      "level_change_after_reference_matching_db": -2.668385654658323e-07,
+      "last_half_improvement_after_reference_matching_db": 2.467411590600932e-07
+    },
+    {
+      "bar": 53,
+      "old": {
+        "bar": 53,
+        "start_seconds": 80.10689499999998,
+        "rms_dbfs": -17.13476755798916,
+        "first_half_dbfs": -17.508580525263874,
+        "last_half_dbfs": -16.790595562294016,
+        "late_half_drop_db": -0.717984962969858
+      },
+      "new": {
+        "bar": 53,
+        "start_seconds": 80.10689499999998,
+        "rms_dbfs": -17.113029708075555,
+        "first_half_dbfs": -17.48684285583061,
+        "last_half_dbfs": -16.768857559401553,
+        "late_half_drop_db": -0.7179852964290561
+      },
+      "level_change_after_reference_matching_db": -8.759284497728004e-08,
+      "last_half_improvement_after_reference_matching_db": 6.538601127203947e-08
+    },
+    {
+      "bar": 54,
+      "old": {
+        "bar": 54,
+        "start_seconds": 81.440227,
+        "rms_dbfs": -17.238944553129695,
+        "first_half_dbfs": -17.4707883953104,
+        "last_half_dbfs": -17.018852745016236,
+        "late_half_drop_db": -0.45193565029416405
+      },
+      "new": {
+        "bar": 54,
+        "start_seconds": 81.440227,
+        "rms_dbfs": -17.217206660963676,
+        "first_half_dbfs": -17.449049765938117,
+        "last_half_dbfs": -16.997115112038607,
+        "late_half_drop_db": -0.45193465389951015
+      },
+      "level_change_after_reference_matching_db": -4.5340431853446717e-08,
+      "last_half_improvement_after_reference_matching_db": -3.045288217151665e-07
+    },
+    {
+      "bar": 55,
+      "old": {
+        "bar": 55,
+        "start_seconds": 82.77355899999999,
+        "rms_dbfs": -16.785243363321133,
+        "first_half_dbfs": -16.778245885137288,
+        "last_half_dbfs": -16.792252134241654,
+        "late_half_drop_db": 0.014006249104365764
+      },
+      "new": {
+        "bar": 55,
+        "start_seconds": 82.77355899999999,
+        "rms_dbfs": -16.763505574759783,
+        "first_half_dbfs": -16.756508123067412,
+        "last_half_dbfs": -16.770514319103256,
+        "late_half_drop_db": 0.014006196035843743
+      },
+      "level_change_after_reference_matching_db": -1.4894510158569574e-07,
+      "last_half_improvement_after_reference_matching_db": -1.223680534678806e-07
+    },
+    {
+      "bar": 56,
+      "old": {
+        "bar": 56,
+        "start_seconds": 84.10689099999999,
+        "rms_dbfs": -17.489278954124103,
+        "first_half_dbfs": -16.737714254841418,
+        "last_half_dbfs": -18.398698276109048,
+        "late_half_drop_db": 1.6609840212676303
+      },
+      "new": {
+        "bar": 56,
+        "start_seconds": 84.10689099999999,
+        "rms_dbfs": -17.46754081591086,
+        "first_half_dbfs": -16.7159762637779,
+        "last_half_dbfs": -18.376960200535073,
+        "late_half_drop_db": 1.660983936757173
+      },
+      "level_change_after_reference_matching_db": 2.0070679340733477e-07,
+      "last_half_improvement_after_reference_matching_db": 1.3806752363620944e-07
+    },
+    {
+      "bar": 57,
+      "old": {
+        "bar": 57,
+        "start_seconds": 85.44022299999999,
+        "rms_dbfs": -16.91832367512256,
+        "first_half_dbfs": -16.12995824728,
+        "last_half_dbfs": -17.882257387211126,
+        "late_half_drop_db": 1.7522991399311252
+      },
+      "new": {
+        "bar": 57,
+        "start_seconds": 85.44022299999999,
+        "rms_dbfs": -16.896585751699643,
+        "first_half_dbfs": -16.1082204074192,
+        "last_half_dbfs": -17.8605193436538,
+        "late_half_drop_db": 1.7522989362345989
+      },
+      "level_change_after_reference_matching_db": -1.4083532562381151e-08,
+      "last_half_improvement_after_reference_matching_db": 1.0605087652493239e-07
+    },
+    {
+      "bar": 58,
+      "old": {
+        "bar": 58,
+        "start_seconds": 86.77355499999999,
+        "rms_dbfs": -16.982911999259205,
+        "first_half_dbfs": -17.052200841091263,
+        "last_half_dbfs": -16.914711278010813,
+        "late_half_drop_db": -0.13748956308045024
+      },
+      "new": {
+        "bar": 58,
+        "start_seconds": 86.77355499999999,
+        "rms_dbfs": -16.961173456000555,
+        "first_half_dbfs": -17.030462647128285,
+        "last_half_dbfs": -16.892972791900753,
+        "late_half_drop_db": -0.13748985522753188
+      },
+      "level_change_after_reference_matching_db": 6.05752198623577e-07,
+      "last_half_improvement_after_reference_matching_db": 5.486036087631874e-07
+    },
+    {
+      "bar": 59,
+      "old": {
+        "bar": 59,
+        "start_seconds": 88.10688699999999,
+        "rms_dbfs": -18.088374131481043,
+        "first_half_dbfs": -17.201279032436773,
+        "last_half_dbfs": -19.204436667761748,
+        "late_half_drop_db": 2.0031576353249747
+      },
+      "new": {
+        "bar": 59,
+        "start_seconds": 88.10688699999999,
+        "rms_dbfs": -18.066636118641966,
+        "first_half_dbfs": -17.17954077655537,
+        "last_half_dbfs": -19.182698703633083,
+        "late_half_drop_db": 2.0031579270777122
+      },
+      "level_change_after_reference_matching_db": 7.533262547099184e-08,
+      "last_half_improvement_after_reference_matching_db": 2.662221376681373e-08
+    },
+    {
+      "bar": 60,
+      "old": {
+        "bar": 60,
+        "start_seconds": 89.47052299999999,
+        "rms_dbfs": -17.843072021782735,
+        "first_half_dbfs": -17.379126724403527,
+        "last_half_dbfs": -18.35774449320237,
+        "late_half_drop_db": 0.9786177687988449
+      },
+      "new": {
+        "bar": 60,
+        "start_seconds": 89.47052299999999,
+        "rms_dbfs": -17.821333302141774,
+        "first_half_dbfs": -17.35738887687934,
+        "last_half_dbfs": -18.336006719989236,
+        "late_half_drop_db": 0.9786178431098946
+      },
+      "level_change_after_reference_matching_db": 7.82134510046717e-07,
+      "last_half_improvement_after_reference_matching_db": -1.6429331495260158e-07
+    },
+    {
+      "bar": 61,
+      "old": {
+        "bar": 61,
+        "start_seconds": 90.84017499999997,
+        "rms_dbfs": -21.382074382403825,
+        "first_half_dbfs": -18.47034980738956,
+        "last_half_dbfs": -34.86113120347112,
+        "late_half_drop_db": 16.390781396081557
+      },
+      "new": {
+        "bar": 61,
+        "start_seconds": 90.84017499999997,
+        "rms_dbfs": -19.794014779935686,
+        "first_half_dbfs": -18.56061764275527,
+        "last_half_dbfs": -21.523122458788826,
+        "late_half_drop_db": 2.962504816033558
+      },
+      "level_change_after_reference_matching_db": 1.5663216649616878,
+      "last_half_improvement_after_reference_matching_db": 13.31627080717584
+    },
+    {
+      "bar": 62,
+      "old": {
+        "bar": 62,
+        "start_seconds": 92.34017499999997,
+        "rms_dbfs": -23.875246330690786,
+        "first_half_dbfs": -20.990325620755485,
+        "last_half_dbfs": -36.32306847813612,
+        "late_half_drop_db": 15.332742857380637
+      },
+      "new": {
+        "bar": 62,
+        "start_seconds": 92.34017499999997,
+        "rms_dbfs": -21.3984140372878,
+        "first_half_dbfs": -21.77578240329408,
+        "last_half_dbfs": -21.051230947494712,
+        "late_half_drop_db": -0.724551455799368
+      },
+      "level_change_after_reference_matching_db": 2.4550943558965344,
+      "last_half_improvement_after_reference_matching_db": 15.250099593134959
+    },
+    {
+      "bar": 63,
+      "old": {
+        "bar": 63,
+        "start_seconds": 94.00683899999997,
+        "rms_dbfs": -19.029662632170414,
+        "first_half_dbfs": -18.06768890587724,
+        "last_half_dbfs": -20.267198153316016,
+        "late_half_drop_db": 2.199509247438776
+      },
+      "new": {
+        "bar": 63,
+        "start_seconds": 94.00683899999997,
+        "rms_dbfs": -19.04395915321112,
+        "first_half_dbfs": -18.2327083364239,
+        "last_half_dbfs": -20.042380520127168,
+        "late_half_drop_db": 1.8096721837032668
+      },
+      "level_change_after_reference_matching_db": -0.03603445854715659,
+      "last_half_improvement_after_reference_matching_db": 0.2030796956823977
+    },
+    {
+      "bar": 64,
+      "old": {
+        "bar": 64,
+        "start_seconds": 95.43540699999997,
+        "rms_dbfs": -20.439032114574896,
+        "first_half_dbfs": -21.112109247749814,
+        "last_half_dbfs": -19.85642314111943,
+        "late_half_drop_db": -1.2556861066303853
+      },
+      "new": {
+        "bar": 64,
+        "start_seconds": 95.43540699999997,
+        "rms_dbfs": -20.442438883184163,
+        "first_half_dbfs": -20.888838755849164,
+        "last_half_dbfs": -20.037687284683354,
+        "late_half_drop_db": -0.8511514711658101
+      },
+      "level_change_after_reference_matching_db": -0.025144706115717952,
+      "last_half_improvement_after_reference_matching_db": -0.20300208107037676
+    },
+    {
+      "bar": 65,
+      "old": {
+        "bar": 65,
+        "start_seconds": 96.86397499999997,
+        "rms_dbfs": -20.98959508855701,
+        "first_half_dbfs": -19.940595868683257,
+        "last_half_dbfs": -22.37545569578995,
+        "late_half_drop_db": 2.434859827106692
+      },
+      "new": {
+        "bar": 65,
+        "start_seconds": 96.86397499999997,
+        "rms_dbfs": -19.89748008587607,
+        "first_half_dbfs": -19.84308531517546,
+        "last_half_dbfs": -19.95256319360333,
+        "late_half_drop_db": 0.10947787842786738
+      },
+      "level_change_after_reference_matching_db": 1.0703770651744904,
+      "last_half_improvement_after_reference_matching_db": 2.4011545646801693
+    },
+    {
+      "bar": 66,
+      "old": {
+        "bar": 66,
+        "start_seconds": 98.29254299999997,
+        "rms_dbfs": -17.80343452254057,
+        "first_half_dbfs": -16.965124341647172,
+        "last_half_dbfs": -18.843263525752818,
+        "late_half_drop_db": 1.8781391841056454
+      },
+      "new": {
+        "bar": 66,
+        "start_seconds": 98.29254299999997,
+        "rms_dbfs": -17.71744089696996,
+        "first_half_dbfs": -16.854738703122432,
+        "last_half_dbfs": -18.795129792348032,
+        "late_half_drop_db": 1.9403910892255993
+      },
+      "level_change_after_reference_matching_db": 0.06425568806415782,
+      "last_half_improvement_after_reference_matching_db": 0.02639579589833474
+    },
+    {
+      "bar": 67,
+      "old": {
+        "bar": 67,
+        "start_seconds": 99.72111099999996,
+        "rms_dbfs": -20.68790620477725,
+        "first_half_dbfs": -22.668399885288544,
+        "last_half_dbfs": -19.332755264969496,
+        "late_half_drop_db": -3.335644620319048
+      },
+      "new": {
+        "bar": 67,
+        "start_seconds": 99.72111099999996,
+        "rms_dbfs": -20.51930393896203,
+        "first_half_dbfs": -22.42161313559709,
+        "last_half_dbfs": -19.20090879441541,
+        "late_half_drop_db": -3.22070434118168
+      },
+      "level_change_after_reference_matching_db": 0.1468643283087694,
+      "last_half_improvement_after_reference_matching_db": 0.11010853304763302
+    },
+    {
+      "bar": 68,
+      "old": {
+        "bar": 68,
+        "start_seconds": 101.14967899999998,
+        "rms_dbfs": -20.77370671451362,
+        "first_half_dbfs": -19.824706136985533,
+        "last_half_dbfs": -21.989759241389315,
+        "late_half_drop_db": 2.165053104403782
+      },
+      "new": {
+        "bar": 68,
+        "start_seconds": 101.14967899999998,
+        "rms_dbfs": -19.620346647608347,
+        "first_half_dbfs": -19.78161116039738,
+        "last_half_dbfs": -19.464860806845984,
+        "late_half_drop_db": -0.31675035355139514
+      },
+      "level_change_after_reference_matching_db": 1.1316221293988207,
+      "last_half_improvement_after_reference_matching_db": 2.5031604970368804
+    },
+    {
+      "bar": 69,
+      "old": {
+        "bar": 69,
+        "start_seconds": 102.57824699999998,
+        "rms_dbfs": -19.118108662656923,
+        "first_half_dbfs": -18.344671095093545,
+        "last_half_dbfs": -20.059761060127684,
+        "late_half_drop_db": 1.7150899650341387
+      },
+      "new": {
+        "bar": 69,
+        "start_seconds": 102.57824699999998,
+        "rms_dbfs": -19.05490439539023,
+        "first_half_dbfs": -18.320699516634495,
+        "last_half_dbfs": -19.938972748943186,
+        "late_half_drop_db": 1.6182732323086917
+      },
+      "level_change_after_reference_matching_db": 0.04146632976024023,
+      "last_half_improvement_after_reference_matching_db": 0.09905037367804681
+    },
+    {
+      "bar": 70,
+      "old": {
+        "bar": 70,
+        "start_seconds": 104.00681499999997,
+        "rms_dbfs": -19.99527362699439,
+        "first_half_dbfs": -20.96467274832112,
+        "last_half_dbfs": -19.203240639994345,
+        "late_half_drop_db": -1.761432108326776
+      },
+      "new": {
+        "bar": 70,
+        "start_seconds": 104.00681499999997,
+        "rms_dbfs": -19.800657923970903,
+        "first_half_dbfs": -20.757874236577756,
+        "last_half_dbfs": -19.016765148668043,
+        "late_half_drop_db": -1.741109087909713
+      },
+      "level_change_after_reference_matching_db": 0.17287776551703615,
+      "last_half_improvement_after_reference_matching_db": 0.164737553819851
+    },
+    {
+      "bar": 71,
+      "old": {
+        "bar": 71,
+        "start_seconds": 105.43538299999997,
+        "rms_dbfs": -22.93492479539016,
+        "first_half_dbfs": -21.299392288090772,
+        "last_half_dbfs": -25.589441301816386,
+        "late_half_drop_db": 4.290049013725614
+      },
+      "new": {
+        "bar": 71,
+        "start_seconds": 105.43538299999997,
+        "rms_dbfs": -21.209369604860232,
+        "first_half_dbfs": -21.089485555695173,
+        "last_half_dbfs": -21.33265796989011,
+        "late_half_drop_db": 0.2431724141949374
+      },
+      "level_change_after_reference_matching_db": 1.7038172530234768,
+      "last_half_improvement_after_reference_matching_db": 4.235045394419824
+    },
+    {
+      "bar": 72,
+      "old": {
+        "bar": 72,
+        "start_seconds": 106.86395099999997,
+        "rms_dbfs": -21.73267934186114,
+        "first_half_dbfs": -19.62848883119067,
+        "last_half_dbfs": -25.97338715432507,
+        "late_half_drop_db": 6.344898323134402
+      },
+      "new": {
+        "bar": 72,
+        "start_seconds": 106.86395099999997,
+        "rms_dbfs": -20.496766858690776,
+        "first_half_dbfs": -19.083798953377556,
+        "last_half_dbfs": -22.604492876815705,
+        "late_half_drop_db": 3.5206939234381487
+      },
+      "level_change_after_reference_matching_db": 1.2141745456639121,
+      "last_half_improvement_after_reference_matching_db": 3.3471563400029147
+    },
+    {
+      "bar": 73,
+      "old": {
+        "bar": 73,
+        "start_seconds": 108.29251899999997,
+        "rms_dbfs": -21.124339360977483,
+        "first_half_dbfs": -19.12047342343762,
+        "last_half_dbfs": -24.957710791395368,
+        "late_half_drop_db": 5.837237367957748
+      },
+      "new": {
+        "bar": 73,
+        "start_seconds": 108.29251899999997,
+        "rms_dbfs": -19.816808778430104,
+        "first_half_dbfs": -18.118548009868896,
+        "last_half_dbfs": -22.644515519152257,
+        "late_half_drop_db": 4.525967509283362
+      },
+      "level_change_after_reference_matching_db": 1.285792645040928,
+      "last_half_improvement_after_reference_matching_db": 2.291457334736659
+    },
+    {
+      "bar": 74,
+      "old": {
+        "bar": 74,
+        "start_seconds": 109.72108699999997,
+        "rms_dbfs": -21.460748084909657,
+        "first_half_dbfs": -19.49882405439531,
+        "last_half_dbfs": -25.084121113319725,
+        "late_half_drop_db": 5.585297058924414
+      },
+      "new": {
+        "bar": 74,
+        "start_seconds": 109.72108699999997,
+        "rms_dbfs": -20.092737662548362,
+        "first_half_dbfs": -18.476112024706424,
+        "last_half_dbfs": -22.66432797900567,
+        "late_half_drop_db": 4.188215954299245
+      },
+      "level_change_after_reference_matching_db": 1.3462724848548433,
+      "last_half_improvement_after_reference_matching_db": 2.3980551968076043
+    },
+    {
+      "bar": 75,
+      "old": {
+        "bar": 75,
+        "start_seconds": 111.15626899999998,
+        "rms_dbfs": -17.737805271655798,
+        "first_half_dbfs": -17.93102515536761,
+        "last_half_dbfs": -17.5528169163356,
+        "late_half_drop_db": -0.3782082390320092
+      },
+      "new": {
+        "bar": 75,
+        "start_seconds": 111.15626899999998,
+        "rms_dbfs": -17.716714490038285,
+        "first_half_dbfs": -17.910482492558447,
+        "last_half_dbfs": -17.531223790557945,
+        "late_half_drop_db": -0.37925870200050227
+      },
+      "level_change_after_reference_matching_db": -0.0006471558889380447,
+      "last_half_improvement_after_reference_matching_db": -0.00014481172879499127
+    },
+    {
+      "bar": 76,
+      "old": {
+        "bar": 76,
+        "start_seconds": 112.51990499999998,
+        "rms_dbfs": -18.022687701607957,
+        "first_half_dbfs": -17.284611820261965,
+        "last_half_dbfs": -18.912439990000443,
+        "late_half_drop_db": 1.6278281697384784
+      },
+      "new": {
+        "bar": 76,
+        "start_seconds": 112.51990499999998,
+        "rms_dbfs": -18.000950240476456,
+        "first_half_dbfs": -17.26287429359712,
+        "last_half_dbfs": -18.8907015318259,
+        "late_half_drop_db": 1.6278272382287824
+      },
+      "level_change_after_reference_matching_db": -4.7637495015351305e-07,
+      "last_half_improvement_after_reference_matching_db": 5.206680917524409e-07
+    },
+    {
+      "bar": 77,
+      "old": {
+        "bar": 77,
+        "start_seconds": 113.88354099999998,
+        "rms_dbfs": -17.74151392562616,
+        "first_half_dbfs": -17.805585357131523,
+        "last_half_dbfs": -17.67837401340967,
+        "late_half_drop_db": -0.1272113437218536
+      },
+      "new": {
+        "bar": 77,
+        "start_seconds": 113.88354099999998,
+        "rms_dbfs": -17.719775881880825,
+        "first_half_dbfs": -17.78384701007307,
+        "last_half_dbfs": -17.656636264221834,
+        "late_half_drop_db": -0.1272107458512366
+      },
+      "level_change_after_reference_matching_db": 1.0623888258010084e-07,
+      "last_half_improvement_after_reference_matching_db": -1.8831861581247722e-07
+    },
+    {
+      "bar": 78,
+      "old": {
+        "bar": 78,
+        "start_seconds": 115.24717699999998,
+        "rms_dbfs": -17.437006600380982,
+        "first_half_dbfs": -17.209707383171484,
+        "last_half_dbfs": -17.67686941590934,
+        "late_half_drop_db": 0.46716203273785695
+      },
+      "new": {
+        "bar": 78,
+        "start_seconds": 115.24717699999998,
+        "rms_dbfs": -17.415268698147813,
+        "first_half_dbfs": -17.187969340563377,
+        "last_half_dbfs": -17.65513163450845,
+        "late_half_drop_db": 0.4671622939450728
+      },
+      "level_change_after_reference_matching_db": -3.52732811848e-08,
+      "last_half_improvement_after_reference_matching_db": -1.5610556047818136e-07
+    },
+    {
+      "bar": 79,
+      "old": {
+        "bar": 79,
+        "start_seconds": 116.61081299999998,
+        "rms_dbfs": -17.585559800176984,
+        "first_half_dbfs": -17.77475741292401,
+        "last_half_dbfs": -17.404266422517406,
+        "late_half_drop_db": -0.37049099040660494
+      },
+      "new": {
+        "bar": 79,
+        "start_seconds": 116.61081299999998,
+        "rms_dbfs": -17.563821673782844,
+        "first_half_dbfs": -17.75301958914143,
+        "last_half_dbfs": -17.382528879335304,
+        "late_half_drop_db": -0.37049070980612697
+      },
+      "level_change_after_reference_matching_db": 1.8888768948954748e-07,
+      "last_half_improvement_after_reference_matching_db": -3.9432434917330283e-07
+    },
+    {
+      "bar": 80,
+      "old": {
+        "bar": 80,
+        "start_seconds": 117.97444899999998,
+        "rms_dbfs": -17.913385913957352,
+        "first_half_dbfs": -17.159133183325885,
+        "last_half_dbfs": -18.826748885275077,
+        "late_half_drop_db": 1.6676157019491917
+      },
+      "new": {
+        "bar": 80,
+        "start_seconds": 117.97444899999998,
+        "rms_dbfs": -17.891648209542407,
+        "first_half_dbfs": -17.137394691756906,
+        "last_half_dbfs": -18.8050107990816,
+        "late_half_drop_db": 1.6676161073246938
+      },
+      "level_change_after_reference_matching_db": -2.3309150520844923e-07,
+      "last_half_improvement_after_reference_matching_db": 1.486870253586403e-07
+    },
+    {
+      "bar": 81,
+      "old": {
+        "bar": 81,
+        "start_seconds": 119.33808499999998,
+        "rms_dbfs": -16.7460651615308,
+        "first_half_dbfs": -16.01734073409216,
+        "last_half_dbfs": -17.622189524951523,
+        "late_half_drop_db": 1.6048487908593643
+      },
+      "new": {
+        "bar": 81,
+        "start_seconds": 119.33808499999998,
+        "rms_dbfs": -16.72432728979437,
+        "first_half_dbfs": -15.995602660736479,
+        "last_half_dbfs": -17.600451161053904,
+        "late_half_drop_db": 1.6048485003174253
+      },
+      "level_change_after_reference_matching_db": -6.577002054086734e-08,
+      "last_half_improvement_after_reference_matching_db": 4.263911677071519e-07
+    },
+    {
+      "bar": 82,
+      "old": {
+        "bar": 82,
+        "start_seconds": 120.70172099999998,
+        "rms_dbfs": -17.56177758348826,
+        "first_half_dbfs": -17.725685205987713,
+        "last_half_dbfs": -17.403831698227638,
+        "late_half_drop_db": -0.3218535077600748
+      },
+      "new": {
+        "bar": 82,
+        "start_seconds": 120.70172099999998,
+        "rms_dbfs": -17.540039423556987,
+        "first_half_dbfs": -17.703947381941102,
+        "last_half_dbfs": -17.3820936691185,
+        "late_half_drop_db": -0.3218537128226018
+      },
+      "level_change_after_reference_matching_db": 2.224248234483639e-07,
+      "last_half_improvement_after_reference_matching_db": 9.16026863251318e-08
+    },
+    {
+      "bar": 83,
+      "old": {
+        "bar": 83,
+        "start_seconds": 122.06535699999998,
+        "rms_dbfs": -19.751950229323345,
+        "first_half_dbfs": -18.824965798248996,
+        "last_half_dbfs": -20.920186500131646,
+        "late_half_drop_db": 2.095220701882649
+      },
+      "new": {
+        "bar": 83,
+        "start_seconds": 122.06535699999998,
+        "rms_dbfs": -19.730212342954083,
+        "first_half_dbfs": -18.803228015593156,
+        "last_half_dbfs": -20.898448352916272,
+        "late_half_drop_db": 2.0952203373231164
+      },
+      "level_change_after_reference_matching_db": -5.1137188705752123e-08,
+      "last_half_improvement_after_reference_matching_db": 2.097089222274917e-07
+    },
+    {
+      "bar": 84,
+      "old": {
+        "bar": 84,
+        "start_seconds": 123.43500899999998,
+        "rms_dbfs": -18.167803879730542,
+        "first_half_dbfs": -18.008570248412394,
+        "last_half_dbfs": -18.333103694798034,
+        "late_half_drop_db": 0.3245334463856402
+      },
+      "new": {
+        "bar": 84,
+        "start_seconds": 123.43500899999998,
+        "rms_dbfs": -17.713064210282365,
+        "first_half_dbfs": -18.088313447405355,
+        "last_half_dbfs": -17.36766524645297,
+        "late_half_drop_db": -0.720648200952386
+      },
+      "level_change_after_reference_matching_db": 0.43300173194172586,
+      "last_half_improvement_after_reference_matching_db": 0.9437005108386138
+    },
+    {
+      "bar": 85,
+      "old": {
+        "bar": 85,
+        "start_seconds": 124.83035699999998,
+        "rms_dbfs": -19.103725949753454,
+        "first_half_dbfs": -19.858088898169267,
+        "last_half_dbfs": -18.461224686581936,
+        "late_half_drop_db": -1.3968642115873315
+      },
+      "new": {
+        "bar": 85,
+        "start_seconds": 124.83035699999998,
+        "rms_dbfs": -17.685036518980333,
+        "first_half_dbfs": -18.855069410601377,
+        "last_half_dbfs": -16.764278901676228,
+        "late_half_drop_db": -2.0907905089251493
+      },
+      "level_change_after_reference_matching_db": 1.3969514932666698,
+      "last_half_improvement_after_reference_matching_db": 1.6752078473992569
+    },
+    {
+      "bar": 86,
+      "old": {
+        "bar": 86,
+        "start_seconds": 126.22570499999998,
+        "rms_dbfs": -19.392770824944886,
+        "first_half_dbfs": -18.873972779446373,
+        "last_half_dbfs": -19.98204006484915,
+        "late_half_drop_db": 1.1080672854027789
+      },
+      "new": {
+        "bar": 86,
+        "start_seconds": 126.22570499999998,
+        "rms_dbfs": -17.974963234295565,
+        "first_half_dbfs": -17.366290099835755,
+        "last_half_dbfs": -18.683045501370394,
+        "late_half_drop_db": 1.316755401534639
+      },
+      "level_change_after_reference_matching_db": 1.3960696531428702,
+      "last_half_improvement_after_reference_matching_db": 1.2772566259723064
+    },
+    {
+      "bar": 87,
+      "old": {
+        "bar": 87,
+        "start_seconds": 127.62105299999997,
+        "rms_dbfs": -17.950898793693344,
+        "first_half_dbfs": -17.956872092811864,
+        "last_half_dbfs": -17.94493420295863,
+        "late_half_drop_db": -0.01193788985323252
+      },
+      "new": {
+        "bar": 87,
+        "start_seconds": 127.62105299999997,
+        "rms_dbfs": -18.007904440188295,
+        "first_half_dbfs": -17.910439993482527,
+        "last_half_dbfs": -18.107605451948437,
+        "late_half_drop_db": 0.1971654584659106
+      },
+      "level_change_after_reference_matching_db": -0.07874358400140125,
+      "last_half_improvement_after_reference_matching_db": -0.18440918649625715
+    },
+    {
+      "bar": 88,
+      "old": {
+        "bar": 88,
+        "start_seconds": 129.01640099999997,
+        "rms_dbfs": -18.42077260099526,
+        "first_half_dbfs": -19.246530315117663,
+        "last_half_dbfs": -17.727201061963502,
+        "late_half_drop_db": -1.5193292531541616
+      },
+      "new": {
+        "bar": 88,
+        "start_seconds": 129.01640099999997,
+        "rms_dbfs": -17.639562881985732,
+        "first_half_dbfs": -18.289048143233803,
+        "last_half_dbfs": -17.074675697698467,
+        "late_half_drop_db": -1.2143724455353357
+      },
+      "level_change_after_reference_matching_db": 0.7594717815030769,
+      "last_half_improvement_after_reference_matching_db": 0.6307874267585838
+    },
+    {
+      "bar": 89,
+      "old": {
+        "bar": 89,
+        "start_seconds": 130.411749,
+        "rms_dbfs": -20.608209532661284,
+        "first_half_dbfs": -19.295876516785615,
+        "last_half_dbfs": -22.497747870923035,
+        "late_half_drop_db": 3.2018713541374204
+      },
+      "new": {
+        "bar": 89,
+        "start_seconds": 130.411749,
+        "rms_dbfs": -19.21150810703074,
+        "first_half_dbfs": -18.142063234873266,
+        "last_half_dbfs": -20.633417384418742,
+        "late_half_drop_db": 2.491354149545476
+      },
+      "level_change_after_reference_matching_db": 1.374963488124095,
+      "last_half_improvement_after_reference_matching_db": 1.8425925489978425
+    },
+    {
+      "bar": 90,
+      "old": {
+        "bar": 90,
+        "start_seconds": 131.80709699999997,
+        "rms_dbfs": -16.989004915135975,
+        "first_half_dbfs": -16.193507677979643,
+        "last_half_dbfs": -17.963638584937346,
+        "late_half_drop_db": 1.7701309069577036
+      },
+      "new": {
+        "bar": 90,
+        "start_seconds": 131.80709699999997,
+        "rms_dbfs": -17.093406664878202,
+        "first_half_dbfs": -16.836172099218626,
+        "last_half_dbfs": -17.36684240027756,
+        "late_half_drop_db": 0.5306703010589331
+      },
+      "level_change_after_reference_matching_db": -0.12613968724867775,
+      "last_half_improvement_after_reference_matching_db": 0.5750582471533363
+    },
+    {
+      "bar": 91,
+      "old": {
+        "bar": 91,
+        "start_seconds": 133.20244499999998,
+        "rms_dbfs": -17.910419994061293,
+        "first_half_dbfs": -19.747274220082904,
+        "last_half_dbfs": -16.623520403537636,
+        "late_half_drop_db": -3.1237538165452676
+      },
+      "new": {
+        "bar": 91,
+        "start_seconds": 133.20244499999998,
+        "rms_dbfs": -18.067890576673236,
+        "first_half_dbfs": -20.44405053072035,
+        "last_half_dbfs": -16.54071168031884,
+        "late_half_drop_db": -3.9033388504015107
+      },
+      "level_change_after_reference_matching_db": -0.17920852011839372,
+      "last_half_improvement_after_reference_matching_db": 0.06107078571234581
+    },
+    {
+      "bar": 92,
+      "old": {
+        "bar": 92,
+        "start_seconds": 134.59779299999997,
+        "rms_dbfs": -19.140616590662873,
+        "first_half_dbfs": -19.468746912397343,
+        "last_half_dbfs": -18.835554054196855,
+        "late_half_drop_db": -0.6331928582004878
+      },
+      "new": {
+        "bar": 92,
+        "start_seconds": 134.59779299999997,
+        "rms_dbfs": -19.078457441941243,
+        "first_half_dbfs": -19.349806913459844,
+        "last_half_dbfs": -18.823077024646707,
+        "late_half_drop_db": -0.5267298888131364
+      },
+      "level_change_after_reference_matching_db": 0.04042121121517894,
+      "last_half_improvement_after_reference_matching_db": -0.0092609079563033
+    },
+    {
+      "bar": 93,
+      "old": {
+        "bar": 93,
+        "start_seconds": 135.99314099999998,
+        "rms_dbfs": -18.25811730494064,
+        "first_half_dbfs": -17.749765075518823,
+        "last_half_dbfs": -18.833960303824277,
+        "late_half_drop_db": 1.084195228305454
+      },
+      "new": {
+        "bar": 93,
+        "start_seconds": 135.99314099999998,
+        "rms_dbfs": -18.35864936555524,
+        "first_half_dbfs": -17.579998755557803,
+        "last_half_dbfs": -19.30808086540053,
+        "late_half_drop_db": 1.7280821098427275
+      },
+      "level_change_after_reference_matching_db": -0.12226999812105177,
+      "last_half_improvement_after_reference_matching_db": -0.4958584990827042
+    },
+    {
+      "bar": 94,
+      "old": {
+        "bar": 94,
+        "start_seconds": 137.388489,
+        "rms_dbfs": -17.817118867852063,
+        "first_half_dbfs": -19.207801925823574,
+        "last_half_dbfs": -16.765369242406344,
+        "late_half_drop_db": -2.4424326834172305
+      },
+      "new": {
+        "bar": 94,
+        "start_seconds": 137.388489,
+        "rms_dbfs": -17.382006455226154,
+        "first_half_dbfs": -17.923185338241904,
+        "last_half_dbfs": -16.90083928183212,
+        "late_half_drop_db": -1.0223460564097842
+      },
+      "level_change_after_reference_matching_db": 0.4133744751194577,
+      "last_half_improvement_after_reference_matching_db": -0.1572079769322272
+    },
+    {
+      "bar": 95,
+      "old": {
+        "bar": 95,
+        "start_seconds": 138.78383699999998,
+        "rms_dbfs": -20.537473028341253,
+        "first_half_dbfs": -19.45994046429594,
+        "last_half_dbfs": -21.95868436064524,
+        "late_half_drop_db": 2.4987438963493
+      },
+      "new": {
+        "bar": 95,
+        "start_seconds": 138.78383699999998,
+        "rms_dbfs": -18.688453567012118,
+        "first_half_dbfs": -17.99154345497283,
+        "last_half_dbfs": -19.510833901222895,
+        "late_half_drop_db": 1.5192904462500643
+      },
+      "level_change_after_reference_matching_db": 1.827281523822684,
+      "last_half_improvement_after_reference_matching_db": 2.4261125219158934
+    },
+    {
+      "bar": 96,
+      "old": {
+        "bar": 96,
+        "start_seconds": 140.185489,
+        "rms_dbfs": -17.115314385379875,
+        "first_half_dbfs": -18.075156450074306,
+        "last_half_dbfs": -16.32968512479644,
+        "late_half_drop_db": -1.7454713252778653
+      },
+      "new": {
+        "bar": 96,
+        "start_seconds": 140.185489,
+        "rms_dbfs": -16.053880494214376,
+        "first_half_dbfs": -16.70614054840554,
+        "last_half_dbfs": -15.486911226281384,
+        "late_half_drop_db": -1.2192293221241552
+      },
+      "level_change_after_reference_matching_db": 1.0396959536590487,
+      "last_half_improvement_after_reference_matching_db": 0.8210359610086062
+    },
+    {
+      "bar": 97,
+      "old": {
+        "bar": 97,
+        "start_seconds": 141.518821,
+        "rms_dbfs": -17.30609673211305,
+        "first_half_dbfs": -16.727905782456876,
+        "last_half_dbfs": -17.97326151183964,
+        "late_half_drop_db": 1.2453557293827657
+      },
+      "new": {
+        "bar": 97,
+        "start_seconds": 141.518821,
+        "rms_dbfs": -16.005286529699934,
+        "first_half_dbfs": -15.2739779586226,
+        "last_half_dbfs": -16.88518251607595,
+        "late_half_drop_db": 1.61120455745335
+      },
+      "level_change_after_reference_matching_db": 1.2790722649066666,
+      "last_half_improvement_after_reference_matching_db": 1.0663410582572403
+    },
+    {
+      "bar": 98,
+      "old": {
+        "bar": 98,
+        "start_seconds": 142.852153,
+        "rms_dbfs": -17.05511927616122,
+        "first_half_dbfs": -16.934051476857466,
+        "last_half_dbfs": -17.179659089554008,
+        "late_half_drop_db": 0.24560761269654208
+      },
+      "new": {
+        "bar": 98,
+        "start_seconds": 142.852153,
+        "rms_dbfs": -15.837547124973124,
+        "first_half_dbfs": -15.859505594532116,
+        "last_half_dbfs": -15.815699121871322,
+        "late_half_drop_db": -0.04380647266079407
+      },
+      "level_change_after_reference_matching_db": 1.1958342136816462,
+      "last_half_improvement_after_reference_matching_db": 1.3422220301762344
+    },
+    {
+      "bar": 99,
+      "old": {
+        "bar": 99,
+        "start_seconds": 144.185485,
+        "rms_dbfs": -16.600191457198587,
+        "first_half_dbfs": -16.03930807509762,
+        "last_half_dbfs": -17.244407435481055,
+        "late_half_drop_db": 1.2050993603834357
+      },
+      "new": {
+        "bar": 99,
+        "start_seconds": 144.185485,
+        "rms_dbfs": -15.965864444900436,
+        "first_half_dbfs": -14.997756352475228,
+        "last_half_dbfs": -17.213599344162024,
+        "late_half_drop_db": 2.215842991686795
+      },
+      "level_change_after_reference_matching_db": 0.6125890747916998,
+      "last_half_improvement_after_reference_matching_db": 0.009070153812579917
+    },
+    {
+      "bar": 100,
+      "old": {
+        "bar": 100,
+        "start_seconds": 145.51881699999998,
+        "rms_dbfs": -18.11277469010499,
+        "first_half_dbfs": -18.081685757999864,
+        "last_half_dbfs": -18.144087777634578,
+        "late_half_drop_db": 0.06240201963471392
+      },
+      "new": {
+        "bar": 100,
+        "start_seconds": 145.51881699999998,
+        "rms_dbfs": -16.763322822477377,
+        "first_half_dbfs": -16.70453732521128,
+        "last_half_dbfs": -16.82291496315954,
+        "late_half_drop_db": 0.11837763794826017
+      },
+      "level_change_after_reference_matching_db": 1.3277139301211633,
+      "last_half_improvement_after_reference_matching_db": 1.2994348769685864
+    },
+    {
+      "bar": 101,
+      "old": {
+        "bar": 101,
+        "start_seconds": 146.852149,
+        "rms_dbfs": -18.234931023118406,
+        "first_half_dbfs": -17.8356713250269,
+        "last_half_dbfs": -18.674646417061606,
+        "late_half_drop_db": 0.8389750920347048
+      },
+      "new": {
+        "bar": 101,
+        "start_seconds": 146.852149,
+        "rms_dbfs": -16.982401176050114,
+        "first_half_dbfs": -16.430292041339897,
+        "last_half_dbfs": -17.615063964644033,
+        "late_half_drop_db": 1.1847719233041367
+      },
+      "level_change_after_reference_matching_db": 1.230791909561841,
+      "last_half_improvement_after_reference_matching_db": 1.0378445149111215
+    },
+    {
+      "bar": 102,
+      "old": {
+        "bar": 102,
+        "start_seconds": 148.18548099999998,
+        "rms_dbfs": -17.589215866395186,
+        "first_half_dbfs": -17.96999134849101,
+        "last_half_dbfs": -17.2391514559298,
+        "late_half_drop_db": -0.7308398925612103
+      },
+      "new": {
+        "bar": 102,
+        "start_seconds": 148.18548099999998,
+        "rms_dbfs": -16.55110941223981,
+        "first_half_dbfs": -16.67486169093264,
+        "last_half_dbfs": -16.430785977229654,
+        "late_half_drop_db": -0.24407571370298697
+      },
+      "level_change_after_reference_matching_db": 1.0163685166489245,
+      "last_half_improvement_after_reference_matching_db": 0.7866275411936954
+    },
+    {
+      "bar": 103,
+      "old": {
+        "bar": 103,
+        "start_seconds": 149.518813,
+        "rms_dbfs": -18.944808458346248,
+        "first_half_dbfs": -17.667993664913553,
+        "last_half_dbfs": -20.76110204721352,
+        "late_half_drop_db": 3.0931083822999668
+      },
+      "new": {
+        "bar": 103,
+        "start_seconds": 149.518813,
+        "rms_dbfs": -17.731603061520236,
+        "first_half_dbfs": -15.978215864104374,
+        "last_half_dbfs": -20.719403808517647,
+        "late_half_drop_db": 4.741187944413273
+      },
+      "level_change_after_reference_matching_db": 1.1914674593195613,
+      "last_half_improvement_after_reference_matching_db": 0.01996030118942116
+    },
+    {
+      "bar": 104,
+      "old": {
+        "bar": 104,
+        "start_seconds": 150.85214499999998,
+        "rms_dbfs": -18.481737899373375,
+        "first_half_dbfs": -17.37757723086402,
+        "last_half_dbfs": -19.966001257492895,
+        "late_half_drop_db": 2.588424026628875
+      },
+      "new": {
+        "bar": 104,
+        "start_seconds": 150.85214499999998,
+        "rms_dbfs": -18.179796455078133,
+        "first_half_dbfs": -16.977005062387917,
+        "last_half_dbfs": -19.84899021154693,
+        "late_half_drop_db": 2.8719851491590127
+      },
+      "level_change_after_reference_matching_db": 0.2802035067887907,
+      "last_half_improvement_after_reference_matching_db": 0.09527310843951398
+    },
+    {
+      "bar": 105,
+      "old": {
+        "bar": 105,
+        "start_seconds": 152.185477,
+        "rms_dbfs": -17.836119552858083,
+        "first_half_dbfs": -17.747193363861253,
+        "last_half_dbfs": -17.92690472644011,
+        "late_half_drop_db": 0.1797113625788569
+      },
+      "new": {
+        "bar": 105,
+        "start_seconds": 152.185477,
+        "rms_dbfs": -17.21182384018999,
+        "first_half_dbfs": -17.53777934562438,
+        "last_half_dbfs": -16.908634296052313,
+        "late_half_drop_db": -0.6291450495720667
+      },
+      "level_change_after_reference_matching_db": 0.6025577751616424,
+      "last_half_improvement_after_reference_matching_db": 0.9965324928813466
+    },
+    {
+      "bar": 106,
+      "old": {
+        "bar": 106,
+        "start_seconds": 153.51880899999998,
+        "rms_dbfs": -19.05965117981287,
+        "first_half_dbfs": -17.90218007353008,
+        "last_half_dbfs": -20.642368272996563,
+        "late_half_drop_db": 2.740188199466484
+      },
+      "new": {
+        "bar": 106,
+        "start_seconds": 153.51880899999998,
+        "rms_dbfs": -18.860832722276776,
+        "first_half_dbfs": -17.654926090977632,
+        "last_half_dbfs": -20.536067952184993,
+        "late_half_drop_db": 2.881141861207361
+      },
+      "level_change_after_reference_matching_db": 0.17708052002964436,
+      "last_half_improvement_after_reference_matching_db": 0.08456238330511923
+    },
+    {
+      "bar": 107,
+      "old": {
+        "bar": 107,
+        "start_seconds": 154.882445,
+        "rms_dbfs": -19.226891571497855,
+        "first_half_dbfs": -18.19256433572962,
+        "last_half_dbfs": -20.573303232686257,
+        "late_half_drop_db": 2.380738896956636
+      },
+      "new": {
+        "bar": 107,
+        "start_seconds": 154.882445,
+        "rms_dbfs": -18.89122069402196,
+        "first_half_dbfs": -17.694829669408243,
+        "last_half_dbfs": -20.53048143801087,
+        "late_half_drop_db": 2.8356517686026272
+      },
+      "level_change_after_reference_matching_db": 0.31393293996944394,
+      "last_half_improvement_after_reference_matching_db": 0.021083857168935793
+    },
+    {
+      "bar": 108,
+      "old": {
+        "bar": 108,
+        "start_seconds": 156.25209699999996,
+        "rms_dbfs": -23.559013467500844,
+        "first_half_dbfs": -20.815974629619816,
+        "last_half_dbfs": -32.79014409193583,
+        "late_half_drop_db": 11.974169462316013
+      },
+      "new": {
+        "bar": 108,
+        "start_seconds": 156.25209699999996,
+        "rms_dbfs": -19.365503467806448,
+        "first_half_dbfs": -17.922265765005893,
+        "last_half_dbfs": -21.542180672647596,
+        "late_half_drop_db": 3.6199149076417036
+      },
+      "level_change_after_reference_matching_db": 4.171772062187944,
+      "last_half_improvement_after_reference_matching_db": 11.226225481781782
+    },
+    {
+      "bar": 109,
+      "old": {
+        "bar": 109,
+        "start_seconds": 157.75209699999996,
+        "rms_dbfs": -21.541505749032947,
+        "first_half_dbfs": -21.001534719187976,
+        "last_half_dbfs": -22.15827432199305,
+        "late_half_drop_db": 1.1567396028050752
+      },
+      "new": {
+        "bar": 109,
+        "start_seconds": 157.75209699999996,
+        "rms_dbfs": -18.663332510846878,
+        "first_half_dbfs": -18.351464638275303,
+        "last_half_dbfs": -18.999340679347625,
+        "late_half_drop_db": 0.6478760410723226
+      },
+      "level_change_after_reference_matching_db": 2.8564353006796175,
+      "last_half_improvement_after_reference_matching_db": 3.137195705138975
+    },
+    {
+      "bar": 110,
+      "old": {
+        "bar": 110,
+        "start_seconds": 159.41876099999996,
+        "rms_dbfs": -19.923791739875444,
+        "first_half_dbfs": -21.22872548991652,
+        "last_half_dbfs": -18.921701307612782,
+        "late_half_drop_db": -2.3070241823037385
+      },
+      "new": {
+        "bar": 110,
+        "start_seconds": 159.41876099999996,
+        "rms_dbfs": -18.73959333397488,
+        "first_half_dbfs": -19.767303361686853,
+        "last_half_dbfs": -17.909142721814405,
+        "late_half_drop_db": -1.8581606398724482
+      },
+      "level_change_after_reference_matching_db": 1.1624604683941122,
+      "last_half_improvement_after_reference_matching_db": 0.9908206482919262
+    },
+    {
+      "bar": 111,
+      "old": {
+        "bar": 111,
+        "start_seconds": 161.29376099999996,
+        "rms_dbfs": -22.57316984200214,
+        "first_half_dbfs": -21.77425127900886,
+        "last_half_dbfs": -23.552928518084624,
+        "late_half_drop_db": 1.7786772390757655
+      },
+      "new": {
+        "bar": 111,
+        "start_seconds": 161.29376099999996,
+        "rms_dbfs": -22.028067300507708,
+        "first_half_dbfs": -20.91353112854595,
+        "last_half_dbfs": -23.53118869333208,
+        "late_half_drop_db": 2.6176575647861284
+      },
+      "level_change_after_reference_matching_db": 0.5233646039879822,
+      "last_half_improvement_after_reference_matching_db": 1.887246092735495e-06
+    },
+    {
+      "bar": 112,
+      "old": {
+        "bar": 112,
+        "start_seconds": 163.32765699999996,
+        "rms_dbfs": -22.23208131760731,
+        "first_half_dbfs": -21.108586862963868,
+        "last_half_dbfs": -23.75161523994761,
+        "late_half_drop_db": 2.643028376983743
+      },
+      "new": {
+        "bar": 112,
+        "start_seconds": 163.32765699999996,
+        "rms_dbfs": -22.21034270585239,
+        "first_half_dbfs": -21.08684943041284,
+        "last_half_dbfs": -23.729877519190374,
+        "late_half_drop_db": 2.643028088777534
+      },
+      "level_change_after_reference_matching_db": 6.742484686128591e-07,
+      "last_half_improvement_after_reference_matching_db": -2.1674921413250559e-07
+    },
+    {
+      "bar": 113,
+      "old": {
+        "bar": 113,
+        "start_seconds": 165.36155299999996,
+        "rms_dbfs": -20.529383364408766,
+        "first_half_dbfs": -19.23328263219991,
+        "last_half_dbfs": -22.385209292527716,
+        "late_half_drop_db": 3.151926660327806
+      },
+      "new": {
+        "bar": 113,
+        "start_seconds": 165.36155299999996,
+        "rms_dbfs": -20.507645474314575,
+        "first_half_dbfs": -19.211544874487334,
+        "last_half_dbfs": -22.36347137021817,
+        "late_half_drop_db": 3.1519264957308373
+      },
+      "level_change_after_reference_matching_db": -4.741226078408545e-08,
+      "last_half_improvement_after_reference_matching_db": -1.5196906844039404e-08
+    },
+    {
+      "bar": 114,
+      "old": {
+        "bar": 114,
+        "start_seconds": 167.39544899999996,
+        "rms_dbfs": -22.953772179491185,
+        "first_half_dbfs": -23.07167659243845,
+        "last_half_dbfs": -22.839971607685207,
+        "late_half_drop_db": -0.23170498475324308
+      },
+      "new": {
+        "bar": 114,
+        "start_seconds": 167.39544899999996,
+        "rms_dbfs": -22.93203427732445,
+        "first_half_dbfs": -23.049938704276926,
+        "last_half_dbfs": -22.81823340572451,
+        "late_half_drop_db": -0.2317052985524164
+      },
+      "level_change_after_reference_matching_db": -3.533971693059357e-08,
+      "last_half_improvement_after_reference_matching_db": 2.644542469454336e-07
+    },
+    {
+      "bar": 115,
+      "old": {
+        "bar": 115,
+        "start_seconds": 169.43826549999997,
+        "rms_dbfs": -21.602956910322632,
+        "first_half_dbfs": -20.666408998884247,
+        "last_half_dbfs": -22.798598862246745,
+        "late_half_drop_db": 2.1321898633624983
+      },
+      "new": {
+        "bar": 115,
+        "start_seconds": 169.43826549999997,
+        "rms_dbfs": -21.58121864564306,
+        "first_half_dbfs": -20.644670930938215,
+        "last_half_dbfs": -22.77686118313989,
+        "late_half_drop_db": 2.1321902522016742
+      },
+      "level_change_after_reference_matching_db": 3.2717312237195983e-07,
+      "last_half_improvement_after_reference_matching_db": -2.583995950544704e-07
+    },
+    {
+      "bar": 116,
+      "old": {
+        "bar": 116,
+        "start_seconds": 171.47216149999997,
+        "rms_dbfs": -20.945348887225833,
+        "first_half_dbfs": -19.550997776790197,
+        "last_half_dbfs": -23.011512414302935,
+        "late_half_drop_db": 3.4605146375127376
+      },
+      "new": {
+        "bar": 116,
+        "start_seconds": 171.47216149999997,
+        "rms_dbfs": -20.923610822353144,
+        "first_half_dbfs": -19.529259744156647,
+        "last_half_dbfs": -22.98977454657177,
+        "late_half_drop_db": 3.4605148024151227
+      },
+      "level_change_after_reference_matching_db": 1.273662384448926e-07,
+      "last_half_improvement_after_reference_matching_db": -6.97752859935008e-08
+    },
+    {
+      "bar": 117,
+      "old": {
+        "bar": 117,
+        "start_seconds": 173.50605749999997,
+        "rms_dbfs": -21.75605672840615,
+        "first_half_dbfs": -22.914331058768997,
+        "last_half_dbfs": -20.842573234273374,
+        "late_half_drop_db": -2.0717578244956236
+      },
+      "new": {
+        "bar": 117,
+        "start_seconds": 173.50605749999997,
+        "rms_dbfs": -21.734318887134126,
+        "first_half_dbfs": -22.892593148683126,
+        "last_half_dbfs": -20.820835106812723,
+        "late_half_drop_db": -2.071758041870403
+      },
+      "level_change_after_reference_matching_db": -9.623442664974391e-08,
+      "last_half_improvement_after_reference_matching_db": 1.8995419992506868e-07
+    },
+    {
+      "bar": 118,
+      "old": {
+        "bar": 118,
+        "start_seconds": 175.53995349999997,
+        "rms_dbfs": -21.754717318023168,
+        "first_half_dbfs": -20.750519459440934,
+        "last_half_dbfs": -23.0499550313796,
+        "late_half_drop_db": 2.299435571938666
+      },
+      "new": {
+        "bar": 118,
+        "start_seconds": 175.53995349999997,
+        "rms_dbfs": -21.7329792308052,
+        "first_half_dbfs": -20.728781658818495,
+        "last_half_dbfs": -23.028217291132282,
+        "late_half_drop_db": 2.299435632313788
+      },
+      "level_change_after_reference_matching_db": 1.4971151784948233e-07,
+      "last_half_improvement_after_reference_matching_db": -1.972591334720164e-07
+    },
+    {
+      "bar": 119,
+      "old": {
+        "bar": 119,
+        "start_seconds": 177.58276999999998,
+        "rms_dbfs": -20.210037743295626,
+        "first_half_dbfs": -18.528985630046062,
+        "last_half_dbfs": -22.989206972387024,
+        "late_half_drop_db": 4.460221342340962
+      },
+      "new": {
+        "bar": 119,
+        "start_seconds": 177.58276999999998,
+        "rms_dbfs": -20.188300000711145,
+        "first_half_dbfs": -18.507247736787598,
+        "last_half_dbfs": -22.96746924807911,
+        "late_half_drop_db": 4.460221511291511
+      },
+      "level_change_after_reference_matching_db": -1.9492197012027646e-07,
+      "last_half_improvement_after_reference_matching_db": -2.1319853615864304e-07
+    },
+    {
+      "bar": 120,
+      "old": {
+        "bar": 120,
+        "start_seconds": 179.58276999999998,
+        "rms_dbfs": -21.35226903212444,
+        "first_half_dbfs": -22.60177429856412,
+        "last_half_dbfs": -20.383098163366174,
+        "late_half_drop_db": -2.2186761351979456
+      },
+      "new": {
+        "bar": 120,
+        "start_seconds": 179.58276999999998,
+        "rms_dbfs": -21.330530482322065,
+        "first_half_dbfs": -22.58003616745366,
+        "last_half_dbfs": -20.361359801921846,
+        "late_half_drop_db": -2.218676365531813
+      },
+      "level_change_after_reference_matching_db": 6.122959241849912e-07,
+      "last_half_improvement_after_reference_matching_db": 4.23937876803393e-07
+    },
+    {
+      "bar": 121,
+      "old": {
+        "bar": 121,
+        "start_seconds": 181.58276999999998,
+        "rms_dbfs": -22.604232066989024,
+        "first_half_dbfs": -21.08018986184968,
+        "last_half_dbfs": -24.97279103998958,
+        "late_half_drop_db": 3.892601178139902
+      },
+      "new": {
+        "bar": 121,
+        "start_seconds": 181.58276999999998,
+        "rms_dbfs": -22.58249412291079,
+        "first_half_dbfs": -21.05845181902759,
+        "last_half_dbfs": -24.951052702359874,
+        "late_half_drop_db": 3.8926008833322854
+      },
+      "level_change_after_reference_matching_db": 6.571781341335736e-09,
+      "last_half_improvement_after_reference_matching_db": 4.001232554173839e-07
+    },
+    {
+      "bar": 122,
+      "old": {
+        "bar": 122,
+        "start_seconds": 183.58276999999998,
+        "rms_dbfs": -20.729449034201664,
+        "first_half_dbfs": -20.510162073011976,
+        "last_half_dbfs": -20.95837152076701,
+        "late_half_drop_db": 0.44820944775503335
+      },
+      "new": {
+        "bar": 122,
+        "start_seconds": 183.58276999999998,
+        "rms_dbfs": -20.70771097160263,
+        "first_half_dbfs": -20.48842398554764,
+        "last_half_dbfs": -20.936633574590378,
+        "late_half_drop_db": 0.44820958904273667
+      },
+      "level_change_after_reference_matching_db": 1.2509258340287488e-07,
+      "last_half_improvement_after_reference_matching_db": 8.670181017578216e-09
+    },
+    {
+      "bar": 123,
+      "old": {
+        "bar": 123,
+        "start_seconds": 185.5913905,
+        "rms_dbfs": -24.074408245871233,
+        "first_half_dbfs": -22.55425592576509,
+        "last_half_dbfs": -26.43338762426938,
+        "late_half_drop_db": 3.8791316985042883
+      },
+      "new": {
+        "bar": 123,
+        "start_seconds": 185.5913905,
+        "rms_dbfs": -24.052670134426553,
+        "first_half_dbfs": -22.53251787724297,
+        "last_half_dbfs": -26.41164966558232,
+        "late_half_drop_db": 3.8791317883393504
+      },
+      "level_change_after_reference_matching_db": 1.7393822915323653e-07,
+      "last_half_improvement_after_reference_matching_db": 2.1180607490123293e-08
+    },
+    {
+      "bar": 124,
+      "old": {
+        "bar": 124,
+        "start_seconds": 187.73424649999998,
+        "rms_dbfs": -21.27872100068434,
+        "first_half_dbfs": -20.37103346538979,
+        "last_half_dbfs": -22.41513258844777,
+        "late_half_drop_db": 2.044099123057979
+      },
+      "new": {
+        "bar": 124,
+        "start_seconds": 187.73424649999998,
+        "rms_dbfs": -21.25698030339219,
+        "first_half_dbfs": -20.349295643990033,
+        "last_half_dbfs": -22.393387567928826,
+        "late_half_drop_db": 2.044091923938794
+      },
+      "level_change_after_reference_matching_db": 2.7597856977479296e-06,
+      "last_half_improvement_after_reference_matching_db": 7.0830124911935854e-06
+    },
+    {
+      "bar": 125,
+      "old": {
+        "bar": 125,
+        "start_seconds": 189.9671505,
+        "rms_dbfs": -18.822374728866077,
+        "first_half_dbfs": -18.777368753230107,
+        "last_half_dbfs": -18.86785292497967,
+        "late_half_drop_db": 0.09048417174956214
+      },
+      "new": {
+        "bar": 125,
+        "start_seconds": 189.9671505,
+        "rms_dbfs": -19.84080841907253,
+        "first_half_dbfs": -19.75616589093217,
+        "last_half_dbfs": -19.927132253962817,
+        "late_half_drop_db": 0.17096636303064727
+      },
+      "level_change_after_reference_matching_db": -1.0401716277129047,
+      "last_half_improvement_after_reference_matching_db": -1.0810172664895994
+    },
+    {
+      "bar": 126,
+      "old": {
+        "bar": 126,
+        "start_seconds": 191.39571850000002,
+        "rms_dbfs": -20.552221686990254,
+        "first_half_dbfs": -21.211549743486646,
+        "last_half_dbfs": -19.97992145583919,
+        "late_half_drop_db": -1.2316282876474567
+      },
+      "new": {
+        "bar": 126,
+        "start_seconds": 192.0361145,
+        "rms_dbfs": -21.68027511565053,
+        "first_half_dbfs": -22.3871178616742,
+        "last_half_dbfs": -21.072522693800092,
+        "late_half_drop_db": -1.3145951678741064
+      },
+      "level_change_after_reference_matching_db": -1.1497913661667276,
+      "last_half_improvement_after_reference_matching_db": -1.1143391754673537
+    },
+    {
+      "bar": 127,
+      "old": {
+        "bar": 127,
+        "start_seconds": 192.8242865,
+        "rms_dbfs": -18.369607593127387,
+        "first_half_dbfs": -18.721563611246154,
+        "last_half_dbfs": -18.04405806281471,
+        "late_half_drop_db": -0.6775055484314443
+      },
+      "new": {
+        "bar": 127,
+        "start_seconds": 194.1050785,
+        "rms_dbfs": -19.50970291941636,
+        "first_half_dbfs": -19.923752394214723,
+        "last_half_dbfs": -19.131715127153655,
+        "late_half_drop_db": -0.7920372670610689
+      },
+      "level_change_after_reference_matching_db": -1.1618332637954225,
+      "last_half_improvement_after_reference_matching_db": -1.109395001845396
+    },
+    {
+      "bar": 128,
+      "old": {
+        "bar": 128,
+        "start_seconds": 194.2528545,
+        "rms_dbfs": -19.381113501016532,
+        "first_half_dbfs": -19.16082894837626,
+        "last_half_dbfs": -19.613178265894863,
+        "late_half_drop_db": 0.4523493175186033
+      },
+      "new": {
+        "bar": 128,
+        "start_seconds": 196.21033849999998,
+        "rms_dbfs": -20.261739737331524,
+        "first_half_dbfs": -19.98365357477456,
+        "last_half_dbfs": -20.558862883952532,
+        "late_half_drop_db": 0.5752093091779713
+      },
+      "level_change_after_reference_matching_db": -0.902364173821443,
+      "last_half_improvement_after_reference_matching_db": -0.96742255556412
+    },
+    {
+      "bar": 129,
+      "old": {
+        "bar": 129,
+        "start_seconds": 195.6814225,
+        "rms_dbfs": -18.257567284798483,
+        "first_half_dbfs": -17.979568432080278,
+        "last_half_dbfs": -18.5545862789488,
+        "late_half_drop_db": 0.5750178468685228
+      },
+      "new": {
+        "bar": 129,
+        "start_seconds": 198.35319449999997,
+        "rms_dbfs": -19.30599989573401,
+        "first_half_dbfs": -19.003182382746346,
+        "last_half_dbfs": -19.63151901187652,
+        "late_half_drop_db": 0.6283366291301746
+      },
+      "level_change_after_reference_matching_db": -1.070170548441979,
+      "last_half_improvement_after_reference_matching_db": -1.0986706704341707
+    },
+    {
+      "bar": 130,
+      "old": {
+        "bar": 130,
+        "start_seconds": 197.1099905,
+        "rms_dbfs": -20.206100921758278,
+        "first_half_dbfs": -21.373100015749124,
+        "last_half_dbfs": -19.287218077021997,
+        "late_half_drop_db": -2.085881938727127
+      },
+      "new": {
+        "bar": 130,
+        "start_seconds": 200.42215849999997,
+        "rms_dbfs": -21.124167235505134,
+        "first_half_dbfs": -22.30926194789496,
+        "last_half_dbfs": -20.194104570774844,
+        "late_half_drop_db": -2.1151573771201164
+      },
+      "level_change_after_reference_matching_db": -0.9398042512533067,
+      "last_half_improvement_after_reference_matching_db": -0.9286244312592977
+    },
+    {
+      "bar": 131,
+      "old": {
+        "bar": 131,
+        "start_seconds": 198.5385585,
+        "rms_dbfs": -19.41176070132842,
+        "first_half_dbfs": -18.9821742950662,
+        "last_half_dbfs": -19.888538263850947,
+        "late_half_drop_db": 0.9063639687847456
+      },
+      "new": {
+        "bar": 131,
+        "start_seconds": 202.49112249999996,
+        "rms_dbfs": -20.593900941217033,
+        "first_half_dbfs": -20.18044725666018,
+        "last_half_dbfs": -21.05089708637251,
+        "late_half_drop_db": 0.870449829712328
+      },
+      "level_change_after_reference_matching_db": -1.2038781773950653,
+      "last_half_improvement_after_reference_matching_db": -1.1840967600280123
+    },
+    {
+      "bar": 132,
+      "old": {
+        "bar": 132,
+        "start_seconds": 199.9671265,
+        "rms_dbfs": -19.73966066582559,
+        "first_half_dbfs": -19.597164605560355,
+        "last_half_dbfs": -19.88699595625326,
+        "late_half_drop_db": 0.28983135069290356
+      },
+      "new": {
+        "bar": 132,
+        "start_seconds": 204.59638249999995,
+        "rms_dbfs": -20.677027069078164,
+        "first_half_dbfs": -20.48455134705121,
+        "last_half_dbfs": -20.87843480293555,
+        "late_half_drop_db": 0.3938834558843425
+      },
+      "level_change_after_reference_matching_db": -0.9591043407590263,
+      "last_half_improvement_after_reference_matching_db": -1.0131767841887438
+    },
+    {
+      "bar": 133,
+      "old": {
+        "bar": 133,
+        "start_seconds": 201.3956945,
+        "rms_dbfs": -17.6563999967273,
+        "first_half_dbfs": -16.716902983114398,
+        "last_half_dbfs": -18.856934847839895,
+        "late_half_drop_db": 2.140031864725497
+      },
+      "new": {
+        "bar": 133,
+        "start_seconds": 206.73923849999994,
+        "rms_dbfs": -18.85430972785811,
+        "first_half_dbfs": -17.92783130646726,
+        "last_half_dbfs": -20.033604374284355,
+        "late_half_drop_db": 2.1057730678170934
+      },
+      "level_change_after_reference_matching_db": -1.2196476686372613,
+      "last_half_improvement_after_reference_matching_db": -1.198407463950911
+    },
+    {
+      "bar": 134,
+      "old": {
+        "bar": 134,
+        "start_seconds": 202.7910425,
+        "rms_dbfs": -17.350742053377918,
+        "first_half_dbfs": -18.810063997901814,
+        "last_half_dbfs": -16.26041464189006,
+        "late_half_drop_db": -2.5496493560117557
+      },
+      "new": {
+        "bar": 134,
+        "start_seconds": 208.77313449999994,
+        "rms_dbfs": -18.61067937175394,
+        "first_half_dbfs": -20.008776617759253,
+        "last_half_dbfs": -17.554718590436323,
+        "late_half_drop_db": -2.4540580273229295
+      },
+      "level_change_after_reference_matching_db": -1.2816752558824724,
+      "last_half_improvement_after_reference_matching_db": -1.3160418860527159
+    },
+    {
+      "bar": 135,
+      "old": {
+        "bar": 135,
+        "start_seconds": 204.1863905,
+        "rms_dbfs": -19.131406153001596,
+        "first_half_dbfs": -19.13299530250077,
+        "last_half_dbfs": -19.129818246841968,
+        "late_half_drop_db": -0.0031770556588028853
+      },
+      "new": {
+        "bar": 135,
+        "start_seconds": 210.80703049999994,
+        "rms_dbfs": -20.24013257785802,
+        "first_half_dbfs": -20.28374723814705,
+        "last_half_dbfs": -20.196951572754177,
+        "late_half_drop_db": -0.08679566539287364
+      },
+      "level_change_after_reference_matching_db": -1.1304643623628756,
+      "last_half_improvement_after_reference_matching_db": -1.0888712634186604
+    },
+    {
+      "bar": 136,
+      "old": {
+        "bar": 136,
+        "start_seconds": 205.5817385,
+        "rms_dbfs": -17.560525482287158,
+        "first_half_dbfs": -16.91331771119432,
+        "last_half_dbfs": -18.321388945599285,
+        "late_half_drop_db": 1.4080712344049644
+      },
+      "new": {
+        "bar": 136,
+        "start_seconds": 212.84092649999994,
+        "rms_dbfs": -18.816713014516814,
+        "first_half_dbfs": -18.15846525321199,
+        "last_half_dbfs": -19.592882398678352,
+        "late_half_drop_db": 1.4344171454663623
+      },
+      "level_change_after_reference_matching_db": -1.2779254697361075,
+      "last_half_improvement_after_reference_matching_db": -1.2932313905855182
+    },
+    {
+      "bar": 137,
+      "old": {
+        "bar": 137,
+        "start_seconds": 206.97708649999998,
+        "rms_dbfs": -17.37430224541869,
+        "first_half_dbfs": -18.50517538419846,
+        "last_half_dbfs": -16.477870856350222,
+        "late_half_drop_db": -2.027304527848237
+      },
+      "new": {
+        "bar": 137,
+        "start_seconds": 214.90989049999993,
+        "rms_dbfs": -18.73480155908336,
+        "first_half_dbfs": -20.025167709257946,
+        "last_half_dbfs": -17.741298963175506,
+        "late_half_drop_db": -2.2838687460824403
+      },
+      "level_change_after_reference_matching_db": -1.3822372511711194,
+      "last_half_improvement_after_reference_matching_db": -1.285166044331735
+    },
+    {
+      "bar": 138,
+      "old": {
+        "bar": 138,
+        "start_seconds": 208.3724345,
+        "rms_dbfs": -19.745006563545182,
+        "first_half_dbfs": -18.594069452267043,
+        "last_half_dbfs": -21.298540243945034,
+        "late_half_drop_db": 2.7044707916779913
+      },
+      "new": {
+        "bar": 138,
+        "start_seconds": 216.97885449999993,
+        "rms_dbfs": -21.138924565995495,
+        "first_half_dbfs": -20.077803947366625,
+        "last_half_dbfs": -22.546181132995674,
+        "late_half_drop_db": 2.4683771856290484
+      },
+      "level_change_after_reference_matching_db": -1.415655939956764,
+      "last_half_improvement_after_reference_matching_db": -1.269378826557091
+    },
+    {
+      "bar": 139,
+      "old": {
+        "bar": 139,
+        "start_seconds": 209.77408649999998,
+        "rms_dbfs": -20.713123736392376,
+        "first_half_dbfs": -20.747824143874393,
+        "last_half_dbfs": -20.678697918194196,
+        "late_half_drop_db": -0.069126225680197
+      },
+      "new": {
+        "bar": 139,
+        "start_seconds": 219.12171049999992,
+        "rms_dbfs": -21.279980546281294,
+        "first_half_dbfs": -21.282359175646278,
+        "last_half_dbfs": -21.277603218977674,
+        "late_half_drop_db": -0.0047559566686032895
+      },
+      "level_change_after_reference_matching_db": -0.5885947473953692,
+      "last_half_improvement_after_reference_matching_db": -0.6206432382899294
+    },
+    {
+      "bar": 140,
+      "old": {
+        "bar": 140,
+        "start_seconds": 211.2374985,
+        "rms_dbfs": -20.218515842378725,
+        "first_half_dbfs": -19.962858499157306,
+        "last_half_dbfs": -20.49016961131329,
+        "late_half_drop_db": 0.527311112155985
+      },
+      "new": {
+        "bar": 140,
+        "start_seconds": 220.99671049999992,
+        "rms_dbfs": -20.61921594549981,
+        "first_half_dbfs": -20.287307832367727,
+        "last_half_dbfs": -20.97860368995576,
+        "late_half_drop_db": 0.6912958575880346
+      },
+      "level_change_after_reference_matching_db": -0.42243804062753654,
+      "last_half_improvement_after_reference_matching_db": -0.5101720161489212
+    },
+    {
+      "bar": 141,
+      "old": {
+        "bar": 141,
+        "start_seconds": 212.7009105,
+        "rms_dbfs": -20.220383485637825,
+        "first_half_dbfs": -20.420108141977188,
+        "last_half_dbfs": -20.029436931283335,
+        "late_half_drop_db": -0.3906712106938528
+      },
+      "new": {
+        "bar": 141,
+        "start_seconds": 222.76141449999992,
+        "rms_dbfs": -20.387588404983603,
+        "first_half_dbfs": -20.585431111486024,
+        "last_half_dbfs": -20.198367094813037,
+        "late_half_drop_db": -0.38706401667298707
+      },
+      "level_change_after_reference_matching_db": -0.1889428568522291,
+      "last_half_improvement_after_reference_matching_db": -0.1906681010361524
+    },
+    {
+      "bar": 142,
+      "old": {
+        "bar": 142,
+        "start_seconds": 214.16432249999997,
+        "rms_dbfs": -20.015821343696185,
+        "first_half_dbfs": -19.643410909476763,
+        "last_half_dbfs": -20.423187084080606,
+        "late_half_drop_db": 0.7797761746038425
+      },
+      "new": {
+        "bar": 142,
+        "start_seconds": 224.4280784999999,
+        "rms_dbfs": -20.098272669771845,
+        "first_half_dbfs": -19.734060348219582,
+        "last_half_dbfs": -20.49584819905544,
+        "late_half_drop_db": 0.7617878508358586
+      },
+      "level_change_after_reference_matching_db": -0.10418926358211067,
+      "last_half_improvement_after_reference_matching_db": -0.0943990524812861
+    },
+    {
+      "bar": 143,
+      "old": {
+        "bar": 143,
+        "start_seconds": 215.62773449999997,
+        "rms_dbfs": -19.465798119343777,
+        "first_half_dbfs": -19.151673070322484,
+        "last_half_dbfs": -19.804428137995266,
+        "late_half_drop_db": 0.652755067672782
+      },
+      "new": {
+        "bar": 143,
+        "start_seconds": 226.04969849999992,
+        "rms_dbfs": -18.830101910403904,
+        "first_half_dbfs": -18.710549854397392,
+        "last_half_dbfs": -18.95303455204662,
+        "late_half_drop_db": 0.2424846976492283
+      },
+      "level_change_after_reference_matching_db": 0.6139582714334217,
+      "last_half_improvement_after_reference_matching_db": 0.8296556484421949
+    },
+    {
+      "bar": 144,
+      "old": {
+        "bar": 144,
+        "start_seconds": 217.09114649999998,
+        "rms_dbfs": -19.807600667260296,
+        "first_half_dbfs": -19.567367879258793,
+        "last_half_dbfs": -20.06190544799455,
+        "late_half_drop_db": 0.49453756873575827
+      },
+      "new": {
+        "bar": 144,
+        "start_seconds": 227.62864249999993,
+        "rms_dbfs": -18.8485106919069,
+        "first_half_dbfs": -18.837336543135244,
+        "last_half_dbfs": -18.85971366530467,
+        "late_half_drop_db": 0.02237712216942711
+      },
+      "level_change_after_reference_matching_db": 0.9373520378469458,
+      "last_half_improvement_after_reference_matching_db": 1.180453845183429
+    },
+    {
+      "bar": 145,
+      "old": {
+        "bar": 145,
+        "start_seconds": 218.55455849999998,
+        "rms_dbfs": -17.31411181125322,
+        "first_half_dbfs": -16.36846346405662,
+        "last_half_dbfs": -18.524656407517462,
+        "late_half_drop_db": 2.156192943460841
+      },
+      "new": {
+        "bar": 145,
+        "start_seconds": 229.20758649999993,
+        "rms_dbfs": -17.29242338034046,
+        "first_half_dbfs": -16.34667420032033,
+        "last_half_dbfs": -18.503206891365434,
+        "late_half_drop_db": 2.156532691045104
+      },
+      "level_change_after_reference_matching_db": -4.9506593690296086e-05,
+      "last_half_improvement_after_reference_matching_db": -0.0002884213544227521
+    },
+    {
+      "bar": 146,
+      "old": {
+        "bar": 146,
+        "start_seconds": 220.1335025,
+        "rms_dbfs": -18.143540140125815,
+        "first_half_dbfs": -19.188763273887723,
+        "last_half_dbfs": -17.301690759070606,
+        "late_half_drop_db": -1.8870725148171168
+      },
+      "new": {
+        "bar": 146,
+        "start_seconds": 230.7865304999999,
+        "rms_dbfs": -18.121006122243205,
+        "first_half_dbfs": -19.167030638290356,
+        "last_half_dbfs": -17.278657632310114,
+        "late_half_drop_db": -1.8883730059802417
+      },
+      "level_change_after_reference_matching_db": 0.0007960803761584145,
+      "last_half_improvement_after_reference_matching_db": 0.0012951892540407073
+    },
+    {
+      "bar": 147,
+      "old": {
+        "bar": 147,
+        "start_seconds": 221.7124465,
+        "rms_dbfs": -18.619874415911543,
+        "first_half_dbfs": -18.10046142213497,
+        "last_half_dbfs": -19.20995707378194,
+        "late_half_drop_db": 1.10949565164697
+      },
+      "new": {
+        "bar": 147,
+        "start_seconds": 232.36547449999992,
+        "rms_dbfs": -18.60287016835867,
+        "first_half_dbfs": -18.086795058905082,
+        "last_half_dbfs": -19.188629725956922,
+        "late_half_drop_db": 1.1018346670518397
+      },
+      "level_change_after_reference_matching_db": -0.00473368995357859,
+      "last_half_improvement_after_reference_matching_db": -0.00041058968143303787
+    },
+    {
+      "bar": 148,
+      "old": {
+        "bar": 148,
+        "start_seconds": 223.29139049999998,
+        "rms_dbfs": -17.463254929618618,
+        "first_half_dbfs": -16.462561867068477,
+        "last_half_dbfs": -18.76577315037659,
+        "late_half_drop_db": 2.303211283308112
+      },
+      "new": {
+        "bar": 148,
+        "start_seconds": 233.94441849999993,
+        "rms_dbfs": -17.4415893391117,
+        "first_half_dbfs": -16.44094170732047,
+        "last_half_dbfs": -18.74411021261725,
+        "late_half_drop_db": 2.3031685052967816
+      },
+      "level_change_after_reference_matching_db": -7.234699953428958e-05,
+      "last_half_improvement_after_reference_matching_db": -7.499974711322466e-05
+    },
+    {
+      "bar": 149,
+      "old": {
+        "bar": 149,
+        "start_seconds": 224.87033449999998,
+        "rms_dbfs": -18.624289045081387,
+        "first_half_dbfs": -19.815062649162954,
+        "last_half_dbfs": -17.690719056181617,
+        "late_half_drop_db": -2.1243435929813366
+      },
+      "new": {
+        "bar": 149,
+        "start_seconds": 235.5233624999999,
+        "rms_dbfs": -18.602800679315813,
+        "first_half_dbfs": -19.79421845132479,
+        "last_half_dbfs": -17.66885715578472,
+        "late_half_drop_db": -2.1253612955400705
+      },
+      "level_change_after_reference_matching_db": -0.0002495717408770304,
+      "last_half_improvement_after_reference_matching_db": 0.0001239628904450285
+    },
+    {
+      "bar": 150,
+      "old": {
+        "bar": 150,
+        "start_seconds": 226.4492785,
+        "rms_dbfs": -19.734411512015825,
+        "first_half_dbfs": -19.255620065078148,
+        "last_half_dbfs": -20.272603574759806,
+        "late_half_drop_db": 1.0169835096816584
+      },
+      "new": {
+        "bar": 150,
+        "start_seconds": 237.1023064999999,
+        "rms_dbfs": -19.712898823954188,
+        "first_half_dbfs": -19.23401766840915,
+        "last_half_dbfs": -20.251190128199745,
+        "late_half_drop_db": 1.0171724597905936
+      },
+      "level_change_after_reference_matching_db": -0.0002252494448136133,
+      "last_half_improvement_after_reference_matching_db": -0.00032449094639019904
+    },
+    {
+      "bar": 151,
+      "old": {
+        "bar": 151,
+        "start_seconds": 228.02822249999997,
+        "rms_dbfs": -17.879571779523662,
+        "first_half_dbfs": -17.531632506997227,
+        "last_half_dbfs": -18.257823464735885,
+        "late_half_drop_db": 0.7261909577386589
+      },
+      "new": {
+        "bar": 151,
+        "start_seconds": 238.68125049999992,
+        "rms_dbfs": -17.851502308141747,
+        "first_half_dbfs": -17.51023265170669,
+        "last_half_dbfs": -18.221904408902827,
+        "late_half_drop_db": 0.711671757196136
+      },
+      "level_change_after_reference_matching_db": 0.006331533875464146,
+      "last_half_improvement_after_reference_matching_db": 0.014181118326607844
+    },
+    {
+      "bar": 152,
+      "old": {
+        "bar": 152,
+        "start_seconds": 229.60716649999998,
+        "rms_dbfs": -18.13265869987251,
+        "first_half_dbfs": -18.693312999058406,
+        "last_half_dbfs": -17.636164130930915,
+        "late_half_drop_db": -1.0571488681274914
+      },
+      "new": {
+        "bar": 152,
+        "start_seconds": 240.26019449999993,
+        "rms_dbfs": -18.10850023104721,
+        "first_half_dbfs": -18.66623498342965,
+        "last_half_dbfs": -17.614308710546496,
+        "late_half_drop_db": -1.0519262728831542
+      },
+      "level_change_after_reference_matching_db": 0.0024205313188510047,
+      "last_half_improvement_after_reference_matching_db": 0.00011748287796820023
+    },
+    {
+      "bar": 153,
+      "old": {
+        "bar": 153,
+        "start_seconds": 231.18611049999998,
+        "rms_dbfs": -19.006082782920714,
+        "first_half_dbfs": -18.566416352441067,
+        "last_half_dbfs": -19.495325043673446,
+        "late_half_drop_db": 0.9289086912323796
+      },
+      "new": {
+        "bar": 153,
+        "start_seconds": 241.8391384999999,
+        "rms_dbfs": -18.984466806142034,
+        "first_half_dbfs": -18.54489290216931,
+        "last_half_dbfs": -19.47358194008308,
+        "late_half_drop_db": 0.9286890379137702
+      },
+      "level_change_after_reference_matching_db": -0.00012196072777115319,
+      "last_half_improvement_after_reference_matching_db": 5.166083916208208e-06
+    },
+    {
+      "bar": 154,
+      "old": {
+        "bar": 154,
+        "start_seconds": 232.7650545,
+        "rms_dbfs": -23.329694635434038,
+        "first_half_dbfs": -21.767958068274773,
+        "last_half_dbfs": -25.791945460799923,
+        "late_half_drop_db": 4.02398739252515
+      },
+      "new": {
+        "bar": 154,
+        "start_seconds": 243.4180824999999,
+        "rms_dbfs": -21.23541321059806,
+        "first_half_dbfs": -20.129673450505543,
+        "last_half_dbfs": -22.72259004326979,
+        "late_half_drop_db": 2.5929165927642472
+      },
+      "level_change_after_reference_matching_db": 2.0725434873295256,
+      "last_half_improvement_after_reference_matching_db": 3.047617480023682
+    },
+    {
+      "bar": 155,
+      "old": {
+        "bar": 155,
+        "start_seconds": 234.3757905,
+        "rms_dbfs": -21.431792400423998,
+        "first_half_dbfs": -19.592219921807438,
+        "last_half_dbfs": -24.687125875505835,
+        "late_half_drop_db": 5.094905953698397
+      },
+      "new": {
+        "bar": 155,
+        "start_seconds": 245.02881849999991,
+        "rms_dbfs": -19.628629930203736,
+        "first_half_dbfs": -17.99422888389691,
+        "last_half_dbfs": -22.280110889299056,
+        "late_half_drop_db": 4.285882005402147
+      },
+      "level_change_after_reference_matching_db": 1.7814245327138103,
+      "last_half_improvement_after_reference_matching_db": 2.3852770487003276
+    },
+    {
+      "bar": 156,
+      "old": {
+        "bar": 156,
+        "start_seconds": 235.9865265,
+        "rms_dbfs": -22.653628525580718,
+        "first_half_dbfs": -20.747295177913244,
+        "last_half_dbfs": -26.084115578592424,
+        "late_half_drop_db": 5.33682040067918
+      },
+      "new": {
+        "bar": 156,
+        "start_seconds": 246.63955449999992,
+        "rms_dbfs": -20.6744620019945,
+        "first_half_dbfs": -19.518819855089337,
+        "last_half_dbfs": -22.236564649837653,
+        "late_half_drop_db": 2.7177447947483167
+      },
+      "level_change_after_reference_matching_db": 1.957428586079768,
+      "last_half_improvement_after_reference_matching_db": 3.82581299124832
+    },
+    {
+      "bar": 157,
+      "old": {
+        "bar": 157,
+        "start_seconds": 237.68437699999998,
+        "rms_dbfs": -23.60706729288978,
+        "first_half_dbfs": -22.37672372919228,
+        "last_half_dbfs": -25.330140983590674,
+        "late_half_drop_db": 2.9534172543983956
+      },
+      "new": {
+        "bar": 157,
+        "start_seconds": 248.3374049999999,
+        "rms_dbfs": -20.382169224609534,
+        "first_half_dbfs": -20.94000209151675,
+        "last_half_dbfs": -19.887900069131554,
+        "late_half_drop_db": -1.0521020223851956
+      },
+      "level_change_after_reference_matching_db": 3.203160130773796,
+      "last_half_improvement_after_reference_matching_db": 5.420502976952669
+    },
+    {
+      "bar": 158,
+      "old": {
+        "bar": 158,
+        "start_seconds": 239.55937699999998,
+        "rms_dbfs": -17.503239123051834,
+        "first_half_dbfs": -18.392703674816406,
+        "last_half_dbfs": -16.765340434533975,
+        "late_half_drop_db": -1.6273632402824312
+      },
+      "new": {
+        "bar": 158,
+        "start_seconds": 250.2124049999999,
+        "rms_dbfs": -17.472864685623712,
+        "first_half_dbfs": -18.349856398445482,
+        "last_half_dbfs": -16.743579490625827,
+        "late_half_drop_db": -1.6062769078196553
+      },
+      "level_change_after_reference_matching_db": 0.008636499921671259,
+      "last_half_improvement_after_reference_matching_db": 2.3006401697500678e-05
+    },
+    {
+      "bar": 159,
+      "old": {
+        "bar": 159,
+        "start_seconds": 241.09783699999997,
+        "rms_dbfs": -17.25267289110682,
+        "first_half_dbfs": -16.752638665092352,
+        "last_half_dbfs": -17.817863244527242,
+        "late_half_drop_db": 1.06522457943489
+      },
+      "new": {
+        "bar": 159,
+        "start_seconds": 251.7508649999999,
+        "rms_dbfs": -17.230782118512973,
+        "first_half_dbfs": -16.730682753714888,
+        "last_half_dbfs": -17.796054742670965,
+        "late_half_drop_db": 1.0653719889560769
+      },
+      "level_change_after_reference_matching_db": 0.0001528350873947204,
+      "last_half_improvement_after_reference_matching_db": 7.056434982644078e-05
+    },
+    {
+      "bar": 160,
+      "old": {
+        "bar": 160,
+        "start_seconds": 242.63629699999998,
+        "rms_dbfs": -17.31564405394077,
+        "first_half_dbfs": -17.559179207337834,
+        "last_half_dbfs": -17.08504370099056,
+        "late_half_drop_db": -0.47413550634727386
+      },
+      "new": {
+        "bar": 160,
+        "start_seconds": 253.2893249999999,
+        "rms_dbfs": -17.293581426678195,
+        "first_half_dbfs": -17.537131465474612,
+        "last_half_dbfs": -17.062968137154552,
+        "late_half_drop_db": -0.4741633283200599
+      },
+      "level_change_after_reference_matching_db": 0.00032468975612331974,
+      "last_half_improvement_after_reference_matching_db": 0.0003376263295571391
+    },
+    {
+      "bar": 161,
+      "old": {
+        "bar": 161,
+        "start_seconds": 244.17475699999997,
+        "rms_dbfs": -17.023465834222332,
+        "first_half_dbfs": -16.52804954151066,
+        "last_half_dbfs": -17.582760769022276,
+        "late_half_drop_db": 1.0547112275116142
+      },
+      "new": {
+        "bar": 161,
+        "start_seconds": 254.8277849999999,
+        "rms_dbfs": -17.000432608713695,
+        "first_half_dbfs": -16.50475514297057,
+        "last_half_dbfs": -17.56006099564249,
+        "late_half_drop_db": 1.0553058526719212
+      },
+      "level_change_after_reference_matching_db": 0.0012952880021863677,
+      "last_half_improvement_after_reference_matching_db": 0.0009618358733334276
+    },
+    {
+      "bar": 162,
+      "old": {
+        "bar": 162,
+        "start_seconds": 245.713217,
+        "rms_dbfs": -17.502073415416383,
+        "first_half_dbfs": -18.3925315961954,
+        "last_half_dbfs": -16.76349136894957,
+        "late_half_drop_db": -1.6290402272458309
+      },
+      "new": {
+        "bar": 162,
+        "start_seconds": 256.3662449999999,
+        "rms_dbfs": -17.480394022672755,
+        "first_half_dbfs": -18.370850415707853,
+        "last_half_dbfs": -16.741813395794523,
+        "late_half_drop_db": -1.62903701991333
+      },
+      "level_change_after_reference_matching_db": -5.854476282252108e-05,
+      "last_half_improvement_after_reference_matching_db": -5.9964351404317995e-05
+    },
+    {
+      "bar": 163,
+      "old": {
+        "bar": 163,
+        "start_seconds": 247.25167699999997,
+        "rms_dbfs": -17.324395383348467,
+        "first_half_dbfs": -16.751143760881572,
+        "last_half_dbfs": -17.98500753134079,
+        "late_half_drop_db": 1.2338637704592195
+      },
+      "new": {
+        "bar": 163,
+        "start_seconds": 257.9047049999999,
+        "rms_dbfs": -17.303803833445834,
+        "first_half_dbfs": -16.729060162125954,
+        "last_half_dbfs": -17.966380246430333,
+        "late_half_drop_db": 1.237320084304379
+      },
+      "level_change_after_reference_matching_db": -0.0011463876038178,
+      "last_half_improvement_after_reference_matching_db": -0.0031106525959927467
+    },
+    {
+      "bar": 164,
+      "old": {
+        "bar": 164,
+        "start_seconds": 248.790137,
+        "rms_dbfs": -17.800816216718705,
+        "first_half_dbfs": -17.29555515420994,
+        "last_half_dbfs": -18.372694739475723,
+        "late_half_drop_db": 1.0771395852657832
+      },
+      "new": {
+        "bar": 164,
+        "start_seconds": 259.4431649999999,
+        "rms_dbfs": -17.77908080972513,
+        "first_half_dbfs": -17.27324607824326,
+        "last_half_dbfs": -18.351694593576934,
+        "late_half_drop_db": 1.0784485153336725
+      },
+      "level_change_after_reference_matching_db": -2.5305128765751306e-06,
+      "last_half_improvement_after_reference_matching_db": -0.000737791607662075
+    },
+    {
+      "bar": 165,
+      "old": {
+        "bar": 165,
+        "start_seconds": 250.32859699999997,
+        "rms_dbfs": -17.62150928241813,
+        "first_half_dbfs": -18.392693897439337,
+        "last_half_dbfs": -16.97181704351116,
+        "late_half_drop_db": -1.4208768539281778
+      },
+      "new": {
+        "bar": 165,
+        "start_seconds": 260.9816249999999,
+        "rms_dbfs": -17.599792002566975,
+        "first_half_dbfs": -18.371096132045558,
+        "last_half_dbfs": -16.950030421579324,
+        "late_half_drop_db": -1.4210657104662339
+      },
+      "level_change_after_reference_matching_db": -2.0657655294797905e-05,
+      "last_half_improvement_after_reference_matching_db": 4.868442538352724e-05
+    },
+    {
+      "bar": 166,
+      "old": {
+        "bar": 166,
+        "start_seconds": 251.8734245,
+        "rms_dbfs": -24.13884685412299,
+        "first_half_dbfs": -21.370199825168356,
+        "last_half_dbfs": -33.79472411144883,
+        "late_half_drop_db": 12.424524286280473
+      },
+      "new": {
+        "bar": 166,
+        "start_seconds": 262.5264524999999,
+        "rms_dbfs": -20.738734030186897,
+        "first_half_dbfs": -20.855281994030257,
+        "last_half_dbfs": -20.625234533244132,
+        "late_half_drop_db": -0.2300474607861247
+      },
+      "level_change_after_reference_matching_db": 3.37837488642964,
+      "last_half_improvement_after_reference_matching_db": 13.147751640698246
+    },
+    {
+      "bar": 167,
+      "old": {
+        "bar": 167,
+        "start_seconds": 253.4841605,
+        "rms_dbfs": -24.24416285638291,
+        "first_half_dbfs": -21.370673951684775,
+        "last_half_dbfs": -35.72090744381393,
+        "late_half_drop_db": 14.350233492129153
+      },
+      "new": {
+        "bar": 167,
+        "start_seconds": 264.13718849999987,
+        "rms_dbfs": -21.772447856049713,
+        "first_half_dbfs": -19.919831539265825,
+        "last_half_dbfs": -25.022171477784756,
+        "late_half_drop_db": 5.102339938518931
+      },
+      "level_change_after_reference_matching_db": 2.449977062826747,
+      "last_half_improvement_after_reference_matching_db": 10.676998028522721
+    },
+    {
+      "bar": 168,
+      "old": {
+        "bar": 168,
+        "start_seconds": 255.311288,
+        "rms_dbfs": -17.89247069916061,
+        "first_half_dbfs": -18.09374581657417,
+        "last_half_dbfs": -17.70011202877103,
+        "late_half_drop_db": -0.3936337878031395
+      },
+      "new": {
+        "bar": 168,
+        "start_seconds": 265.9643159999999,
+        "rms_dbfs": -17.858690426608764,
+        "first_half_dbfs": -18.046640483247742,
+        "last_half_dbfs": -17.678538484486822,
+        "late_half_drop_db": -0.3681019987609204
+      },
+      "level_change_after_reference_matching_db": 0.012042335045396868,
+      "last_half_improvement_after_reference_matching_db": -0.00016439322224215402
+    },
+    {
+      "bar": 169,
+      "old": {
+        "bar": 169,
+        "start_seconds": 256.811288,
+        "rms_dbfs": -18.52552386544804,
+        "first_half_dbfs": -18.80344694682431,
+        "last_half_dbfs": -18.264321837527216,
+        "late_half_drop_db": -0.5391251092970926
+      },
+      "new": {
+        "bar": 169,
+        "start_seconds": 267.4643159999999,
+        "rms_dbfs": -18.50382961592291,
+        "first_half_dbfs": -18.781591468573104,
+        "last_half_dbfs": -18.242769458412894,
+        "late_half_drop_db": -0.5388220101602101
+      },
+      "level_change_after_reference_matching_db": -4.3687981321482994e-05,
+      "last_half_improvement_after_reference_matching_db": -0.00018555839212908154
+    },
+    {
+      "bar": 170,
+      "old": {
+        "bar": 170,
+        "start_seconds": 258.311288,
+        "rms_dbfs": -19.24591759572899,
+        "first_half_dbfs": -17.8185994268863,
+        "last_half_dbfs": -21.386177815735806,
+        "late_half_drop_db": 3.5675783888495047
+      },
+      "new": {
+        "bar": 170,
+        "start_seconds": 268.9643159999999,
+        "rms_dbfs": -19.22417079040394,
+        "first_half_dbfs": -17.796926542002197,
+        "last_half_dbfs": -21.364264317002345,
+        "late_half_drop_db": 3.567337775000148
+      },
+      "level_change_after_reference_matching_db": 8.867818600322153e-06,
+      "last_half_improvement_after_reference_matching_db": 0.0001755612270102347
+    },
+    {
+      "bar": 171,
+      "old": {
+        "bar": 171,
+        "start_seconds": 259.811288,
+        "rms_dbfs": -18.01303154591602,
+        "first_half_dbfs": -17.56802364059854,
+        "last_half_dbfs": -18.50889984654613,
+        "late_half_drop_db": 0.940876205947589
+      },
+      "new": {
+        "bar": 171,
+        "start_seconds": 270.4643159999999,
+        "rms_dbfs": -17.991499645801003,
+        "first_half_dbfs": -17.546424390397373,
+        "last_half_dbfs": -18.487450729345017,
+        "late_half_drop_db": 0.9410263389476441
+      },
+      "level_change_after_reference_matching_db": -0.0002060373914325453,
+      "last_half_improvement_after_reference_matching_db": -0.00028882030533949887
+    },
+    {
+      "bar": 172,
+      "old": {
+        "bar": 172,
+        "start_seconds": 261.311288,
+        "rms_dbfs": -19.180725504378014,
+        "first_half_dbfs": -19.83471332324302,
+        "last_half_dbfs": -18.612452116956046,
+        "late_half_drop_db": -1.2222612062869729
+      },
+      "new": {
+        "bar": 172,
+        "start_seconds": 271.9643159999999,
+        "rms_dbfs": -19.159331567740065,
+        "first_half_dbfs": -19.81312698766254,
+        "last_half_dbfs": -18.591203390730676,
+        "late_half_drop_db": -1.2219235969318625
+      },
+      "level_change_after_reference_matching_db": -0.000344000868501837,
+      "last_half_improvement_after_reference_matching_db": -0.0004892112810814808
+    },
+    {
+      "bar": 173,
+      "old": {
+        "bar": 173,
+        "start_seconds": 262.811288,
+        "rms_dbfs": -20.08108789568113,
+        "first_half_dbfs": -18.879946256734925,
+        "last_half_dbfs": -21.747088046908893,
+        "late_half_drop_db": 2.8671417901739673
+      },
+      "new": {
+        "bar": 173,
+        "start_seconds": 273.4643159999999,
+        "rms_dbfs": -20.059316154355706,
+        "first_half_dbfs": -18.858297602051046,
+        "last_half_dbfs": -21.725079025689045,
+        "late_half_drop_db": 2.866781423637999
+      },
+      "level_change_after_reference_matching_db": 3.380381897244433e-05,
+      "last_half_improvement_after_reference_matching_db": 0.0002710837133967914
+    },
+    {
+      "bar": 174,
+      "old": {
+        "bar": 174,
+        "start_seconds": 264.311288,
+        "rms_dbfs": -17.643124609625524,
+        "first_half_dbfs": -16.28064772272985,
+        "last_half_dbfs": -19.63945250650313,
+        "late_half_drop_db": 3.35880478377328
+      },
+      "new": {
+        "bar": 174,
+        "start_seconds": 274.9643159999999,
+        "rms_dbfs": -17.62111073038191,
+        "first_half_dbfs": -16.258499489906587,
+        "last_half_dbfs": -19.61773239855603,
+        "late_half_drop_db": 3.3592329086494424
+      },
+      "level_change_after_reference_matching_db": 0.00027594173716138926,
+      "last_half_improvement_after_reference_matching_db": -1.782955935070163e-05
+    },
+    {
+      "bar": 175,
+      "old": {
+        "bar": 175,
+        "start_seconds": 265.7747,
+        "rms_dbfs": -16.99409407885978,
+        "first_half_dbfs": -19.160934304476452,
+        "last_half_dbfs": -15.555172419338717,
+        "late_half_drop_db": -3.605761885137735
+      },
+      "new": {
+        "bar": 175,
+        "start_seconds": 276.4277279999999,
+        "rms_dbfs": -16.972374965927074,
+        "first_half_dbfs": -19.139349427908797,
+        "last_half_dbfs": -15.53335976288583,
+        "late_half_drop_db": -3.6059896650229675
+      },
+      "level_change_after_reference_matching_db": -1.8824573743358997e-05,
+      "last_half_improvement_after_reference_matching_db": 7.471894643629184e-05
+    },
+    {
+      "bar": 176,
+      "old": {
+        "bar": 176,
+        "start_seconds": 267.238112,
+        "rms_dbfs": -18.651309373724146,
+        "first_half_dbfs": -19.06143944614612,
+        "last_half_dbfs": -18.276590285011306,
+        "late_half_drop_db": -0.7848491611348152
+      },
+      "new": {
+        "bar": 176,
+        "start_seconds": 277.8911399999999,
+        "rms_dbfs": -18.631443257056805,
+        "first_half_dbfs": -19.03896591651941,
+        "last_half_dbfs": -18.258891134122102,
+        "late_half_drop_db": -0.7800747823973069
+      },
+      "level_change_after_reference_matching_db": -0.0018718208391099722,
+      "last_half_improvement_after_reference_matching_db": -0.004038786617247325
+    },
+    {
+      "bar": 177,
+      "old": {
+        "bar": 177,
+        "start_seconds": 268.701524,
+        "rms_dbfs": -18.546641306485018,
+        "first_half_dbfs": -18.06701164049445,
+        "last_half_dbfs": -19.085892766130655,
+        "late_half_drop_db": 1.0188811256362058
+      },
+      "new": {
+        "bar": 177,
+        "start_seconds": 279.3545519999999,
+        "rms_dbfs": -18.527399629929945,
+        "first_half_dbfs": -18.045889375391692,
+        "last_half_dbfs": -19.069030747713896,
+        "late_half_drop_db": 1.023141372322204
+      },
+      "level_change_after_reference_matching_db": -0.0024962609513785594,
+      "last_half_improvement_after_reference_matching_db": -0.004875919089691649
+    },
+    {
+      "bar": 178,
+      "old": {
+        "bar": 178,
+        "start_seconds": 270.164936,
+        "rms_dbfs": -17.431640950767353,
+        "first_half_dbfs": -19.47027898555273,
+        "last_half_dbfs": -16.049779571159185,
+        "late_half_drop_db": -3.4204994143935465
+      },
+      "new": {
+        "bar": 178,
+        "start_seconds": 280.8179639999999,
+        "rms_dbfs": -17.41018959183768,
+        "first_half_dbfs": -19.448584368293616,
+        "last_half_dbfs": -16.02843871835787,
+        "late_half_drop_db": -3.4201456499357477
+      },
+      "level_change_after_reference_matching_db": -0.0002865785767767193,
+      "last_half_improvement_after_reference_matching_db": -0.0003970847051348869
+    },
+    {
+      "bar": 179,
+      "old": {
+        "bar": 179,
+        "start_seconds": 271.628348,
+        "rms_dbfs": -19.408912463110845,
+        "first_half_dbfs": -18.233175240551386,
+        "last_half_dbfs": -21.007804559488616,
+        "late_half_drop_db": 2.7746293189372295
+      },
+      "new": {
+        "bar": 179,
+        "start_seconds": 282.2813759999999,
+        "rms_dbfs": -19.38690119819214,
+        "first_half_dbfs": -18.211069690228115,
+        "last_half_dbfs": -20.985970154813913,
+        "late_half_drop_db": 2.774900464585798
+      },
+      "level_change_after_reference_matching_db": 0.0002733274122519447,
+      "last_half_improvement_after_reference_matching_db": 9.646716825173485e-05
+    },
+    {
+      "bar": 180,
+      "old": {
+        "bar": 180,
+        "start_seconds": 273.0987065,
+        "rms_dbfs": -17.517128765309145,
+        "first_half_dbfs": -18.465891103012726,
+        "last_half_dbfs": -16.7389067496886,
+        "late_half_drop_db": -1.7269843533241271
+      },
+      "new": {
+        "bar": 180,
+        "start_seconds": 283.7517344999999,
+        "rms_dbfs": -17.496412282121682,
+        "first_half_dbfs": -18.444280231766722,
+        "last_half_dbfs": -16.71881287644322,
+        "late_half_drop_db": -1.7254673553235023
+      },
+      "level_change_after_reference_matching_db": -0.0010214543189874803,
+      "last_half_improvement_after_reference_matching_db": -0.001644064261071776
+    },
+    {
+      "bar": 181,
+      "old": {
+        "bar": 181,
+        "start_seconds": 274.5444865,
+        "rms_dbfs": -17.375347072387793,
+        "first_half_dbfs": -16.625576741160796,
+        "last_half_dbfs": -18.28213822242321,
+        "late_half_drop_db": 1.6565614812624148
+      },
+      "new": {
+        "bar": 181,
+        "start_seconds": 285.1975144999999,
+        "rms_dbfs": -17.353657116180965,
+        "first_half_dbfs": -16.60402805287191,
+        "last_half_dbfs": -18.260212406550107,
+        "late_half_drop_db": 1.6561843536781957
+      },
+      "level_change_after_reference_matching_db": -4.798129962324538e-05,
+      "last_half_improvement_after_reference_matching_db": 0.00018787836665268287
+    },
+    {
+      "bar": 182,
+      "old": {
+        "bar": 182,
+        "start_seconds": 275.9902665,
+        "rms_dbfs": -17.023975803282642,
+        "first_half_dbfs": -17.159240847968697,
+        "last_half_dbfs": -16.892793211643216,
+        "late_half_drop_db": -0.26644763632548063
+      },
+      "new": {
+        "bar": 182,
+        "start_seconds": 286.6432944999999,
+        "rms_dbfs": -17.00045044938806,
+        "first_half_dbfs": -17.133809969769075,
+        "last_half_dbfs": -16.87106391968895,
+        "late_half_drop_db": -0.26274605008012486
+      },
+      "level_change_after_reference_matching_db": 0.0017874163881295146,
+      "last_half_improvement_after_reference_matching_db": -8.645552185271299e-06
+    },
+    {
+      "bar": 183,
+      "old": {
+        "bar": 183,
+        "start_seconds": 277.4360465,
+        "rms_dbfs": -17.103808323943987,
+        "first_half_dbfs": -16.556485467742192,
+        "last_half_dbfs": -17.73019119249657,
+        "late_half_drop_db": 1.1737057247543774
+      },
+      "new": {
+        "bar": 183,
+        "start_seconds": 288.08907449999987,
+        "rms_dbfs": -17.080122761416728,
+        "first_half_dbfs": -16.530536369694673,
+        "last_half_dbfs": -17.709453753770667,
+        "late_half_drop_db": 1.1789173840759943
+      },
+      "level_change_after_reference_matching_db": 0.0019476250208079193,
+      "last_half_improvement_after_reference_matching_db": -0.001000498780548753
+    },
+    {
+      "bar": 184,
+      "old": {
+        "bar": 184,
+        "start_seconds": 278.8818265,
+        "rms_dbfs": -18.248777503866897,
+        "first_half_dbfs": -18.31720898776269,
+        "last_half_dbfs": -18.181409181320006,
+        "late_half_drop_db": -0.13579980644268375
+      },
+      "new": {
+        "bar": 184,
+        "start_seconds": 289.5348544999999,
+        "rms_dbfs": -18.22686013292121,
+        "first_half_dbfs": -18.29560382213122,
+        "last_half_dbfs": -18.1591860529955,
+        "late_half_drop_db": -0.13641776913571846
+      },
+      "level_change_after_reference_matching_db": 0.0001794334392357655,
+      "last_half_improvement_after_reference_matching_db": 0.00048519081805409314
+    },
+    {
+      "bar": 185,
+      "old": {
+        "bar": 185,
+        "start_seconds": 280.3276065,
+        "rms_dbfs": -18.413367120269307,
+        "first_half_dbfs": -18.041688971484636,
+        "last_half_dbfs": -18.819856712416318,
+        "late_half_drop_db": 0.7781677409316821
+      },
+      "new": {
+        "bar": 185,
+        "start_seconds": 290.9806344999999,
+        "rms_dbfs": -18.394518178336966,
+        "first_half_dbfs": -18.026696175306213,
+        "last_half_dbfs": -18.796400323975732,
+        "late_half_drop_db": 0.7697041486695184
+      },
+      "level_change_after_reference_matching_db": -0.0028889955741107087,
+      "last_half_improvement_after_reference_matching_db": 0.0017184509341348075
+    },
+    {
+      "bar": 186,
+      "old": {
+        "bar": 186,
+        "start_seconds": 281.7733865,
+        "rms_dbfs": -17.735726157877608,
+        "first_half_dbfs": -17.95017364874341,
+        "last_half_dbfs": -17.531378200207545,
+        "late_half_drop_db": -0.4187954485358638
+      },
+      "new": {
+        "bar": 186,
+        "start_seconds": 292.4264144999999,
+        "rms_dbfs": -17.712231533202193,
+        "first_half_dbfs": -17.924977410791996,
+        "last_half_dbfs": -17.509416083514147,
+        "late_half_drop_db": -0.41556132727784956
+      },
+      "level_change_after_reference_matching_db": 0.001756687168963822,
+      "last_half_improvement_after_reference_matching_db": 0.000224179186947282
+    },
+    {
+      "bar": 187,
+      "old": {
+        "bar": 187,
+        "start_seconds": 283.2191665,
+        "rms_dbfs": -18.618104229501363,
+        "first_half_dbfs": -17.768834702952848,
+        "last_half_dbfs": -19.66375281498997,
+        "late_half_drop_db": 1.8949181120371215
+      },
+      "new": {
+        "bar": 187,
+        "start_seconds": 293.87219449999986,
+        "rms_dbfs": -18.59708176162919,
+        "first_half_dbfs": -17.7470161601832,
+        "last_half_dbfs": -19.64395230943302,
+        "late_half_drop_db": 1.896936149249818
+      },
+      "level_change_after_reference_matching_db": -0.0007154696342794864,
+      "last_half_improvement_after_reference_matching_db": -0.0019374319495000236
+    },
+    {
+      "bar": 188,
+      "old": {
+        "bar": 188,
+        "start_seconds": 284.671724,
+        "rms_dbfs": -17.86932780213722,
+        "first_half_dbfs": -16.898836169655173,
+        "last_half_dbfs": -19.120994695975863,
+        "late_half_drop_db": 2.2221585263206904
+      },
+      "new": {
+        "bar": 188,
+        "start_seconds": 295.3247519999999,
+        "rms_dbfs": -17.84675444014747,
+        "first_half_dbfs": -16.875783012977145,
+        "last_half_dbfs": -19.09930253022479,
+        "late_half_drop_db": 2.223519517247645
+      },
+      "level_change_after_reference_matching_db": 0.0008354244832986524,
+      "last_half_improvement_after_reference_matching_db": -4.5771755377899126e-05
+    },
+    {
+      "bar": 189,
+      "old": {
+        "bar": 189,
+        "start_seconds": 286.15320399999996,
+        "rms_dbfs": -18.252444152135755,
+        "first_half_dbfs": -18.033947925330686,
+        "last_half_dbfs": -18.482510697679583,
+        "late_half_drop_db": 0.44856277234889674
+      },
+      "new": {
+        "bar": 189,
+        "start_seconds": 296.80623199999985,
+        "rms_dbfs": -18.229672260960097,
+        "first_half_dbfs": -18.010036204440535,
+        "last_half_dbfs": -18.461017803920672,
+        "late_half_drop_db": 0.45098159948013716
+      },
+      "level_change_after_reference_matching_db": 0.0010339536692072215,
+      "last_half_improvement_after_reference_matching_db": -0.0002450437475403078
+    },
+    {
+      "bar": 190,
+      "old": {
+        "bar": 190,
+        "start_seconds": 287.634684,
+        "rms_dbfs": -19.297929241745525,
+        "first_half_dbfs": -18.142458785248916,
+        "last_half_dbfs": -20.860686682807557,
+        "late_half_drop_db": 2.7182278975586414
+      },
+      "new": {
+        "bar": 190,
+        "start_seconds": 298.2877119999999,
+        "rms_dbfs": -19.276158349377713,
+        "first_half_dbfs": -18.120810629089984,
+        "last_half_dbfs": -20.83878629505604,
+        "late_half_drop_db": 2.7179756659660548
+      },
+      "level_change_after_reference_matching_db": 3.295486136067893e-05,
+      "last_half_improvement_after_reference_matching_db": 0.00016245024506744699
+    },
+    {
+      "bar": 191,
+      "old": {
+        "bar": 191,
+        "start_seconds": 289.230888,
+        "rms_dbfs": -25.043978918334542,
+        "first_half_dbfs": -22.15415166205141,
+        "last_half_dbfs": -37.66465653754507,
+        "late_half_drop_db": 15.510504875493659
+      },
+      "new": {
+        "bar": 191,
+        "start_seconds": 299.8839159999999,
+        "rms_dbfs": -21.05438792486254,
+        "first_half_dbfs": -19.957733631109864,
+        "last_half_dbfs": -22.52506242288526,
+        "late_half_drop_db": 2.5673287917753953
+      },
+      "level_change_after_reference_matching_db": 3.967853055965552,
+      "last_half_improvement_after_reference_matching_db": 15.11785617715336
+    },
+    {
+      "bar": 192,
+      "old": {
+        "bar": 192,
+        "start_seconds": 290.852508,
+        "rms_dbfs": -24.538097483911056,
+        "first_half_dbfs": -21.725855009193005,
+        "last_half_dbfs": -35.03740037838135,
+        "late_half_drop_db": 13.311545369188345
+      },
+      "new": {
+        "bar": 192,
+        "start_seconds": 301.5055359999999,
+        "rms_dbfs": -20.69813145165226,
+        "first_half_dbfs": -19.674530536871693,
+        "last_half_dbfs": -22.039901451060203,
+        "late_half_drop_db": 2.36537091418851
+      },
+      "level_change_after_reference_matching_db": 3.818228094752346,
+      "last_half_improvement_after_reference_matching_db": 12.975760989814695
+    },
+    {
+      "bar": 193,
+      "old": {
+        "bar": 193,
+        "start_seconds": 292.670688,
+        "rms_dbfs": -24.865285147721103,
+        "first_half_dbfs": -21.94019631055791,
+        "last_half_dbfs": -38.9724900943381,
+        "late_half_drop_db": 17.03229378378019
+      },
+      "new": {
+        "bar": 193,
+        "start_seconds": 303.3237159999999,
+        "rms_dbfs": -22.84559892279532,
+        "first_half_dbfs": -22.90174577503946,
+        "last_half_dbfs": -22.790167929492377,
+        "late_half_drop_db": -0.11157784554708172
+      },
+      "level_change_after_reference_matching_db": 1.9979482874193337,
+      "last_half_improvement_after_reference_matching_db": 16.16058422733927
+    }
+  ],
+  "scope": "Objective continuity and relative-level evidence, not a listening review."
+}

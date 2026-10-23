@@ -1,6 +1,6 @@
 {
   "source_note_count": 1921,
-  "new_note_count": 1795,
+  "new_note_count": 1794,
   "parts": [
     {
       "name": "Cantabile",
@@ -21,14 +21,14 @@
     },
     {
       "name": "Bass",
-      "notes": 273,
+      "notes": 286,
       "midi_channels": [
         5
       ]
     },
     {
       "name": "Filigree",
-      "notes": 725,
+      "notes": 711,
       "midi_channels": [
         6,
         7
@@ -48,7 +48,7 @@
     "125": "Lyrical recollection: interlude pace, 112-118 BPM",
     "139": "Original running figures gather pace into the next return",
     "145": "V. Return \u2014 con slancio",
-    "158": "March \u2014 melody in the upper voice",
+    "158": "Interwoven melodic march: inner notes join the singing line",
     "168": "VI. Hand exchange \u2014 tenor sings",
     "180": "Final statement \u2014 one broad arch",
     "194": "VII. Coda \u2014 lontano",
@@ -338,9 +338,9 @@
       124
     ]
   },
-  "current_revision": "continuous-v7",
+  "current_revision": "continuous-v8",
   "dynamics": {
-    "mp_to_mf": 1769,
+    "mp_to_mf": 1768,
     "above_mf": 14,
     "below_mp": 12
   },
@@ -436,8 +436,17 @@
       ],
       "source": "A1 Right scalar run and Left turn",
       "notes": 21,
-      "change": "restore original scale with hand exchange beneath held upper melody"
+      "change": "A1 descent adapted into upper arch at bar 166, with continuous bass and preserved bar-167 turn"
     }
   ],
-  "listening_status": "Composer-requested revision; pending audition. Score and render checks do not establish listening approval."
+  "listening_status": "Composer-requested interleaving and scale-entrance revision; pending audition.",
+  "interwoven_return": {
+    "bars": [
+      158,
+      167
+    ],
+    "scope": "Inner voicing and bass/run handoff",
+    "all_main_melody_unchanged": true
+  },
+  "intent": "Interwoven late melodic march and continuous bass under an adapted scale entrance; retain earlier transition, tempo and register refinements"
 }

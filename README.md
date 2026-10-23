@@ -144,10 +144,10 @@ in [compose/space-battleship-yamato](compose/space-battleship-yamato/README.md).
 
 [BBY A1 X](compose/bby_a1_x/README.md) is the accepted, more delicate piano
 variation. On 2026-10-23 the composer confirmed that continuous v5 preserves most
-of the original intentions and is a better version. Continuous v7 carries the
-subsequent requests for stronger continuous transition support, selected original
-A1 runs, less repeated bass-then-chord accompaniment and a slower lyrical
-recollection. The v5 missing-attack fix remains. The LilyPond score, performance
+of the original intentions and is a better version. Continuous v8 carries the
+subsequent transition and tempo refinements, and interweaves the late C–C–C–E♭–G
+march with its inner figures. A continuing bass and a reshaped scale entrance
+smooth the handoff near 4:35. The v5 missing-attack fix remains. The LilyPond score, performance
 sidecar, render scripts, sample-trigger checks, and revision reports are saved
 in `compose/bby_a1_x/`.
 
@@ -162,7 +162,9 @@ the repository contains the editable sources and reproducibility records.
 piano march with metal-inspired syncopation and open-fifth riffs in
 later repetitions. Fuller chordal melody and octave reinforcement retain X's
 complete singing line; the third return around 3:40 is broader at 152 BPM.
-Hybrid v4 keeps the lower flowing prelude, E-flat accents, clear Scarlet Scarf
+Hybrid v5 keeps the lower flowing prelude, E-flat accents, clear Scarlet Scarf
 and broader bass touch. It strengthens transition continuity, restores selected
 A1 runs, slows the short recollection to interlude pace, and lowers the higher
-second-repeat melody by an octave. Both new renders await composer audition.
+second-repeat melody by an octave. Its late march now also interweaves melody
+and accompaniment over a firmer pulse, with a supported scale handoff.
+Both new renders await composer audition.

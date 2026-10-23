@@ -22,8 +22,8 @@ from validate_profile import validate_profile
 ROOT = Path(__file__).resolve().parents[2]
 SCORE = Path(__file__).with_name('bby_a1_x.ly')
 PERFORMANCE = SCORE.with_suffix('.performance.json')
-WORK = ROOT / 'build/bby_a1_x-continuous-v7'
-WAV = ROOT / 'build/audio/bby_a1_x-continuous-v7.wav'
+WORK = ROOT / 'build/bby_a1_x-continuous-v8'
+WAV = ROOT / 'build/audio/bby_a1_x-continuous-v8.wav'
 
 
 def digest(path):
@@ -129,8 +129,8 @@ def main():
     subprocess.run([sys.executable,'-m','bby_compose.production',str(project),
                     '--sfz',str(sfz),'-o',str(WAV)],cwd=ROOT,check=True)
     subprocess.run(['ffmpeg','-nostdin','-y','-v','error','-i',str(WAV),
-                    '-c:a','libmp3lame','-b:a','320k','-metadata','title=BBY A1 X - Continuous v7',
-                    '-metadata','comment=Continuous transitions; original A1 runs; lyrical recollection',
+                    '-c:a','libmp3lame','-b:a','320k','-metadata','title=BBY A1 X - Continuous v8',
+                    '-metadata','comment=Interwoven melody and inner voices; continuous bass into the scale handoff',
                     str(WAV.with_suffix('.mp3'))],check=True)
     if (digest(SCORE),digest(PERFORMANCE)) != (score_hash,performance_hash):
         raise ValueError('Score or touch changed during rendering; rerender the current revision')
