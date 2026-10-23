@@ -1,108 +1,113 @@
-# BBY A1 X1 — Marcia ibrida, hybrid v3
+# BBY A1 X1 — Marcia ibrida, hybrid v4
 
-Solo piano combining the original march with fuller melody chords and
-metal-inspired syncopation in later repetitions. Hybrid v3 restores the
-accepted X prelude's flow, emphasizes E-flat and Scarlet Scarf, broadens the
-bass articulation, and connects the D–B♭–C transition tails.
+A solo-piano march with fuller melody chords and metal-inspired syncopation in
+later repetitions. The editable pitch/rhythm/tempo authority is
+[bby_a1_x1.ly](bby_a1_x1.ly); its [performance sidecar](bby_a1_x1.performance.json)
+supplies touch and voice mapping. The five named layers all represent one piano.
 
-The editable pitch/rhythm/tempo authority is [bby_a1_x1.ly](bby_a1_x1.ly).
-Its [performance sidecar](bby_a1_x1.performance.json) supplies touch and voice
-mapping. The five named layers all represent one piano.
+## Current changes
 
-## Musical changes
+**Continuous support through long notes.** The previous sustained chords died
+away too far during several transitions. Moving inner notes now carry the
+cadences before the tenor statement, interlude, later returns and coda.
+The D–B♭–C tails retain their connected F♯–F–E♭ guide tones, with stronger
+harmony and quarter-note broken-chord support. The lower opening has firmer
+bass and small responses under long notes. Delayed offbeat chords remain
+selective; the arrangement does not return to the same reply in every bar.
 
-- **Flowing prelude:** the accepted X melody and all 86 lower accompaniment
-  attacks return. Upper decorations give way to the familiar line. Bass holds
-  last 3.75 beats and broken chords connect, without adding pedal or resonance.
-- **Expressive E-flat:** the G–C / E♭–D–B♭–C response projects E-flat at bars
-  41, 88, 130, 131 and 172, then relaxes into D and B-flat. Supporting voices
-  yield. The second-repeat arrival is near **2:09**, in the passage beginning
-  around 2:05. The key is C minor; chromatic D-major cadences are retained.
-- **Clear Scarlet Scarf:** all 32 main notes in bars 111–124 remain, played
-  more strongly within mp–mf. Supporting chords recede. The attribution,
-  真赤なスカーフ / Makka na Scarf, was supplied by the composer.
-- **Broader bass:** later riffs keep syncopated eighth-note accents and open
-  fifths. Clipped sixteenth-note bass bursts become six- or eight-attack figures;
-  their shortest key holds increase from 9 to 21 ticks. Ordinary bass beats
-  and chord responses also have more body and softer accents. The fuller
-  melodic hand retains 793 supporting chord/octave notes.
-- **Connected transitions:** bars 25–27, 72–74 and 154–156 share X v6's
-  F♯–F–E♭ guide line beneath D–B♭–C. Harmony arrives with the melody and
-  sustains; bass broadens into half notes. These tails start near **0:42, 1:47
-  and 3:53** in X1. The original four-note pickup after the last tail remains.
-  Many repeated offbeat chord answers give way to the melodic chords already
-  present. The march pulse continues between transitions.
+**Lower second-repeat melody.** At the composer's explicit choice, the higher
+melody from approximately **2:03–2:41 (bars 84–110)** moves down one octave:
+60 main notes change register, with their rhythms and durations preserved.
+Supporting harmony moves and softens around it; redundant upper octave doubling
+gives way. The hands may exchange melodic responsibility. The earlier low
+opening at 1:34 is not transposed again. The requested E-flat remains prominent.
 
-All **439 main melody pitches, onsets and durations** remain intact. The
-hybrid-v2 tempo map is retained, including **152 BPM at bar 145** and
-**156 BPM at bar 158**. The short melodic runs and the coda remain.
+**Original A1 runs restored.** Bar 157 regains the complete twelve-note rising
+handoff, including its left-hand beginning. Bars 166–167 restore A1's fourteen-note
+scalar figure and seven-note turn. The bass releases before the low run notes
+so the left hand can help while the upper melody sustains. The existing 64 runs
+at bars 139–144 regain their original note lengths. Pitches, onsets and durations
+are checked against A1, rather than replacing these figures with a generic scale.
 
-## Form and intended character
+**Slower lyrical recollection.** The short G–G–C recurrence at bars 125–138,
+starting near **3:10**, now stays at **112–118 BPM**, like Scarlet Scarf.
+Bars 139–144 gradually gather speed from 128 to 152 BPM. The third return
+retains its previously requested 152 BPM and the next march its 156 BPM;
+the longer recollection moves their start times to about 3:49 and 4:10.
 
-| Start | Bars | Character |
+The accepted-X prelude flow, expressive E-flat arrivals, clear Scarlet Scarf
+melody and broad, human bass articulation from v3 remain. The prelude, Scarlet
+Scarf and coda retain every note event and touch value. All 439 main melody
+onsets/durations survive; the only pitch changes are the 60 requested octave drops.
+
+## Form and character
+
+| Approximate start | Bars | Character |
 | --- | --- | --- |
-| 0:00 | 1–15 | Familiar X prelude, flowing lower accompaniment |
-| 0:30 | 16–27 | Clear first call, connected transition |
-| 0:46 | 28–48 | Firm march, then singing chorus |
-| 1:15 | 49–62 | Broad first crest and breathing cadence |
-| 1:34 | 63–74 | Projected tenor, connected transition |
-| 1:51 | 75–83 | Broad syncopated piano riff |
-| 2:03 | 84–95 | Chordal chorus with expressive E-flat arrivals |
-| 2:20 | 96–110 | 3+3+2 accents, then relaxation |
+| 0:00 | 1–15 | Familiar X prelude and flowing lower accompaniment |
+| 0:30 | 16–27 | First call, supported connected transition |
+| 0:46 | 28–48 | Firm march and singing chorus |
+| 1:15 | 49–62 | Broad answer, continuing inner line through cadence |
+| 1:34 | 63–74 | Projected tenor and stronger D–B♭–C support |
+| 1:51 | 75–83 | Broad syncopated riff |
+| 2:03 | 84–95 | Lowered chorus melody, expressive E-flat |
+| 2:20 | 96–110 | Lowered second crest, then gradual relaxation |
 | 2:41 | 111–124 | Scarlet Scarf above restrained chords |
-| 3:10 | 125–144 | Recollection and light melodic runs |
-| 3:39 | 145–157 | Slower heavy return, connected transition |
-| 4:00 | 158–167 | Full melodic chords and measured tread |
-| 4:15 | 168–179 | Reinforced tenor beneath treble movement |
-| 4:33 | 180–193 | Final riff and broad melodic crest |
-| 4:55 | 194–202 | Receding coda |
+| 3:10 | 125–138 | Slow lyrical recollection |
+| 3:39 | 139–144 | Original runs gather speed |
+| 3:49 | 145–157 | Broad return and original rising handoff |
+| 4:10 | 158–167 | Full melodic chords and original scalar transition |
+| 4:26 | 168–179 | Reinforced tenor beneath treble movement |
+| 4:44 | 180–193 | Final riff, then graded cadence |
+| 5:05 | 194–202 | Receding coda |
 
-Times follow score tempo and may differ slightly from native block scheduling.
+Scarlet Scarf (真赤なスカーフ / Makka na Scarf) was identified by the composer.
+The key is C minor, retaining the source's chromatic D-major cadences.
+Times follow score tempo; native block scheduling can differ slightly.
 
 ## Sound and verification
 
-There are **2,830 notes**. **2,804 (99.08%)** stay within the approved mp–mf
-recorded colours. Fourteen modest crest attacks and twelve fading-coda notes
-remain the only excursions. This response is specific to LMMS 1.2.2, the BBY
-SFZ adapter, patched sfizz 1.2.3 and Piano in 162's Purgatory Creek Korg edition.
+There are **2,912 notes**. **2,886 (99.11%)** use the approved mp–mf recorded
+colours. Fourteen modest crest attacks and twelve fading-coda notes remain the
+only exceptions. This preference is specific to LMMS 1.2.2, the BBY SFZ adapter,
+patched sfizz 1.2.3 and Piano in 162's Purgatory Creek Korg edition.
 
-All **797 used pitch/velocity combinations** pass actual sampler checks with
-resonance removed: exactly one intended main sample, finite nonzero output,
-and correct sample selection. All 127 velocity-boundary checks pass. The
-register-dependent releases, −24 dB sampled resonance and continuous blend
-response remain unchanged. There is no added reverb, EQ, distortion,
-compressor, limiter or sustain-controller use; mastering applies constant gain.
+All **853 used pitch/velocity pairs** trigger the intended main sample with
+finite, nonzero output in actual sfizz probes with resonance removed. All 127
+velocity-boundary checks pass. The continuous blends, register-dependent
+releases and −24 dB sampled resonance are unchanged. No added reverb, EQ,
+distortion, compression, limiting or sustain presses are used; mastering is
+constant gain.
 
-[score-comparison.json](score-comparison.json) checks melody, transitions,
-prelude, E-flat accents, exact compiled events and absence of same-key overlaps.
-All simultaneous attacks fit two groups of at most five notes within an octave.
-This is an attack-reach screen, not a complete fingering or sustained-hand proof.
-[hybrid-v3-changes.json](hybrid-v3-changes.json) records the prelude/touch/bass
-revision; [transition-texture-changes.json](transition-texture-changes.json)
-records the subsequent shared transition edits. The final authoritative counts
-and notes are in the current score, sidecar and comparison report.
+[score-comparison.json](score-comparison.json) verifies the octave scope,
+restored source runs, retained melody rhythm, unchanged sections and exact
+compiled events. There are no same-key overlaps or duplicate simultaneous keys.
+All simultaneous attacks fit two groups of at most five notes within an octave;
+this is a reach screen, not a complete fingering proof.
+[continuity-measurements.json](continuity-measurements.json) measures the
+render: the worst late-half-bar drop in the targeted transitions falls from
+**17.03 to 5.10 dB**. An unchanged reference passage removes constant mastering
+gain from the comparison. Musical contrast remains; no loudness flattening is
+applied. Hybrid v4 awaits composer audition.
 
-These technical checks do not establish listening approval. Hybrid v3 awaits
-composer audition.
-
-## Render and delivery
+## Delivery and editing
 
 ```sh
 uv run python compose/bby_a1_x1/render.py
 ```
 
-- `build/audio/bby_a1_x1-hybrid-v3.mp3` — stereo, 320 kbps.
-- `build/audio/bby_a1_x1-hybrid-v3.wav` — stereo, 48 kHz, 24-bit.
-- [delivery.json](delivery.json) — measured properties and comparison chapters.
+- `build/audio/bby_a1_x1-hybrid-v4.mp3` — stereo, 320 kbps.
+- `build/audio/bby_a1_x1-hybrid-v4.wav` — stereo, 48 kHz, 24-bit.
+- `build/audio/bby_a1_x1-v3-v4-continuity-comparison.mp3` — previous/current excerpt pairs.
+- [delivery.json](delivery.json) — measured delivery and comparison chapters.
 - [render-report.json](render-report.json) — score, sampler and engine evidence.
-- `build/audio/bby_a1_x1-v2-v3-phrasing-comparison.mp3` — v2 then v3 excerpts.
-- `build/audio/bby_a1-x-and-x1-transition-comparison.mp3` — old/new transition pairs for X and X1.
+- [continuity-and-runs-changes.json](continuity-and-runs-changes.json) — actual edits.
+- [hybrid-v3 checkpoint](history/hybrid-v3/README.md).
+- [hybrid-v2 checkpoint](history/hybrid-v2/README.md).
 
-The [hybrid-v2 checkpoint](history/hybrid-v2/README.md) and
-[march-v1 checkpoint](history/march-v1/README.md) preserve prior deliveries.
-Original A1 is unchanged. Accepted X v5 remains available; X v6 carries the
-later transition edits. Private samples and generated audio remain outside Git.
+Original A1 and earlier audio remain available. Private samples and generated
+renders stay outside Git. Scores and performance data are the editable sources.
 
-Current delivery: **5:20.97**, -16.7 LUFS integrated,
--1.0 dBFS true peak measured from the MP3. All 2,830 native note-on/off
+Current delivery: **5:31.62**, -16.6 LUFS integrated,
+-1.0 dBFS true peak measured from the MP3. All 2,912 native note-on/off
 pairs match and every track finishes with zero active voices.

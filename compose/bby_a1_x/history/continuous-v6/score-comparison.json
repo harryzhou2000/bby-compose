@@ -1,0 +1,56 @@
+{
+  "revision": "continuous-v6",
+  "score_sha256": "a12440fc5d2d555429a0f3fe0f1d4c5300753f84694872f69d45f7ee4d092ff5",
+  "performance_sha256": "b8a2cc8c9ed7af9e846bcf01218afef7c511bee6e539bc1621f5a8289a19fb20",
+  "notes": 1714,
+  "melody_notes_preserved": 439,
+  "melody_pitch_onset_duration_multiset_identical": true,
+  "tempo_unchanged": true,
+  "exact_compiled_note_velocity_multiset_match": true,
+  "duplicate_simultaneous_keys": 0,
+  "overlapping_same_key_notes": 0,
+  "coda_note_events_and_touch_preserved": true,
+  "short_melodic_run_notes_preserved": 47,
+  "simultaneous_attack_span_exceptions": [
+    9024,
+    18048,
+    26304
+  ],
+  "maximum_simultaneous_attacks": 4,
+  "reach_screen_limit": "Simultaneous attacks split into two hands of at most five notes, each within an octave; not a complete sustained-hand or fingering proof.",
+  "mp_mf_notes": 1688,
+  "outside_mp_mf_notes": 26,
+  "mp_mf_fraction": 0.9848308051341891,
+  "connected_transition_tails": [
+    {
+      "bars": [
+        25,
+        27
+      ],
+      "start_seconds": 46.9568915,
+      "guide": "F#-F-Eb",
+      "guide_hold_beats": 3.75
+    },
+    {
+      "bars": [
+        72,
+        74
+      ],
+      "start_seconds": 116.97627800000001,
+      "guide": "F#-F-Eb",
+      "guide_hold_beats": 3.75
+    },
+    {
+      "bars": [
+        154,
+        156
+      ],
+      "start_seconds": 249.3954970000001,
+      "guide": "F#-F-Eb",
+      "guide_hold_beats": 3.75
+    }
+  ],
+  "listening_status": "Score and production checks only; revised editions await composer audition.",
+  "all_main_melody_touch_unchanged": true,
+  "accepted_prelude_all_notes_touch_unchanged": true
+}

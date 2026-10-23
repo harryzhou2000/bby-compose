@@ -2,9 +2,9 @@
 
 \language "nederlands"
 
-% bby_a1_x1 hybrid-v3: editable score authority; independent part touch is in the sidecar.
-% D-Bb-C transition tails share connected F#-F-Eb guide tones.
-% Use delayed bass-chord replies selectively, leaving room for the main tune.
+% bby_a1_x1 hybrid-v4: preserve a living accompaniment through long notes.
+% Source A1 runs return at bars 157 and 166-167.
+% Bars 125-138 remain lyrical; bars 139-144 gather momentum.
 
 % Note velocities and track gain curves live in the sibling performance JSON.
 
@@ -94,16 +94,34 @@ tempoMap = {
   s1*7/8
   \tempo 4 = 104
   s1*1/8
-  \tempo 4 = 168
-  s1*8/1
-  \tempo 4 = 172
-  s1*47/8
-  \tempo 4 = 166
-  s1*1/8
-  \tempo 4 = 164
-  s1*6/1
+  \tempo 4 = 116
+  s1*2/1
+  \tempo 4 = 114
+  s1*1/1
+  \tempo 4 = 112
+  s1*1/1
+  \tempo 4 = 116
+  s1*2/1
+  \tempo 4 = 114
+  s1*1/1
+  \tempo 4 = 112
+  s1*1/1
+  \tempo 4 = 118
+  s1*3/1
+  \tempo 4 = 116
+  s1*2/1
+  \tempo 4 = 112
+  s1*1/1
+  \tempo 4 = 128
+  s1*1/1
+  \tempo 4 = 136
+  s1*1/1
+  \tempo 4 = 144
+  s1*1/1
+  \tempo 4 = 148
+  s1*1/1
   \tempo 4 = 152
-  s1*9/1
+  s1*11/1
   \tempo 4 = 149
   s1*2/1
   \tempo 4 = 142
@@ -290,10 +308,10 @@ staffAvoiceA = \absolute {
   d''1*1/4 % bar 52, beat 2; tick 9840
   bes'1*1/2 % bar 52, beat 3; tick 9888
   c''1*1/2 % bar 53, beat 1; tick 9984
-  ees''1*1/2 % bar 53, beat 3; tick 10080
+  ees''1*1/2-> % bar 53, beat 3; tick 10080
   d''1*3/4 % bar 54, beat 1; tick 10176
   bes'1*1/4 % bar 54, beat 4; tick 10320
-  ees''1*1/2 % bar 55, beat 1; tick 10368
+  ees''1*1/2-> % bar 55, beat 1; tick 10368
   aes''1*1/2 % bar 55, beat 3; tick 10464
   g''1*1/1 % bar 56, beat 1; tick 10560
   c'''1*1/4 % bar 57, beat 1; tick 10752
@@ -301,7 +319,7 @@ staffAvoiceA = \absolute {
   d'''1*1/4 % bar 57, beat 4; tick 10896
   c'''1*1/2 % bar 58, beat 1; tick 10944
   g''1*1/2 % bar 58, beat 3; tick 11040
-  ees'''1*1/1 % bar 59, beat 1; tick 11136
+  ees'''1*1/1-> % bar 59, beat 1; tick 11136
   d'''1*1/1 % bar 60, beat 1; tick 11328
   c'''1*2/1 % bar 61, beat 1; tick 11520
   g1*1/4 % bar 63, beat 1; tick 11904
@@ -356,61 +374,61 @@ staffAvoiceA = \absolute {
   f'1*1/4 % bar 82, beat 3; tick 15648
   aes'1*1/4 % bar 82, beat 4; tick 15696
   g'1*1/1 % bar 83, beat 1; tick 15744
-  g'1*1/2 % bar 84, beat 1; tick 15936
-  c''1*3/4 % bar 84, beat 3; tick 16032
-  c''1*1/4 % bar 85, beat 2; tick 16176
-  d''1*1/4 % bar 85, beat 3; tick 16224
-  bes'1*1/4 % bar 85, beat 4; tick 16272
-  c''1*1/1 % bar 86, beat 1; tick 16320
-  g'1*1/2 % bar 87, beat 1; tick 16512
-  c''1*3/4 % bar 87, beat 3; tick 16608
-  ees''1*1/4-> % bar 88, beat 2; tick 16752
-  d''1*1/4 % bar 88, beat 3; tick 16800
-  bes'1*1/4 % bar 88, beat 4; tick 16848
-  c''1*1/1 % bar 89, beat 1; tick 16896
-  aes'1*1/4 % bar 90, beat 1; tick 17088
-  g'1*1/4 % bar 90, beat 2; tick 17136
-  f'1*3/4 % bar 90, beat 3; tick 17184
-  f'1*1/4 % bar 91, beat 2; tick 17328
-  aes'1*1/4 % bar 91, beat 3; tick 17376
-  c''1*1/4 % bar 91, beat 4; tick 17424
-  g'1*3/4 % bar 92, beat 1; tick 17472
-  aes'1*1/4 % bar 92, beat 4; tick 17616
-  g'1*1/4 % bar 93, beat 1; tick 17664
-  f'1*1/2 % bar 93, beat 2; tick 17712
-  f'1*1/4 % bar 93, beat 4; tick 17808
-  f'1*1/2 % bar 94, beat 1; tick 17856
-  aes'1*1/4 % bar 94, beat 3; tick 17952
-  c''1*1/4 % bar 94, beat 4; tick 18000
-  d''1*1/1 % bar 95, beat 1; tick 18048
-  c''1*1/2 % bar 96, beat 1; tick 18240
-  c''1*1/4 % bar 96, beat 3; tick 18336
-  c''1*1/4 % bar 96, beat 4; tick 18384
-  c''1*1/4 % bar 97, beat 1; tick 18432
-  ees''1*1/4 % bar 97, beat 2; tick 18480
-  g''1*1/2 % bar 97, beat 3; tick 18528
-  f''1*3/8 % bar 98, beat 1; tick 18624
-  g''1*1/8 % bar 98, beat 2.5; tick 18696
-  f''1*1/4 % bar 98, beat 3; tick 18720
-  ees''1*1/4 % bar 98, beat 4; tick 18768
-  d''1*1/4 % bar 99, beat 1; tick 18816
-  d''1*1/4 % bar 99, beat 2; tick 18864
-  bes'1*1/2 % bar 99, beat 3; tick 18912
-  c''1*1/2 % bar 100, beat 1; tick 19008
-  ees''1*1/2 % bar 100, beat 3; tick 19104
-  d''1*3/4 % bar 101, beat 1; tick 19200
-  bes'1*1/4 % bar 101, beat 4; tick 19344
-  ees''1*1/2 % bar 102, beat 1; tick 19392
-  aes''1*1/2 % bar 102, beat 3; tick 19488
-  g''1*1/1 % bar 103, beat 1; tick 19584
-  c'''1*1/4 % bar 104, beat 1; tick 19776
-  c'''1*1/2 % bar 104, beat 2; tick 19824
-  d'''1*1/4 % bar 104, beat 4; tick 19920
-  c'''1*1/2 % bar 105, beat 1; tick 19968
-  g''1*1/2 % bar 105, beat 3; tick 20064
-  ees'''1*1/1 % bar 106, beat 1; tick 20160
-  d'''1*1/1 % bar 107, beat 1; tick 20352
-  c'''1*3/1 % bar 108, beat 1; tick 20544
+  g1*1/2 % bar 84, beat 1; tick 15936
+  c'1*3/4 % bar 84, beat 3; tick 16032
+  c'1*1/4 % bar 85, beat 2; tick 16176
+  d'1*1/4 % bar 85, beat 3; tick 16224
+  bes1*1/4 % bar 85, beat 4; tick 16272
+  c'1*1/1 % bar 86, beat 1; tick 16320
+  g1*1/2 % bar 87, beat 1; tick 16512
+  c'1*3/4 % bar 87, beat 3; tick 16608
+  ees'1*1/4-> % bar 88, beat 2; tick 16752
+  d'1*1/4 % bar 88, beat 3; tick 16800
+  bes1*1/4 % bar 88, beat 4; tick 16848
+  c'1*1/1 % bar 89, beat 1; tick 16896
+  aes1*1/4 % bar 90, beat 1; tick 17088
+  g1*1/4 % bar 90, beat 2; tick 17136
+  f1*3/4 % bar 90, beat 3; tick 17184
+  f1*1/4 % bar 91, beat 2; tick 17328
+  aes1*1/4 % bar 91, beat 3; tick 17376
+  c'1*1/4 % bar 91, beat 4; tick 17424
+  g1*3/4 % bar 92, beat 1; tick 17472
+  aes1*1/4 % bar 92, beat 4; tick 17616
+  g1*1/4 % bar 93, beat 1; tick 17664
+  f1*1/2 % bar 93, beat 2; tick 17712
+  f1*1/4 % bar 93, beat 4; tick 17808
+  f1*1/2 % bar 94, beat 1; tick 17856
+  aes1*1/4 % bar 94, beat 3; tick 17952
+  c'1*1/4 % bar 94, beat 4; tick 18000
+  d'1*1/1 % bar 95, beat 1; tick 18048
+  c'1*1/2 % bar 96, beat 1; tick 18240
+  c'1*1/4 % bar 96, beat 3; tick 18336
+  c'1*1/4 % bar 96, beat 4; tick 18384
+  c'1*1/4 % bar 97, beat 1; tick 18432
+  ees'1*1/4-> % bar 97, beat 2; tick 18480
+  g'1*1/2 % bar 97, beat 3; tick 18528
+  f'1*3/8 % bar 98, beat 1; tick 18624
+  g'1*1/8 % bar 98, beat 2.5; tick 18696
+  f'1*1/4 % bar 98, beat 3; tick 18720
+  ees'1*1/4-> % bar 98, beat 4; tick 18768
+  d'1*1/4 % bar 99, beat 1; tick 18816
+  d'1*1/4 % bar 99, beat 2; tick 18864
+  bes1*1/2 % bar 99, beat 3; tick 18912
+  c'1*1/2 % bar 100, beat 1; tick 19008
+  ees'1*1/2-> % bar 100, beat 3; tick 19104
+  d'1*3/4 % bar 101, beat 1; tick 19200
+  bes1*1/4 % bar 101, beat 4; tick 19344
+  ees'1*1/2-> % bar 102, beat 1; tick 19392
+  aes'1*1/2 % bar 102, beat 3; tick 19488
+  g'1*1/1 % bar 103, beat 1; tick 19584
+  c''1*1/4 % bar 104, beat 1; tick 19776
+  c''1*1/2 % bar 104, beat 2; tick 19824
+  d''1*1/4 % bar 104, beat 4; tick 19920
+  c''1*1/2 % bar 105, beat 1; tick 19968
+  g'1*1/2 % bar 105, beat 3; tick 20064
+  ees''1*1/1-> % bar 106, beat 1; tick 20160
+  d''1*1/1 % bar 107, beat 1; tick 20352
+  c''1*3/1 % bar 108, beat 1; tick 20544
   c'1*1/4 % bar 111, beat 1; tick 21120
   ees'1*1/4 % bar 111, beat 2; tick 21168
   ees''1*3/4 % bar 111, beat 3; tick 21216
@@ -482,14 +500,14 @@ staffAvoiceA = \absolute {
   g'1*1/4 % bar 148, beat 2; tick 28272
   c''1*3/4 % bar 148, beat 3; tick 28320
   d''1*1/4 % bar 149, beat 2; tick 28464
-  ees''1*1/4 % bar 149, beat 3; tick 28512
+  ees''1*1/4-> % bar 149, beat 3; tick 28512
   c''1*1/4 % bar 149, beat 4; tick 28560
   g''1*1/1 % bar 150, beat 1; tick 28608
   aes''1*1/4 % bar 151, beat 1; tick 28800
   g''1*1/4 % bar 151, beat 2; tick 28848
   f''1*3/4 % bar 151, beat 3; tick 28896
   f''1*1/4 % bar 152, beat 2; tick 29040
-  ees''1*1/4 % bar 152, beat 3; tick 29088
+  ees''1*1/4-> % bar 152, beat 3; tick 29088
   f''1*1/4 % bar 152, beat 4; tick 29136
   g''1*5/8 % bar 153, beat 1; tick 29184
   s1*3/8
@@ -502,12 +520,12 @@ staffAvoiceA = \absolute {
   c''1*1/4 % bar 158, beat 3; tick 30240
   c''1*1/4 % bar 158, beat 4; tick 30288
   c''1*1/4 % bar 159, beat 1; tick 30336
-  ees''1*1/4 % bar 159, beat 2; tick 30384
+  ees''1*1/4-> % bar 159, beat 2; tick 30384
   g''1*1/2 % bar 159, beat 3; tick 30432
   f''1*3/8 % bar 160, beat 1; tick 30528
   g''1*1/8 % bar 160, beat 2.5; tick 30600
   f''1*1/4 % bar 160, beat 3; tick 30624
-  ees''1*1/4 % bar 160, beat 4; tick 30672
+  ees''1*1/4-> % bar 160, beat 4; tick 30672
   d''1*1/4 % bar 161, beat 1; tick 30720
   d''1*1/4 % bar 161, beat 2; tick 30768
   bes'1*1/2 % bar 161, beat 3; tick 30816
@@ -516,7 +534,7 @@ staffAvoiceA = \absolute {
   c''1*1/4 % bar 162, beat 3; tick 31008
   c''1*1/4 % bar 162, beat 4; tick 31056
   c''1*1/4 % bar 163, beat 1; tick 31104
-  ees''1*1/4 % bar 163, beat 2; tick 31152
+  ees''1*1/4-> % bar 163, beat 2; tick 31152
   g''1*1/2 % bar 163, beat 3; tick 31200
   bes''1*1/4 % bar 164, beat 1; tick 31296
   bes''1*1/2 % bar 164, beat 2; tick 31344
@@ -556,12 +574,12 @@ staffAvoiceA = \absolute {
   c''1*1/4 % bar 180, beat 3; tick 34464
   c''1*1/4 % bar 180, beat 4; tick 34512
   c''1*1/4 % bar 181, beat 1; tick 34560
-  ees''1*1/4 % bar 181, beat 2; tick 34608
+  ees''1*1/4-> % bar 181, beat 2; tick 34608
   g''1*1/2 % bar 181, beat 3; tick 34656
   f''1*3/8 % bar 182, beat 1; tick 34752
   g''1*1/8 % bar 182, beat 2.5; tick 34824
   f''1*1/4 % bar 182, beat 3; tick 34848
-  ees''1*1/4 % bar 182, beat 4; tick 34896
+  ees''1*1/4-> % bar 182, beat 4; tick 34896
   d''1*1/4 % bar 183, beat 1; tick 34944
   d''1*1/4 % bar 183, beat 2; tick 34992
   bes'1*1/2 % bar 183, beat 3; tick 35040
@@ -601,11 +619,11 @@ staffAvoiceA = \absolute {
 
 staffAvoiceB = \absolute {
   s1*108/1
-  c''1*1/2 % bar 109, beat 1; tick 20736
-  g'1*1/2 % bar 109, beat 3; tick 20832
-  ees'1*1/2 % bar 110, beat 1; tick 20928
-  d'1*1/4 % bar 110, beat 3; tick 21024
-  c'1*1/4 % bar 110, beat 4; tick 21072
+  c'1*1/2 % bar 109, beat 1; tick 20736
+  g1*1/2 % bar 109, beat 3; tick 20832
+  ees1*1/2 % bar 110, beat 1; tick 20928
+  d1*1/4 % bar 110, beat 3; tick 21024
+  c1*1/4 % bar 110, beat 4; tick 21072
   s1*67/4
   d''1*1/4 % bar 127, beat 4; tick 24336
   bes'1*3/8 % bar 128, beat 1; tick 24384
@@ -930,124 +948,116 @@ staffBvoiceA = \absolute {
   s1*1/32
   <d'' g''>1*3/8 % bar 83, beat 1; tick 15744
   s1*5/8
-  <ees'' g''>1*3/8 % bar 84, beat 1; tick 15936
+  ees'1*3/8 % bar 84, beat 1; tick 15936
   s1*1/8
-  <ees' g'>1*3/8 % bar 84, beat 3; tick 16032
+  <g, ees>1*3/8 % bar 84, beat 3; tick 16032
   s1*3/8
-  <ees' g'>1*7/32 % bar 85, beat 2; tick 16176
+  <ees g>1*7/32 % bar 85, beat 2; tick 16176
   s1*1/32
-  <g' bes'>1*7/32 % bar 85, beat 3; tick 16224
+  <g bes>1*7/32 % bar 85, beat 3; tick 16224
   s1*1/32
-  <ees' g'>1*7/32 % bar 85, beat 4; tick 16272
+  <ees g>1*7/32 % bar 85, beat 4; tick 16272
   s1*1/32
-  <ees' g'>1*1/2 % bar 86, beat 1; tick 16320
-  <ees' g'>1*1/8 % bar 86, beat 3; tick 16416
+  <g, ees>1*1/2 % bar 86, beat 1; tick 16320
+  <ees g>1*1/8 % bar 86, beat 3; tick 16416
   s1*3/8
-  <ees'' g''>1*3/8 % bar 87, beat 1; tick 16512
+  ees'1*3/8 % bar 87, beat 1; tick 16512
   s1*1/8
-  <ees' aes'>1*3/8 % bar 87, beat 3; tick 16608
+  <ees, aes>1*3/8 % bar 87, beat 3; tick 16608
   s1*3/8
-  <ees' aes' c''>1*7/32 % bar 88, beat 2; tick 16752
+  <ees aes c'>1*7/32 % bar 88, beat 2; tick 16752
   s1*1/32
-  <f' aes'>1*7/32 % bar 88, beat 3; tick 16800
+  <f aes>1*7/32 % bar 88, beat 3; tick 16800
   s1*1/32
-  <d' f'>1*7/32 % bar 88, beat 4; tick 16848
+  <d f>1*7/32 % bar 88, beat 4; tick 16848
   s1*1/32
-  <ees' g'>1*13/16 % bar 89, beat 1; tick 16896
+  <ees g>1*13/16 % bar 89, beat 1; tick 16896
   s1*3/16
-  <c' f'>1*7/32 % bar 90, beat 1; tick 17088
+  <c f>1*7/32 % bar 90, beat 1; tick 17088
+  s1*9/32
+  c'1*3/8 % bar 90, beat 3; tick 17184
+  s1*5/8
+  <c f>1*7/32 % bar 91, beat 3; tick 17376
   s1*1/32
-  g''1*7/32 % bar 90, beat 2; tick 17136
+  <f aes>1*7/32 % bar 91, beat 4; tick 17424
   s1*1/32
-  <c'' f''>1*3/8 % bar 90, beat 3; tick 17184
-  s1*3/8
-  f''1*7/32 % bar 91, beat 2; tick 17328
+  ees'1*23/32 % bar 92, beat 1; tick 17472
   s1*1/32
-  <c' f'>1*7/32 % bar 91, beat 3; tick 17376
+  <c, ees>1*7/32 % bar 92, beat 4; tick 17616
   s1*1/32
-  <f' aes'>1*7/32 % bar 91, beat 4; tick 17424
-  s1*1/32
-  <ees'' g''>1*23/32 % bar 92, beat 1; tick 17472
-  s1*1/32
-  <c' ees'>1*7/32 % bar 92, beat 4; tick 17616
-  s1*1/32
-  <d'' g''>1*7/32 % bar 93, beat 1; tick 17664
-  s1*1/32
-  f''1*3/8 % bar 93, beat 2; tick 17712
+  d'1*7/32 % bar 93, beat 1; tick 17664
+  s1*25/32
+  c'1*3/8 % bar 94, beat 1; tick 17856
   s1*1/8
-  f''1*7/32 % bar 93, beat 4; tick 17808
+  <c f>1*7/32 % bar 94, beat 3; tick 17952
   s1*1/32
-  <c'' f''>1*3/8 % bar 94, beat 1; tick 17856
-  s1*1/8
-  <c' f'>1*7/32 % bar 94, beat 3; tick 17952
+  <f aes>1*7/32 % bar 94, beat 4; tick 18000
   s1*1/32
-  <f' aes'>1*7/32 % bar 94, beat 4; tick 18000
-  s1*1/32
-  <g' b'>1*13/16 % bar 95, beat 1; tick 18048
+  <g b>1*13/16 % bar 95, beat 1; tick 18048
   s1*3/16
-  <c' ees' g'>1*3/8 % bar 96, beat 1; tick 18240
+  <c ees g>1*3/8 % bar 96, beat 1; tick 18240
   s1*1/8
-  <c' ees' g'>1*7/32 % bar 96, beat 3; tick 18336
+  <c ees g>1*7/32 % bar 96, beat 3; tick 18336
   s1*1/32
-  <ees' g'>1*7/32 % bar 96, beat 4; tick 18384
+  <ees g>1*7/32 % bar 96, beat 4; tick 18384
   s1*1/32
-  <c' ees' g'>1*7/32 % bar 97, beat 1; tick 18432
+  <c ees g>1*7/32 % bar 97, beat 1; tick 18432
   s1*1/32
-  <g' c''>1*7/32 % bar 97, beat 2; tick 18480
+  <g c'>1*7/32 % bar 97, beat 2; tick 18480
   s1*1/32
-  <g' c'' ees''>1*3/8 % bar 97, beat 3; tick 18528
+  <g c' ees'>1*3/8 % bar 97, beat 3; tick 18528
   s1*1/8
-  <f' aes' c''>1*11/32 % bar 98, beat 1; tick 18624
+  <f aes c'>1*11/32 % bar 98, beat 1; tick 18624
   s1*5/32
-  <f' aes' c''>1*7/32 % bar 98, beat 3; tick 18720
+  <f aes c'>1*7/32 % bar 98, beat 3; tick 18720
   s1*1/32
-  <aes' c''>1*7/32 % bar 98, beat 4; tick 18768
+  <aes c'>1*7/32 % bar 98, beat 4; tick 18768
   s1*1/32
-  <d' f' bes'>1*7/32 % bar 99, beat 1; tick 18816
+  <f, d bes>1*7/32 % bar 99, beat 1; tick 18816
   s1*1/32
-  <f' bes'>1*7/32 % bar 99, beat 2; tick 18864
+  <f bes>1*7/32 % bar 99, beat 2; tick 18864
   s1*1/32
-  <bes d' f'>1*3/8 % bar 99, beat 3; tick 18912
+  <bes,, f, d>1*3/8 % bar 99, beat 3; tick 18912
   s1*1/8
-  <c' ees' g'>1*3/8 % bar 100, beat 1; tick 19008
+  <c ees g>1*3/8 % bar 100, beat 1; tick 19008
   s1*1/8
-  <ees' g' bes'>1*3/8 % bar 100, beat 3; tick 19104
+  <ees g bes>1*3/8 % bar 100, beat 3; tick 19104
   s1*1/8
-  <d' f' bes'>1*3/8 % bar 101, beat 1; tick 19200
+  <d f bes>1*3/8 % bar 101, beat 1; tick 19200
   s1*3/8
-  <d' f'>1*7/32 % bar 101, beat 4; tick 19344
+  <d f>1*7/32 % bar 101, beat 4; tick 19344
   s1*1/32
-  <ees' g' bes'>1*3/8 % bar 102, beat 1; tick 19392
+  <ees g bes>1*3/8 % bar 102, beat 1; tick 19392
   s1*1/8
-  <aes' c'' ees''>1*3/8 % bar 102, beat 3; tick 19488
+  <aes c' ees'>1*3/8 % bar 102, beat 3; tick 19488
   s1*1/8
-  <g' b' d''>1*3/8 % bar 103, beat 1; tick 19584
+  <g b d'>1*3/8 % bar 103, beat 1; tick 19584
   s1*5/8
-  <c'' ees'' g''>1*7/32 % bar 104, beat 1; tick 19776
+  <c' ees' g'>1*7/32 % bar 104, beat 1; tick 19776
   s1*1/32
-  <ees'' g''>1*3/8 % bar 104, beat 2; tick 19824
+  <ees' g'>1*3/8 % bar 104, beat 2; tick 19824
   s1*1/8
-  <ees'' g''>1*7/32 % bar 104, beat 4; tick 19920
+  <ees' g'>1*7/32 % bar 104, beat 4; tick 19920
   s1*1/32
-  <c'' ees'' g''>1*3/8 % bar 105, beat 1; tick 19968
+  <c' ees' g'>1*3/8 % bar 105, beat 1; tick 19968
   s1*1/8
-  <g' c'' ees''>1*3/8 % bar 105, beat 3; tick 20064
+  <g c' ees'>1*3/8 % bar 105, beat 3; tick 20064
   s1*1/8
-  <ees'' aes'' c'''>1*3/8 % bar 106, beat 1; tick 20160
+  <ees' aes' c''>1*3/8 % bar 106, beat 1; tick 20160
   s1*5/8
-  <d'' ges'' a''>1*3/8 % bar 107, beat 1; tick 20352
+  <d' ges' a'>1*3/8 % bar 107, beat 1; tick 20352
   s1*5/8
-  <ees'' g''>1*13/16 % bar 108, beat 1; tick 20544
+  <ees' g'>1*13/16 % bar 108, beat 1; tick 20544
   s1*3/16
-  <ees' g'>1*3/8 % bar 109, beat 1; tick 20736
+  <ees g>1*3/8 % bar 109, beat 1; tick 20736
   s1*1/8
-  <c' ees'>1*3/8 % bar 109, beat 3; tick 20832
+  <c, ees>1*3/8 % bar 109, beat 3; tick 20832
   s1*1/8
-  <g c'>1*3/8 % bar 110, beat 1; tick 20928
+  <c, g,>1*3/8 % bar 110, beat 1; tick 20928
   s1*1/8
-  <ees g>1*7/32 % bar 110, beat 3; tick 21024
+  <ees, g,>1*7/32 % bar 110, beat 3; tick 21024
   s1*1/32
-  <ees g>1*7/32 % bar 110, beat 4; tick 21072
+  <ees, g,>1*7/32 % bar 110, beat 4; tick 21072
   s1*1/32
   g1*7/32 % bar 111, beat 1; tick 21120
   s1*1/32
@@ -1277,9 +1287,7 @@ staffBvoiceA = \absolute {
   <f' aes' c''>1*7/32 % bar 165, beat 3; tick 31584
   s1*1/32
   <c'' f''>1*7/32 % bar 165, beat 4; tick 31632
-  s1*1/32
-  <b' d''>1*13/16 % bar 166, beat 1; tick 31680
-  s1*19/16
+  s1*65/32
   <ees' g'>1*3/8 % bar 168, beat 1; tick 32064
   s1*1/8
   <g' c''>1*3/8 % bar 168, beat 3; tick 32160
@@ -1520,9 +1528,7 @@ staffCvoiceA = \absolute {
   <a d'>1*7/64 % bar 60, beat 4; tick 11472
   s1*1/64
   <a d'>1*5/32 % bar 60, beat 4.5; tick 11496
-  s1*31/32
-  <g c' ees'>1*3/8 % bar 62, beat 1; tick 11712
-  s1*31/8
+  s1*167/32
   <c ees>1*5/32 % bar 66, beat 2; tick 12528
   s1*11/32
   <c ees>1*5/32 % bar 66, beat 4; tick 12624
@@ -1569,53 +1575,53 @@ staffCvoiceA = \absolute {
   s1*11/32
   c'1*7/64 % bar 84, beat 2; tick 15984
   s1*25/64
-  c'1*5/32 % bar 84, beat 4; tick 16080
+  c1*5/32 % bar 84, beat 4; tick 16080
   s1*75/32
   c'1*7/64 % bar 87, beat 2; tick 16560
   s1*25/64
-  c'1*5/32 % bar 87, beat 4; tick 16656
+  c1*5/32 % bar 87, beat 4; tick 16656
   s1*75/32
   aes1*7/64 % bar 90, beat 2; tick 17136
   s1*25/64
-  c'1*7/64 % bar 90, beat 4; tick 17232
+  c''1*7/64 % bar 90, beat 4; tick 17232
   s1*153/64
   c'1*7/64 % bar 93, beat 2; tick 17712
   s1*25/64
   c'1*5/32 % bar 93, beat 4; tick 17808
   s1*91/32
-  c'1*5/32 % bar 96, beat 4; tick 18384
+  c1*5/32 % bar 96, beat 4; tick 18384
   s1*11/32
-  ees'1*5/32 % bar 97, beat 2; tick 18480
+  ees1*5/32 % bar 97, beat 2; tick 18480
   s1*11/32
-  <c' ees'>1*5/32 % bar 97, beat 4; tick 18576
+  <c ees>1*5/32 % bar 97, beat 4; tick 18576
   s1*11/32
-  <aes c'>1*5/32 % bar 98, beat 2; tick 18672
+  <aes, c>1*5/32 % bar 98, beat 2; tick 18672
   s1*27/32
-  <bes d'>1*5/32 % bar 99, beat 2; tick 18864
+  <d bes'>1*5/32 % bar 99, beat 2; tick 18864
   s1*43/32
-  bes1*5/32 % bar 100, beat 4; tick 19152
+  bes,1*5/32 % bar 100, beat 4; tick 19152
   s1*11/32
-  bes1*5/32 % bar 101, beat 2; tick 19248
+  bes,1*5/32 % bar 101, beat 2; tick 19248
   s1*11/32
-  bes1*5/32 % bar 101, beat 4; tick 19344
+  bes,1*5/32 % bar 101, beat 4; tick 19344
   s1*11/32
-  bes1*5/32 % bar 102, beat 2; tick 19440
+  bes,1*5/32 % bar 102, beat 2; tick 19440
   s1*11/32
-  <c' ees'>1*5/32 % bar 102, beat 4; tick 19536
+  <c ees>1*5/32 % bar 102, beat 4; tick 19536
   s1*11/32
-  <b d'>1*5/32 % bar 103, beat 2; tick 19632
+  <b, d>1*5/32 % bar 103, beat 2; tick 19632
   s1*11/32
   <b d'>1*5/32 % bar 103, beat 4; tick 19728
   s1*43/32
-  <c' ees'>1*5/32 % bar 105, beat 2; tick 20016
+  <c ees>1*5/32 % bar 105, beat 2; tick 20016
   s1*11/32
-  <c' ees'>1*5/32 % bar 105, beat 4; tick 20112
+  <c ees>1*5/32 % bar 105, beat 4; tick 20112
   s1*11/32
-  <c' ees'>1*5/32 % bar 106, beat 2; tick 20208
+  <ees c'>1*5/32 % bar 106, beat 2; tick 20208
   s1*11/32
   <c' ees'>1*5/32 % bar 106, beat 4; tick 20304
   s1*11/32
-  <a d'>1*5/32 % bar 107, beat 2; tick 20400
+  <d a>1*5/32 % bar 107, beat 2; tick 20400
   s1*11/32
   <a d'>1*5/32 % bar 107, beat 4; tick 20496
   s1*131/32
@@ -1714,9 +1720,7 @@ staffCvoiceA = \absolute {
   c'1*5/32 % bar 146, beat 4; tick 27984
   s1*27/32
   <c' ees'>1*5/32 % bar 147, beat 4; tick 28176
-  s1*291/32
-  <g c'>1*23/32 % bar 157, beat 1; tick 29952
-  s1*33/32
+  s1*347/32
   c'1*5/32 % bar 158, beat 4; tick 30288
   s1*11/32
   <c' ees'>1*5/32 % bar 159, beat 2; tick 30384
@@ -1742,9 +1746,7 @@ staffCvoiceA = \absolute {
   <c' ees'>1*5/32 % bar 165, beat 2; tick 31536
   s1*11/32
   <c' ees'>1*5/32 % bar 165, beat 4; tick 31632
-  s1*35/32
-  <f b d'>1*3/8 % bar 167, beat 1; tick 31872
-  s1*107/8
+  s1*475/32
   c'1*5/32 % bar 180, beat 4; tick 34512
   s1*11/32
   <c' ees'>1*5/32 % bar 181, beat 2; tick 34608
@@ -1782,9 +1784,7 @@ staffCvoiceA = \absolute {
   <c' ees'>1*5/32 % bar 190, beat 2; tick 36336
   s1*11/32
   <c' ees'>1*5/32 % bar 190, beat 4; tick 36432
-  s1*67/32
-  <g c' ees'>1*3/8 % bar 193, beat 1; tick 36864
-  s1*11/16
+  s1*101/32
   g1*25/32 % bar 194, beat 1.25; tick 37068
   s1*7/32
   f1*25/32 % bar 195, beat 1.25; tick 37260
@@ -1819,12 +1819,10 @@ staffCvoiceB = \absolute {
   f1*5/32 % bar 56, beat 4; tick 10704
   s1*123/32
   ges1*5/32 % bar 60, beat 4; tick 11472
-  s1*3/32
-  <ees g c'>1*3/8 % bar 61, beat 1; tick 11520
-  s1*183/8
-  ees'1*5/32 % bar 84, beat 2; tick 15984
+  s1*747/32
+  ees1*5/32 % bar 84, beat 2; tick 15984
   s1*91/32
-  ees'1*5/32 % bar 87, beat 2; tick 16560
+  ees''1*5/32 % bar 87, beat 2; tick 16560
   s1*91/32
   c'1*5/32 % bar 90, beat 2; tick 17136
   s1*11/32
@@ -1971,18 +1969,12 @@ staffDvoiceA = \absolute {
   s1*1/32
   d1*7/32 % bar 24, beat 4; tick 4560
   s1*1/32
-  d,1*15/32 % bar 25, beat 1; tick 4608
-  s1*1/32
-  a,1*15/32 % bar 25, beat 3; tick 4704
-  s1*1/32
-  bes,1*15/32 % bar 26, beat 1; tick 4800
-  s1*1/32
-  f1*15/32 % bar 26, beat 3; tick 4896
-  s1*1/32
-  c1*15/32 % bar 27, beat 1; tick 4992
-  s1*1/32
-  g1*15/32 % bar 27, beat 3; tick 5088
-  s1*1/32
+  d,1*15/16 % bar 25, beat 1; tick 4608
+  s1*1/16
+  bes,1*15/16 % bar 26, beat 1; tick 4800
+  s1*1/16
+  c1*15/16 % bar 27, beat 1; tick 4992
+  s1*1/16
   c,1*7/32 % bar 28, beat 1; tick 5184
   s1*1/32
   g,1*7/32 % bar 28, beat 2; tick 5232
@@ -2247,10 +2239,14 @@ staffDvoiceA = \absolute {
   s1*1/32
   a,1*7/32 % bar 60, beat 4; tick 11472
   s1*1/32
-  c1*3/4 % bar 61, beat 1; tick 11520
-  s1*1/4
-  c1*3/4 % bar 62, beat 1; tick 11712
-  s1*1/4
+  c1*15/32 % bar 61, beat 1; tick 11520
+  s1*1/32
+  c1*15/32 % bar 61, beat 3; tick 11616
+  s1*1/32
+  c1*15/32 % bar 62, beat 1; tick 11712
+  s1*1/32
+  c1*15/32 % bar 62, beat 3; tick 11808
+  s1*1/32
   g,,1*7/32 % bar 63, beat 1; tick 11904
   s1*1/32
   c,1*7/32 % bar 63, beat 2; tick 11952
@@ -2323,18 +2319,12 @@ staffDvoiceA = \absolute {
   s1*1/32
   d,1*7/32 % bar 71, beat 4; tick 13584
   s1*1/32
-  d,,1*15/32 % bar 72, beat 1; tick 13632
-  s1*1/32
-  a,,1*15/32 % bar 72, beat 3; tick 13728
-  s1*1/32
-  bes,,1*15/32 % bar 73, beat 1; tick 13824
-  s1*1/32
-  f,1*15/32 % bar 73, beat 3; tick 13920
-  s1*1/32
-  c,1*15/32 % bar 74, beat 1; tick 14016
-  s1*1/32
-  g,1*15/32 % bar 74, beat 3; tick 14112
-  s1*1/32
+  d,1*15/16 % bar 72, beat 1; tick 13632
+  s1*1/16
+  bes,,1*15/16 % bar 73, beat 1; tick 13824
+  s1*1/16
+  c,1*15/16 % bar 74, beat 1; tick 14016
+  s1*1/16
   <c, g,>1*7/64 % bar 75, beat 1; tick 14208
   s1*1/64
   c,1*7/32 % bar 75, beat 1.5; tick 14232
@@ -2445,7 +2435,7 @@ staffDvoiceA = \absolute {
   s1*1/64
   c1*7/32 % bar 84, beat 1; tick 15936
   s1*1/32
-  g1*7/32 % bar 84, beat 2; tick 15984
+  g,1*7/32 % bar 84, beat 2; tick 15984
   s1*1/32
   c1*7/32 % bar 84, beat 3; tick 16032
   s1*1/32
@@ -2731,12 +2721,18 @@ staffDvoiceA = \absolute {
   s1*1/64
   d,1*7/64 % bar 107, beat 4.5; tick 20520
   s1*1/64
-  c1*3/4 % bar 108, beat 1; tick 20544
-  s1*1/4
-  c1*3/4 % bar 109, beat 1; tick 20736
-  s1*1/4
-  c1*3/4 % bar 110, beat 1; tick 20928
-  s1*1/4
+  c1*15/32 % bar 108, beat 1; tick 20544
+  s1*1/32
+  c1*15/32 % bar 108, beat 3; tick 20640
+  s1*1/32
+  c1*15/32 % bar 109, beat 1; tick 20736
+  s1*1/32
+  c1*15/32 % bar 109, beat 3; tick 20832
+  s1*1/32
+  c1*15/32 % bar 110, beat 1; tick 20928
+  s1*1/32
+  c,1*15/32 % bar 110, beat 3; tick 21024
+  s1*1/32
   c1*13/16 % bar 111, beat 1; tick 21120
   s1*3/16
   c1*13/16 % bar 112, beat 1; tick 21312
@@ -3009,20 +3005,16 @@ staffDvoiceA = \absolute {
   s1*1/32
   g,1*7/64 % bar 153, beat 4.5; tick 29352
   s1*1/64
-  d,1*15/32 % bar 154, beat 1; tick 29376
-  s1*1/32
-  a,1*15/32 % bar 154, beat 3; tick 29472
-  s1*1/32
-  bes,1*15/32 % bar 155, beat 1; tick 29568
-  s1*1/32
-  f1*15/32 % bar 155, beat 3; tick 29664
-  s1*1/32
-  c1*15/32 % bar 156, beat 1; tick 29760
-  s1*1/32
-  g1*15/32 % bar 156, beat 3; tick 29856
-  s1*1/32
-  c1*15/16 % bar 157, beat 1; tick 29952
+  d,1*15/16 % bar 154, beat 1; tick 29376
   s1*1/16
+  bes,1*15/16 % bar 155, beat 1; tick 29568
+  s1*1/16
+  c1*15/16 % bar 156, beat 1; tick 29760
+  s1*1/16
+  c,1*15/32 % bar 157, beat 1; tick 29952
+  s1*1/32
+  g,1*15/32 % bar 157, beat 3; tick 30048
+  s1*1/32
   <c, g,>1*7/64 % bar 158, beat 1; tick 30144
   s1*1/64
   c,1*7/32 % bar 158, beat 1.5; tick 30168
@@ -3119,10 +3111,10 @@ staffDvoiceA = \absolute {
   s1*1/32
   f,1*7/64 % bar 165, beat 4.5; tick 31656
   s1*1/64
-  g,1*3/4 % bar 166, beat 1; tick 31680
-  s1*1/4
-  g,1*3/4 % bar 167, beat 1; tick 31872
-  s1*1/4
+  g,1*3/32 % bar 166, beat 1; tick 31680
+  s1*29/32
+  g,1*15/16 % bar 167, beat 1; tick 31872
+  s1*1/16
   c1*7/32 % bar 168, beat 1; tick 32064
   s1*9/32
   c1*7/32 % bar 168, beat 3; tick 32160
@@ -3347,12 +3339,18 @@ staffDvoiceA = \absolute {
   s1*1/32
   ees,1*7/64 % bar 190, beat 4.5; tick 36456
   s1*1/64
-  d,1*3/4 % bar 191, beat 1; tick 36480
-  s1*1/4
-  c1*3/4 % bar 192, beat 1; tick 36672
-  s1*1/4
-  c1*3/4 % bar 193, beat 1; tick 36864
-  s1*1/4
+  d,1*15/32 % bar 191, beat 1; tick 36480
+  s1*1/32
+  d,1*15/32 % bar 191, beat 3; tick 36576
+  s1*1/32
+  c1*15/32 % bar 192, beat 1; tick 36672
+  s1*1/32
+  c1*15/32 % bar 192, beat 3; tick 36768
+  s1*1/32
+  c1*15/32 % bar 193, beat 1; tick 36864
+  s1*1/32
+  c1*15/32 % bar 193, beat 3; tick 36960
+  s1*1/32
   c1*31/32 % bar 194, beat 1; tick 37056
   s1*1/32
   d1*31/32 % bar 195, beat 1; tick 37248
@@ -3482,7 +3480,37 @@ staffEvoiceA = \absolute {
   f1*5/32 % bar 15, beat 1.5; tick 2712
   s1*15/32
   d'1*5/32 % bar 15, beat 4; tick 2832
-  s1*679/32
+  s1*83/32
+  g'1*7/32 % bar 18, beat 3; tick 3360
+  s1*1/32
+  c1*7/32 % bar 18, beat 4; tick 3408
+  s1*81/32
+  ees'1*7/32 % bar 21, beat 3; tick 3936
+  s1*1/32
+  g'1*7/32 % bar 21, beat 4; tick 3984
+  s1*81/32
+  d'1*7/32 % bar 24, beat 3; tick 4512
+  s1*1/32
+  g'1*7/32 % bar 24, beat 4; tick 4560
+  s1*9/32
+  a,1*7/32 % bar 25, beat 2; tick 4656
+  s1*1/32
+  d1*7/32 % bar 25, beat 3; tick 4704
+  s1*1/32
+  a,1*7/32 % bar 25, beat 4; tick 4752
+  s1*9/32
+  f1*7/32 % bar 26, beat 2; tick 4848
+  s1*1/32
+  bes1*7/32 % bar 26, beat 3; tick 4896
+  s1*1/32
+  f1*7/32 % bar 26, beat 4; tick 4944
+  s1*9/32
+  g1*7/32 % bar 27, beat 2; tick 5040
+  s1*1/32
+  c'1*7/32 % bar 27, beat 3; tick 5088
+  s1*1/32
+  g1*7/32 % bar 27, beat 4; tick 5136
+  s1*293/32
   g1*1/16 % bar 37, beat 1.5; tick 6936
   s1*3/16
   c'1*1/16 % bar 37, beat 2.5; tick 6984
@@ -3564,8 +3592,54 @@ staffEvoiceA = \absolute {
   f1*1/16 % bar 48, beat 3.5; tick 9144
   s1*3/16
   d'1*1/16 % bar 48, beat 4.5; tick 9192
-  s1*563/16
-  g1*1/16 % bar 84, beat 1.5; tick 15960
+  s1*193/16
+  g1*7/32 % bar 61, beat 1; tick 11520
+  s1*1/32
+  c'1*7/32 % bar 61, beat 2; tick 11568
+  s1*1/32
+  g1*7/32 % bar 61, beat 3; tick 11616
+  s1*1/32
+  ees1*7/32 % bar 61, beat 4; tick 11664
+  s1*1/32
+  g1*7/32 % bar 62, beat 1; tick 11712
+  s1*1/32
+  ees1*7/32 % bar 62, beat 2; tick 11760
+  s1*1/32
+  g1*7/32 % bar 62, beat 3; tick 11808
+  s1*1/32
+  c'1*7/32 % bar 62, beat 4; tick 11856
+  s1*81/32
+  g1*7/32 % bar 65, beat 3; tick 12384
+  s1*1/32
+  c1*7/32 % bar 65, beat 4; tick 12432
+  s1*81/32
+  ees'1*7/32 % bar 68, beat 3; tick 12960
+  s1*1/32
+  g1*7/32 % bar 68, beat 4; tick 13008
+  s1*81/32
+  d'1*7/32 % bar 71, beat 3; tick 13536
+  s1*1/32
+  g1*7/32 % bar 71, beat 4; tick 13584
+  s1*9/32
+  a,1*7/32 % bar 72, beat 2; tick 13680
+  s1*1/32
+  d1*7/32 % bar 72, beat 3; tick 13728
+  s1*1/32
+  a,1*7/32 % bar 72, beat 4; tick 13776
+  s1*9/32
+  f,1*7/32 % bar 73, beat 2; tick 13872
+  s1*1/32
+  bes,1*7/32 % bar 73, beat 3; tick 13920
+  s1*1/32
+  f,1*7/32 % bar 73, beat 4; tick 13968
+  s1*9/32
+  g,1*7/32 % bar 74, beat 2; tick 14064
+  s1*1/32
+  c1*7/32 % bar 74, beat 3; tick 14112
+  s1*1/32
+  g,1*7/32 % bar 74, beat 4; tick 14160
+  s1*293/32
+  g,1*1/16 % bar 84, beat 1.5; tick 15960
   s1*3/16
   c'1*1/16 % bar 84, beat 2.5; tick 16008
   s1*3/16
@@ -3575,19 +3649,19 @@ staffEvoiceA = \absolute {
   s1*3/16
   g1*1/16 % bar 85, beat 1.5; tick 16152
   s1*3/16
-  c'1*1/16 % bar 85, beat 2.5; tick 16200
+  c1*1/16 % bar 85, beat 2.5; tick 16200
   s1*3/16
-  g1*1/16 % bar 85, beat 3.5; tick 16248
+  g,1*1/16 % bar 85, beat 3.5; tick 16248
   s1*7/16
   g1*1/16 % bar 86, beat 1.5; tick 16344
   s1*3/16
-  c'1*1/16 % bar 86, beat 2.5; tick 16392
-  s1*3/16
-  g1*1/16 % bar 86, beat 3.5; tick 16440
-  s1*3/16
-  ees'1*1/16 % bar 86, beat 4.5; tick 16488
-  s1*3/16
-  g1*1/16 % bar 87, beat 1.5; tick 16536
+  c1*1/16 % bar 86, beat 2.5; tick 16392
+  s1*1/16
+  g,1*7/32 % bar 86, beat 3; tick 16416
+  s1*1/32
+  c1*7/32 % bar 86, beat 4; tick 16464
+  s1*5/32
+  g,1*1/16 % bar 87, beat 1.5; tick 16536
   s1*3/16
   c'1*1/16 % bar 87, beat 2.5; tick 16584
   s1*3/16
@@ -3597,23 +3671,23 @@ staffEvoiceA = \absolute {
   s1*3/16
   aes1*1/16 % bar 88, beat 1.5; tick 16728
   s1*3/16
-  c'1*1/16 % bar 88, beat 2.5; tick 16776
+  c''1*1/16 % bar 88, beat 2.5; tick 16776
   s1*3/16
-  aes1*1/16 % bar 88, beat 3.5; tick 16824
+  aes,1*1/16 % bar 88, beat 3.5; tick 16824
   s1*7/16
-  g1*1/16 % bar 89, beat 1.5; tick 16920
+  g'1*1/16 % bar 89, beat 1.5; tick 16920
   s1*3/16
-  c'1*1/16 % bar 89, beat 2.5; tick 16968
-  s1*3/16
-  g1*1/16 % bar 89, beat 3.5; tick 17016
-  s1*3/16
-  ees'1*1/16 % bar 89, beat 4.5; tick 17064
-  s1*3/16
-  f1*1/16 % bar 90, beat 1.5; tick 17112
+  c''1*1/16 % bar 89, beat 2.5; tick 16968
+  s1*1/16
+  g'1*7/32 % bar 89, beat 3; tick 16992
+  s1*1/32
+  c,1*7/32 % bar 89, beat 4; tick 17040
+  s1*5/32
+  f'1*1/16 % bar 90, beat 1.5; tick 17112
   s1*3/16
   aes1*1/16 % bar 90, beat 2.5; tick 17160
   s1*3/16
-  f1*1/16 % bar 90, beat 3.5; tick 17208
+  f'1*1/16 % bar 90, beat 3.5; tick 17208
   s1*3/16
   c'1*1/16 % bar 90, beat 4.5; tick 17256
   s1*3/16
@@ -3621,16 +3695,18 @@ staffEvoiceA = \absolute {
   s1*3/16
   c'1*1/16 % bar 91, beat 2.5; tick 17352
   s1*3/16
-  aes1*1/16 % bar 91, beat 3.5; tick 17400
+  aes,1*1/16 % bar 91, beat 3.5; tick 17400
   s1*3/16
   ees'1*1/16 % bar 91, beat 4.5; tick 17448
   s1*3/16
-  g1*1/16 % bar 92, beat 1.5; tick 17496
+  g'1*1/16 % bar 92, beat 1.5; tick 17496
   s1*3/16
   c'1*1/16 % bar 92, beat 2.5; tick 17544
-  s1*3/16
-  g1*1/16 % bar 92, beat 3.5; tick 17592
-  s1*7/16
+  s1*1/16
+  ees1*7/32 % bar 92, beat 3; tick 17568
+  s1*1/32
+  g,1*7/32 % bar 92, beat 4; tick 17616
+  s1*5/32
   aes1*1/16 % bar 93, beat 1.5; tick 17688
   s1*3/16
   c'1*1/16 % bar 93, beat 2.5; tick 17736
@@ -3639,22 +3715,46 @@ staffEvoiceA = \absolute {
   s1*3/16
   d'1*1/16 % bar 93, beat 4.5; tick 17832
   s1*3/16
-  f1*1/16 % bar 94, beat 1.5; tick 17880
+  f'1*1/16 % bar 94, beat 1.5; tick 17880
   s1*3/16
   aes1*1/16 % bar 94, beat 2.5; tick 17928
   s1*3/16
-  f1*1/16 % bar 94, beat 3.5; tick 17976
+  f'1*1/16 % bar 94, beat 3.5; tick 17976
   s1*3/16
-  c'1*1/16 % bar 94, beat 4.5; tick 18024
+  c''1*1/16 % bar 94, beat 4.5; tick 18024
   s1*3/16
   f1*1/16 % bar 95, beat 1.5; tick 18072
   s1*3/16
-  b1*1/16 % bar 95, beat 2.5; tick 18120
-  s1*3/16
-  f1*1/16 % bar 95, beat 3.5; tick 18168
-  s1*3/16
-  d'1*1/16 % bar 95, beat 4.5; tick 18216
-  s1*249/16
+  b,1*1/16 % bar 95, beat 2.5; tick 18120
+  s1*1/16
+  b,1*7/32 % bar 95, beat 3; tick 18144
+  s1*1/32
+  d,1*7/32 % bar 95, beat 4; tick 18192
+  s1*385/32
+  g1*7/32 % bar 108, beat 1; tick 20544
+  s1*1/32
+  c'1*7/32 % bar 108, beat 2; tick 20592
+  s1*1/32
+  g1*7/32 % bar 108, beat 3; tick 20640
+  s1*1/32
+  ees1*7/32 % bar 108, beat 4; tick 20688
+  s1*1/32
+  g,1*7/32 % bar 109, beat 1; tick 20736
+  s1*1/32
+  ees,1*7/32 % bar 109, beat 2; tick 20784
+  s1*1/32
+  g,1*7/32 % bar 109, beat 3; tick 20832
+  s1*1/32
+  c'1*7/32 % bar 109, beat 4; tick 20880
+  s1*1/32
+  g1*7/32 % bar 110, beat 1; tick 20928
+  s1*1/32
+  ees,1*7/32 % bar 110, beat 2; tick 20976
+  s1*1/32
+  g1*7/32 % bar 110, beat 3; tick 21024
+  s1*1/32
+  ees1*7/32 % bar 110, beat 4; tick 21072
+  s1*17/32
   ees'1*7/32 % bar 111, beat 3; tick 21216
   s1*1/32
   c'1*7/32 % bar 111, beat 4; tick 21264
@@ -3711,134 +3811,71 @@ staffEvoiceA = \absolute {
   s1*1/32
   b1*7/32 % bar 124, beat 4; tick 23760
   s1*449/32
-  g'1*3/32 % bar 139, beat 1; tick 26496
-  s1*1/32
-  c''1*3/32 % bar 139, beat 1.5; tick 26520
-  s1*1/32
-  ees''1*3/32 % bar 139, beat 2; tick 26544
-  s1*1/32
-  c''1*3/32 % bar 139, beat 2.5; tick 26568
-  s1*1/32
-  ges'1*3/32 % bar 139, beat 3; tick 26592
-  s1*1/32
-  c''1*3/32 % bar 139, beat 3.5; tick 26616
-  s1*1/32
-  ees''1*3/32 % bar 139, beat 4; tick 26640
-  s1*1/32
-  c''1*3/32 % bar 139, beat 4.5; tick 26664
-  s1*1/32
-  g'1*3/32 % bar 140, beat 1; tick 26688
-  s1*1/32
-  c''1*3/32 % bar 140, beat 1.5; tick 26712
-  s1*1/32
-  ees''1*3/32 % bar 140, beat 2; tick 26736
-  s1*1/32
-  c''1*3/32 % bar 140, beat 2.5; tick 26760
-  s1*1/32
-  g''1*3/32 % bar 140, beat 3; tick 26784
-  s1*1/32
-  c''1*3/32 % bar 140, beat 3.5; tick 26808
-  s1*1/32
-  d''1*3/32 % bar 140, beat 4; tick 26832
-  s1*1/32
-  c''1*3/32 % bar 140, beat 4.5; tick 26856
-  s1*1/32
-  g'1*3/32 % bar 141, beat 1; tick 26880
-  s1*1/32
-  c''1*3/32 % bar 141, beat 1.5; tick 26904
-  s1*1/32
-  ees''1*3/32 % bar 141, beat 2; tick 26928
-  s1*1/32
-  c''1*3/32 % bar 141, beat 2.5; tick 26952
-  s1*1/32
-  bes'1*3/32 % bar 141, beat 3; tick 26976
-  s1*1/32
-  ees''1*3/32 % bar 141, beat 3.5; tick 27000
-  s1*1/32
-  g''1*3/32 % bar 141, beat 4; tick 27024
-  s1*1/32
-  ees''1*3/32 % bar 141, beat 4.5; tick 27048
-  s1*1/32
-  g'1*3/32 % bar 142, beat 1; tick 27072
-  s1*1/32
-  d''1*3/32 % bar 142, beat 1.5; tick 27096
-  s1*1/32
-  g''1*3/32 % bar 142, beat 2; tick 27120
-  s1*1/32
-  ees''1*3/32 % bar 142, beat 2.5; tick 27144
-  s1*1/32
-  c''1*3/32 % bar 142, beat 3; tick 27168
-  s1*1/32
-  bes'1*3/32 % bar 142, beat 3.5; tick 27192
-  s1*1/32
-  ees''1*3/32 % bar 142, beat 4; tick 27216
-  s1*1/32
-  c''1*3/32 % bar 142, beat 4.5; tick 27240
-  s1*1/32
-  c''1*1/32 % bar 143, beat 1; tick 27264
-  s1*1/32
-  ees''1*1/32 % bar 143, beat 1.25; tick 27276
-  s1*1/32
-  g''1*1/32 % bar 143, beat 1.5; tick 27288
-  s1*1/32
-  c'''1*1/32 % bar 143, beat 1.75; tick 27300
-  s1*1/32
-  ees'''1*1/32 % bar 143, beat 2; tick 27312
-  s1*1/32
-  c'''1*1/32 % bar 143, beat 2.25; tick 27324
-  s1*1/32
-  g''1*1/32 % bar 143, beat 2.5; tick 27336
-  s1*1/32
-  ees''1*1/32 % bar 143, beat 2.75; tick 27348
-  s1*1/32
-  f'1*1/32 % bar 143, beat 3; tick 27360
-  s1*1/32
-  aes'1*1/32 % bar 143, beat 3.25; tick 27372
-  s1*1/32
-  c''1*1/32 % bar 143, beat 3.5; tick 27384
-  s1*1/32
-  f''1*1/32 % bar 143, beat 3.75; tick 27396
-  s1*1/32
-  aes''1*1/32 % bar 143, beat 4; tick 27408
-  s1*1/32
-  f''1*1/32 % bar 143, beat 4.25; tick 27420
-  s1*1/32
-  c''1*1/32 % bar 143, beat 4.5; tick 27432
-  s1*1/32
-  aes'1*1/32 % bar 143, beat 4.75; tick 27444
-  s1*1/32
-  c'1*1/32 % bar 144, beat 1; tick 27456
-  s1*1/32
-  ees'1*1/32 % bar 144, beat 1.25; tick 27468
-  s1*1/32
-  g'1*1/32 % bar 144, beat 1.5; tick 27480
-  s1*1/32
-  c''1*1/32 % bar 144, beat 1.75; tick 27492
-  s1*1/32
-  ees''1*1/32 % bar 144, beat 2; tick 27504
-  s1*1/32
-  c''1*1/32 % bar 144, beat 2.25; tick 27516
-  s1*1/32
-  g'1*1/32 % bar 144, beat 2.5; tick 27528
-  s1*1/32
-  ees'1*1/32 % bar 144, beat 2.75; tick 27540
-  s1*1/32
-  f1*1/32 % bar 144, beat 3; tick 27552
-  s1*1/32
-  aes1*1/32 % bar 144, beat 3.25; tick 27564
-  s1*1/32
-  c'1*1/32 % bar 144, beat 3.5; tick 27576
-  s1*1/32
-  f'1*1/32 % bar 144, beat 3.75; tick 27588
-  s1*1/32
-  aes'1*1/32 % bar 144, beat 4; tick 27600
-  s1*1/32
-  f'1*1/32 % bar 144, beat 4.25; tick 27612
-  s1*1/32
-  c'1*1/32 % bar 144, beat 4.5; tick 27624
-  s1*1/32
-  aes1*1/32 % bar 144, beat 4.75; tick 27636
-  s1*73/32
+  g'1*1/8 % bar 139, beat 1; tick 26496
+  c''1*1/8 % bar 139, beat 1.5; tick 26520
+  ees''1*1/8 % bar 139, beat 2; tick 26544
+  c''1*1/8 % bar 139, beat 2.5; tick 26568
+  ges'1*1/8 % bar 139, beat 3; tick 26592
+  c''1*1/8 % bar 139, beat 3.5; tick 26616
+  ees''1*1/8 % bar 139, beat 4; tick 26640
+  c''1*1/8 % bar 139, beat 4.5; tick 26664
+  g'1*1/8 % bar 140, beat 1; tick 26688
+  c''1*1/8 % bar 140, beat 1.5; tick 26712
+  ees''1*1/8 % bar 140, beat 2; tick 26736
+  c''1*1/8 % bar 140, beat 2.5; tick 26760
+  g''1*1/8 % bar 140, beat 3; tick 26784
+  c''1*1/8 % bar 140, beat 3.5; tick 26808
+  d''1*1/8 % bar 140, beat 4; tick 26832
+  c''1*1/8 % bar 140, beat 4.5; tick 26856
+  g'1*1/8 % bar 141, beat 1; tick 26880
+  c''1*1/8 % bar 141, beat 1.5; tick 26904
+  ees''1*1/8 % bar 141, beat 2; tick 26928
+  c''1*1/8 % bar 141, beat 2.5; tick 26952
+  bes'1*1/8 % bar 141, beat 3; tick 26976
+  ees''1*1/8 % bar 141, beat 3.5; tick 27000
+  g''1*1/8 % bar 141, beat 4; tick 27024
+  ees''1*1/8 % bar 141, beat 4.5; tick 27048
+  g'1*1/8 % bar 142, beat 1; tick 27072
+  d''1*1/8 % bar 142, beat 1.5; tick 27096
+  g''1*1/8 % bar 142, beat 2; tick 27120
+  ees''1*1/8 % bar 142, beat 2.5; tick 27144
+  c''1*1/8 % bar 142, beat 3; tick 27168
+  bes'1*1/8 % bar 142, beat 3.5; tick 27192
+  ees''1*1/8 % bar 142, beat 4; tick 27216
+  c''1*1/8 % bar 142, beat 4.5; tick 27240
+  c''1*1/16 % bar 143, beat 1; tick 27264
+  ees''1*1/16 % bar 143, beat 1.25; tick 27276
+  g''1*1/16 % bar 143, beat 1.5; tick 27288
+  c'''1*1/16 % bar 143, beat 1.75; tick 27300
+  ees'''1*1/16 % bar 143, beat 2; tick 27312
+  c'''1*1/16 % bar 143, beat 2.25; tick 27324
+  g''1*1/16 % bar 143, beat 2.5; tick 27336
+  ees''1*1/16 % bar 143, beat 2.75; tick 27348
+  f'1*1/16 % bar 143, beat 3; tick 27360
+  aes'1*1/16 % bar 143, beat 3.25; tick 27372
+  c''1*1/16 % bar 143, beat 3.5; tick 27384
+  f''1*1/16 % bar 143, beat 3.75; tick 27396
+  aes''1*1/16 % bar 143, beat 4; tick 27408
+  f''1*1/16 % bar 143, beat 4.25; tick 27420
+  c''1*1/16 % bar 143, beat 4.5; tick 27432
+  aes'1*1/16 % bar 143, beat 4.75; tick 27444
+  c'1*1/16 % bar 144, beat 1; tick 27456
+  ees'1*1/16 % bar 144, beat 1.25; tick 27468
+  g'1*1/16 % bar 144, beat 1.5; tick 27480
+  c''1*1/16 % bar 144, beat 1.75; tick 27492
+  ees''1*1/16 % bar 144, beat 2; tick 27504
+  c''1*1/16 % bar 144, beat 2.25; tick 27516
+  g'1*1/16 % bar 144, beat 2.5; tick 27528
+  ees'1*1/16 % bar 144, beat 2.75; tick 27540
+  f1*1/16 % bar 144, beat 3; tick 27552
+  aes1*1/16 % bar 144, beat 3.25; tick 27564
+  c'1*1/16 % bar 144, beat 3.5; tick 27576
+  f'1*1/16 % bar 144, beat 3.75; tick 27588
+  aes'1*1/16 % bar 144, beat 4; tick 27600
+  f'1*1/16 % bar 144, beat 4.25; tick 27612
+  c'1*1/16 % bar 144, beat 4.5; tick 27624
+  aes1*1/16 % bar 144, beat 4.75; tick 27636
+  s1*9/4
   c'''1*3/32 % bar 147, beat 2; tick 28080
   s1*1/32
   bes''1*3/32 % bar 147, beat 2.5; tick 28104
@@ -3888,15 +3925,38 @@ staffEvoiceA = \absolute {
   g''1*1/32 % bar 153, beat 4.5; tick 29352
   s1*1/32
   g''1*1/32 % bar 153, beat 4.75; tick 29364
-  s1*121/32
-  ees'1*1/32 % bar 157, beat 4; tick 30096
+  s1*9/32
+  a,1*7/32 % bar 154, beat 2; tick 29424
   s1*1/32
-  g'1*1/32 % bar 157, beat 4.25; tick 30108
+  d1*7/32 % bar 154, beat 3; tick 29472
   s1*1/32
-  c''1*1/32 % bar 157, beat 4.5; tick 30120
+  a,1*7/32 % bar 154, beat 4; tick 29520
+  s1*9/32
+  f1*7/32 % bar 155, beat 2; tick 29616
   s1*1/32
-  g''1*1/32 % bar 157, beat 4.75; tick 30132
-  s1*57/32
+  bes1*7/32 % bar 155, beat 3; tick 29664
+  s1*1/32
+  f1*7/32 % bar 155, beat 4; tick 29712
+  s1*9/32
+  g1*7/32 % bar 156, beat 2; tick 29808
+  s1*1/32
+  c'1*7/32 % bar 156, beat 3; tick 29856
+  s1*1/32
+  g1*7/32 % bar 156, beat 4; tick 29904
+  s1*1/32
+  c1*1/8 % bar 157, beat 1; tick 29952
+  ees1*1/8 % bar 157, beat 1.5; tick 29976
+  g1*1/8 % bar 157, beat 2; tick 30000
+  c'1*1/8 % bar 157, beat 2.5; tick 30024
+  c1*1/16 % bar 157, beat 3; tick 30048
+  ees1*1/16 % bar 157, beat 3.25; tick 30060
+  g1*1/16 % bar 157, beat 3.5; tick 30072
+  c'1*1/16 % bar 157, beat 3.75; tick 30084
+  ees'1*1/16 % bar 157, beat 4; tick 30096
+  g'1*1/16 % bar 157, beat 4.25; tick 30108
+  c''1*1/16 % bar 157, beat 4.5; tick 30120
+  g''1*1/16 % bar 157, beat 4.75; tick 30132
+  s1*7/4
   c'''1*3/32 % bar 159, beat 4; tick 30480
   s1*1/32
   c'''1*3/32 % bar 159, beat 4.5; tick 30504
@@ -3904,7 +3964,28 @@ staffEvoiceA = \absolute {
   c'''1*3/32 % bar 163, beat 4; tick 31248
   s1*1/32
   ees'''1*3/32 % bar 163, beat 4.5; tick 31272
-  s1*129/32
+  s1*69/32
+  c'1*1/16 % bar 166, beat 1.5; tick 31704
+  g'1*1/16 % bar 166, beat 1.75; tick 31716
+  bes'1*1/16 % bar 166, beat 2; tick 31728
+  d''1*13/192 % bar 166, beat 2.25; tick 31740
+  s1*11/192
+  bes'1*1/16 % bar 166, beat 2.75; tick 31764
+  c''1*1/16 % bar 166, beat 3; tick 31776
+  bes'1*1/16 % bar 166, beat 3.25; tick 31788
+  aes'1*1/16 % bar 166, beat 3.5; tick 31800
+  g'1*1/16 % bar 166, beat 3.75; tick 31812
+  f'1*1/16 % bar 166, beat 4; tick 31824
+  ees'1*1/16 % bar 166, beat 4.25; tick 31836
+  d'1*1/16 % bar 166, beat 4.5; tick 31848
+  c'1*1/16 % bar 166, beat 4.75; tick 31860
+  bes1*1/8 % bar 167, beat 1; tick 31872
+  aes1*1/16 % bar 167, beat 1.5; tick 31896
+  g1*1/16 % bar 167, beat 1.75; tick 31908
+  f1*1/8 % bar 167, beat 2; tick 31920
+  ees1*1/16 % bar 167, beat 2.5; tick 31944
+  f1*1/16 % bar 167, beat 2.75; tick 31956
+  g1*1/2 % bar 167, beat 3; tick 31968
   c''1*3/32 % bar 168, beat 1; tick 32064
   s1*1/32
   g''1*3/32 % bar 168, beat 1.5; tick 32088
@@ -4044,6 +4125,30 @@ staffEvoiceA = \absolute {
   f''1*3/32 % bar 179, beat 3.5; tick 34296
   s1*5/32
   b'1*3/32 % bar 179, beat 4.5; tick 34344
+  s1*353/32
+  a,1*7/32 % bar 191, beat 1; tick 36480
+  s1*1/32
+  d1*7/32 % bar 191, beat 2; tick 36528
+  s1*1/32
+  ges1*7/32 % bar 191, beat 3; tick 36576
+  s1*1/32
+  a1*7/32 % bar 191, beat 4; tick 36624
+  s1*1/32
+  g1*7/32 % bar 192, beat 1; tick 36672
+  s1*1/32
+  c'1*7/32 % bar 192, beat 2; tick 36720
+  s1*1/32
+  g1*7/32 % bar 192, beat 3; tick 36768
+  s1*1/32
+  ees1*7/32 % bar 192, beat 4; tick 36816
+  s1*1/32
+  g1*7/32 % bar 193, beat 1; tick 36864
+  s1*1/32
+  ees1*7/32 % bar 193, beat 2; tick 36912
+  s1*1/32
+  g1*7/32 % bar 193, beat 3; tick 36960
+  s1*1/32
+  c'1*7/32 % bar 193, beat 4; tick 37008
 }
 
 staffEvoiceB = \absolute {
@@ -4107,6 +4212,22 @@ staffEvoiceB = \absolute {
   b1*5/32 % bar 15, beat 2; tick 2736
   s1*15/32
   f1*3/32 % bar 15, beat 4.5; tick 2856
+  s1*2261/32
+  g1*1/16 % bar 86, beat 3.5; tick 16440
+  s1*3/16
+  ees'1*1/16 % bar 86, beat 4.5; tick 16488
+  s1*43/16
+  c1*1/16 % bar 89, beat 3.5; tick 17016
+  s1*3/16
+  ees'1*1/16 % bar 89, beat 4.5; tick 17064
+  s1*43/16
+  g'1*1/16 % bar 92, beat 3.5; tick 17592
+  s1*47/16
+  f1*1/16 % bar 95, beat 3.5; tick 18168
+  s1*3/16
+  d''1*1/16 % bar 95, beat 4.5; tick 18216
+  s1*1127/16
+  c''1*1/16 % bar 166, beat 2.5; tick 31752
 }
 
 \score {

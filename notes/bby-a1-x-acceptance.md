@@ -46,3 +46,28 @@ recognizable. Repeated delayed/offbeat replies elsewhere are used selectively.
 These revisions await composer audition. Accepted continuous v5 and X1 hybrid
 v2 remain recoverable at commit `09c7c1594e27e87c0eec986fdcc2285839a315cd`;
 their existing audio files are retained locally.
+
+## Continuous v7 / hybrid v4 direction
+
+The composer reported that several loud statements suddenly lost too much
+accompaniment through sustained notes, including X1 near 1:35 and the tail near
+1:50. Keep intentionally quiet statements, but avoid prolonged unintended drops
+in active transitions across both editions. Moving inner notes and stronger
+support now carry those bars; keep the prior restrained pedal/release settings.
+
+The composer also invited original A1 fast scales/runs in suitable transitions
+in both X and X1. Restore the full handoff at bar 157 and the original scalar
+turn at bars 166–167; retain and reconnect the existing runs at bars 139–144.
+The original A1 source supplies the notes and rhythms.
+
+For X1, lower **only the higher second-repeat melody at approximately 2:03–2:41,
+bars 84–110**, by one octave. The composer explicitly selected this scope rather
+than also lowering the already-low opening at 1:34. Sharing the melody between
+the hands is allowed; surrounding harmony must leave the lower line audible.
+
+The short G–G–C recollection near 3:15 is too fast in both editions. Bars 125–138
+now remain at 112–118 BPM, comparable to Scarlet Scarf. The run transition at
+139–144 gathers pace into the existing return tempo. These timing changes shift
+later timestamps; they do not speed up the previously slowed X1 third return.
+
+Continuous v7 and hybrid v4 are composer-requested revisions awaiting audition.

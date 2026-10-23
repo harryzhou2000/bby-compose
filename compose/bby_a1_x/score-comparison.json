@@ -1,56 +1,197 @@
 {
-  "revision": "continuous-v6",
-  "score_sha256": "a12440fc5d2d555429a0f3fe0f1d4c5300753f84694872f69d45f7ee4d092ff5",
-  "performance_sha256": "b8a2cc8c9ed7af9e846bcf01218afef7c511bee6e539bc1621f5a8289a19fb20",
-  "notes": 1714,
-  "melody_notes_preserved": 439,
-  "melody_pitch_onset_duration_multiset_identical": true,
-  "tempo_unchanged": true,
+  "revision": "continuous-v7",
+  "previous_revision": "continuous-v6",
+  "notes": 1795,
+  "score_sha256": "d7e2442294fae3fad2c34ac2b1940eb7e5a20732d2ec1c93fe33bdaef5513bd8",
+  "performance_sha256": "763729ebcf6f37aa21af8be6d12b19dd22e0cdf3d86252c0dd99b8c625e81a02",
+  "all_439_main_note_onsets_and_durations_preserved": true,
+  "main_notes_lowered_one_octave": 0,
+  "octave_scope_bars": [],
+  "all_other_main_pitches_preserved": true,
   "exact_compiled_note_velocity_multiset_match": true,
+  "unchanged_note_events_and_touch": [
+    "Prelude",
+    "Scarlet Scarf",
+    "Coda"
+  ],
+  "tempo_outside_bars_125_to_144_preserved": true,
+  "recollection_bpm": [
+    116,
+    116,
+    114,
+    112,
+    116,
+    116,
+    114,
+    112,
+    118,
+    118,
+    118,
+    116,
+    116,
+    112
+  ],
+  "third_return_bpm": 166,
+  "next_march_bpm": 164,
+  "restored_A1_runs": [
+    {
+      "bars": [
+        139,
+        144
+      ],
+      "source_parts": [
+        "Right"
+      ],
+      "notes": 64,
+      "pitch_onset_duration_matches_A1": true,
+      "start_seconds": 234.25444849999997
+    },
+    {
+      "bars": [
+        157,
+        157
+      ],
+      "source_parts": [
+        "Left",
+        "Right"
+      ],
+      "notes": 12,
+      "pitch_onset_duration_matches_A1": true,
+      "start_seconds": 261.6264519999999
+    },
+    {
+      "bars": [
+        166,
+        166
+      ],
+      "source_parts": [
+        "Right"
+      ],
+      "notes": 14,
+      "pitch_onset_duration_matches_A1": true,
+      "start_seconds": 275.126361
+    },
+    {
+      "bars": [
+        167,
+        167
+      ],
+      "source_parts": [
+        "Left"
+      ],
+      "notes": 7,
+      "pitch_onset_duration_matches_A1": true,
+      "start_seconds": 276.70530499999995
+    }
+  ],
   "duplicate_simultaneous_keys": 0,
   "overlapping_same_key_notes": 0,
-  "coda_note_events_and_touch_preserved": true,
-  "short_melodic_run_notes_preserved": 47,
   "simultaneous_attack_span_exceptions": [
     9024,
     18048,
     26304
   ],
-  "maximum_simultaneous_attacks": 4,
-  "reach_screen_limit": "Simultaneous attacks split into two hands of at most five notes, each within an octave; not a complete sustained-hand or fingering proof.",
-  "mp_mf_notes": 1688,
+  "reach_screen_limit": "Two simultaneous groups of at most five notes, each within an octave; not a full fingering proof. Run at 166 uses left-hand handoff after opening bass release.",
+  "mp_mf_notes": 1769,
+  "mp_mf_fraction": 0.9855153203342618,
   "outside_mp_mf_notes": 26,
-  "mp_mf_fraction": 0.9848308051341891,
-  "connected_transition_tails": [
+  "sections": [
     {
-      "bars": [
-        25,
-        27
-      ],
-      "start_seconds": 46.9568915,
-      "guide": "F#-F-Eb",
-      "guide_hold_beats": 3.75
+      "bar": 1,
+      "seconds": 0.0
     },
     {
-      "bars": [
-        72,
-        74
-      ],
-      "start_seconds": 116.97627800000001,
-      "guide": "F#-F-Eb",
-      "guide_hold_beats": 3.75
+      "bar": 16,
+      "seconds": 33.095296000000005
     },
     {
-      "bars": [
-        154,
-        156
-      ],
-      "start_seconds": 249.3954970000001,
-      "guide": "F#-F-Eb",
-      "guide_hold_beats": 3.75
+      "bar": 25,
+      "seconds": 46.9568915
+    },
+    {
+      "bar": 28,
+      "seconds": 51.587727
+    },
+    {
+      "bar": 49,
+      "seconds": 82.3612425
+    },
+    {
+      "bar": 61,
+      "seconds": 99.6748825
+    },
+    {
+      "bar": 63,
+      "seconds": 103.1146825
+    },
+    {
+      "bar": 72,
+      "seconds": 116.97627800000001
+    },
+    {
+      "bar": 75,
+      "seconds": 121.6071135
+    },
+    {
+      "bar": 84,
+      "seconds": 134.9547415
+    },
+    {
+      "bar": 96,
+      "seconds": 152.98409250000003
+    },
+    {
+      "bar": 108,
+      "seconds": 170.29773250000005
+    },
+    {
+      "bar": 111,
+      "seconds": 175.78257650000006
+    },
+    {
+      "bar": 125,
+      "seconds": 205.09988850000005
+    },
+    {
+      "bar": 139,
+      "seconds": 234.25444849999997
+    },
+    {
+      "bar": 145,
+      "seconds": 243.91040449999997
+    },
+    {
+      "bar": 154,
+      "seconds": 256.94965049999996
+    },
+    {
+      "bar": 157,
+      "seconds": 261.6264519999999
+    },
+    {
+      "bar": 158,
+      "seconds": 263.3911559999999
+    },
+    {
+      "bar": 166,
+      "seconds": 275.126361
+    },
+    {
+      "bar": 168,
+      "seconds": 278.47000899999995
+    },
+    {
+      "bar": 180,
+      "seconds": 296.51721899999984
+    },
+    {
+      "bar": 191,
+      "seconds": 313.0085364999998
+    },
+    {
+      "bar": 194,
+      "seconds": 319.1344084999998
     }
   ],
-  "listening_status": "Score and production checks only; revised editions await composer audition.",
-  "all_main_melody_touch_unchanged": true,
-  "accepted_prelude_all_notes_touch_unchanged": true
+  "listening_status": "Technical score and render checks; new editions await composer audition."
 }

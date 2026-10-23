@@ -17,7 +17,7 @@ from bby_compose.production import sha256
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'instruments/piano-in-162/sfz-custom'
-DESTINATION = ROOT / 'build/instruments/bby_a1_x-continuous-v6'
+DESTINATION = ROOT / 'build/instruments/bby_a1_x-continuous-v7'
 LAYERS = ['pianissimo', 'piano', 'mezzopiano', 'mezzoforte', 'forte']
 # The broad central range is exclusively mp--mf. Higher velocities retain mf
 # until 78; only the final crest reaches a small amount of the forte recording.

@@ -1,0 +1,944 @@
+{
+  "title": "BBY A1 X1 \u2014 Marcia ibrida",
+  "based_on": "../bby_a1_x/bby_a1_x.ly",
+  "source_performance_sha256": "0035c78c497cc26aec1c1f02cf4832656c8c8f2d6031bfe9b5f7850a836d7a24",
+  "intent": "Original X prelude flow; Eb motif emphasis; human, full-bodied bass support; clearly projected Scarlet Scarf; connected D-Bb-C transitions and fewer repeated offbeat chord answers",
+  "bars": 202,
+  "notes": 2830,
+  "source_x_notes": 1738,
+  "melody_notes": 439,
+  "melody_pitch_onset_duration_multiset_unchanged": true,
+  "parts": [
+    {
+      "name": "Cantabile",
+      "midi_channels": [
+        0,
+        1
+      ],
+      "notes": 439
+    },
+    {
+      "name": "Melody harmony",
+      "midi_channels": [
+        2
+      ],
+      "notes": 793
+    },
+    {
+      "name": "Inner voice",
+      "midi_channels": [
+        3,
+        4,
+        5
+      ],
+      "notes": 365
+    },
+    {
+      "name": "Bass",
+      "midi_channels": [
+        6
+      ],
+      "notes": 866
+    },
+    {
+      "name": "Filigree",
+      "midi_channels": [
+        7,
+        8
+      ],
+      "notes": 367
+    }
+  ],
+  "sections": {
+    "1": "Prelude: accepted X melody and lower flowing arpeggios",
+    "16": "First call: chordal, clearly projected",
+    "28": "March: firm bass, buoyant answers",
+    "37": "Chorus: open, flowing above the pulse",
+    "49": "First crest: selective octave weight",
+    "63": "Second statement: tenor in bright octaves",
+    "75": "Broad syncopated riff, warm bass support",
+    "84": "Chorus: widening colour",
+    "96": "Second crest: 3+3+2 accents under chordal song",
+    "111": "Scarlet Scarf: projected melody above restrained inner harmony",
+    "125": "The call returns: regain the tread",
+    "139": "Transition: light call and response",
+    "145": "Third return: broad hybrid riff, 152 BPM",
+    "158": "Upper melody: full chords, measured tread",
+    "168": "Hand exchange: reinforced tenor and treble ostinato",
+    "180": "Final statement: heavy riff with broad singing chords",
+    "188": "Final crest: strongest pulse",
+    "194": "Coda: receding warmth",
+    "201": "Morendo"
+  },
+  "tempo_anchors": [
+    [
+      1,
+      120
+    ],
+    [
+      4,
+      124
+    ],
+    [
+      8,
+      128
+    ],
+    [
+      11,
+      120
+    ],
+    [
+      13,
+      116
+    ],
+    [
+      15,
+      112
+    ],
+    [
+      16,
+      172
+    ],
+    [
+      28,
+      180
+    ],
+    [
+      37,
+      176
+    ],
+    [
+      49,
+      180
+    ],
+    [
+      59,
+      176
+    ],
+    [
+      61,
+      160
+    ],
+    [
+      62,
+      144
+    ],
+    [
+      63,
+      168
+    ],
+    [
+      75,
+      176
+    ],
+    [
+      84,
+      172
+    ],
+    [
+      96,
+      180
+    ],
+    [
+      106,
+      176
+    ],
+    [
+      108,
+      160
+    ],
+    [
+      109,
+      144
+    ],
+    [
+      110,
+      128
+    ],
+    [
+      111,
+      118
+    ],
+    [
+      115,
+      118
+    ],
+    [
+      119,
+      120
+    ],
+    [
+      123,
+      112
+    ],
+    [
+      124,
+      108
+    ],
+    [
+      125,
+      168
+    ],
+    [
+      133,
+      172
+    ],
+    [
+      139,
+      164
+    ],
+    [
+      145,
+      152
+    ],
+    [
+      154,
+      149
+    ],
+    [
+      156,
+      142
+    ],
+    [
+      157,
+      128
+    ],
+    [
+      158,
+      156
+    ],
+    [
+      166,
+      149
+    ],
+    [
+      167,
+      132
+    ],
+    [
+      168,
+      160
+    ],
+    [
+      174,
+      164
+    ],
+    [
+      180,
+      166
+    ],
+    [
+      186,
+      166
+    ],
+    [
+      188,
+      162
+    ],
+    [
+      190,
+      151
+    ],
+    [
+      191,
+      148
+    ],
+    [
+      192,
+      132
+    ],
+    [
+      193,
+      112
+    ],
+    [
+      194,
+      100
+    ],
+    [
+      196,
+      100
+    ],
+    [
+      197,
+      96
+    ],
+    [
+      199,
+      88
+    ],
+    [
+      200,
+      80
+    ],
+    [
+      201,
+      68
+    ],
+    [
+      202,
+      60
+    ]
+  ],
+  "styles": {
+    "1": "prelude",
+    "2": "prelude",
+    "3": "prelude",
+    "4": "prelude",
+    "5": "prelude",
+    "6": "prelude",
+    "7": "prelude",
+    "8": "prelude",
+    "9": "prelude",
+    "10": "prelude",
+    "11": "prelude",
+    "12": "prelude",
+    "13": "prelude",
+    "14": "prelude",
+    "15": "prelude",
+    "16": "call",
+    "17": "call",
+    "18": "call",
+    "19": "call",
+    "20": "call",
+    "21": "call",
+    "22": "call",
+    "23": "call",
+    "24": "call",
+    "25": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "26": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "27": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "28": "march",
+    "29": "march",
+    "30": "march",
+    "31": "march",
+    "32": "march",
+    "33": "march",
+    "34": "march",
+    "35": "march",
+    "36": "march",
+    "37": "chorus",
+    "38": "chorus",
+    "39": "chorus",
+    "40": "chorus",
+    "41": "chorus",
+    "42": "chorus",
+    "43": "chorus",
+    "44": "chorus",
+    "45": "chorus",
+    "46": "chorus",
+    "47": "chorus",
+    "48": "chorus",
+    "49": "crest",
+    "50": "crest",
+    "51": "crest",
+    "52": "crest",
+    "53": "crest",
+    "54": "crest",
+    "55": "crest",
+    "56": "crest",
+    "57": "crest",
+    "58": "crest",
+    "59": "crest",
+    "60": "crest",
+    "61": "cadence",
+    "62": "cadence",
+    "63": "call",
+    "64": "call",
+    "65": "call",
+    "66": "call",
+    "67": "call",
+    "68": "call",
+    "69": "call",
+    "70": "call",
+    "71": "call",
+    "72": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "73": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "74": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "75": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "76": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "77": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "78": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "79": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "80": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "81": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "82": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "83": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "84": "chorus",
+    "85": "chorus",
+    "86": "chorus",
+    "87": "chorus",
+    "88": "chorus",
+    "89": "chorus",
+    "90": "chorus",
+    "91": "chorus",
+    "92": "chorus",
+    "93": "chorus",
+    "94": "chorus",
+    "95": "chorus",
+    "96": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "97": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "98": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "99": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "100": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "101": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "102": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "103": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "104": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "105": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "106": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "107": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "108": "cadence",
+    "109": "cadence",
+    "110": "cadence",
+    "111": "lyric",
+    "112": "lyric",
+    "113": "lyric",
+    "114": "lyric",
+    "115": "lyric",
+    "116": "lyric",
+    "117": "lyric",
+    "118": "lyric",
+    "119": "lyric",
+    "120": "lyric",
+    "121": "lyric",
+    "122": "lyric",
+    "123": "lyric",
+    "124": "lyric",
+    "125": "march",
+    "126": "march",
+    "127": "march",
+    "128": "march",
+    "129": "march",
+    "130": "march",
+    "131": "march",
+    "132": "march",
+    "133": "march",
+    "134": "march",
+    "135": "march",
+    "136": "march",
+    "137": "march",
+    "138": "march",
+    "139": "bridge",
+    "140": "bridge",
+    "141": "bridge",
+    "142": "bridge",
+    "143": "bridge",
+    "144": "bridge",
+    "145": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "146": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "147": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "148": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "149": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "150": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "151": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "152": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "153": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "154": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "155": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "156": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "157": "cadence",
+    "158": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "159": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "160": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "161": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "162": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "163": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "164": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "165": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "166": "cadence",
+    "167": "cadence",
+    "168": "exchange",
+    "169": "exchange",
+    "170": "exchange",
+    "171": "exchange",
+    "172": "exchange",
+    "173": "exchange",
+    "174": "exchange",
+    "175": "exchange",
+    "176": "exchange",
+    "177": "exchange",
+    "178": "exchange",
+    "179": "exchange",
+    "180": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "181": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "182": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "183": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "184": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "185": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "186": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "187": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "188": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "189": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "190": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "191": "cadence",
+    "192": "cadence",
+    "193": "cadence"
+  },
+  "harmony": {
+    "1": "Cm9",
+    "2": "Cm",
+    "3": "Cm/Bb",
+    "4": "Cm9",
+    "5": "Cm",
+    "6": "Ab7",
+    "7": "Cm/G",
+    "8": "Fm",
+    "9": "Fm7",
+    "10": "Cm/G",
+    "11": "G7",
+    "12": "Eb",
+    "13": "Cm9",
+    "14": "Fm6",
+    "15": "G7",
+    "16": "Cm/G",
+    "17": "Cm",
+    "18": "Cm",
+    "19": "Cm",
+    "20": "Cm/Bb",
+    "21": "Cm",
+    "22": "Fm",
+    "23": "Fm",
+    "24": "Gm",
+    "25": "D",
+    "26": "Bb",
+    "27": "Cm",
+    "28": "Cm",
+    "29": "Cm",
+    "30": "Fm",
+    "31": "Bb",
+    "32": "Cm",
+    "33": "Cm",
+    "34": "Bb",
+    "35": "Fm7",
+    "36": "G7",
+    "37": "Cm",
+    "38": "Cm/Bb",
+    "39": "Cm",
+    "40": "Ab",
+    "41": "Fm6",
+    "42": "Cm/G",
+    "43": "Fm",
+    "44": "Fm7",
+    "45": "Cm/G",
+    "46": "Fm6",
+    "47": "Fm",
+    "48": "G7",
+    "49": "Cm",
+    "50": "Cm",
+    "51": "Fm",
+    "52": "Bb",
+    "53": "Cm",
+    "54": "Bb/D",
+    "55": "Eb",
+    "56": "G7",
+    "57": "Cm",
+    "58": "Cm",
+    "59": "Ab/Eb",
+    "60": "D",
+    "61": "Cm",
+    "62": "Cm",
+    "63": "Cm/G",
+    "64": "Cm",
+    "65": "Cm",
+    "66": "Cm",
+    "67": "Cm/Bb",
+    "68": "Cm",
+    "69": "Fm",
+    "70": "Fm",
+    "71": "Gm",
+    "72": "D",
+    "73": "Bb",
+    "74": "Cm",
+    "75": "Cm",
+    "76": "Cm",
+    "77": "Fm",
+    "78": "Bb",
+    "79": "Cm",
+    "80": "Cm",
+    "81": "Bb",
+    "82": "Fm7",
+    "83": "G7",
+    "84": "Cm",
+    "85": "Cm/Bb",
+    "86": "Cm",
+    "87": "Ab",
+    "88": "Fm6",
+    "89": "Cm/G",
+    "90": "Fm",
+    "91": "Fm7",
+    "92": "Cm/G",
+    "93": "Fm6",
+    "94": "Fm",
+    "95": "G7",
+    "96": "Cm",
+    "97": "Cm",
+    "98": "Fm",
+    "99": "Bb",
+    "100": "Cm",
+    "101": "Bb/D",
+    "102": "Eb",
+    "103": "G7",
+    "104": "Cm",
+    "105": "Cm",
+    "106": "Ab/Eb",
+    "107": "D",
+    "108": "Cm",
+    "109": "Cm",
+    "110": "Cm",
+    "111": "Cm",
+    "112": "Cm9",
+    "113": "Fm7",
+    "114": "Cm",
+    "115": "Ab",
+    "116": "Fm6",
+    "117": "Cm/G",
+    "118": "Fm7",
+    "119": "Ab7",
+    "120": "Cm/G",
+    "121": "G7",
+    "122": "Cm",
+    "123": "Cm9",
+    "124": "G7",
+    "125": "Cm",
+    "126": "Cm/Bb",
+    "127": "Cm",
+    "128": "Cm",
+    "129": "Ab",
+    "130": "Fm6",
+    "131": "Cm/G",
+    "132": "Cm/G",
+    "133": "Fm",
+    "134": "Fm7",
+    "135": "Cm/G",
+    "136": "Fm6",
+    "137": "Fm",
+    "138": "G7",
+    "139": "G7",
+    "140": "Cm",
+    "141": "Bb/D",
+    "142": "Cm",
+    "143": "Cm",
+    "144": "Fm",
+    "145": "Cm/G",
+    "146": "Cm",
+    "147": "Cm",
+    "148": "Cm",
+    "149": "Cm/Bb",
+    "150": "Cm",
+    "151": "Fm",
+    "152": "Fm",
+    "153": "Gm",
+    "154": "D",
+    "155": "Bb",
+    "156": "Cm",
+    "157": "Cm",
+    "158": "Cm",
+    "159": "Cm",
+    "160": "Fm",
+    "161": "Bb",
+    "162": "Cm",
+    "163": "Cm",
+    "164": "Bb",
+    "165": "Fm7",
+    "166": "G7",
+    "167": "G7",
+    "168": "Cm",
+    "169": "Cm/Bb",
+    "170": "Cm",
+    "171": "Ab",
+    "172": "Fm6",
+    "173": "Cm/G",
+    "174": "Fm",
+    "175": "Fm7",
+    "176": "Cm/G",
+    "177": "Fm6",
+    "178": "Fm",
+    "179": "G7",
+    "180": "Cm",
+    "181": "Cm",
+    "182": "Fm",
+    "183": "Bb",
+    "184": "Cm",
+    "185": "Bb/D",
+    "186": "Eb",
+    "187": "G7",
+    "188": "Cm",
+    "189": "Cm",
+    "190": "Ab/Eb",
+    "191": "D",
+    "192": "Cm",
+    "193": "Cm",
+    "194": "Cm9",
+    "195": "Bb/D",
+    "196": "Ab7",
+    "197": "Cm/G",
+    "198": "Fm7",
+    "199": "Fm6",
+    "200": "G7",
+    "201": "Cm9",
+    "202": "Cm"
+  },
+  "harmonic_voicings": {
+    "Cm": [
+      48,
+      [
+        55,
+        60,
+        63
+      ]
+    ],
+    "Cm9": [
+      48,
+      [
+        55,
+        62,
+        63
+      ]
+    ],
+    "Cm/Bb": [
+      46,
+      [
+        55,
+        60,
+        63
+      ]
+    ],
+    "Cm/G": [
+      43,
+      [
+        55,
+        60,
+        63
+      ]
+    ],
+    "Ab": [
+      44,
+      [
+        55,
+        60,
+        63
+      ]
+    ],
+    "Ab7": [
+      44,
+      [
+        55,
+        60,
+        63
+      ]
+    ],
+    "Ab/Eb": [
+      39,
+      [
+        56,
+        60,
+        63
+      ]
+    ],
+    "Fm": [
+      41,
+      [
+        53,
+        56,
+        60
+      ]
+    ],
+    "Fm/C": [
+      48,
+      [
+        53,
+        56,
+        60
+      ]
+    ],
+    "Fm7": [
+      41,
+      [
+        56,
+        60,
+        63
+      ]
+    ],
+    "Fm6": [
+      41,
+      [
+        56,
+        60,
+        62
+      ]
+    ],
+    "Bb": [
+      46,
+      [
+        53,
+        58,
+        62
+      ]
+    ],
+    "Bb/D": [
+      50,
+      [
+        53,
+        58,
+        62
+      ]
+    ],
+    "Eb": [
+      39,
+      [
+        55,
+        58,
+        63
+      ]
+    ],
+    "Gm": [
+      43,
+      [
+        55,
+        58,
+        62
+      ]
+    ],
+    "G7": [
+      43,
+      [
+        53,
+        59,
+        62
+      ]
+    ],
+    "Gsus": [
+      43,
+      [
+        53,
+        60,
+        62
+      ]
+    ],
+    "D": [
+      38,
+      [
+        54,
+        57,
+        62
+      ]
+    ]
+  },
+  "dynamics": {
+    "mp_to_mf": 2804,
+    "above_mf": 14,
+    "below_mp": 12
+  },
+  "instrument": "Piano in 162 Purgatory Creek edition, approved continuous blends; inherited v5 boundary fix and trigger probes",
+  "listening_status": "Hybrid v3 including transition revision, pending composer audition.",
+  "current_revision": "hybrid-v3",
+  "prior_march_v1_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f",
+  "melody_harmony_notes": 793,
+  "metal_riff_bars": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190
+  ],
+  "transition_tails": [
+    {
+      "bars": [
+        25,
+        27
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        72,
+        74
+      ],
+      "guide_pitches": [
+        54,
+        53,
+        51
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        154,
+        156
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    }
+  ],
+  "hybrid_v2_conflicting_accompaniment_attacks_removed": {
+    "Melody harmony": 1,
+    "Filigree": 59,
+    "Bass": 7,
+    "Inner voice": 134
+  },
+  "hybrid_v2_hand_reach_edits": 36,
+  "original_A1_unchanged": true,
+  "accepted_X_v5_preserved_at_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd",
+  "source_x_revision": "accepted continuous-v5",
+  "source_x_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd"
+}

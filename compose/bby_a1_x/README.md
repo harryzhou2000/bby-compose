@@ -1,156 +1,104 @@
-# BBY A1 X
+# BBY A1 X — continuous v7
 
-An intimate solo-piano variation of [`bby_a1`](../bby_a1/README.md), in C minor.
-The editable note/tempo authority is [`bby_a1_x.ly`](bby_a1_x.ly); its sibling
-[performance file](bby_a1_x.performance.json) supplies touch and part mapping.
-The original A1 score, performance file, and BBY_A project remain unchanged.
+An intimate solo-piano variation of [A1](../bby_a1/README.md), in C minor.
+The editable pitch/rhythm/tempo authority is [bby_a1_x.ly](bby_a1_x.ly); the
+[performance sidecar](bby_a1_x.performance.json) supplies touch and voice mapping.
+Original A1 and accepted X continuous v5 remain available as checkpoints.
 
-## Composition
+## Current changes
 
-The 202-bar, 1,714-note form combines a newly written restrained prelude,
-recurring Yamato calls and marches, a lyrical **Scarlet Scarf** interlude
-(bars 111–124), developed returns, and a quiet nine-bar coda. The composer
-identified the interlude as **真赤なスカーフ / Makka na Scarf**, by Hiroshi
-Miyagawa. Its melody is inherited from A1; it is not newly composed for X.
+The composer reported abrupt loss of accompaniment through the long transition
+notes, particularly before the tenor statement and in the D–B♭–C tails.
+Continuous v7 gives those passages a continuing inner line and stronger support,
+so the sound does not depend on one decaying attack. The three D–B♭–C tails
+retain their connected F♯–F–E♭ guide tones, now over a flowing quarter-note
+figure. Other active cadences taper gradually into the next section. This
+retains the earlier request to use delayed bass-then-chord replies selectively.
 
-The accompaniment is largely recomposed, with reduced octave reinforcement,
-broken chords, open voicings, minor ninths and seventh colours. The tenor
-variation and hand-exchange passage bring the lower melody forward. The
-source's distinctive D-major-to-C-minor cadences remain. Four named parts are
-layers within one piano, not four separate instruments.
+Selected **original A1 runs return**. Bar 157 restores the full twelve-note
+ascent across the two hands; bars 166–167 restore the source's fourteen-note
+scalar figure and seven-note turn. The existing 64 running notes at bars
+139–144 recover their original 24/12-tick articulation and a clearer touch.
+Source pitches, onsets and durations are checked against A1. The bass releases
+before the left hand takes the lower run notes at bar 166.
 
-The editorial aim is a clear contrast of resolve and tenderness. Akira
-Miyagawa's [official Yamato 2202 interview](https://www.yamato2202.net/special/special1_2.html)
-informed the approach to reinterpreting the original musical language. The
-pitch source is the supplied A1 composition; this is not a transcription of a
-separately auditioned recording.
+The short **G–G–C recollection at bars 125–138 slows to 112–118 BPM**, matching
+Scarlet Scarf's lyrical pace. The running transition then gathers speed from
+132 to 164 BPM into the existing third return. No other section's tempo changes.
 
-See the [section-by-section structure and style report](../../notes/bby-a1-x-structure-and-style.md).
+All 439 main melody pitches, onsets, durations and touch remain unchanged.
+The complete prelude, Scarlet Scarf and coda note events and touch are preserved.
+There are **1,795 notes**, with 1,769 (**98.55%**) in the approved mp–mf range;
+the same fourteen crest and twelve fading-coda excursions remain.
 
-| Approximate time | Bars | Passage |
+## Form
+
+| Approximate start | Bars | Character |
 | --- | --- | --- |
-| 0:00 | 1–15 | New prelude, dolce |
-| 0:33 | 16–62 | First call, light march, flowing chorus |
-| 1:43 | 63–110 | Tenor variation and broader response |
-| 2:56 | 111–124 | Scarlet Scarf interlude |
-| 3:25 | 125–144 | Recollection and transition |
-| 3:56 | 145–167 | Developed return |
-| 4:31 | 168–179 | Left-hand melody beneath treble filigree |
-| 4:49 | 180–193 | Final statement |
-| 5:12 | 194–202 | Quiet coda, morendo |
+| 0:00 | 1–15 | Restrained lyrical prelude |
+| 0:33 | 16–27 | First call and connected transition |
+| 0:52 | 28–62 | Light march, flowing chorus, broad answer |
+| 1:43 | 63–74 | Lower tenor statement, supported transition |
+| 2:02 | 75–110 | Second march and chorus, gradual relaxation |
+| 2:56 | 111–124 | Scarlet Scarf, tender and reflective |
+| 3:25 | 125–138 | Slow recollection at interlude pace |
+| 3:54 | 139–144 | Original running figures gather momentum |
+| 4:04 | 145–157 | Developed return and original rising handoff |
+| 4:23 | 158–167 | Upper-voice march, original descending run |
+| 4:38 | 168–179 | Tenor melody beneath treble motion |
+| 4:57 | 180–193 | Final statement, supported gradual cadence |
+| 5:19 | 194–202 | Quiet farewell |
 
-## Current revision: continuous v6
+The interlude is **真赤なスカーフ / Makka na Scarf**, identified by the composer.
+The source's distinctive D-major cadences remain within the C-minor setting.
+Times are score-derived; native block scheduling can differ slightly.
 
-Continuous v6 responds to the composer's request for less repeated
-bass-then-chord accompaniment and more connected transition tails. The long
-D–B♭–C phrases at bars **25–27, 72–74 and 154–156** now share a sustained
-**F♯–F–E♭ inner line**, with their chords entering alongside the melody.
-The support holds for 3.75 beats and leads into the following section.
-The three tails begin around **0:47, 1:57 and 4:09** in this edition.
+## Sound and verification
 
-The delayed half-beat inner entry remains in ten selected bars, down from 49.
-Other phrases use simultaneous support or a restrained broken inner chord.
-The accepted prelude, all 439 main melody notes and their touch, the complete
-tempo map, the short melodic runs and the coda are preserved. The three
-transition harmonies remain D major–B♭ major–C minor.
-See [the texture edits](transition-texture-changes.json) and
-[score verification](score-comparison.json). Continuous v5 remains available
-as an [accepted checkpoint](history/continuous-v5/README.md).
+The response remains specific to **LMMS 1.2.2 + BBY SFZ adapter + patched sfizz
+1.2.3, using Piano in 162's Purgatory Creek Korg edition**. Continuous waveform
+blends use the approved attack-level matching. Most notes use mp–mf; other
+recorded colours are reserved for the existing crest and coda exceptions.
+This creates intermediate samples, not physically synthesized hammer strikes.
 
-The composer approved the intermediate-attack auditions, with **mp–mf as the
-predominant range and excursions only where needed**. This preference applies
-to the local LMMS 1.2.2 / BBY SFZ adapter / patched sfizz 1.2.3 and Piano in 162
-**Purgatory Creek Korg edition**, with this project's response settings.
+The v5 half-step velocity-boundary fix remains. All **763 used pitch/velocity
+pairs** produce exactly one intended main sample with finite, nonzero output
+in actual sfizz probes with resonance removed. All 127 boundary checks pass.
+Register-dependent main releases and −24 dB sampled resonance are unchanged.
+There is no sustain-controller use, added reverb, EQ, compression or limiting;
+mastering applies constant gain.
 
-[`continuous_profile.py`](continuous_profile.py) uses the auditioned
-attack-level matching and waveform blending on full-length source takes.
-Smooth weights interpolate at all available MIDI 1 note-on velocities; the
-builder creates only the pitch/velocity pairs required by the compiled score.
-It does not physically synthesize new hammer strikes or change timbre during
-a held note. Original recordings and the accepted A1 instrument are preserved.
+[score-comparison.json](score-comparison.json) verifies source runs, melody,
+unchanged sections, note/velocity conversion and absence of same-key overlaps.
+Three inherited simultaneous spreads exceed the conservative octave-per-hand
+screen; this revision adds none. Full fingering/engraving remains deferred.
+[continuity-measurements.json](continuity-measurements.json) measures the
+actual render: the worst late-half-bar level drop in the targeted cadences
+falls from **14.17 to 4.98 dB**. Comparisons remove constant mastering-gain
+differences using an unchanged reference passage. They do not flatten dynamics
+or establish listening approval; v7 awaits composer audition.
 
-- **98.5% of notes use only mp–mf.** Fourteen final-crest attacks add a small
-  amount of f (at most 17.3% waveform amplitude before normalization); twelve
-  fading-coda accompaniment notes dip into p–mp.
-- **Refined touch and phrasing.** Short pickups and decoration are lighter;
-  the tenor remains prominent; the strongest touch is reserved for the final
-  statement. The interlude settles more evenly around 116–118 BPM.
-- **Less lingering overlap.** In response to the composer's cloudiness report,
-  1,253 accompaniment holds are shorter. Melody holds, pitches and onsets are
-  unchanged. Main release varies from 280 ms in the low register to 600 ms
-  in the treble, instead of a uniform 650 ms.
-- **Lighter sampled resonance.** A fixed mf pedal-down take remains underneath,
-  now at −24 dB with 650 ms release, rather than −18 dB / 1.2 s. The 300 ms
-  attack skip and 80 ms fade-in remain. No sustain-controller presses are used.
-
-**V5 fixes missing main attacks in v4.** Numerical rounding at exact SFZ
-velocity boundaries suppressed 98 main attacks, including 16 Cantabile notes
-(four in the prelude). Another 136 notes selected the adjacent velocity's
-sample. Resonance still played and the MIDI events were counted, so previous
-event-total checks missed the defect. Half-step velocity boundaries now place
-each integer velocity safely inside its intended zone. The score, touch,
-articulation, source waveforms and resonance settings are identical to v4.
-See the [diagnosis and verification](../../notes/bby-a1-x-missing-attacks.md).
-
-No EQ, denoising, compressor, limiter, or added reverb is applied. Mastering is
-constant peak gain. The original, clarity-v2 and continuous-v3 deliveries
-remain available for comparison.
-
-## Render and edit
-
-From the repository root:
+## Delivery and editing
 
 ```sh
 uv run python compose/bby_a1_x/render.py
 ```
 
-- `build/audio/bby_a1_x-continuous-v6.mp3` — stereo, 320 kbps.
-- `build/audio/bby_a1_x-continuous-v6.wav` — stereo, 48 kHz, 24-bit.
-- `build/bby_a1_x-continuous-v6/bby_a1_x.midi` — compiled score with touch.
-- [`render-report.json`](render-report.json) — current render validation.
-- [`delivery.json`](delivery.json) — loudness, file hashes and comparison chapters.
-- `build/audio/bby_a1-x-and-x1-transition-comparison.mp3` — old/new transition pairs for X and X1.
-- `build/audio/bby_a1_x-v4-v5-restored-notes-check.mp3` — prelude: v4 at 0:00,
-  v5 at 0:14; Scarlet Scarf excerpt: v4 at 0:28, v5 at 0:39.
-- [`missing-attacks-v5.json`](missing-attacks-v5.json) — confirmed affected notes and regression evidence.
-- `build/audio/bby_a1_x-v2-then-v4-prelude.mp3` — level-matched comparison: v2
-  first, one-second pause, then v4 at 0:34.10.
-- [`continuous-v3-changes.json`](continuous-v3-changes.json) — touch/tempo edits.
-- [`continuous-v4-articulation.json`](continuous-v4-articulation.json) — shorter holds.
+- `build/audio/bby_a1_x-continuous-v7.mp3` — stereo, 320 kbps.
+- `build/audio/bby_a1_x-continuous-v7.wav` — stereo, 48 kHz, 24-bit.
+- `build/audio/bby_a1-x-v6-v7-continuity-comparison.mp3` — previous/current excerpt pairs.
+- [delivery.json](delivery.json) — delivery measurements and comparison chapters.
+- [render-report.json](render-report.json) — engine and sample-trigger evidence.
+- [continuity-and-runs-changes.json](continuity-and-runs-changes.json) — actual edits.
+- [continuous-v6 checkpoint](history/continuous-v6/README.md).
+- [accepted continuous-v5 checkpoint](history/continuous-v5/README.md).
 
-Edit notes and tempo in `.ly`, then update matching sidecar note identities
-and touch; rerender to rebuild sample coverage. The renderer checks exact
-note/channel/timing/velocity conversion, native engine event counts, supported
-opcodes and completed decay. Before rendering, [`validate_profile.py`](validate_profile.py)
-loads the pinned sfizz library and checks all 127 velocity boundaries, verifies
-the exact sample zones, and renders each of the 718 used main attacks with
-resonance removed. Every pair must produce exactly one voice with finite,
-nonzero audio. This check rejects the old v4 mapping. Its arrangement-specific instrument does not
-support sustain CC64. Tempo must fit integer BPM and the 48-tick quarter grid.
-Conventional two-staff engraving is deferred.
+Edit the LilyPond score, update matching sidecar identities and touch, and rerender.
+The arrangement-specific instrument is rebuilt for the exact used sample pairs.
+Private recordings and rendered audio stay outside Git.
+See the [engine-specific attack preference](../../notes/piano-attack-preferences.md)
+and the [historical accepted-X structure report](../../notes/bby-a1-x-structure-and-style.md).
 
-Historical evidence: [v1](render-report-v1.json),
-[clarity v2](render-report-clarity-v2.json),
-[continuous v3](render-report-continuous-v3.json),
-[continuous v4](render-report-continuous-v4.json), and
-[clarity measurements](clarity-comparison.json). `clarity_profile.py` is retained
-for the historical threshold-only experiment; the current renderer uses the
-continuous builder. See [the scoped preference](../../notes/piano-attack-preferences.md)
-and [original approved auditions](../../notes/intermediate-attack-auditions.md).
-
-On 2026-10-23 the composer accepted X as preserving most of the original
-intentions and being a better version. The earlier intermediate-sample approval
-and the v5 technical correction remain documented separately.
-This session's audio-ingestion attempt returned no usable audio input, so
-technical checks and score analysis are not presented as an assistant listening
-review. That earlier technical report did not substitute for the subsequent composer acceptance.
-
-The accepted v5 has 1,738 notes; v6 has **1,714**. All **718** used main
-sample combinations pass actual trigger/output checks. The new transition
-phrasing awaits composer audition. Three inherited simultaneous-attack spreads
-in X exceed the conservative octave-per-hand screen; this revision adds none.
-Full fingering/engraving remains deferred.
-
-Current delivery: **5:38.28**, -15.7 LUFS integrated,
--1.0 dBFS true peak measured from the MP3. All 1,714 native note-on/off
+Current delivery: **5:45.83**, -15.9 LUFS integrated,
+-1.0 dBFS true peak measured from the MP3. All 1,795 native note-on/off
 pairs match and every track finishes with zero active voices.

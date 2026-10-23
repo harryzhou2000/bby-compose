@@ -1,38 +1,38 @@
 {
   "source_note_count": 1921,
-  "new_note_count": 1714,
+  "new_note_count": 1795,
   "parts": [
     {
       "name": "Cantabile",
+      "notes": 439,
       "midi_channels": [
         0,
         1
-      ],
-      "notes": 439
+      ]
     },
     {
       "name": "Inner voice",
+      "notes": 358,
       "midi_channels": [
         2,
         3,
         4
-      ],
-      "notes": 382
+      ]
     },
     {
       "name": "Bass",
+      "notes": 273,
       "midi_channels": [
         5
-      ],
-      "notes": 264
+      ]
     },
     {
       "name": "Filigree",
+      "notes": 725,
       "midi_channels": [
         6,
         7
-      ],
-      "notes": 629
+      ]
     }
   ],
   "bars": 202,
@@ -45,8 +45,8 @@
     "63": "III. Tenor variation \u2014 sotto voce",
     "96": "Broad, never percussive",
     "111": "IV. Scarlet Scarf \u2014 semplice, breathing",
-    "125": "The call remembered",
-    "139": "Transition \u2014 leggiero",
+    "125": "Lyrical recollection: interlude pace, 112-118 BPM",
+    "139": "Original running figures gather pace into the next return",
     "145": "V. Return \u2014 con slancio",
     "158": "March \u2014 melody in the upper voice",
     "168": "VI. Hand exchange \u2014 tenor sings",
@@ -161,18 +161,82 @@
     ],
     [
       125,
-      148
+      116
+    ],
+    [
+      126,
+      116
+    ],
+    [
+      127,
+      114
+    ],
+    [
+      128,
+      112
+    ],
+    [
+      129,
+      116
+    ],
+    [
+      130,
+      116
+    ],
+    [
+      131,
+      114
+    ],
+    [
+      132,
+      112
     ],
     [
       133,
-      156
+      118
+    ],
+    [
+      134,
+      118
+    ],
+    [
+      135,
+      118
+    ],
+    [
+      136,
+      116
+    ],
+    [
+      137,
+      116
+    ],
+    [
+      138,
+      112
     ],
     [
       139,
-      158
+      132
+    ],
+    [
+      140,
+      140
+    ],
+    [
+      141,
+      148
+    ],
+    [
+      142,
+      156
     ],
     [
       143,
+      160
+    ],
+    [
+      144,
       164
     ],
     [
@@ -274,9 +338,9 @@
       124
     ]
   },
-  "current_revision": "continuous-v6",
+  "current_revision": "continuous-v7",
   "dynamics": {
-    "mp_to_mf": 1688,
+    "mp_to_mf": 1769,
     "above_mf": 14,
     "below_mp": 12
   },
@@ -293,7 +357,7 @@
       ],
       "guide": "F#-F-Eb",
       "hold_ticks": 180,
-      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+      "style": "Connected guide tones over continuing quarter-note broken-chord support"
     },
     {
       "bars": [
@@ -307,7 +371,7 @@
       ],
       "guide": "F#-F-Eb",
       "hold_ticks": 180,
-      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+      "style": "Connected guide tones over continuing quarter-note broken-chord support"
     },
     {
       "bars": [
@@ -321,7 +385,59 @@
       ],
       "guide": "F#-F-Eb",
       "hold_ticks": 180,
-      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+      "style": "Connected guide tones over continuing quarter-note broken-chord support"
     }
-  ]
+  ],
+  "recollection_tempi": {
+    "125": 116,
+    "126": 116,
+    "127": 114,
+    "128": 112,
+    "129": 116,
+    "130": 116,
+    "131": 114,
+    "132": 112,
+    "133": 118,
+    "134": 118,
+    "135": 118,
+    "136": 116,
+    "137": 116,
+    "138": 112
+  },
+  "run_approach_tempi": {
+    "139": 132,
+    "140": 140,
+    "141": 148,
+    "142": 156,
+    "143": 160,
+    "144": 164
+  },
+  "restored_source_runs": [
+    {
+      "bars": [
+        139,
+        144
+      ],
+      "source": "A1 Right",
+      "change": "original pitches/onsets retained; restore full 24/12-tick run articulation"
+    },
+    {
+      "bars": [
+        157
+      ],
+      "source": "A1 Left plus Right",
+      "notes": 12,
+      "change": "restore full twelve-note handoff"
+    },
+    {
+      "bars": [
+        166,
+        167
+      ],
+      "source": "A1 Right scalar run and Left turn",
+      "notes": 21,
+      "change": "restore original scale with hand exchange beneath held upper melody"
+    }
+  ],
+  "listening_status": "Composer-requested revision; pending audition. Score and render checks do not establish listening approval."
 }

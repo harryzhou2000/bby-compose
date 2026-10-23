@@ -1,0 +1,84 @@
+{
+  "revision": "continuous-v6",
+  "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-continuous-v6.mp3",
+  "mp3_sha256": "474a966d7435e03812c989c9350deba26308e85b75dc38fcc4ec4b4178ccdd15",
+  "duration_seconds": 338.2805,
+  "mp3_container_duration_seconds": 338.280979,
+  "integrated_lufs": -15.7,
+  "true_peak_dbfs": -1.0,
+  "mp3_bitrate": 320000,
+  "full_render_sample_trigger_checks": {
+    "sfz_sha256": "559d79ddf7d97afdd9a497590fe4b7b7ed41b1f942fafc37b0bc1e46497f9eb4",
+    "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+    "all_127_velocity_boundaries_pass": true,
+    "main_pairs_tested": 718,
+    "missing_or_duplicate_main_attacks": 0,
+    "wrong_sample_zones": 0,
+    "resonance_removed_for_probe": true,
+    "probe_frames": 5120,
+    "sample_rate": 48000,
+    "minimum_attack_peak": 0.016554100438952446,
+    "scope": "Actual sfizz triggering and finite nonzero attack output; not a listening review"
+  },
+  "transition_comparison": {
+    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1-x-and-x1-transition-comparison.mp3",
+    "sha256": "71d34cde45c43989171330571b90a2dec7d28efa710b4f7783ed4087df52dbec",
+    "chapters": [
+      {
+        "start_seconds": 0.0,
+        "passage": "X first D-Bb-C transition and march entry",
+        "bars": [
+          24,
+          28
+        ],
+        "gain_db": -0.38327559197702593,
+        "version": "X continuous v5",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-continuous-v5.wav",
+        "source_start_seconds": 45.4184315,
+        "source_end_seconds": 53.051139
+      },
+      {
+        "start_seconds": 8.632708333333333,
+        "passage": "X first D-Bb-C transition and march entry",
+        "bars": [
+          24,
+          28
+        ],
+        "gain_db": 0.0,
+        "version": "X continuous v6",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-continuous-v6.wav",
+        "source_start_seconds": 45.4184315,
+        "source_end_seconds": 53.051139
+      },
+      {
+        "start_seconds": 17.265416666666667,
+        "passage": "X1 first D-Bb-C transition and march entry",
+        "bars": [
+          24,
+          28
+        ],
+        "gain_db": -1.6981470265636092,
+        "version": "X1 hybrid v2",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.wav",
+        "source_start_seconds": 40.810488,
+        "source_end_seconds": 47.731516
+      },
+      {
+        "start_seconds": 25.1864375,
+        "passage": "X1 first D-Bb-C transition and march entry",
+        "bars": [
+          24,
+          28
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 40.810488,
+        "source_end_seconds": 47.731516
+      }
+    ],
+    "method": "Constant RMS matching within each pair, original tempi, 10 ms boundary fades, one second gaps, no compression"
+  },
+  "listening_status": "Composer-requested revision, pending audition",
+  "previous_revision_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd"
+}
