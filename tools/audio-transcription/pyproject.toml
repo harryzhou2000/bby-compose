@@ -1,0 +1,26 @@
+[project]
+name = "bby-audio-transcription"
+version = "0.1.0"
+description = "Isolated vocal and instrumental transcription tools for BBY reference audio"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "demucs>=4.0.1,<5",
+    "onnxruntime>=1.18,<2",
+    "numpy>=1.26,<2",
+    "torch>=2.1,<2.7",
+    "torchaudio>=2.1,<2.7",
+    "basic-pitch>=0.4.0,<0.5",
+    "setuptools<81",
+]
+
+[tool.uv]
+index-strategy = "unsafe-best-match"
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchaudio = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

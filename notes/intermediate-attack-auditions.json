@@ -1,0 +1,326 @@
+{
+  "status": "experimental auditions only; no adoption or listening approval",
+  "method": "Linear amplitude blend of mp/mf waveforms after their recorded start offsets; endpoints and every blend matched over the first 250 ms. No phase alignment or physical modeling.",
+  "blend_weights": {
+    "A-mp": 0.0,
+    "B-mp75-mf25": 0.25,
+    "C-mp50-mf50": 0.5,
+    "D-mp25-mf75": 0.75,
+    "E-mf": 1.0
+  },
+  "sample_rate": 44100,
+  "sample_duration_seconds": 8,
+  "sample_format": "24-bit stereo WAV",
+  "output_rate": 48000,
+  "case_order": [
+    "A-mp",
+    "B-mp75-mf25",
+    "C-mp50-mf50",
+    "D-mp25-mf75",
+    "E-mf"
+  ],
+  "keys": [
+    41,
+    44,
+    48,
+    55,
+    56,
+    60,
+    62,
+    63,
+    65,
+    67,
+    68,
+    70,
+    72,
+    75
+  ],
+  "deliveries": [
+    {
+      "wav": "01-single-note-ladder.wav",
+      "mp3": "01-single-note-ladder.mp3",
+      "duration_seconds": 60.0,
+      "peak_dbfs": -3.0,
+      "wav_sha256": "70e6fcc322c4f21d25d79d027d498efad26ccb8bf989e5d5a842da54475bf8a5",
+      "mp3_sha256": "d1aaa8c64866feb1e59df1e4c09544fa1797ddf6fd3e3005793d6942e9adb9ce",
+      "chapters": [
+        {
+          "seconds": 0.0,
+          "pitch": 48,
+          "case": "A-mp",
+          "level_gain_db": 15.908201824429756
+        },
+        {
+          "seconds": 3.0,
+          "pitch": 48,
+          "case": "B-mp75-mf25",
+          "level_gain_db": 16.031538291236913
+        },
+        {
+          "seconds": 6.0,
+          "pitch": 48,
+          "case": "C-mp50-mf50",
+          "level_gain_db": 16.207114567080104
+        },
+        {
+          "seconds": 9.0,
+          "pitch": 48,
+          "case": "D-mp25-mf75",
+          "level_gain_db": 16.208177331156858
+        },
+        {
+          "seconds": 12.0,
+          "pitch": 48,
+          "case": "E-mf",
+          "level_gain_db": 16.106770791345813
+        },
+        {
+          "seconds": 15.0,
+          "pitch": 60,
+          "case": "A-mp",
+          "level_gain_db": 15.510840265332595
+        },
+        {
+          "seconds": 18.0,
+          "pitch": 60,
+          "case": "B-mp75-mf25",
+          "level_gain_db": 15.579891843857308
+        },
+        {
+          "seconds": 21.0,
+          "pitch": 60,
+          "case": "C-mp50-mf50",
+          "level_gain_db": 15.631910567718103
+        },
+        {
+          "seconds": 24.0,
+          "pitch": 60,
+          "case": "D-mp25-mf75",
+          "level_gain_db": 15.57408172109537
+        },
+        {
+          "seconds": 27.0,
+          "pitch": 60,
+          "case": "E-mf",
+          "level_gain_db": 15.504316216845865
+        },
+        {
+          "seconds": 30.0,
+          "pitch": 67,
+          "case": "A-mp",
+          "level_gain_db": 17.060013465070284
+        },
+        {
+          "seconds": 33.0,
+          "pitch": 67,
+          "case": "B-mp75-mf25",
+          "level_gain_db": 17.104256568452353
+        },
+        {
+          "seconds": 36.0,
+          "pitch": 67,
+          "case": "C-mp50-mf50",
+          "level_gain_db": 17.107591388874734
+        },
+        {
+          "seconds": 39.0,
+          "pitch": 67,
+          "case": "D-mp25-mf75",
+          "level_gain_db": 17.058005914699873
+        },
+        {
+          "seconds": 42.0,
+          "pitch": 67,
+          "case": "E-mf",
+          "level_gain_db": 16.987083321167688
+        },
+        {
+          "seconds": 45.0,
+          "pitch": 72,
+          "case": "A-mp",
+          "level_gain_db": 16.88218737624195
+        },
+        {
+          "seconds": 48.0,
+          "pitch": 72,
+          "case": "B-mp75-mf25",
+          "level_gain_db": 16.908620467466683
+        },
+        {
+          "seconds": 51.0,
+          "pitch": 72,
+          "case": "C-mp50-mf50",
+          "level_gain_db": 16.93271981703352
+        },
+        {
+          "seconds": 54.0,
+          "pitch": 72,
+          "case": "D-mp25-mf75",
+          "level_gain_db": 16.95344875752144
+        },
+        {
+          "seconds": 57.0,
+          "pitch": 72,
+          "case": "E-mf",
+          "level_gain_db": 16.970027157008893
+        }
+      ]
+    },
+    {
+      "wav": "02-chord-and-repetition-ladder.wav",
+      "mp3": "02-chord-and-repetition-ladder.mp3",
+      "duration_seconds": 37.5,
+      "peak_dbfs": -3.0,
+      "wav_sha256": "a026b48362ca4876b9a3006456751c798607ed6d84fc9d3c4845d2bf842a8235",
+      "mp3_sha256": "30927a59866e20936664434a62546b004526bb5b7244092b7bdb5ee7203f81ca",
+      "chapters": [
+        {
+          "seconds": 0.0,
+          "case": "A-mp",
+          "level_gain_db": 8.272760280875474
+        },
+        {
+          "seconds": 7.5,
+          "case": "B-mp75-mf25",
+          "level_gain_db": 8.316870434400839
+        },
+        {
+          "seconds": 15.0,
+          "case": "C-mp50-mf50",
+          "level_gain_db": 8.327418312220331
+        },
+        {
+          "seconds": 22.5,
+          "case": "D-mp25-mf75",
+          "level_gain_db": 8.306914283267215
+        },
+        {
+          "seconds": 30.0,
+          "case": "E-mf",
+          "level_gain_db": 8.256660208295113
+        }
+      ]
+    },
+    {
+      "wav": "phrase-A-mp.wav",
+      "mp3": "phrase-A-mp.mp3",
+      "duration_seconds": 16.0,
+      "peak_dbfs": -4.205453945444497,
+      "wav_sha256": "8d34b4fbb0876fa6f727c14e59bda7921a2db1ec593cb5de1a9c4681b2fa1d62",
+      "mp3_sha256": "f5cad2cf0bbe4e70fedbf5b5bdad08007239ac338f5d4e973c4775cd0c13917b",
+      "chapters": [
+        {
+          "seconds": 0,
+          "case": "A-mp"
+        }
+      ]
+    },
+    {
+      "wav": "phrase-B-mp75-mf25.wav",
+      "mp3": "phrase-B-mp75-mf25.mp3",
+      "duration_seconds": 16.0,
+      "peak_dbfs": -5.03155998756275,
+      "wav_sha256": "fb2703fdfd8460d63fb65b872ca6104808d92b7884154172ccf3eb08cf493969",
+      "mp3_sha256": "2ac6abd6118e40915bd83516bd4b87b8f205fc422ec221cb2d75248dbfa49129",
+      "chapters": [
+        {
+          "seconds": 0,
+          "case": "B-mp75-mf25"
+        }
+      ]
+    },
+    {
+      "wav": "phrase-C-mp50-mf50.wav",
+      "mp3": "phrase-C-mp50-mf50.mp3",
+      "duration_seconds": 16.0,
+      "peak_dbfs": -5.804459655250451,
+      "wav_sha256": "aa307e02ce660cec5902b4a2fd889430d4eaeaea043be48c9dd92da05cdc9b56",
+      "mp3_sha256": "7b7d298d71acb27742d6eef2f96fbfed0d058f13f16762c7dca0a1398943d144",
+      "chapters": [
+        {
+          "seconds": 0,
+          "case": "C-mp50-mf50"
+        }
+      ]
+    },
+    {
+      "wav": "phrase-D-mp25-mf75.wav",
+      "mp3": "phrase-D-mp25-mf75.mp3",
+      "duration_seconds": 16.0,
+      "peak_dbfs": -4.617044993497266,
+      "wav_sha256": "525f75df79d7e3c7f62187734a11bb3cd22e6b6b69ea0b5b357c2235f5b0e795",
+      "mp3_sha256": "bbd836f54467cbe32e45e778b8963d7e3752aeaf6df141d1a0c21898072c0491",
+      "chapters": [
+        {
+          "seconds": 0,
+          "case": "D-mp25-mf75"
+        }
+      ]
+    },
+    {
+      "wav": "phrase-E-mf.wav",
+      "mp3": "phrase-E-mf.mp3",
+      "duration_seconds": 16.0,
+      "peak_dbfs": -5.0675368592146866,
+      "wav_sha256": "67a2d691df424d7574e4cb73d4155511812772d8a0c53a974e5460ec86491502",
+      "mp3_sha256": "800f24f082536f237ef6fc9a6c739616645e887a942ba285584100c420fa8d91",
+      "chapters": [
+        {
+          "seconds": 0,
+          "case": "E-mf"
+        }
+      ]
+    },
+    {
+      "wav": "03-a1x-lyrical-phrase.wav",
+      "mp3": "03-a1x-lyrical-phrase.mp3",
+      "duration_seconds": 82.5,
+      "peak_dbfs": -4.205453945444497,
+      "wav_sha256": "7a03c4e19fa7a66b66154e442eaa8750a979d21c5a0e66e08ba88518d29f958e",
+      "mp3_sha256": "4a3a7af5d7f51e850b264a5a90cd7bac1452e6b3aa89538fd85586a7d6175a83",
+      "chapters": [
+        {
+          "seconds": 0.0,
+          "case": "A-mp",
+          "level_gain_db": 9.469549730120129
+        },
+        {
+          "seconds": 16.5,
+          "case": "B-mp75-mf25",
+          "level_gain_db": 9.51388340896441
+        },
+        {
+          "seconds": 33.0,
+          "case": "C-mp50-mf50",
+          "level_gain_db": 9.678849630403374
+        },
+        {
+          "seconds": 49.5,
+          "case": "D-mp25-mf75",
+          "level_gain_db": 9.843883919069977
+        },
+        {
+          "seconds": 66.0,
+          "case": "E-mf",
+          "level_gain_db": 9.868315446095874
+        }
+      ]
+    }
+  ],
+  "phrase": "A1 X bars 111-116, original note velocities and local tempo; final holds clipped at excerpt boundary",
+  "resonance": "Dry for notes/chords; identical fixed mf pedal-down resonance in all phrase cases: -18 dB, 300 ms skipped, 80 ms fade-in, 1.2 s release.",
+  "level_matching": "Constant gain per comparable clip to equal stereo RMS; shared headroom adjustment, no compression or limiting.",
+  "engine_hashes": {
+    "lmms": "5f6faa847e0b4eddf2f47b902f73ed74199cc6c0e86ba1b2a79c6703a7bf9548",
+    "adapter": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+    "sfizz": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5"
+  },
+  "protected_unchanged": {
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/compose/bby_a1_x/bby_a1_x.ly": "b56315fd037122c865cae6a9023b9ca41c24e4487ac90988b890f7b843a81bc2",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/compose/bby_a1_x/bby_a1_x.performance.json": "360ae38803f95061d5ba45921befce218233130fea4346ccda597dd462ef1919",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/compose/bby_a1_x/render.py": "f4603c911c541420dc1b9b9e4fcfe4b357e858140e697eb7f81342dd372e85b4",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/compose/bby_a1_x/clarity_profile.py": "a704b9ef5f9631138ff0df389b7b6175509b64ffa07cffe9b69603ff753cd925",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/mf-cap-resonance/PianoIn162-Calibrated.sfz": "f22b49d56c6e7bbb2cb9ad4b0d1d4d8a81a236e84c4a841ca8770a68c56661f7",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-clarity-v2.mp3": "3457a4223fccb8ca887d26b2ae6ef712291d19b314dfacbf5efd22aac9b0dd29"
+  }
+}

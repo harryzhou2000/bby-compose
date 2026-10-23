@@ -1,0 +1,51 @@
+{
+  "status": "canonical_49bar_exact_structure_verified",
+  "title": "Space Battleship Yamato (STAR BLAZERS 2199 Opening)",
+  "composer": "Hiroshi Miyagawa (\u5bae\u5ddd\u6cf0)",
+  "poet": "Yuu Aku (\u963f\u4e45\u60a0)",
+  "key": "C minor",
+  "meter": "4/4",
+  "total_bars": 49,
+  "sections": [
+    {
+      "name": "Intro",
+      "bars": "mm. 1-10",
+      "time": "0:00 - 0:19"
+    },
+    {
+      "name": "Vocal Prelude",
+      "bars": "mm. 11-19",
+      "time": "0:19 - 0:36"
+    },
+    {
+      "name": "Main March Theme",
+      "bars": "mm. 20-28",
+      "time": "0:36 - 0:52"
+    },
+    {
+      "name": "Chorus",
+      "bars": "mm. 29-38",
+      "time": "0:52 - 0:70"
+    },
+    {
+      "name": "Climax",
+      "bars": "mm. 39-43",
+      "time": "0:70 - 0:79"
+    },
+    {
+      "name": "Outro Coda",
+      "bars": "mm. 44-49",
+      "time": "0:79 - 0:89"
+    }
+  ],
+  "files": {
+    "score": "compose/space-battleship-yamato/reference.ly",
+    "score_sha256": "d1709b4a7e7daba7113eebb8783437d8de031cc7fbd13a2564ee91af1a16c282",
+    "midi": "build/yamato-reference/reference.midi",
+    "midi_sha256": "ee2f4871b5ff4177e9a9614853bae1748edb2341ecdac5c0d4fc8fdea7b31b12",
+    "pdf": "build/yamato-reference/reference.pdf",
+    "pdf_sha256": "3518815649d3234bab7dc9abaffa5eaf62e55ba519c66c3f436a7cdd01e3582c",
+    "preview_mp3": "build/audio/yamato-reference-draft.mp3",
+    "preview_mp3_sha256": "930d7a524f6a58f556cda99ab538031b9adea52b6d4762758b5eebbeb9346733"
+  }
+}

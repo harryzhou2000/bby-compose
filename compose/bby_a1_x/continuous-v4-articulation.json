@@ -1,0 +1,10036 @@
+{
+  "changed_durations": 1253,
+  "by_part": {
+    "Inner voice": 346,
+    "Bass": 256,
+    "Filigree": 651
+  },
+  "pitches_and_onsets_unchanged": true,
+  "melody_durations_unchanged": true,
+  "changes": [
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 2904,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 2904,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3096,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3096,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 3288,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3288,
+      "pitch": 60,
+      "old_duration": 120,
+      "new_duration": 102
+    },
+    {
+      "part": "Inner voice",
+      "channel": 4,
+      "tick": 3312,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 4,
+      "tick": 3360,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3408,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3480,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3480,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3672,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3672,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 3864,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3864,
+      "pitch": 60,
+      "old_duration": 120,
+      "new_duration": 102
+    },
+    {
+      "part": "Inner voice",
+      "channel": 4,
+      "tick": 3888,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 4,
+      "tick": 3936,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 3984,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4056,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4056,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4248,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4248,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4440,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4440,
+      "pitch": 58,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4632,
+      "pitch": 54,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4632,
+      "pitch": 57,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4824,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 4824,
+      "pitch": 58,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5016,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5016,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5232,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5232,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5328,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5328,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5424,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5424,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5520,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5520,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5616,
+      "pitch": 44,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5616,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5712,
+      "pitch": 44,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5712,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5808,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5808,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5904,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 5904,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6000,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6000,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6096,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6096,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6192,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6192,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6288,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6288,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6384,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6384,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6480,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6480,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6576,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6576,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6672,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6672,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6720,
+      "pitch": 60,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 6768,
+      "pitch": 47,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 6768,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 6816,
+      "pitch": 59,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 6864,
+      "pitch": 47,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 6864,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 7344,
+      "pitch": 63,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 7392,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 7440,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 7920,
+      "pitch": 63,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 7968,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 8016,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9024,
+      "pitch": 60,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9120,
+      "pitch": 59,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9264,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9264,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9360,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9360,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9456,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9456,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9552,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9552,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9648,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9648,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9744,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9744,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9840,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9840,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9936,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 9936,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10032,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10032,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10128,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10128,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10224,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10224,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10320,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10320,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10416,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10416,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10512,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10512,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10608,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10608,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10704,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10704,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10800,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10800,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10896,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10896,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10992,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 10992,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11088,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11088,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11184,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11184,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11280,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11280,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11376,
+      "pitch": 57,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11376,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11472,
+      "pitch": 57,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11472,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11544,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11544,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11736,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 11736,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 12336,
+      "pitch": 51,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 12384,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 12432,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 12912,
+      "pitch": 51,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 12960,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 13008,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14256,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14256,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14352,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14352,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14448,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14448,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14544,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14544,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14640,
+      "pitch": 44,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14640,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14736,
+      "pitch": 44,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14736,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14832,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14832,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14928,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 14928,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15024,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15024,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15120,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15120,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15216,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15216,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15312,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15312,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15408,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15408,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15504,
+      "pitch": 46,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15504,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15600,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15600,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15696,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15696,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15744,
+      "pitch": 60,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 15792,
+      "pitch": 47,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 15792,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15840,
+      "pitch": 59,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 15888,
+      "pitch": 47,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 15888,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 15960,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 16152,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 16344,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 16368,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 16416,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 16464,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 16536,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 16728,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 16920,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 16944,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 16992,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 17040,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 17112,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 17304,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 17496,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 17688,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 17880,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18048,
+      "pitch": 60,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 18072,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18144,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18288,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18288,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18384,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18384,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18480,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18480,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18576,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18576,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18672,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18672,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18768,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18768,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18864,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18864,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18960,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 18960,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19056,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19056,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19152,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19152,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19248,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19248,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19344,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19344,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19440,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19440,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19536,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19536,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19632,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19632,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19728,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19728,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19824,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19824,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19920,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 19920,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20016,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20016,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20112,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20112,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20208,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20208,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20304,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20304,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20400,
+      "pitch": 57,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20400,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20496,
+      "pitch": 57,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20496,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20568,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20568,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20760,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20760,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 20952,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 20952,
+      "pitch": 60,
+      "old_duration": 120,
+      "new_duration": 102
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 21144,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 21336,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 21528,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 21720,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 21912,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 22104,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 22296,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 22488,
+      "pitch": 56,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 22680,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 22872,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23064,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23256,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23448,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23640,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23856,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23856,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23952,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 23952,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24048,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24048,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24144,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24144,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24240,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24240,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24288,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24336,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24336,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24432,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24432,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24528,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24528,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24624,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24624,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24720,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24720,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24816,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24816,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24912,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 24912,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25008,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25008,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25056,
+      "pitch": 50,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25104,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25104,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25200,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25200,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25296,
+      "pitch": 48,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25296,
+      "pitch": 51,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25392,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25392,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25488,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25488,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25584,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25584,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25680,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25680,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25776,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25776,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25872,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25872,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25968,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 25968,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26064,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26064,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26160,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26160,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26256,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26256,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26304,
+      "pitch": 60,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 26352,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 26352,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26400,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26448,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 26448,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 29976,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 29976,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 31704,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 31704,
+      "pitch": 59,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 31872,
+      "pitch": 60,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 4,
+      "tick": 31896,
+      "pitch": 53,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 3,
+      "tick": 31896,
+      "pitch": 59,
+      "old_duration": 72,
+      "new_duration": 66
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 31968,
+      "pitch": 59,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 35952,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 35952,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36048,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36048,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36144,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36144,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36240,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36240,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36336,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36336,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36432,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36432,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 30
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36504,
+      "pitch": 54,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36504,
+      "pitch": 57,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36696,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36696,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36888,
+      "pitch": 55,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Inner voice",
+      "channel": 2,
+      "tick": 36888,
+      "pitch": 60,
+      "old_duration": 156,
+      "new_duration": 138
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 0,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 192,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 384,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 576,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 768,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 960,
+      "pitch": 44,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 1152,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 1344,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 1536,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 1728,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 1920,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 2112,
+      "pitch": 39,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 2304,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 2496,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 2688,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 2880,
+      "pitch": 43,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 3072,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 3264,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 3456,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 3648,
+      "pitch": 46,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 3840,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 4032,
+      "pitch": 41,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 4224,
+      "pitch": 41,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 4416,
+      "pitch": 43,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 4608,
+      "pitch": 38,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 4800,
+      "pitch": 46,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 4992,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5184,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5280,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5376,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5472,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5568,
+      "pitch": 29,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5664,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5760,
+      "pitch": 34,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5856,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 5952,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6048,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6144,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6240,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6336,
+      "pitch": 34,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6432,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6528,
+      "pitch": 29,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6624,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6720,
+      "pitch": 31,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6816,
+      "pitch": 38,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 6912,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 7104,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 7296,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 7488,
+      "pitch": 44,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 7680,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 7872,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 8064,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 8256,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 8448,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 8640,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 8832,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9024,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9216,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9312,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9408,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9504,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9600,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9696,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9792,
+      "pitch": 46,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9888,
+      "pitch": 53,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 9984,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10080,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10176,
+      "pitch": 50,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10272,
+      "pitch": 46,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10368,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10464,
+      "pitch": 44,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10560,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10656,
+      "pitch": 50,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10752,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10848,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 10944,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11040,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11136,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11232,
+      "pitch": 44,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11328,
+      "pitch": 38,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11424,
+      "pitch": 45,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11520,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11712,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 11904,
+      "pitch": 31,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 12096,
+      "pitch": 36,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 12288,
+      "pitch": 36,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 12480,
+      "pitch": 36,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 12672,
+      "pitch": 34,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 12864,
+      "pitch": 36,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 13056,
+      "pitch": 29,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 13248,
+      "pitch": 29,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 13440,
+      "pitch": 31,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 13632,
+      "pitch": 26,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 13824,
+      "pitch": 34,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14016,
+      "pitch": 36,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14208,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14304,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14400,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14496,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14592,
+      "pitch": 29,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14688,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14784,
+      "pitch": 34,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14880,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 14976,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15072,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15168,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15264,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15360,
+      "pitch": 34,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15456,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15552,
+      "pitch": 29,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15648,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15744,
+      "pitch": 31,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15840,
+      "pitch": 38,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 15936,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 16128,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 16320,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 16512,
+      "pitch": 44,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 16704,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 16896,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 17088,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 17280,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 17472,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 17664,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 17856,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18048,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18240,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18336,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18432,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18528,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18624,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18720,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18816,
+      "pitch": 46,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 18912,
+      "pitch": 53,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19008,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19104,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19200,
+      "pitch": 50,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19296,
+      "pitch": 46,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19392,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19488,
+      "pitch": 44,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19584,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19680,
+      "pitch": 50,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19776,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19872,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 19968,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20064,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20160,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20256,
+      "pitch": 44,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20352,
+      "pitch": 38,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20448,
+      "pitch": 45,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20544,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20736,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 20928,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 21120,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 21312,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 21504,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 21696,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 21888,
+      "pitch": 44,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 22080,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 22272,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 22464,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 22656,
+      "pitch": 44,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 22848,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 23040,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 23232,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 23424,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 23616,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 23808,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 23904,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24000,
+      "pitch": 34,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24096,
+      "pitch": 31,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24192,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24288,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24384,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24480,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24576,
+      "pitch": 32,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24672,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24768,
+      "pitch": 29,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24864,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 24960,
+      "pitch": 31,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25056,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25152,
+      "pitch": 31,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25248,
+      "pitch": 36,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25344,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25440,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25536,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25632,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25728,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25824,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 25920,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26016,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26112,
+      "pitch": 41,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26208,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26304,
+      "pitch": 43,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26400,
+      "pitch": 50,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26496,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26688,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 26880,
+      "pitch": 50,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27072,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27264,
+      "pitch": 48,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27360,
+      "pitch": 41,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27456,
+      "pitch": 48,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27552,
+      "pitch": 41,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27648,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 27840,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 28032,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 28224,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 28416,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 28608,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 28800,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 28992,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 29184,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 29376,
+      "pitch": 38,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 29568,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 29760,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 29952,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 30144,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 30336,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 30528,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 30720,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 30912,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 31104,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 31296,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 31488,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 31680,
+      "pitch": 43,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 31872,
+      "pitch": 43,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 32064,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 32256,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 32448,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 32640,
+      "pitch": 44,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 32832,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 33024,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 33216,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 33408,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 33600,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 33792,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 33984,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 34176,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 34368,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 34560,
+      "pitch": 48,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 34752,
+      "pitch": 41,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 34944,
+      "pitch": 46,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35136,
+      "pitch": 48,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35232,
+      "pitch": 39,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35328,
+      "pitch": 50,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35520,
+      "pitch": 39,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35616,
+      "pitch": 44,
+      "old_duration": 90,
+      "new_duration": 84
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35712,
+      "pitch": 43,
+      "old_duration": 186,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 35904,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36000,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36096,
+      "pitch": 48,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36192,
+      "pitch": 55,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36288,
+      "pitch": 39,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36384,
+      "pitch": 44,
+      "old_duration": 84,
+      "new_duration": 78
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36480,
+      "pitch": 38,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36672,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Bass",
+      "channel": 5,
+      "tick": 36864,
+      "pitch": 48,
+      "old_duration": 185,
+      "new_duration": 156
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 0,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 24,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 48,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 72,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 216,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 240,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 264,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 312,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 336,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 408,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 432,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 456,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 504,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 528,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 600,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 624,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 648,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 696,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 720,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 792,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 816,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 840,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 888,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 912,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 984,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1008,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1032,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1080,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1104,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1176,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1200,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1224,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1272,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1296,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1368,
+      "pitch": 53,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1392,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1416,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1464,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1488,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1560,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1584,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1608,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1656,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1680,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1752,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1776,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1800,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1848,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1872,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1944,
+      "pitch": 53,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 1968,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 1992,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2040,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2064,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2136,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2160,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2184,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2232,
+      "pitch": 58,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2256,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2328,
+      "pitch": 55,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2352,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2376,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2424,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2448,
+      "pitch": 63,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2520,
+      "pitch": 56,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2544,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2568,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2616,
+      "pitch": 60,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2640,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2712,
+      "pitch": 53,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 2736,
+      "pitch": 59,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 2832,
+      "pitch": 62,
+      "old_duration": 36,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 6936,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 6960,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 6984,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7032,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7056,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7080,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7128,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7152,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7176,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7224,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7248,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7272,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7320,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7344,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7368,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7416,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7440,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7464,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7512,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7536,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7560,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7608,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7632,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7656,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7704,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7728,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7752,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7800,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7824,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7848,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7896,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 7920,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7944,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 7992,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8016,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8040,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8088,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8112,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8136,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8184,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8208,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8232,
+      "pitch": 56,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8280,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8304,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8328,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8376,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8400,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8424,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8472,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8496,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8520,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8568,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8592,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8616,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8664,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8688,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8712,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8760,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8784,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8808,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8856,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8880,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8904,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 8952,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 8976,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 9000,
+      "pitch": 56,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 9048,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 9072,
+      "pitch": 59,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 9096,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 9144,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 9168,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 9192,
+      "pitch": 59,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 11928,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 11952,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 11976,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12024,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12048,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12072,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12120,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12144,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12168,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12216,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12240,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12264,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12312,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12336,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12360,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12408,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12432,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12456,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12504,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12528,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12552,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12600,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12624,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12648,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12696,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12720,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12744,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12792,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12816,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12840,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12888,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 12912,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12936,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 12984,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13008,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13032,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13080,
+      "pitch": 41,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13104,
+      "pitch": 44,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13128,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13176,
+      "pitch": 41,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13200,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13224,
+      "pitch": 44,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13272,
+      "pitch": 41,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13296,
+      "pitch": 44,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13320,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13368,
+      "pitch": 41,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13392,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13416,
+      "pitch": 44,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13464,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13488,
+      "pitch": 46,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13512,
+      "pitch": 50,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13560,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13584,
+      "pitch": 50,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13608,
+      "pitch": 46,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13656,
+      "pitch": 42,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13680,
+      "pitch": 45,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13704,
+      "pitch": 50,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13752,
+      "pitch": 42,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13776,
+      "pitch": 50,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13800,
+      "pitch": 45,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13848,
+      "pitch": 41,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13872,
+      "pitch": 46,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13896,
+      "pitch": 50,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13944,
+      "pitch": 41,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 13968,
+      "pitch": 50,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 13992,
+      "pitch": 46,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 14040,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 14064,
+      "pitch": 48,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 14088,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 14136,
+      "pitch": 43,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 14160,
+      "pitch": 51,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 14184,
+      "pitch": 48,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 15984,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16032,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16080,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16176,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16224,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16272,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16368,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16416,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16560,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16608,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16656,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16752,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16800,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16848,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16944,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 16992,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17136,
+      "pitch": 56,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17184,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17232,
+      "pitch": 56,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17328,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17376,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17424,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17520,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17568,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17616,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17712,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17760,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17808,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17904,
+      "pitch": 56,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 17952,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 18000,
+      "pitch": 56,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 18096,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 18144,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 18192,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21168,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21216,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21264,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21360,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21408,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21456,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21552,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21600,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21648,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21744,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21792,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21936,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 21984,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22032,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22128,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22176,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22224,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22320,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22368,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22416,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22512,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22560,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22704,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22752,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22800,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22896,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22944,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 22992,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23088,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23184,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23280,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23328,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23376,
+      "pitch": 60,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23472,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23520,
+      "pitch": 63,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23568,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23664,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23712,
+      "pitch": 62,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 23760,
+      "pitch": 59,
+      "old_duration": 48,
+      "new_duration": 42
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26496,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26520,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26544,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26568,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26592,
+      "pitch": 66,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26616,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26640,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26664,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26688,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26712,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26736,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26760,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26784,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26808,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26832,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26856,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26880,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26904,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26928,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26952,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 26976,
+      "pitch": 70,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27000,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27024,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27048,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27072,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27096,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27120,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27144,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27168,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27192,
+      "pitch": 70,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27216,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27240,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27264,
+      "pitch": 72,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27276,
+      "pitch": 75,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27288,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27300,
+      "pitch": 84,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27312,
+      "pitch": 87,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27324,
+      "pitch": 84,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27336,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27348,
+      "pitch": 75,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27360,
+      "pitch": 65,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27372,
+      "pitch": 68,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27384,
+      "pitch": 72,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27396,
+      "pitch": 77,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27408,
+      "pitch": 80,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27420,
+      "pitch": 77,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27432,
+      "pitch": 72,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27444,
+      "pitch": 68,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27456,
+      "pitch": 60,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27468,
+      "pitch": 63,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27480,
+      "pitch": 67,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27492,
+      "pitch": 72,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27504,
+      "pitch": 75,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27516,
+      "pitch": 72,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27528,
+      "pitch": 67,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27540,
+      "pitch": 63,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27552,
+      "pitch": 53,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27564,
+      "pitch": 56,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27576,
+      "pitch": 60,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27588,
+      "pitch": 65,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27600,
+      "pitch": 68,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27612,
+      "pitch": 65,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27624,
+      "pitch": 60,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27636,
+      "pitch": 56,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27672,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 27696,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27720,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27768,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 27792,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27816,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27864,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 27888,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27912,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 27960,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 27984,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28008,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28056,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 28080,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28080,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28104,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28104,
+      "pitch": 82,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28128,
+      "pitch": 91,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28152,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28152,
+      "pitch": 89,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28164,
+      "pitch": 87,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 28176,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28176,
+      "pitch": 86,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28200,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28200,
+      "pitch": 86,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28212,
+      "pitch": 86,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28248,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28272,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28296,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28344,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28368,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28392,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28440,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28464,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28488,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28536,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28560,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28584,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28632,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 28656,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28656,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28680,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28704,
+      "pitch": 87,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28728,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28728,
+      "pitch": 86,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28740,
+      "pitch": 84,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 28752,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28752,
+      "pitch": 82,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28776,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28776,
+      "pitch": 82,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28788,
+      "pitch": 82,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28824,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28848,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28872,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28920,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 28944,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 28944,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28968,
+      "pitch": 56,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 28992,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29016,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29016,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29040,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29064,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29112,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29136,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29160,
+      "pitch": 56,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29208,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 29232,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29232,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29256,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29256,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29280,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29304,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29304,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 29328,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29328,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29352,
+      "pitch": 58,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29352,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29364,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29400,
+      "pitch": 54,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29424,
+      "pitch": 57,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29448,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29496,
+      "pitch": 54,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29520,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29544,
+      "pitch": 57,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29592,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29616,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29640,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29688,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29712,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29736,
+      "pitch": 58,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29784,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29808,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29832,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29880,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 29904,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 29928,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30096,
+      "pitch": 63,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30108,
+      "pitch": 67,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30120,
+      "pitch": 72,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30132,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30168,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30192,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30216,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30264,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30288,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30312,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30360,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30384,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30408,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30456,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 30480,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30480,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30504,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30504,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30552,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30576,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30600,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30648,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30672,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30696,
+      "pitch": 56,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30744,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30768,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30792,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30840,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30864,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30888,
+      "pitch": 58,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30936,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 30960,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 30984,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31032,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31056,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31080,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31128,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31152,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31176,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31224,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 8,
+      "tick": 31248,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31248,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31272,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31272,
+      "pitch": 87,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31320,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31344,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31368,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31416,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31440,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31464,
+      "pitch": 58,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31512,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31536,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31560,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31608,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 31632,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 31656,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32064,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32088,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32112,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32136,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32160,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32184,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32208,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32232,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32256,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32280,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32304,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32328,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32352,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32376,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32400,
+      "pitch": 65,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32424,
+      "pitch": 70,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32448,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32472,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32496,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32520,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32544,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32568,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32592,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32616,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32640,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32664,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32688,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32712,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32736,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32760,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32784,
+      "pitch": 82,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32808,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32832,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32856,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32880,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32904,
+      "pitch": 70,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32928,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32952,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 32976,
+      "pitch": 70,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33000,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33024,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33048,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33072,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33096,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33120,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33144,
+      "pitch": 67,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33168,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33192,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33216,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33240,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33264,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33288,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33312,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33336,
+      "pitch": 72,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33360,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33384,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33408,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33432,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33456,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33480,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33504,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33528,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33552,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33576,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33600,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33624,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33648,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33672,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33696,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33720,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33744,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33768,
+      "pitch": 79,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33780,
+      "pitch": 80,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33792,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33816,
+      "pitch": 75,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33840,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33864,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33888,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33912,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33936,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33960,
+      "pitch": 74,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 33984,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34008,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34032,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34056,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34080,
+      "pitch": 80,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34104,
+      "pitch": 82,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34128,
+      "pitch": 84,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34152,
+      "pitch": 82,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34164,
+      "pitch": 84,
+      "old_duration": 12,
+      "new_duration": 6
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34176,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34200,
+      "pitch": 83,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34224,
+      "pitch": 86,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34248,
+      "pitch": 83,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34272,
+      "pitch": 79,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34296,
+      "pitch": 77,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34344,
+      "pitch": 71,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34392,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34416,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34440,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34488,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34512,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34536,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34584,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34608,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34632,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34680,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34704,
+      "pitch": 63,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34728,
+      "pitch": 60,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34776,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34800,
+      "pitch": 56,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34824,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34872,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34896,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34920,
+      "pitch": 56,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 34968,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 34992,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35016,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35064,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35088,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35112,
+      "pitch": 58,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35160,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35184,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35208,
+      "pitch": 63,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35256,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35280,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35304,
+      "pitch": 63,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35352,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35376,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35400,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35448,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35472,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35496,
+      "pitch": 58,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35544,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35568,
+      "pitch": 58,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35592,
+      "pitch": 63,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35640,
+      "pitch": 55,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35664,
+      "pitch": 60,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35688,
+      "pitch": 63,
+      "old_duration": 24,
+      "new_duration": 18
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35736,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35760,
+      "pitch": 59,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35784,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35832,
+      "pitch": 53,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 7,
+      "tick": 35856,
+      "pitch": 62,
+      "old_duration": 30,
+      "new_duration": 24
+    },
+    {
+      "part": "Filigree",
+      "channel": 6,
+      "tick": 35880,
+      "pitch": 59,
+      "old_duration": 24,
+      "new_duration": 18
+    }
+  ]
+}

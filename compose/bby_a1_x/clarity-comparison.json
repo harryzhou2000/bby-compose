@@ -1,0 +1,135 @@
+{
+  "comparison": [
+    {
+      "file": "build/audio/bby_a1_x.wav",
+      "duration_seconds": 338.2100208333333,
+      "peak_dbfs": -1.0000008709134622,
+      "clips": [
+        {
+          "name": "prelude",
+          "start_seconds": 0,
+          "duration_seconds": 24,
+          "rms_dbfs": -20.533187866210938,
+          "upper_band_fraction_db": -34.68236599820003,
+          "spectral_centroid_hz": 348.7027197896245
+        },
+        {
+          "name": "first_call",
+          "start_seconds": 33.2,
+          "duration_seconds": 18,
+          "rms_dbfs": -20.515365600585938,
+          "upper_band_fraction_db": -29.266693522709474,
+          "spectral_centroid_hz": 390.63334141953794
+        },
+        {
+          "name": "lyrical_interlude",
+          "start_seconds": 176,
+          "duration_seconds": 26,
+          "rms_dbfs": -20.336959838867188,
+          "upper_band_fraction_db": -36.09499815400828,
+          "spectral_centroid_hz": 326.9646788677435
+        },
+        {
+          "name": "hand_exchange",
+          "start_seconds": 271,
+          "duration_seconds": 16,
+          "rms_dbfs": -18.04638671875,
+          "upper_band_fraction_db": -27.55414571037983,
+          "spectral_centroid_hz": 528.569235153945
+        },
+        {
+          "name": "final_statement",
+          "start_seconds": 289,
+          "duration_seconds": 20,
+          "rms_dbfs": -19.291898727416992,
+          "upper_band_fraction_db": -23.851280367901346,
+          "spectral_centroid_hz": 428.3361401502797
+        },
+        {
+          "name": "coda",
+          "start_seconds": 312,
+          "duration_seconds": 17,
+          "rms_dbfs": -22.21413803100586,
+          "upper_band_fraction_db": -35.92538056858079,
+          "spectral_centroid_hz": 299.85964767000877
+        }
+      ],
+      "audio_sha256": "abe6cb4cbb44a15454104d1c716ffa2a5c72b273f52c69b7ec6e52edb85d99c8",
+      "midi_sha256": "a9ab68b6b2a9eaa5c131bfa8f2f3e186aaec0077d6e955551614462505c152b8"
+    },
+    {
+      "file": "build/audio/bby_a1_x-clarity-v2.wav",
+      "duration_seconds": 338.1959375,
+      "peak_dbfs": -0.9999997091320568,
+      "clips": [
+        {
+          "name": "prelude",
+          "start_seconds": 0,
+          "duration_seconds": 24,
+          "rms_dbfs": -20.564781188964844,
+          "upper_band_fraction_db": -26.512391646239482,
+          "spectral_centroid_hz": 384.1705672002195
+        },
+        {
+          "name": "first_call",
+          "start_seconds": 33.2,
+          "duration_seconds": 18,
+          "rms_dbfs": -20.54408836364746,
+          "upper_band_fraction_db": -24.836183913471324,
+          "spectral_centroid_hz": 428.77524706996803
+        },
+        {
+          "name": "lyrical_interlude",
+          "start_seconds": 176,
+          "duration_seconds": 26,
+          "rms_dbfs": -20.651681900024414,
+          "upper_band_fraction_db": -29.300126442468198,
+          "spectral_centroid_hz": 361.8828878239772
+        },
+        {
+          "name": "hand_exchange",
+          "start_seconds": 271,
+          "duration_seconds": 16,
+          "rms_dbfs": -18.749671936035156,
+          "upper_band_fraction_db": -21.361443088014767,
+          "spectral_centroid_hz": 553.4645531467332
+        },
+        {
+          "name": "final_statement",
+          "start_seconds": 289,
+          "duration_seconds": 20,
+          "rms_dbfs": -19.67426109313965,
+          "upper_band_fraction_db": -21.972250281331164,
+          "spectral_centroid_hz": 465.65815032558083
+        },
+        {
+          "name": "coda",
+          "start_seconds": 312,
+          "duration_seconds": 17,
+          "rms_dbfs": -22.61225128173828,
+          "upper_band_fraction_db": -29.21054679567279,
+          "spectral_centroid_hz": 357.29507143063876
+        }
+      ],
+      "audio_sha256": "1fdb831542d4665565fc606fd652894570a6a9503be898fa5856ec6b1f953b6f",
+      "midi_sha256": "a9ab68b6b2a9eaa5c131bfa8f2f3e186aaec0077d6e955551614462505c152b8"
+    }
+  ],
+  "interpretation": "Gain-independent spectrum comparison of identical score passages; not a listening-based clarity judgment.",
+  "ab_order": [
+    "original first render",
+    "one second silence",
+    "clarity v2"
+  ],
+  "ab_method": "14-second prelude excerpts matched to equal RMS with only constant gain.",
+  "integrated_loudness_lufs": {
+    "original": -15.3,
+    "clarity_v2": -15.5
+  },
+  "true_peak_dbfs": {
+    "original": -1.0,
+    "clarity_v2": -1.0
+  },
+  "score_and_touch_unchanged": true,
+  "sustain_controller_message_count": 0
+}

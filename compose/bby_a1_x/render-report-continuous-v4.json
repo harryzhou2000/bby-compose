@@ -1,0 +1,136 @@
+{
+  "active_tracks": [
+    "Cantabile",
+    "Inner voice",
+    "Bass",
+    "Filigree"
+  ],
+  "excluded_tracks": [],
+  "notes": 1738,
+  "source_sha256": "40d798ff76c18a9833e446e0577c648ba1948bd8784f9be4f6c5d468bbcaeb9e",
+  "project_sha256": "40d798ff76c18a9833e446e0577c648ba1948bd8784f9be4f6c5d468bbcaeb9e",
+  "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/bby_a1_x-continuous-v4/bby_a1_x.mmp",
+  "project": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-continuous-v4/project.mmp",
+  "sfz": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/instruments/bby_a1_x-continuous-v4/PianoIn162-Continuous.sfz",
+  "sfz_sha256": "63c44f1190fe96abf1bfb306d396643e3f9d71aa4afb14deb98f5d3b4a03b841",
+  "musical_data_verified": true,
+  "engine": "LMMS 1.2.2 native song renderer + BBY SFZ adapter + sfizz 1.2.3",
+  "voices_per_track": 512,
+  "sample_quality": 10,
+  "freewheeling": true,
+  "instrument_manifest": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/instruments/bby_a1_x-continuous-v4/manifest.json",
+  "instrument_manifest_sha256": "2c644e5f8546a7e372731a0574fb1bf1846ff521c0c346ca4150acbd73082a1d",
+  "instrument_edition": "Ivy Audio Piano in 162, Purgatory Creek Korg edition",
+  "instrument_differences": [],
+  "command": [
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/.tools/lmms-app/lmms",
+    "-c",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-continuous-v4/lmmsrc.xml",
+    "render",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-continuous-v4/project.mmp",
+    "-o",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-continuous-v4/raw-float.wav",
+    "-s",
+    "48000",
+    "-a",
+    "-i",
+    "sincbest",
+    "-x",
+    "1"
+  ],
+  "lmms_binary_sha256": "5f6faa847e0b4eddf2f47b902f73ed74199cc6c0e86ba1b2a79c6703a7bf9548",
+  "adapter_sha256": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+  "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+  "native_events": [
+    {
+      "track": "Cantabile",
+      "note_on": 439,
+      "note_off": 439,
+      "rendered_frames": 16590080,
+      "active_voices": 0
+    },
+    {
+      "track": "Inner voice",
+      "note_on": 370,
+      "note_off": 370,
+      "rendered_frames": 16590080,
+      "active_voices": 0
+    },
+    {
+      "track": "Bass",
+      "note_on": 264,
+      "note_off": 264,
+      "rendered_frames": 16590080,
+      "active_voices": 0
+    },
+    {
+      "track": "Filigree",
+      "note_on": 665,
+      "note_off": 665,
+      "rendered_frames": 16590080,
+      "active_voices": 0
+    }
+  ],
+  "unsupported_opcodes": [],
+  "render_wall_seconds": 72.60013999603689,
+  "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-continuous-v4/lmms.log",
+  "raw_audio": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-continuous-v4/raw-float.wav",
+  "raw_final_second_peak_dbfs": -240.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_seconds": 338.2805,
+  "raw_duration_seconds": 345.58933333333334,
+  "raw_peak": 0.04791754111647606,
+  "master_gain_db": 25.390109516441967,
+  "peak_dbfs": -1.0,
+  "tail_trim_db_below_peak": 80,
+  "rms_dbfs": -18.560380024931575,
+  "mastering": "constant peak gain only; no compressor, limiter, added reverb or chorus",
+  "audio_sha256": "4d3df1f85ec044a6cb284e52bc84ff74c093713c1ddcedd1bf5adb88c456fa3c",
+  "score_validation": {
+    "score_sha256": "a0bb75b41e44ddac25b8e825a374d10091981952ef08f9f758a4915547787272",
+    "performance_sha256": "0035c78c497cc26aec1c1f02cf4832656c8c8f2d6031bfe9b5f7850a836d7a24",
+    "midi_sha256": "88b753e471326f96905f12f3eb156c2a44eebab129f8c00def94ad10c8f55c00",
+    "note_count": 1738,
+    "score_sidecar_missing_notes": 0,
+    "score_sidecar_added_notes": 0,
+    "native_note_pitch_time_duration_velocity_match": true,
+    "native_tempo_match": true,
+    "tempo_changes": 134,
+    "restored_velocities": 1738,
+    "new_or_moved_notes": 0
+  },
+  "listening_status": "Composer approved intermediate mp\u2013mf auditions. The v4 full performance addresses reported cloudy lingering notes and remains pending composer audition.",
+  "mp3_sha256": "06d21794d03d12391964743401119edd243a216056c02c1d8f5caa8c45b2eb96",
+  "delivery_validation": {
+    "pitches_onsets_channels_preserved": true,
+    "melody_durations_preserved": true,
+    "files_checked": 724,
+    "finite_stereo_44100_full_lengths": true,
+    "attack_rms_matched_within_ratio": 1.0001,
+    "max_sample_peak_dbfs": -14.641614705543045,
+    "integrated_lufs": -15.9,
+    "true_peak_dbfs": -1.0,
+    "all_1738_note_on_off_pairs_verified": true,
+    "all_tracks_zero_ending_voices": true,
+    "accepted_a1_sfz_and_source_hashes_unchanged": true
+  },
+  "composer_confirmed_interlude": "Scarlet Scarf / \u771f\u8d64\u306a\u30b9\u30ab\u30fc\u30d5, bars 111\u2013124",
+  "prelude_comparison": {
+    "order": [
+      "clarity-v2",
+      "continuous-v4"
+    ],
+    "starts_seconds": [
+      0,
+      34.09518
+    ],
+    "clip_seconds": 33.09518,
+    "gain_db": [
+      -1.5076748828196078,
+      0.0
+    ],
+    "method": "Matched stereo RMS using constant gain; 1-second silent gap; no compression",
+    "output": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-v2-then-v4-prelude.mp3"
+  }
+}

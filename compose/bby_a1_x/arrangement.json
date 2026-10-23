@@ -1,0 +1,279 @@
+{
+  "source_note_count": 1921,
+  "new_note_count": 1738,
+  "parts": [
+    {
+      "name": "Cantabile",
+      "midi_channels": [
+        0,
+        1
+      ],
+      "notes": 439
+    },
+    {
+      "name": "Inner voice",
+      "midi_channels": [
+        2,
+        3,
+        4
+      ],
+      "notes": 370
+    },
+    {
+      "name": "Bass",
+      "midi_channels": [
+        5
+      ],
+      "notes": 264
+    },
+    {
+      "name": "Filigree",
+      "midi_channels": [
+        6,
+        7,
+        8
+      ],
+      "notes": 665
+    }
+  ],
+  "bars": 202,
+  "retained_right_hand_top_events_before_release_adjustment": 434,
+  "sections": {
+    "1": "I. Prelude \u2014 dolce, una voce",
+    "16": "II. First call \u2014 cantabile",
+    "28": "March \u2014 light two-beat pulse",
+    "37": "Chorus \u2014 flowing",
+    "63": "III. Tenor variation \u2014 sotto voce",
+    "96": "Broad, never percussive",
+    "111": "IV. Scarlet Scarf \u2014 semplice, breathing",
+    "125": "The call remembered",
+    "139": "Transition \u2014 leggiero",
+    "145": "V. Return \u2014 con slancio",
+    "158": "March \u2014 melody in the upper voice",
+    "168": "VI. Hand exchange \u2014 tenor sings",
+    "180": "Final statement \u2014 one broad arch",
+    "194": "VII. Coda \u2014 lontano",
+    "201": "Morendo"
+  },
+  "tempo_anchors": [
+    [
+      1,
+      108
+    ],
+    [
+      4,
+      112
+    ],
+    [
+      8,
+      116
+    ],
+    [
+      11,
+      108
+    ],
+    [
+      13,
+      102
+    ],
+    [
+      15,
+      96
+    ],
+    [
+      16,
+      156
+    ],
+    [
+      28,
+      164
+    ],
+    [
+      37,
+      164
+    ],
+    [
+      49,
+      168
+    ],
+    [
+      59,
+      160
+    ],
+    [
+      61,
+      148
+    ],
+    [
+      62,
+      132
+    ],
+    [
+      63,
+      156
+    ],
+    [
+      75,
+      162
+    ],
+    [
+      84,
+      160
+    ],
+    [
+      96,
+      168
+    ],
+    [
+      106,
+      160
+    ],
+    [
+      108,
+      144
+    ],
+    [
+      109,
+      132
+    ],
+    [
+      110,
+      120
+    ],
+    [
+      111,
+      116
+    ],
+    [
+      115,
+      120
+    ],
+    [
+      119,
+      118
+    ],
+    [
+      123,
+      108
+    ],
+    [
+      124,
+      104
+    ],
+    [
+      125,
+      148
+    ],
+    [
+      133,
+      156
+    ],
+    [
+      139,
+      158
+    ],
+    [
+      143,
+      164
+    ],
+    [
+      145,
+      166
+    ],
+    [
+      154,
+      158
+    ],
+    [
+      156,
+      148
+    ],
+    [
+      157,
+      136
+    ],
+    [
+      158,
+      164
+    ],
+    [
+      166,
+      152
+    ],
+    [
+      167,
+      136
+    ],
+    [
+      168,
+      158
+    ],
+    [
+      174,
+      162
+    ],
+    [
+      180,
+      166
+    ],
+    [
+      186,
+      162
+    ],
+    [
+      188,
+      154
+    ],
+    [
+      190,
+      142
+    ],
+    [
+      191,
+      132
+    ],
+    [
+      192,
+      120
+    ],
+    [
+      193,
+      104
+    ],
+    [
+      194,
+      96
+    ],
+    [
+      197,
+      94
+    ],
+    [
+      199,
+      88
+    ],
+    [
+      200,
+      80
+    ],
+    [
+      201,
+      68
+    ],
+    [
+      202,
+      60
+    ]
+  ],
+  "original_score_matches_source_sidecar": true,
+  "interlude_source": {
+    "title": "Scarlet Scarf / \u771f\u8d64\u306a\u30b9\u30ab\u30fc\u30d5 (Makka na Scarf)",
+    "composer": "Hiroshi Miyagawa",
+    "identification": "Explicitly identified by the user on 2026-10-23",
+    "bars": [
+      111,
+      124
+    ]
+  },
+  "current_revision": "continuous-v5"
+}

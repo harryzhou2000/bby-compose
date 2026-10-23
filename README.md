@@ -2,12 +2,12 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
-The current duller render is [Piano in 162 MP3](build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3)
+The accepted original A1 render is [Piano in 162 MP3](build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3)
 or [24-bit WAV](build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav), made with native LMMS and a
 pinned sfizz adapter. It uses the Ivy-authorized Purgatory Creek Korg sample
 edition, privately converted to a custom SFZ mapping, with calibrated velocity
 bands capped at mezzo-forte, longer damping release and a quiet sampled
-pedal-resonance layer. Forte recordings are excluded from every sample bank. See
+pedal-resonance layer. Forte recordings are excluded from that original A1 profile. See
 [production setup](docs/production.md) for the build, provenance, edition limits
 and render commands. The FluidSynth workflow below remains the TimGM preview path.
 
@@ -135,3 +135,23 @@ Connected left-hand gain automation is preserved. The original NeoPiano sound
 is replaced with TimGM acoustic grand, with no added reverb or chorus.
 
 See [instrument research](docs/instruments.md) for sample libraries and engine choices.
+
+The selected *Space Battleship Yamato / Star Blazers 2199* recording, local
+vocal/instrumental stems and editable LilyPond transcription draft are documented
+in [compose/space-battleship-yamato](compose/space-battleship-yamato/README.md).
+
+## Refined A1 X edition
+
+[BBY A1 X](compose/bby_a1_x/README.md) is the accepted, more delicate piano
+variation. On 2026-10-23 the composer confirmed that it preserves most of the
+original intentions and is a better version. Its continuous-v5 render restores
+main attacks lost at exact velocity boundaries. The LilyPond score, performance
+sidecar, render scripts, sample-trigger checks, and revision reports are saved
+in `compose/bby_a1_x/`.
+
+The [engine-specific attack preference](notes/piano-attack-preferences.md)
+keeps mp–mf as the predominant recorded colour, with smooth intermediate
+blends and justified excursions. [The structure report](notes/bby-a1-x-structure-and-style.md)
+describes the form and the Scarlet Scarf interlude. Rendered audio, private
+sample libraries, tool installations and scratch workspaces remain ignored;
+the repository contains the editable sources and reproducibility records.

@@ -1,0 +1,84 @@
+{
+  "result": "pass",
+  "inputs": {
+    "score": "compose/space-battleship-yamato/reference.ly",
+    "raw_notes": "compose/space-battleship-yamato/raw-notes.json",
+    "analysis_report": "compose/space-battleship-yamato/analysis-report.json",
+    "midi": "build/yamato-reference/reference.midi"
+  },
+  "method": "Recomputed quantized sixteenth start/end units from score_quarter_times_seconds; parsed MIDI note events and tempo map; integrated MIDI tempo events and added offset_seconds.",
+  "midi_division_ticks_per_quarter": 384,
+  "tempo_events": 119,
+  "note_events": {
+    "vocals": {
+      "expected": 179,
+      "midi": 179,
+      "start_end_pitch_multiset_matches": true
+    },
+    "bass": {
+      "expected": 268,
+      "midi": 268,
+      "start_end_pitch_multiset_matches": true
+    },
+    "other": {
+      "expected": 872,
+      "midi": 872,
+      "start_end_pitch_multiset_matches": true
+    },
+    "total": {
+      "expected": 1319,
+      "midi": 1319,
+      "start_end_pitch_multiset_matches": true
+    }
+  },
+  "timing_after_source_offset": {
+    "events": 1319,
+    "max_absolute_error_seconds": 1.9761e-05,
+    "mean_absolute_error_seconds": 1.0266e-05
+  },
+  "unmatched_note_on_or_off_events": 0,
+  "same_pitch_overlapping_spans": 0,
+  "synthetic_tempo_map_check": {
+    "grid_quarter_gaps_seconds": [
+      0.5,
+      0.51,
+      0.52,
+      0.53
+    ],
+    "midi_tempo_events_tick_and_microseconds_per_quarter": [
+      [
+        0,
+        500000
+      ],
+      [
+        384,
+        510000
+      ],
+      [
+        768,
+        520000
+      ],
+      [
+        1152,
+        530000
+      ]
+    ],
+    "result": "pass"
+  },
+  "lilypond_compile": "success; generated MIDI only with -dno-print-pages",
+  "lilypond_version": "GNU LilyPond 2.26.0",
+  "sha256": {
+    "reference.ly": "2b6c34f16a5acaf9c8e17e7369f72191ae38b2acfdad7c6489ba0194926e745f",
+    "reference.midi": "124a80afdaeeda1b8cdc22eb7346b3c94ccdc09a00e559a28b86d787dc698d2e",
+    "raw-notes.json": "25f6efada46c8b019c4a2b6591214cbe464863e4dca833a84ece474a53b4b99b",
+    "analysis-report.json": "946161dd253e56f473217162a883e5c380583abc8670794693e6584505de49f7"
+  },
+  "commands": [
+    ".tools/lilypond-2.26.0/bin/lilypond -dno-print-pages -o build/yamato-reference/reference compose/space-battleship-yamato/reference.ly",
+    "Python standard-library MIDI parser and NumPy grid interpolation: recompute each raw event start/end sixteenth, compare (start_tick,end_tick,pitch) multisets by part, pair note-ons/offs, and integrate tempo events to source seconds including report offset_seconds."
+  ],
+  "limits": [
+    "Checks score-to-MIDI encoding and timing only; no listening/audio correctness verification was performed.",
+    "Duration expectation uses the same sixteenth-note quantization rule as the score generator."
+  ]
+}

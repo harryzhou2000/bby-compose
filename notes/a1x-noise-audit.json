@@ -1,0 +1,68 @@
+{
+  "user_clarification": "Lingering notes / cloudy sound, not a report of steady hiss.",
+  "tail_measurement_caveat": "Different source durations and decaying piano energy prevent these tail/attack values from being isolated noise-floor or SNR measurements.",
+  "exploratory_sample_tail_estimates": [
+    {
+      "bank": "close",
+      "layer": "pianissimo",
+      "keys": 47,
+      "median_tail_to_attack_db": -35.42
+    },
+    {
+      "bank": "close",
+      "layer": "piano",
+      "keys": 47,
+      "median_tail_to_attack_db": -37.49
+    },
+    {
+      "bank": "close",
+      "layer": "mezzopiano",
+      "keys": 47,
+      "median_tail_to_attack_db": -47.25
+    },
+    {
+      "bank": "close",
+      "layer": "mezzoforte",
+      "keys": 47,
+      "median_tail_to_attack_db": -51.46
+    },
+    {
+      "bank": "close",
+      "layer": "forte",
+      "keys": 47,
+      "median_tail_to_attack_db": -62.91
+    },
+    {
+      "bank": "pedal",
+      "layer": "pianissimo",
+      "keys": 47,
+      "median_tail_to_attack_db": -38.82
+    },
+    {
+      "bank": "pedal",
+      "layer": "piano",
+      "keys": 47,
+      "median_tail_to_attack_db": -39.16
+    },
+    {
+      "bank": "pedal",
+      "layer": "mezzopiano",
+      "keys": 47,
+      "median_tail_to_attack_db": -46.29
+    },
+    {
+      "bank": "pedal",
+      "layer": "mezzoforte",
+      "keys": 47,
+      "median_tail_to_attack_db": -52.57
+    },
+    {
+      "bank": "pedal",
+      "layer": "forte",
+      "keys": 47,
+      "median_tail_to_attack_db": -64.57
+    }
+  ],
+  "full_diagnostic": "build/bby_a1_x-continuous-v4/sample-tail-estimates.json",
+  "action": "V4 shortens accompaniment holds and register-dependent release, and reduces added sampled resonance; no EQ or denoising."
+}

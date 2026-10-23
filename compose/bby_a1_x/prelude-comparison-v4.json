@@ -1,0 +1,17 @@
+{
+  "order": [
+    "clarity-v2",
+    "continuous-v4"
+  ],
+  "starts_seconds": [
+    0,
+    34.09518
+  ],
+  "clip_seconds": 33.09518,
+  "gain_db": [
+    -1.5076748828196078,
+    0.0
+  ],
+  "method": "Matched stereo RMS using constant gain; 1-second silent gap; no compression",
+  "output": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-v2-then-v4-prelude.mp3"
+}

@@ -1,0 +1,10324 @@
+{
+  "revision": "continuous-v3",
+  "note_count": 1738,
+  "velocity_edits": 1284,
+  "by_part": {
+    "Cantabile": 228,
+    "Inner voice": 353,
+    "Bass": 105,
+    "Filigree": 598
+  },
+  "tempo_updates": [
+    {
+      "tick": 21120,
+      "bpm": 116
+    },
+    {
+      "tick": 21840,
+      "bpm": 114
+    },
+    {
+      "tick": 21864,
+      "bpm": 112
+    },
+    {
+      "tick": 21888,
+      "bpm": 118
+    },
+    {
+      "tick": 22608,
+      "bpm": 112
+    },
+    {
+      "tick": 22632,
+      "bpm": 110
+    },
+    {
+      "tick": 22656,
+      "bpm": 116
+    },
+    {
+      "tick": 23424,
+      "bpm": 108
+    },
+    {
+      "tick": 23616,
+      "bpm": 104
+    }
+  ],
+  "pitches_onsets_durations_unchanged": true,
+  "changes": [
+    {
+      "part": "Cantabile",
+      "tick": 192,
+      "bar": 2,
+      "pitch": 72,
+      "old": 47,
+      "new": 48
+    },
+    {
+      "part": "Cantabile",
+      "tick": 384,
+      "bar": 3,
+      "pitch": 75,
+      "old": 48,
+      "new": 49
+    },
+    {
+      "part": "Cantabile",
+      "tick": 576,
+      "bar": 4,
+      "pitch": 72,
+      "old": 50,
+      "new": 51
+    },
+    {
+      "part": "Cantabile",
+      "tick": 768,
+      "bar": 5,
+      "pitch": 67,
+      "old": 51,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 864,
+      "bar": 5,
+      "pitch": 72,
+      "old": 52,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 960,
+      "bar": 6,
+      "pitch": 75,
+      "old": 52,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 1152,
+      "bar": 7,
+      "pitch": 72,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 1248,
+      "bar": 7,
+      "pitch": 79,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 1440,
+      "bar": 8,
+      "pitch": 77,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 1536,
+      "bar": 9,
+      "pitch": 77,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 1728,
+      "bar": 10,
+      "pitch": 79,
+      "old": 51,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 1920,
+      "bar": 11,
+      "pitch": 74,
+      "old": 49,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 2112,
+      "bar": 12,
+      "pitch": 70,
+      "old": 47,
+      "new": 48
+    },
+    {
+      "part": "Cantabile",
+      "tick": 2304,
+      "bar": 13,
+      "pitch": 72,
+      "old": 45,
+      "new": 46
+    },
+    {
+      "part": "Cantabile",
+      "tick": 2496,
+      "bar": 14,
+      "pitch": 72,
+      "old": 43,
+      "new": 44
+    },
+    {
+      "part": "Cantabile",
+      "tick": 2688,
+      "bar": 15,
+      "pitch": 62,
+      "old": 41,
+      "new": 42
+    },
+    {
+      "part": "Cantabile",
+      "tick": 2784,
+      "bar": 15,
+      "pitch": 59,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Cantabile",
+      "tick": 2976,
+      "bar": 16,
+      "pitch": 72,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 3264,
+      "bar": 18,
+      "pitch": 72,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 3552,
+      "bar": 19,
+      "pitch": 72,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 3840,
+      "bar": 21,
+      "pitch": 79,
+      "old": 62,
+      "new": 63
+    },
+    {
+      "part": "Cantabile",
+      "tick": 4128,
+      "bar": 22,
+      "pitch": 77,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 4416,
+      "bar": 24,
+      "pitch": 79,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 4608,
+      "bar": 25,
+      "pitch": 74,
+      "old": 55,
+      "new": 56
+    },
+    {
+      "part": "Cantabile",
+      "tick": 4800,
+      "bar": 26,
+      "pitch": 70,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 4992,
+      "bar": 27,
+      "pitch": 72,
+      "old": 51,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 5256,
+      "bar": 28,
+      "pitch": 60,
+      "old": 53,
+      "new": 51
+    },
+    {
+      "part": "Cantabile",
+      "tick": 5472,
+      "bar": 29,
+      "pitch": 67,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 5640,
+      "bar": 30,
+      "pitch": 67,
+      "old": 55,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 5856,
+      "bar": 31,
+      "pitch": 58,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 6024,
+      "bar": 32,
+      "pitch": 60,
+      "old": 57,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 6240,
+      "bar": 33,
+      "pitch": 67,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 6384,
+      "bar": 34,
+      "pitch": 70,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 6528,
+      "bar": 35,
+      "pitch": 70,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 6720,
+      "bar": 36,
+      "pitch": 67,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 6912,
+      "bar": 37,
+      "pitch": 67,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 7008,
+      "bar": 37,
+      "pitch": 72,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 7296,
+      "bar": 39,
+      "pitch": 72,
+      "old": 60,
+      "new": 61
+    },
+    {
+      "part": "Cantabile",
+      "tick": 7488,
+      "bar": 40,
+      "pitch": 67,
+      "old": 61,
+      "new": 62
+    },
+    {
+      "part": "Cantabile",
+      "tick": 7584,
+      "bar": 40,
+      "pitch": 72,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 7872,
+      "bar": 42,
+      "pitch": 72,
+      "old": 62,
+      "new": 63
+    },
+    {
+      "part": "Cantabile",
+      "tick": 8160,
+      "bar": 43,
+      "pitch": 65,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 8448,
+      "bar": 45,
+      "pitch": 67,
+      "old": 60,
+      "new": 61
+    },
+    {
+      "part": "Cantabile",
+      "tick": 8688,
+      "bar": 46,
+      "pitch": 65,
+      "old": 55,
+      "new": 56
+    },
+    {
+      "part": "Cantabile",
+      "tick": 8832,
+      "bar": 47,
+      "pitch": 65,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 9024,
+      "bar": 48,
+      "pitch": 74,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 9216,
+      "bar": 49,
+      "pitch": 72,
+      "old": 65,
+      "new": 66
+    },
+    {
+      "part": "Cantabile",
+      "tick": 9504,
+      "bar": 50,
+      "pitch": 79,
+      "old": 63,
+      "new": 64
+    },
+    {
+      "part": "Cantabile",
+      "tick": 9672,
+      "bar": 51,
+      "pitch": 79,
+      "old": 64,
+      "new": 62
+    },
+    {
+      "part": "Cantabile",
+      "tick": 9888,
+      "bar": 52,
+      "pitch": 70,
+      "old": 66,
+      "new": 67
+    },
+    {
+      "part": "Cantabile",
+      "tick": 9984,
+      "bar": 53,
+      "pitch": 72,
+      "old": 69,
+      "new": 70
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10080,
+      "bar": 53,
+      "pitch": 75,
+      "old": 67,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10176,
+      "bar": 54,
+      "pitch": 74,
+      "old": 70,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10368,
+      "bar": 55,
+      "pitch": 75,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10464,
+      "bar": 55,
+      "pitch": 80,
+      "old": 69,
+      "new": 70
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10560,
+      "bar": 56,
+      "pitch": 79,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10800,
+      "bar": 57,
+      "pitch": 84,
+      "old": 70,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 10944,
+      "bar": 58,
+      "pitch": 84,
+      "old": 74,
+      "new": 75
+    },
+    {
+      "part": "Cantabile",
+      "tick": 11040,
+      "bar": 58,
+      "pitch": 79,
+      "old": 71,
+      "new": 72
+    },
+    {
+      "part": "Cantabile",
+      "tick": 11136,
+      "bar": 59,
+      "pitch": 87,
+      "old": 75,
+      "new": 76
+    },
+    {
+      "part": "Cantabile",
+      "tick": 11328,
+      "bar": 60,
+      "pitch": 86,
+      "old": 67,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 11520,
+      "bar": 61,
+      "pitch": 84,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 12000,
+      "bar": 63,
+      "pitch": 60,
+      "old": 48,
+      "new": 49
+    },
+    {
+      "part": "Cantabile",
+      "tick": 12288,
+      "bar": 65,
+      "pitch": 60,
+      "old": 52,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 12576,
+      "bar": 66,
+      "pitch": 60,
+      "old": 51,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 12864,
+      "bar": 68,
+      "pitch": 67,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 13152,
+      "bar": 69,
+      "pitch": 65,
+      "old": 51,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 13440,
+      "bar": 71,
+      "pitch": 67,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 13632,
+      "bar": 72,
+      "pitch": 62,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 13824,
+      "bar": 73,
+      "pitch": 58,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 14016,
+      "bar": 74,
+      "pitch": 60,
+      "old": 52,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 14280,
+      "bar": 75,
+      "pitch": 60,
+      "old": 52,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 14496,
+      "bar": 76,
+      "pitch": 67,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 14664,
+      "bar": 77,
+      "pitch": 67,
+      "old": 54,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 14880,
+      "bar": 78,
+      "pitch": 58,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 15048,
+      "bar": 79,
+      "pitch": 60,
+      "old": 56,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 15264,
+      "bar": 80,
+      "pitch": 67,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 15408,
+      "bar": 81,
+      "pitch": 70,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 15552,
+      "bar": 82,
+      "pitch": 70,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 15744,
+      "bar": 83,
+      "pitch": 67,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 15936,
+      "bar": 84,
+      "pitch": 67,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 16032,
+      "bar": 84,
+      "pitch": 72,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 16320,
+      "bar": 86,
+      "pitch": 72,
+      "old": 60,
+      "new": 61
+    },
+    {
+      "part": "Cantabile",
+      "tick": 16512,
+      "bar": 87,
+      "pitch": 67,
+      "old": 61,
+      "new": 62
+    },
+    {
+      "part": "Cantabile",
+      "tick": 16608,
+      "bar": 87,
+      "pitch": 72,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 16896,
+      "bar": 89,
+      "pitch": 72,
+      "old": 62,
+      "new": 63
+    },
+    {
+      "part": "Cantabile",
+      "tick": 17184,
+      "bar": 90,
+      "pitch": 65,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 17472,
+      "bar": 92,
+      "pitch": 67,
+      "old": 61,
+      "new": 62
+    },
+    {
+      "part": "Cantabile",
+      "tick": 17712,
+      "bar": 93,
+      "pitch": 65,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 17856,
+      "bar": 94,
+      "pitch": 65,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 18048,
+      "bar": 95,
+      "pitch": 74,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 18240,
+      "bar": 96,
+      "pitch": 72,
+      "old": 66,
+      "new": 67
+    },
+    {
+      "part": "Cantabile",
+      "tick": 18528,
+      "bar": 97,
+      "pitch": 79,
+      "old": 67,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 18696,
+      "bar": 98,
+      "pitch": 79,
+      "old": 68,
+      "new": 66
+    },
+    {
+      "part": "Cantabile",
+      "tick": 18912,
+      "bar": 99,
+      "pitch": 70,
+      "old": 67,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19008,
+      "bar": 100,
+      "pitch": 72,
+      "old": 73,
+      "new": 74
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19104,
+      "bar": 100,
+      "pitch": 75,
+      "old": 71,
+      "new": 72
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19200,
+      "bar": 101,
+      "pitch": 74,
+      "old": 75,
+      "new": 76
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19392,
+      "bar": 102,
+      "pitch": 75,
+      "old": 76,
+      "new": 77
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19488,
+      "bar": 102,
+      "pitch": 80,
+      "old": 73,
+      "new": 74
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19584,
+      "bar": 103,
+      "pitch": 79,
+      "old": 77,
+      "new": 78
+    },
+    {
+      "part": "Cantabile",
+      "tick": 19824,
+      "bar": 104,
+      "pitch": 84,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20064,
+      "bar": 105,
+      "pitch": 79,
+      "old": 76,
+      "new": 77
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20160,
+      "bar": 106,
+      "pitch": 87,
+      "old": 79,
+      "new": 78
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20352,
+      "bar": 107,
+      "pitch": 86,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20544,
+      "bar": 108,
+      "pitch": 84,
+      "old": 64,
+      "new": 65
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20736,
+      "bar": 109,
+      "pitch": 72,
+      "old": 52,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20832,
+      "bar": 109,
+      "pitch": 67,
+      "old": 45,
+      "new": 46
+    },
+    {
+      "part": "Cantabile",
+      "tick": 20928,
+      "bar": 110,
+      "pitch": 63,
+      "old": 44,
+      "new": 45
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21024,
+      "bar": 110,
+      "pitch": 62,
+      "old": 44,
+      "new": 41
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21072,
+      "bar": 110,
+      "pitch": 60,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21120,
+      "bar": 111,
+      "pitch": 60,
+      "old": 52,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21168,
+      "bar": 111,
+      "pitch": 63,
+      "old": 48,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21216,
+      "bar": 111,
+      "pitch": 75,
+      "old": 49,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21360,
+      "bar": 112,
+      "pitch": 68,
+      "old": 50,
+      "new": 51
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21408,
+      "bar": 112,
+      "pitch": 75,
+      "old": 50,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21504,
+      "bar": 113,
+      "pitch": 65,
+      "old": 54,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21552,
+      "bar": 113,
+      "pitch": 63,
+      "old": 51,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21600,
+      "bar": 113,
+      "pitch": 72,
+      "old": 51,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21792,
+      "bar": 114,
+      "pitch": 60,
+      "old": 52,
+      "new": 51
+    },
+    {
+      "part": "Cantabile",
+      "tick": 21888,
+      "bar": 115,
+      "pitch": 72,
+      "old": 56,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22032,
+      "bar": 115,
+      "pitch": 70,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22080,
+      "bar": 116,
+      "pitch": 72,
+      "old": 56,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22176,
+      "bar": 116,
+      "pitch": 67,
+      "old": 54,
+      "new": 56
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22368,
+      "bar": 117,
+      "pitch": 68,
+      "old": 54,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22416,
+      "bar": 117,
+      "pitch": 67,
+      "old": 54,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22464,
+      "bar": 118,
+      "pitch": 65,
+      "old": 58,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22608,
+      "bar": 118,
+      "pitch": 60,
+      "old": 55,
+      "new": 53
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22656,
+      "bar": 119,
+      "pitch": 63,
+      "old": 58,
+      "new": 56
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22704,
+      "bar": 119,
+      "pitch": 68,
+      "old": 54,
+      "new": 56
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22752,
+      "bar": 119,
+      "pitch": 67,
+      "old": 54,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22944,
+      "bar": 120,
+      "pitch": 65,
+      "old": 51,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 22992,
+      "bar": 120,
+      "pitch": 63,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23040,
+      "bar": 121,
+      "pitch": 62,
+      "old": 53,
+      "new": 50
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23184,
+      "bar": 121,
+      "pitch": 62,
+      "old": 48,
+      "new": 46
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23232,
+      "bar": 122,
+      "pitch": 67,
+      "old": 50,
+      "new": 49
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23328,
+      "bar": 122,
+      "pitch": 62,
+      "old": 46,
+      "new": 47
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23376,
+      "bar": 122,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23424,
+      "bar": 123,
+      "pitch": 60,
+      "old": 48,
+      "new": 46
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23616,
+      "bar": 124,
+      "pitch": 62,
+      "old": 51,
+      "new": 43
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23664,
+      "bar": 124,
+      "pitch": 63,
+      "old": 49,
+      "new": 43
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23712,
+      "bar": 124,
+      "pitch": 58,
+      "old": 49,
+      "new": 45
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23808,
+      "bar": 125,
+      "pitch": 55,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 23904,
+      "bar": 125,
+      "pitch": 60,
+      "old": 51,
+      "new": 52
+    },
+    {
+      "part": "Cantabile",
+      "tick": 24192,
+      "bar": 127,
+      "pitch": 60,
+      "old": 55,
+      "new": 56
+    },
+    {
+      "part": "Cantabile",
+      "tick": 24456,
+      "bar": 128,
+      "pitch": 72,
+      "old": 53,
+      "new": 51
+    },
+    {
+      "part": "Cantabile",
+      "tick": 24480,
+      "bar": 128,
+      "pitch": 72,
+      "old": 53,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 24576,
+      "bar": 129,
+      "pitch": 55,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 24672,
+      "bar": 129,
+      "pitch": 60,
+      "old": 54,
+      "new": 55
+    },
+    {
+      "part": "Cantabile",
+      "tick": 24960,
+      "bar": 131,
+      "pitch": 60,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 25224,
+      "bar": 132,
+      "pitch": 70,
+      "old": 56,
+      "new": 54
+    },
+    {
+      "part": "Cantabile",
+      "tick": 25248,
+      "bar": 132,
+      "pitch": 72,
+      "old": 56,
+      "new": 57
+    },
+    {
+      "part": "Cantabile",
+      "tick": 25440,
+      "bar": 133,
+      "pitch": 65,
+      "old": 57,
+      "new": 58
+    },
+    {
+      "part": "Cantabile",
+      "tick": 25728,
+      "bar": 135,
+      "pitch": 67,
+      "old": 61,
+      "new": 62
+    },
+    {
+      "part": "Cantabile",
+      "tick": 25968,
+      "bar": 136,
+      "pitch": 65,
+      "old": 59,
+      "new": 60
+    },
+    {
+      "part": "Cantabile",
+      "tick": 26112,
+      "bar": 137,
+      "pitch": 65,
+      "old": 63,
+      "new": 64
+    },
+    {
+      "part": "Cantabile",
+      "tick": 26304,
+      "bar": 138,
+      "pitch": 74,
+      "old": 63,
+      "new": 64
+    },
+    {
+      "part": "Cantabile",
+      "tick": 27744,
+      "bar": 145,
+      "pitch": 72,
+      "old": 64,
+      "new": 65
+    },
+    {
+      "part": "Cantabile",
+      "tick": 28032,
+      "bar": 147,
+      "pitch": 72,
+      "old": 69,
+      "new": 70
+    },
+    {
+      "part": "Cantabile",
+      "tick": 28320,
+      "bar": 148,
+      "pitch": 72,
+      "old": 67,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 28608,
+      "bar": 150,
+      "pitch": 79,
+      "old": 71,
+      "new": 72
+    },
+    {
+      "part": "Cantabile",
+      "tick": 28896,
+      "bar": 151,
+      "pitch": 77,
+      "old": 68,
+      "new": 69
+    },
+    {
+      "part": "Cantabile",
+      "tick": 29184,
+      "bar": 153,
+      "pitch": 79,
+      "old": 68,
+      "new": 69
+    },
+    {
+      "part": "Cantabile",
+      "tick": 29376,
+      "bar": 154,
+      "pitch": 74,
+      "old": 65,
+      "new": 66
+    },
+    {
+      "part": "Cantabile",
+      "tick": 29568,
+      "bar": 155,
+      "pitch": 70,
+      "old": 63,
+      "new": 64
+    },
+    {
+      "part": "Cantabile",
+      "tick": 29760,
+      "bar": 156,
+      "pitch": 72,
+      "old": 61,
+      "new": 62
+    },
+    {
+      "part": "Cantabile",
+      "tick": 30216,
+      "bar": 158,
+      "pitch": 72,
+      "old": 68,
+      "new": 66
+    },
+    {
+      "part": "Cantabile",
+      "tick": 30432,
+      "bar": 159,
+      "pitch": 79,
+      "old": 69,
+      "new": 70
+    },
+    {
+      "part": "Cantabile",
+      "tick": 30600,
+      "bar": 160,
+      "pitch": 79,
+      "old": 70,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 30816,
+      "bar": 161,
+      "pitch": 70,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 30984,
+      "bar": 162,
+      "pitch": 72,
+      "old": 73,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 31200,
+      "bar": 163,
+      "pitch": 79,
+      "old": 74,
+      "new": 75
+    },
+    {
+      "part": "Cantabile",
+      "tick": 31344,
+      "bar": 164,
+      "pitch": 82,
+      "old": 73,
+      "new": 74
+    },
+    {
+      "part": "Cantabile",
+      "tick": 31488,
+      "bar": 165,
+      "pitch": 82,
+      "old": 67,
+      "new": 68
+    },
+    {
+      "part": "Cantabile",
+      "tick": 31680,
+      "bar": 166,
+      "pitch": 79,
+      "old": 58,
+      "new": 59
+    },
+    {
+      "part": "Cantabile",
+      "tick": 32064,
+      "bar": 168,
+      "pitch": 55,
+      "old": 64,
+      "new": 65
+    },
+    {
+      "part": "Cantabile",
+      "tick": 32160,
+      "bar": 168,
+      "pitch": 60,
+      "old": 65,
+      "new": 66
+    },
+    {
+      "part": "Cantabile",
+      "tick": 32448,
+      "bar": 170,
+      "pitch": 60,
+      "old": 66,
+      "new": 67
+    },
+    {
+      "part": "Cantabile",
+      "tick": 32640,
+      "bar": 171,
+      "pitch": 55,
+      "old": 68,
+      "new": 69
+    },
+    {
+      "part": "Cantabile",
+      "tick": 32736,
+      "bar": 171,
+      "pitch": 60,
+      "old": 68,
+      "new": 69
+    },
+    {
+      "part": "Cantabile",
+      "tick": 33024,
+      "bar": 173,
+      "pitch": 60,
+      "old": 70,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 33312,
+      "bar": 174,
+      "pitch": 65,
+      "old": 71,
+      "new": 72
+    },
+    {
+      "part": "Cantabile",
+      "tick": 33600,
+      "bar": 176,
+      "pitch": 67,
+      "old": 71,
+      "new": 72
+    },
+    {
+      "part": "Cantabile",
+      "tick": 33840,
+      "bar": 177,
+      "pitch": 65,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 33984,
+      "bar": 178,
+      "pitch": 65,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34080,
+      "bar": 178,
+      "pitch": 68,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34176,
+      "bar": 179,
+      "pitch": 74,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34368,
+      "bar": 180,
+      "pitch": 72,
+      "old": 72,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34512,
+      "bar": 180,
+      "pitch": 72,
+      "old": 70,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34560,
+      "bar": 181,
+      "pitch": 72,
+      "old": 73,
+      "new": 74
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34608,
+      "bar": 181,
+      "pitch": 75,
+      "old": 70,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34656,
+      "bar": 181,
+      "pitch": 79,
+      "old": 71,
+      "new": 73
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34752,
+      "bar": 182,
+      "pitch": 77,
+      "old": 74,
+      "new": 76
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34848,
+      "bar": 182,
+      "pitch": 77,
+      "old": 72,
+      "new": 74
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34896,
+      "bar": 182,
+      "pitch": 75,
+      "old": 72,
+      "new": 75
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34944,
+      "bar": 183,
+      "pitch": 74,
+      "old": 76,
+      "new": 79
+    },
+    {
+      "part": "Cantabile",
+      "tick": 34992,
+      "bar": 183,
+      "pitch": 74,
+      "old": 73,
+      "new": 76
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35040,
+      "bar": 183,
+      "pitch": 70,
+      "old": 73,
+      "new": 77
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35136,
+      "bar": 184,
+      "pitch": 72,
+      "old": 77,
+      "new": 82
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35232,
+      "bar": 184,
+      "pitch": 75,
+      "old": 75,
+      "new": 80
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35328,
+      "bar": 185,
+      "pitch": 74,
+      "old": 78,
+      "new": 84
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35472,
+      "bar": 185,
+      "pitch": 70,
+      "old": 76,
+      "new": 81
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35520,
+      "bar": 186,
+      "pitch": 75,
+      "old": 80,
+      "new": 87
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35616,
+      "bar": 186,
+      "pitch": 80,
+      "old": 76,
+      "new": 83
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35712,
+      "bar": 187,
+      "pitch": 79,
+      "old": 79,
+      "new": 87
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35904,
+      "bar": 188,
+      "pitch": 84,
+      "old": 78,
+      "new": 85
+    },
+    {
+      "part": "Cantabile",
+      "tick": 35952,
+      "bar": 188,
+      "pitch": 84,
+      "old": 75,
+      "new": 82
+    },
+    {
+      "part": "Cantabile",
+      "tick": 36048,
+      "bar": 188,
+      "pitch": 86,
+      "old": 74,
+      "new": 80
+    },
+    {
+      "part": "Cantabile",
+      "tick": 36096,
+      "bar": 189,
+      "pitch": 84,
+      "old": 77,
+      "new": 84
+    },
+    {
+      "part": "Cantabile",
+      "tick": 36192,
+      "bar": 189,
+      "pitch": 79,
+      "old": 74,
+      "new": 80
+    },
+    {
+      "part": "Cantabile",
+      "tick": 36288,
+      "bar": 190,
+      "pitch": 87,
+      "old": 79,
+      "new": 85
+    },
+    {
+      "part": "Cantabile",
+      "tick": 36480,
+      "bar": 191,
+      "pitch": 86,
+      "old": 70,
+      "new": 71
+    },
+    {
+      "part": "Cantabile",
+      "tick": 36672,
+      "bar": 192,
+      "pitch": 84,
+      "old": 60,
+      "new": 61
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37056,
+      "bar": 194,
+      "pitch": 67,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37104,
+      "bar": 194,
+      "pitch": 67,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37248,
+      "bar": 195,
+      "pitch": 72,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37296,
+      "bar": 195,
+      "pitch": 74,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37440,
+      "bar": 196,
+      "pitch": 72,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37632,
+      "bar": 197,
+      "pitch": 67,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37728,
+      "bar": 197,
+      "pitch": 75,
+      "old": 40,
+      "new": 38
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37776,
+      "bar": 197,
+      "pitch": 74,
+      "old": 39,
+      "new": 37
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37824,
+      "bar": 198,
+      "pitch": 72,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Cantabile",
+      "tick": 37920,
+      "bar": 198,
+      "pitch": 70,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Cantabile",
+      "tick": 38016,
+      "bar": 199,
+      "pitch": 68,
+      "old": 36,
+      "new": 34
+    },
+    {
+      "part": "Cantabile",
+      "tick": 38112,
+      "bar": 199,
+      "pitch": 67,
+      "old": 35,
+      "new": 33
+    },
+    {
+      "part": "Cantabile",
+      "tick": 38208,
+      "bar": 200,
+      "pitch": 74,
+      "old": 34,
+      "new": 32
+    },
+    {
+      "part": "Cantabile",
+      "tick": 38304,
+      "bar": 200,
+      "pitch": 72,
+      "old": 33,
+      "new": 31
+    },
+    {
+      "part": "Cantabile",
+      "tick": 38400,
+      "bar": 201,
+      "pitch": 72,
+      "old": 32,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 2904,
+      "bar": 16,
+      "pitch": 55,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 2904,
+      "bar": 16,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3096,
+      "bar": 17,
+      "pitch": 55,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3096,
+      "bar": 17,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3288,
+      "bar": 18,
+      "pitch": 55,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3288,
+      "bar": 18,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3312,
+      "bar": 18,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3360,
+      "bar": 18,
+      "pitch": 62,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3408,
+      "bar": 18,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3480,
+      "bar": 19,
+      "pitch": 55,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3480,
+      "bar": 19,
+      "pitch": 60,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3672,
+      "bar": 20,
+      "pitch": 55,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3672,
+      "bar": 20,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3864,
+      "bar": 21,
+      "pitch": 55,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3864,
+      "bar": 21,
+      "pitch": 60,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3888,
+      "bar": 21,
+      "pitch": 63,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3936,
+      "bar": 21,
+      "pitch": 62,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 3984,
+      "bar": 21,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4056,
+      "bar": 22,
+      "pitch": 53,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4056,
+      "bar": 22,
+      "pitch": 56,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4248,
+      "bar": 23,
+      "pitch": 53,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4248,
+      "bar": 23,
+      "pitch": 56,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4440,
+      "bar": 24,
+      "pitch": 55,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4440,
+      "bar": 24,
+      "pitch": 58,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4632,
+      "bar": 25,
+      "pitch": 54,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4632,
+      "bar": 25,
+      "pitch": 57,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4824,
+      "bar": 26,
+      "pitch": 53,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 4824,
+      "bar": 26,
+      "pitch": 58,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5016,
+      "bar": 27,
+      "pitch": 55,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5016,
+      "bar": 27,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5232,
+      "bar": 28,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5232,
+      "bar": 28,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5328,
+      "bar": 28,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5328,
+      "bar": 28,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5424,
+      "bar": 29,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5424,
+      "bar": 29,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5520,
+      "bar": 29,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5520,
+      "bar": 29,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5616,
+      "bar": 30,
+      "pitch": 44,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5616,
+      "bar": 30,
+      "pitch": 48,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5712,
+      "bar": 30,
+      "pitch": 44,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5712,
+      "bar": 30,
+      "pitch": 48,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5808,
+      "bar": 31,
+      "pitch": 46,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5808,
+      "bar": 31,
+      "pitch": 50,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5904,
+      "bar": 31,
+      "pitch": 46,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 5904,
+      "bar": 31,
+      "pitch": 50,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6000,
+      "bar": 32,
+      "pitch": 48,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6000,
+      "bar": 32,
+      "pitch": 51,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6096,
+      "bar": 32,
+      "pitch": 48,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6096,
+      "bar": 32,
+      "pitch": 51,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6192,
+      "bar": 33,
+      "pitch": 48,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6192,
+      "bar": 33,
+      "pitch": 51,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6288,
+      "bar": 33,
+      "pitch": 48,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6288,
+      "bar": 33,
+      "pitch": 51,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6384,
+      "bar": 34,
+      "pitch": 46,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6384,
+      "bar": 34,
+      "pitch": 50,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6480,
+      "bar": 34,
+      "pitch": 46,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6480,
+      "bar": 34,
+      "pitch": 50,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6576,
+      "bar": 35,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6576,
+      "bar": 35,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6672,
+      "bar": 35,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6672,
+      "bar": 35,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6720,
+      "bar": 36,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6768,
+      "bar": 36,
+      "pitch": 47,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6768,
+      "bar": 36,
+      "pitch": 50,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6816,
+      "bar": 36,
+      "pitch": 59,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6864,
+      "bar": 36,
+      "pitch": 47,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 6864,
+      "bar": 36,
+      "pitch": 50,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 7344,
+      "bar": 39,
+      "pitch": 63,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 7392,
+      "bar": 39,
+      "pitch": 62,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 7440,
+      "bar": 39,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 7920,
+      "bar": 42,
+      "pitch": 63,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 7968,
+      "bar": 42,
+      "pitch": 62,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 8016,
+      "bar": 42,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9024,
+      "bar": 48,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9120,
+      "bar": 48,
+      "pitch": 59,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9264,
+      "bar": 49,
+      "pitch": 60,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9264,
+      "bar": 49,
+      "pitch": 63,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9360,
+      "bar": 49,
+      "pitch": 60,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9360,
+      "bar": 49,
+      "pitch": 63,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9456,
+      "bar": 50,
+      "pitch": 60,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9456,
+      "bar": 50,
+      "pitch": 63,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9552,
+      "bar": 50,
+      "pitch": 60,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9552,
+      "bar": 50,
+      "pitch": 63,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9648,
+      "bar": 51,
+      "pitch": 56,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9648,
+      "bar": 51,
+      "pitch": 60,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9744,
+      "bar": 51,
+      "pitch": 56,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9744,
+      "bar": 51,
+      "pitch": 60,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9840,
+      "bar": 52,
+      "pitch": 58,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9840,
+      "bar": 52,
+      "pitch": 62,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9936,
+      "bar": 52,
+      "pitch": 58,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Inner voice",
+      "tick": 9936,
+      "bar": 52,
+      "pitch": 62,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10032,
+      "bar": 53,
+      "pitch": 60,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10032,
+      "bar": 53,
+      "pitch": 63,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10128,
+      "bar": 53,
+      "pitch": 58,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10128,
+      "bar": 53,
+      "pitch": 63,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10224,
+      "bar": 54,
+      "pitch": 58,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10224,
+      "bar": 54,
+      "pitch": 62,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10320,
+      "bar": 54,
+      "pitch": 58,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10320,
+      "bar": 54,
+      "pitch": 62,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10416,
+      "bar": 55,
+      "pitch": 58,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10416,
+      "bar": 55,
+      "pitch": 63,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10512,
+      "bar": 55,
+      "pitch": 60,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10512,
+      "bar": 55,
+      "pitch": 63,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10608,
+      "bar": 56,
+      "pitch": 59,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10608,
+      "bar": 56,
+      "pitch": 62,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10704,
+      "bar": 56,
+      "pitch": 59,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10704,
+      "bar": 56,
+      "pitch": 62,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10800,
+      "bar": 57,
+      "pitch": 60,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10800,
+      "bar": 57,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10896,
+      "bar": 57,
+      "pitch": 60,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10896,
+      "bar": 57,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10992,
+      "bar": 58,
+      "pitch": 60,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 10992,
+      "bar": 58,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11088,
+      "bar": 58,
+      "pitch": 60,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11088,
+      "bar": 58,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11184,
+      "bar": 59,
+      "pitch": 60,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11184,
+      "bar": 59,
+      "pitch": 63,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11280,
+      "bar": 59,
+      "pitch": 60,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11280,
+      "bar": 59,
+      "pitch": 63,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11376,
+      "bar": 60,
+      "pitch": 57,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11376,
+      "bar": 60,
+      "pitch": 62,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11472,
+      "bar": 60,
+      "pitch": 57,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11472,
+      "bar": 60,
+      "pitch": 62,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11544,
+      "bar": 61,
+      "pitch": 55,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11544,
+      "bar": 61,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11736,
+      "bar": 62,
+      "pitch": 55,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 11736,
+      "bar": 62,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 12336,
+      "bar": 65,
+      "pitch": 51,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 12384,
+      "bar": 65,
+      "pitch": 50,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 12432,
+      "bar": 65,
+      "pitch": 48,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 12912,
+      "bar": 68,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 12960,
+      "bar": 68,
+      "pitch": 50,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 13008,
+      "bar": 68,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14256,
+      "bar": 75,
+      "pitch": 48,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14256,
+      "bar": 75,
+      "pitch": 51,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14352,
+      "bar": 75,
+      "pitch": 48,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14352,
+      "bar": 75,
+      "pitch": 51,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14448,
+      "bar": 76,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14448,
+      "bar": 76,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14544,
+      "bar": 76,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14544,
+      "bar": 76,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14640,
+      "bar": 77,
+      "pitch": 44,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14640,
+      "bar": 77,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14736,
+      "bar": 77,
+      "pitch": 44,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14736,
+      "bar": 77,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14832,
+      "bar": 78,
+      "pitch": 46,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14832,
+      "bar": 78,
+      "pitch": 50,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14928,
+      "bar": 78,
+      "pitch": 46,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 14928,
+      "bar": 78,
+      "pitch": 50,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15024,
+      "bar": 79,
+      "pitch": 48,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15024,
+      "bar": 79,
+      "pitch": 51,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15120,
+      "bar": 79,
+      "pitch": 48,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15120,
+      "bar": 79,
+      "pitch": 51,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15216,
+      "bar": 80,
+      "pitch": 48,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15216,
+      "bar": 80,
+      "pitch": 51,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15312,
+      "bar": 80,
+      "pitch": 48,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15312,
+      "bar": 80,
+      "pitch": 51,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15408,
+      "bar": 81,
+      "pitch": 46,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15408,
+      "bar": 81,
+      "pitch": 50,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15504,
+      "bar": 81,
+      "pitch": 46,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15504,
+      "bar": 81,
+      "pitch": 50,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15600,
+      "bar": 82,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15600,
+      "bar": 82,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15696,
+      "bar": 82,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15696,
+      "bar": 82,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15744,
+      "bar": 83,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15792,
+      "bar": 83,
+      "pitch": 47,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15792,
+      "bar": 83,
+      "pitch": 50,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15840,
+      "bar": 83,
+      "pitch": 59,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15888,
+      "bar": 83,
+      "pitch": 47,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15888,
+      "bar": 83,
+      "pitch": 50,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 15960,
+      "bar": 84,
+      "pitch": 55,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16152,
+      "bar": 85,
+      "pitch": 55,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16344,
+      "bar": 86,
+      "pitch": 55,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16368,
+      "bar": 86,
+      "pitch": 63,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16416,
+      "bar": 86,
+      "pitch": 62,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16464,
+      "bar": 86,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16536,
+      "bar": 87,
+      "pitch": 55,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16728,
+      "bar": 88,
+      "pitch": 56,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16920,
+      "bar": 89,
+      "pitch": 55,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16944,
+      "bar": 89,
+      "pitch": 63,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 16992,
+      "bar": 89,
+      "pitch": 62,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 17040,
+      "bar": 89,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 17112,
+      "bar": 90,
+      "pitch": 53,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 17304,
+      "bar": 91,
+      "pitch": 56,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Inner voice",
+      "tick": 17496,
+      "bar": 92,
+      "pitch": 55,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 17688,
+      "bar": 93,
+      "pitch": 56,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 17880,
+      "bar": 94,
+      "pitch": 53,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18048,
+      "bar": 95,
+      "pitch": 60,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18072,
+      "bar": 95,
+      "pitch": 53,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18144,
+      "bar": 95,
+      "pitch": 59,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18288,
+      "bar": 96,
+      "pitch": 60,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18288,
+      "bar": 96,
+      "pitch": 63,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18384,
+      "bar": 96,
+      "pitch": 60,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18384,
+      "bar": 96,
+      "pitch": 63,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18480,
+      "bar": 97,
+      "pitch": 60,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18480,
+      "bar": 97,
+      "pitch": 63,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18576,
+      "bar": 97,
+      "pitch": 60,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18576,
+      "bar": 97,
+      "pitch": 63,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18672,
+      "bar": 98,
+      "pitch": 56,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18672,
+      "bar": 98,
+      "pitch": 60,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18768,
+      "bar": 98,
+      "pitch": 56,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18768,
+      "bar": 98,
+      "pitch": 60,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18864,
+      "bar": 99,
+      "pitch": 58,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18864,
+      "bar": 99,
+      "pitch": 62,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18960,
+      "bar": 99,
+      "pitch": 58,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 18960,
+      "bar": 99,
+      "pitch": 62,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19056,
+      "bar": 100,
+      "pitch": 60,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19056,
+      "bar": 100,
+      "pitch": 63,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19152,
+      "bar": 100,
+      "pitch": 58,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19152,
+      "bar": 100,
+      "pitch": 63,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19248,
+      "bar": 101,
+      "pitch": 58,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19248,
+      "bar": 101,
+      "pitch": 62,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19344,
+      "bar": 101,
+      "pitch": 58,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19344,
+      "bar": 101,
+      "pitch": 62,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19440,
+      "bar": 102,
+      "pitch": 58,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19440,
+      "bar": 102,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19536,
+      "bar": 102,
+      "pitch": 60,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19536,
+      "bar": 102,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19632,
+      "bar": 103,
+      "pitch": 59,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19632,
+      "bar": 103,
+      "pitch": 62,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19728,
+      "bar": 103,
+      "pitch": 59,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19728,
+      "bar": 103,
+      "pitch": 62,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19824,
+      "bar": 104,
+      "pitch": 60,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19824,
+      "bar": 104,
+      "pitch": 63,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19920,
+      "bar": 104,
+      "pitch": 60,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 19920,
+      "bar": 104,
+      "pitch": 63,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20016,
+      "bar": 105,
+      "pitch": 60,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20016,
+      "bar": 105,
+      "pitch": 63,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20112,
+      "bar": 105,
+      "pitch": 60,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20112,
+      "bar": 105,
+      "pitch": 63,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20208,
+      "bar": 106,
+      "pitch": 60,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20208,
+      "bar": 106,
+      "pitch": 63,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20304,
+      "bar": 106,
+      "pitch": 60,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20304,
+      "bar": 106,
+      "pitch": 63,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20400,
+      "bar": 107,
+      "pitch": 57,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20400,
+      "bar": 107,
+      "pitch": 62,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20496,
+      "bar": 107,
+      "pitch": 57,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20496,
+      "bar": 107,
+      "pitch": 62,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20568,
+      "bar": 108,
+      "pitch": 55,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20568,
+      "bar": 108,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20760,
+      "bar": 109,
+      "pitch": 55,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 20760,
+      "bar": 109,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 21144,
+      "bar": 111,
+      "pitch": 55,
+      "old": 22,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 21336,
+      "bar": 112,
+      "pitch": 55,
+      "old": 23,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 21528,
+      "bar": 113,
+      "pitch": 56,
+      "old": 24,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 21720,
+      "bar": 114,
+      "pitch": 55,
+      "old": 26,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 21912,
+      "bar": 115,
+      "pitch": 55,
+      "old": 27,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 22104,
+      "bar": 116,
+      "pitch": 56,
+      "old": 28,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 22296,
+      "bar": 117,
+      "pitch": 55,
+      "old": 28,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 22488,
+      "bar": 118,
+      "pitch": 56,
+      "old": 28,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 22680,
+      "bar": 119,
+      "pitch": 55,
+      "old": 29,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 22872,
+      "bar": 120,
+      "pitch": 55,
+      "old": 26,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23064,
+      "bar": 121,
+      "pitch": 53,
+      "old": 24,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23256,
+      "bar": 122,
+      "pitch": 55,
+      "old": 22,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23448,
+      "bar": 123,
+      "pitch": 55,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23640,
+      "bar": 124,
+      "pitch": 53,
+      "old": 22,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23856,
+      "bar": 125,
+      "pitch": 48,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23856,
+      "bar": 125,
+      "pitch": 51,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23952,
+      "bar": 125,
+      "pitch": 48,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 23952,
+      "bar": 125,
+      "pitch": 51,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24048,
+      "bar": 126,
+      "pitch": 48,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24048,
+      "bar": 126,
+      "pitch": 51,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24144,
+      "bar": 126,
+      "pitch": 48,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24144,
+      "bar": 126,
+      "pitch": 51,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24240,
+      "bar": 127,
+      "pitch": 48,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24240,
+      "bar": 127,
+      "pitch": 51,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24288,
+      "bar": 127,
+      "pitch": 50,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24336,
+      "bar": 127,
+      "pitch": 48,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24336,
+      "bar": 127,
+      "pitch": 51,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24432,
+      "bar": 128,
+      "pitch": 48,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24432,
+      "bar": 128,
+      "pitch": 51,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24528,
+      "bar": 128,
+      "pitch": 48,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24528,
+      "bar": 128,
+      "pitch": 51,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24624,
+      "bar": 129,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24624,
+      "bar": 129,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24720,
+      "bar": 129,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24720,
+      "bar": 129,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24816,
+      "bar": 130,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24816,
+      "bar": 130,
+      "pitch": 50,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24912,
+      "bar": 130,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 24912,
+      "bar": 130,
+      "pitch": 50,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25008,
+      "bar": 131,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25008,
+      "bar": 131,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25056,
+      "bar": 131,
+      "pitch": 50,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25104,
+      "bar": 131,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25104,
+      "bar": 131,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25200,
+      "bar": 132,
+      "pitch": 48,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25200,
+      "bar": 132,
+      "pitch": 51,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25296,
+      "bar": 132,
+      "pitch": 48,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25296,
+      "bar": 132,
+      "pitch": 51,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25392,
+      "bar": 133,
+      "pitch": 56,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25392,
+      "bar": 133,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25488,
+      "bar": 133,
+      "pitch": 56,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25488,
+      "bar": 133,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25584,
+      "bar": 134,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25584,
+      "bar": 134,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25680,
+      "bar": 134,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25680,
+      "bar": 134,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25776,
+      "bar": 135,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25776,
+      "bar": 135,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25872,
+      "bar": 135,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25872,
+      "bar": 135,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25968,
+      "bar": 136,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 25968,
+      "bar": 136,
+      "pitch": 62,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26064,
+      "bar": 136,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26064,
+      "bar": 136,
+      "pitch": 62,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26160,
+      "bar": 137,
+      "pitch": 56,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26160,
+      "bar": 137,
+      "pitch": 60,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26256,
+      "bar": 137,
+      "pitch": 56,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26256,
+      "bar": 137,
+      "pitch": 60,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26304,
+      "bar": 138,
+      "pitch": 60,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26352,
+      "bar": 138,
+      "pitch": 59,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26352,
+      "bar": 138,
+      "pitch": 62,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26400,
+      "bar": 138,
+      "pitch": 59,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26448,
+      "bar": 138,
+      "pitch": 59,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 26448,
+      "bar": 138,
+      "pitch": 62,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Inner voice",
+      "tick": 29976,
+      "bar": 157,
+      "pitch": 55,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 29976,
+      "bar": 157,
+      "pitch": 60,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 31704,
+      "bar": 166,
+      "pitch": 53,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 31704,
+      "bar": 166,
+      "pitch": 59,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Inner voice",
+      "tick": 31872,
+      "bar": 167,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 31896,
+      "bar": 167,
+      "pitch": 53,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 31896,
+      "bar": 167,
+      "pitch": 59,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Inner voice",
+      "tick": 31968,
+      "bar": 167,
+      "pitch": 59,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Inner voice",
+      "tick": 35952,
+      "bar": 188,
+      "pitch": 60,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 35952,
+      "bar": 188,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36048,
+      "bar": 188,
+      "pitch": 60,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36048,
+      "bar": 188,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36144,
+      "bar": 189,
+      "pitch": 60,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36144,
+      "bar": 189,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36240,
+      "bar": 189,
+      "pitch": 60,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36240,
+      "bar": 189,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36336,
+      "bar": 190,
+      "pitch": 60,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36336,
+      "bar": 190,
+      "pitch": 63,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36432,
+      "bar": 190,
+      "pitch": 60,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36432,
+      "bar": 190,
+      "pitch": 63,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36504,
+      "bar": 191,
+      "pitch": 54,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36504,
+      "bar": 191,
+      "pitch": 57,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36696,
+      "bar": 192,
+      "pitch": 55,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36696,
+      "bar": 192,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36888,
+      "bar": 193,
+      "pitch": 55,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Inner voice",
+      "tick": 36888,
+      "bar": 193,
+      "pitch": 60,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38028,
+      "bar": 199,
+      "pitch": 56,
+      "old": 18,
+      "new": 17
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38040,
+      "bar": 199,
+      "pitch": 60,
+      "old": 18,
+      "new": 17
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38052,
+      "bar": 199,
+      "pitch": 62,
+      "old": 18,
+      "new": 17
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38220,
+      "bar": 200,
+      "pitch": 53,
+      "old": 18,
+      "new": 16
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38232,
+      "bar": 200,
+      "pitch": 59,
+      "old": 18,
+      "new": 16
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38244,
+      "bar": 200,
+      "pitch": 62,
+      "old": 18,
+      "new": 16
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38412,
+      "bar": 201,
+      "pitch": 55,
+      "old": 18,
+      "new": 15
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38424,
+      "bar": 201,
+      "pitch": 62,
+      "old": 18,
+      "new": 15
+    },
+    {
+      "part": "Inner voice",
+      "tick": 38436,
+      "bar": 201,
+      "pitch": 63,
+      "old": 18,
+      "new": 15
+    },
+    {
+      "part": "Bass",
+      "tick": 5184,
+      "bar": 28,
+      "pitch": 36,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Bass",
+      "tick": 5376,
+      "bar": 29,
+      "pitch": 36,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Bass",
+      "tick": 5568,
+      "bar": 30,
+      "pitch": 29,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Bass",
+      "tick": 5664,
+      "bar": 30,
+      "pitch": 36,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 5760,
+      "bar": 31,
+      "pitch": 34,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Bass",
+      "tick": 5952,
+      "bar": 32,
+      "pitch": 36,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Bass",
+      "tick": 6144,
+      "bar": 33,
+      "pitch": 36,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Bass",
+      "tick": 6336,
+      "bar": 34,
+      "pitch": 34,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Bass",
+      "tick": 6528,
+      "bar": 35,
+      "pitch": 29,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Bass",
+      "tick": 6624,
+      "bar": 35,
+      "pitch": 36,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 6720,
+      "bar": 36,
+      "pitch": 31,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 9984,
+      "bar": 53,
+      "pitch": 48,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10080,
+      "bar": 53,
+      "pitch": 39,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10176,
+      "bar": 54,
+      "pitch": 50,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10368,
+      "bar": 55,
+      "pitch": 39,
+      "old": 52,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10464,
+      "bar": 55,
+      "pitch": 44,
+      "old": 52,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10560,
+      "bar": 56,
+      "pitch": 43,
+      "old": 53,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10656,
+      "bar": 56,
+      "pitch": 50,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10752,
+      "bar": 57,
+      "pitch": 48,
+      "old": 54,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10848,
+      "bar": 57,
+      "pitch": 55,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 10944,
+      "bar": 58,
+      "pitch": 48,
+      "old": 54,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 11040,
+      "bar": 58,
+      "pitch": 55,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 11136,
+      "bar": 59,
+      "pitch": 39,
+      "old": 55,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 11232,
+      "bar": 59,
+      "pitch": 44,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 11904,
+      "bar": 63,
+      "pitch": 31,
+      "old": 29,
+      "new": 26
+    },
+    {
+      "part": "Bass",
+      "tick": 12096,
+      "bar": 64,
+      "pitch": 36,
+      "old": 30,
+      "new": 27
+    },
+    {
+      "part": "Bass",
+      "tick": 12288,
+      "bar": 65,
+      "pitch": 36,
+      "old": 31,
+      "new": 28
+    },
+    {
+      "part": "Bass",
+      "tick": 12480,
+      "bar": 66,
+      "pitch": 36,
+      "old": 33,
+      "new": 30
+    },
+    {
+      "part": "Bass",
+      "tick": 12672,
+      "bar": 67,
+      "pitch": 34,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 12864,
+      "bar": 68,
+      "pitch": 36,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 13056,
+      "bar": 69,
+      "pitch": 29,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 13248,
+      "bar": 70,
+      "pitch": 29,
+      "old": 33,
+      "new": 30
+    },
+    {
+      "part": "Bass",
+      "tick": 13440,
+      "bar": 71,
+      "pitch": 31,
+      "old": 32,
+      "new": 29
+    },
+    {
+      "part": "Bass",
+      "tick": 13632,
+      "bar": 72,
+      "pitch": 26,
+      "old": 30,
+      "new": 27
+    },
+    {
+      "part": "Bass",
+      "tick": 13824,
+      "bar": 73,
+      "pitch": 34,
+      "old": 29,
+      "new": 26
+    },
+    {
+      "part": "Bass",
+      "tick": 14016,
+      "bar": 74,
+      "pitch": 36,
+      "old": 28,
+      "new": 25
+    },
+    {
+      "part": "Bass",
+      "tick": 14208,
+      "bar": 75,
+      "pitch": 36,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Bass",
+      "tick": 14400,
+      "bar": 76,
+      "pitch": 36,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Bass",
+      "tick": 14592,
+      "bar": 77,
+      "pitch": 29,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Bass",
+      "tick": 14688,
+      "bar": 77,
+      "pitch": 36,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 14784,
+      "bar": 78,
+      "pitch": 34,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Bass",
+      "tick": 14976,
+      "bar": 79,
+      "pitch": 36,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Bass",
+      "tick": 15168,
+      "bar": 80,
+      "pitch": 36,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Bass",
+      "tick": 15360,
+      "bar": 81,
+      "pitch": 34,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Bass",
+      "tick": 15552,
+      "bar": 82,
+      "pitch": 29,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Bass",
+      "tick": 15648,
+      "bar": 82,
+      "pitch": 36,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 15744,
+      "bar": 83,
+      "pitch": 31,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 18624,
+      "bar": 98,
+      "pitch": 41,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 18816,
+      "bar": 99,
+      "pitch": 46,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19008,
+      "bar": 100,
+      "pitch": 48,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19104,
+      "bar": 100,
+      "pitch": 39,
+      "old": 52,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19200,
+      "bar": 101,
+      "pitch": 50,
+      "old": 53,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19296,
+      "bar": 101,
+      "pitch": 46,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19392,
+      "bar": 102,
+      "pitch": 39,
+      "old": 54,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19488,
+      "bar": 102,
+      "pitch": 44,
+      "old": 54,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19584,
+      "bar": 103,
+      "pitch": 43,
+      "old": 55,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19680,
+      "bar": 103,
+      "pitch": 50,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19776,
+      "bar": 104,
+      "pitch": 48,
+      "old": 56,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19872,
+      "bar": 104,
+      "pitch": 55,
+      "old": 52,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 19968,
+      "bar": 105,
+      "pitch": 48,
+      "old": 56,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 20064,
+      "bar": 105,
+      "pitch": 55,
+      "old": 52,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 20160,
+      "bar": 106,
+      "pitch": 39,
+      "old": 57,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 20256,
+      "bar": 106,
+      "pitch": 44,
+      "old": 53,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 20352,
+      "bar": 107,
+      "pitch": 38,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 21120,
+      "bar": 111,
+      "pitch": 48,
+      "old": 27,
+      "new": 25
+    },
+    {
+      "part": "Bass",
+      "tick": 21312,
+      "bar": 112,
+      "pitch": 48,
+      "old": 28,
+      "new": 26
+    },
+    {
+      "part": "Bass",
+      "tick": 21504,
+      "bar": 113,
+      "pitch": 41,
+      "old": 30,
+      "new": 28
+    },
+    {
+      "part": "Bass",
+      "tick": 21696,
+      "bar": 114,
+      "pitch": 48,
+      "old": 31,
+      "new": 29
+    },
+    {
+      "part": "Bass",
+      "tick": 21888,
+      "bar": 115,
+      "pitch": 44,
+      "old": 32,
+      "new": 30
+    },
+    {
+      "part": "Bass",
+      "tick": 22080,
+      "bar": 116,
+      "pitch": 41,
+      "old": 32,
+      "new": 30
+    },
+    {
+      "part": "Bass",
+      "tick": 22272,
+      "bar": 117,
+      "pitch": 43,
+      "old": 33,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 22464,
+      "bar": 118,
+      "pitch": 41,
+      "old": 34,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 22656,
+      "bar": 119,
+      "pitch": 44,
+      "old": 34,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 22848,
+      "bar": 120,
+      "pitch": 43,
+      "old": 32,
+      "new": 30
+    },
+    {
+      "part": "Bass",
+      "tick": 23040,
+      "bar": 121,
+      "pitch": 43,
+      "old": 29,
+      "new": 27
+    },
+    {
+      "part": "Bass",
+      "tick": 23232,
+      "bar": 122,
+      "pitch": 48,
+      "old": 26,
+      "new": 24
+    },
+    {
+      "part": "Bass",
+      "tick": 23424,
+      "bar": 123,
+      "pitch": 48,
+      "old": 24,
+      "new": 22
+    },
+    {
+      "part": "Bass",
+      "tick": 23616,
+      "bar": 124,
+      "pitch": 43,
+      "old": 26,
+      "new": 24
+    },
+    {
+      "part": "Bass",
+      "tick": 23808,
+      "bar": 125,
+      "pitch": 36,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 24000,
+      "bar": 126,
+      "pitch": 34,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 24096,
+      "bar": 126,
+      "pitch": 31,
+      "old": 31,
+      "new": 28
+    },
+    {
+      "part": "Bass",
+      "tick": 24192,
+      "bar": 127,
+      "pitch": 36,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 24384,
+      "bar": 128,
+      "pitch": 36,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Bass",
+      "tick": 24576,
+      "bar": 129,
+      "pitch": 32,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Bass",
+      "tick": 24768,
+      "bar": 130,
+      "pitch": 29,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Bass",
+      "tick": 24864,
+      "bar": 130,
+      "pitch": 36,
+      "old": 33,
+      "new": 30
+    },
+    {
+      "part": "Bass",
+      "tick": 24960,
+      "bar": 131,
+      "pitch": 31,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Bass",
+      "tick": 25056,
+      "bar": 131,
+      "pitch": 36,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Bass",
+      "tick": 25152,
+      "bar": 132,
+      "pitch": 31,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Bass",
+      "tick": 25248,
+      "bar": 132,
+      "pitch": 36,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Bass",
+      "tick": 28416,
+      "bar": 149,
+      "pitch": 46,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 28608,
+      "bar": 150,
+      "pitch": 48,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 28800,
+      "bar": 151,
+      "pitch": 41,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 28992,
+      "bar": 152,
+      "pitch": 41,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 30528,
+      "bar": 160,
+      "pitch": 41,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 30720,
+      "bar": 161,
+      "pitch": 46,
+      "old": 50,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 30912,
+      "bar": 162,
+      "pitch": 48,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 31104,
+      "bar": 163,
+      "pitch": 48,
+      "old": 53,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 31296,
+      "bar": 164,
+      "pitch": 46,
+      "old": 54,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 33792,
+      "bar": 177,
+      "pitch": 41,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 33984,
+      "bar": 178,
+      "pitch": 41,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 34176,
+      "bar": 179,
+      "pitch": 43,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Bass",
+      "tick": 38016,
+      "bar": 199,
+      "pitch": 41,
+      "old": 18,
+      "new": 17
+    },
+    {
+      "part": "Bass",
+      "tick": 38208,
+      "bar": 200,
+      "pitch": 43,
+      "old": 18,
+      "new": 16
+    },
+    {
+      "part": "Bass",
+      "tick": 38400,
+      "bar": 201,
+      "pitch": 48,
+      "old": 18,
+      "new": 15
+    },
+    {
+      "part": "Filigree",
+      "tick": 264,
+      "bar": 2,
+      "pitch": 63,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 456,
+      "bar": 3,
+      "pitch": 63,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 600,
+      "bar": 4,
+      "pitch": 55,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 624,
+      "bar": 4,
+      "pitch": 62,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 648,
+      "bar": 4,
+      "pitch": 63,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 696,
+      "bar": 4,
+      "pitch": 62,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 720,
+      "bar": 4,
+      "pitch": 63,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 744,
+      "bar": 4,
+      "pitch": 55,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 792,
+      "bar": 5,
+      "pitch": 55,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 816,
+      "bar": 5,
+      "pitch": 60,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 840,
+      "bar": 5,
+      "pitch": 63,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 888,
+      "bar": 5,
+      "pitch": 60,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 912,
+      "bar": 5,
+      "pitch": 63,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 936,
+      "bar": 5,
+      "pitch": 55,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 984,
+      "bar": 6,
+      "pitch": 55,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 1008,
+      "bar": 6,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 1032,
+      "bar": 6,
+      "pitch": 63,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 1080,
+      "bar": 6,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 1104,
+      "bar": 6,
+      "pitch": 63,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 1128,
+      "bar": 6,
+      "pitch": 55,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 1176,
+      "bar": 7,
+      "pitch": 55,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 1200,
+      "bar": 7,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 1224,
+      "bar": 7,
+      "pitch": 63,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 1272,
+      "bar": 7,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 1296,
+      "bar": 7,
+      "pitch": 63,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 1320,
+      "bar": 7,
+      "pitch": 55,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 1368,
+      "bar": 8,
+      "pitch": 53,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 1392,
+      "bar": 8,
+      "pitch": 56,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 1416,
+      "bar": 8,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 1464,
+      "bar": 8,
+      "pitch": 56,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 1488,
+      "bar": 8,
+      "pitch": 60,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 1512,
+      "bar": 8,
+      "pitch": 53,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 1560,
+      "bar": 9,
+      "pitch": 56,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 1584,
+      "bar": 9,
+      "pitch": 60,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 1608,
+      "bar": 9,
+      "pitch": 63,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 1656,
+      "bar": 9,
+      "pitch": 60,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 1680,
+      "bar": 9,
+      "pitch": 63,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 1704,
+      "bar": 9,
+      "pitch": 56,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 1752,
+      "bar": 10,
+      "pitch": 55,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 1776,
+      "bar": 10,
+      "pitch": 60,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 1800,
+      "bar": 10,
+      "pitch": 63,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 1848,
+      "bar": 10,
+      "pitch": 60,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 1872,
+      "bar": 10,
+      "pitch": 63,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 1896,
+      "bar": 10,
+      "pitch": 55,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 1944,
+      "bar": 11,
+      "pitch": 53,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 1968,
+      "bar": 11,
+      "pitch": 59,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 1992,
+      "bar": 11,
+      "pitch": 62,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 2040,
+      "bar": 11,
+      "pitch": 59,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 2064,
+      "bar": 11,
+      "pitch": 62,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 2088,
+      "bar": 11,
+      "pitch": 53,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 2184,
+      "bar": 12,
+      "pitch": 63,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 6936,
+      "bar": 37,
+      "pitch": 55,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 6960,
+      "bar": 37,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 6984,
+      "bar": 37,
+      "pitch": 63,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 7032,
+      "bar": 37,
+      "pitch": 55,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 7056,
+      "bar": 37,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7080,
+      "bar": 37,
+      "pitch": 60,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 7128,
+      "bar": 38,
+      "pitch": 55,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7152,
+      "bar": 38,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 7176,
+      "bar": 38,
+      "pitch": 63,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7224,
+      "bar": 38,
+      "pitch": 55,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7248,
+      "bar": 38,
+      "pitch": 63,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 7272,
+      "bar": 38,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7320,
+      "bar": 39,
+      "pitch": 55,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7344,
+      "bar": 39,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 7368,
+      "bar": 39,
+      "pitch": 63,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7416,
+      "bar": 39,
+      "pitch": 55,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7440,
+      "bar": 39,
+      "pitch": 63,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 7464,
+      "bar": 39,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 7512,
+      "bar": 40,
+      "pitch": 55,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 7536,
+      "bar": 40,
+      "pitch": 60,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Filigree",
+      "tick": 7560,
+      "bar": 40,
+      "pitch": 63,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 7608,
+      "bar": 40,
+      "pitch": 55,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 7632,
+      "bar": 40,
+      "pitch": 63,
+      "old": 31,
+      "new": 30
+    },
+    {
+      "part": "Filigree",
+      "tick": 7656,
+      "bar": 40,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 7704,
+      "bar": 41,
+      "pitch": 56,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7728,
+      "bar": 41,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 7752,
+      "bar": 41,
+      "pitch": 62,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7800,
+      "bar": 41,
+      "pitch": 56,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7824,
+      "bar": 41,
+      "pitch": 62,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 7848,
+      "bar": 41,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7896,
+      "bar": 42,
+      "pitch": 55,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7920,
+      "bar": 42,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 7944,
+      "bar": 42,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 7992,
+      "bar": 42,
+      "pitch": 55,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8016,
+      "bar": 42,
+      "pitch": 63,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 8040,
+      "bar": 42,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8088,
+      "bar": 43,
+      "pitch": 53,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 8112,
+      "bar": 43,
+      "pitch": 56,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 8136,
+      "bar": 43,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 8184,
+      "bar": 43,
+      "pitch": 53,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 8208,
+      "bar": 43,
+      "pitch": 60,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 8232,
+      "bar": 43,
+      "pitch": 56,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 8280,
+      "bar": 44,
+      "pitch": 56,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8304,
+      "bar": 44,
+      "pitch": 60,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 8328,
+      "bar": 44,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8376,
+      "bar": 44,
+      "pitch": 56,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8400,
+      "bar": 44,
+      "pitch": 63,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 8424,
+      "bar": 44,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8472,
+      "bar": 45,
+      "pitch": 55,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 8496,
+      "bar": 45,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 8520,
+      "bar": 45,
+      "pitch": 63,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 8568,
+      "bar": 45,
+      "pitch": 55,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 8592,
+      "bar": 45,
+      "pitch": 63,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 8616,
+      "bar": 45,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 8664,
+      "bar": 46,
+      "pitch": 56,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 8688,
+      "bar": 46,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8712,
+      "bar": 46,
+      "pitch": 62,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 8760,
+      "bar": 46,
+      "pitch": 56,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 8784,
+      "bar": 46,
+      "pitch": 62,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 8808,
+      "bar": 46,
+      "pitch": 60,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 8856,
+      "bar": 47,
+      "pitch": 53,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 8880,
+      "bar": 47,
+      "pitch": 56,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 8904,
+      "bar": 47,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 8952,
+      "bar": 47,
+      "pitch": 53,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 8976,
+      "bar": 47,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 9000,
+      "bar": 47,
+      "pitch": 56,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 9048,
+      "bar": 48,
+      "pitch": 53,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 9072,
+      "bar": 48,
+      "pitch": 59,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 9096,
+      "bar": 48,
+      "pitch": 62,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 9144,
+      "bar": 48,
+      "pitch": 53,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 9168,
+      "bar": 48,
+      "pitch": 62,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 9192,
+      "bar": 48,
+      "pitch": 59,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 11952,
+      "bar": 63,
+      "pitch": 48,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 12048,
+      "bar": 63,
+      "pitch": 51,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 12144,
+      "bar": 64,
+      "pitch": 48,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 12240,
+      "bar": 64,
+      "pitch": 51,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 12312,
+      "bar": 65,
+      "pitch": 43,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 12336,
+      "bar": 65,
+      "pitch": 48,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 12360,
+      "bar": 65,
+      "pitch": 51,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 12408,
+      "bar": 65,
+      "pitch": 43,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 12432,
+      "bar": 65,
+      "pitch": 51,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 12456,
+      "bar": 65,
+      "pitch": 48,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 12504,
+      "bar": 66,
+      "pitch": 43,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 12528,
+      "bar": 66,
+      "pitch": 48,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 12552,
+      "bar": 66,
+      "pitch": 51,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 12600,
+      "bar": 66,
+      "pitch": 43,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 12624,
+      "bar": 66,
+      "pitch": 51,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 12648,
+      "bar": 66,
+      "pitch": 48,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 12696,
+      "bar": 67,
+      "pitch": 43,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 12720,
+      "bar": 67,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 12744,
+      "bar": 67,
+      "pitch": 51,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 12792,
+      "bar": 67,
+      "pitch": 43,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 12816,
+      "bar": 67,
+      "pitch": 51,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 12840,
+      "bar": 67,
+      "pitch": 48,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 12888,
+      "bar": 68,
+      "pitch": 43,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 12912,
+      "bar": 68,
+      "pitch": 48,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 12936,
+      "bar": 68,
+      "pitch": 51,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 12984,
+      "bar": 68,
+      "pitch": 43,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 13008,
+      "bar": 68,
+      "pitch": 51,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 13032,
+      "bar": 68,
+      "pitch": 48,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 13080,
+      "bar": 69,
+      "pitch": 41,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 13104,
+      "bar": 69,
+      "pitch": 44,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 13128,
+      "bar": 69,
+      "pitch": 48,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 13176,
+      "bar": 69,
+      "pitch": 41,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 13200,
+      "bar": 69,
+      "pitch": 48,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 13224,
+      "bar": 69,
+      "pitch": 44,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 13272,
+      "bar": 70,
+      "pitch": 41,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 13296,
+      "bar": 70,
+      "pitch": 44,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 13320,
+      "bar": 70,
+      "pitch": 48,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 13368,
+      "bar": 70,
+      "pitch": 41,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 13392,
+      "bar": 70,
+      "pitch": 48,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 13416,
+      "bar": 70,
+      "pitch": 44,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 13464,
+      "bar": 71,
+      "pitch": 43,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 13488,
+      "bar": 71,
+      "pitch": 46,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 13512,
+      "bar": 71,
+      "pitch": 50,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 13560,
+      "bar": 71,
+      "pitch": 43,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 13584,
+      "bar": 71,
+      "pitch": 50,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 13608,
+      "bar": 71,
+      "pitch": 46,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 13680,
+      "bar": 72,
+      "pitch": 45,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 13776,
+      "bar": 72,
+      "pitch": 50,
+      "old": 21,
+      "new": 20
+    },
+    {
+      "part": "Filigree",
+      "tick": 13872,
+      "bar": 73,
+      "pitch": 46,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 13968,
+      "bar": 73,
+      "pitch": 50,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 14064,
+      "bar": 74,
+      "pitch": 48,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 14160,
+      "bar": 74,
+      "pitch": 51,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 15984,
+      "bar": 84,
+      "pitch": 60,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 16032,
+      "bar": 84,
+      "pitch": 63,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 16080,
+      "bar": 84,
+      "pitch": 60,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 16176,
+      "bar": 85,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 16224,
+      "bar": 85,
+      "pitch": 63,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 16272,
+      "bar": 85,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 16368,
+      "bar": 86,
+      "pitch": 60,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 16416,
+      "bar": 86,
+      "pitch": 63,
+      "old": 27,
+      "new": 26
+    },
+    {
+      "part": "Filigree",
+      "tick": 16560,
+      "bar": 87,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 16608,
+      "bar": 87,
+      "pitch": 63,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 16656,
+      "bar": 87,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 16752,
+      "bar": 88,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 16800,
+      "bar": 88,
+      "pitch": 62,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 16848,
+      "bar": 88,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 16944,
+      "bar": 89,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 16992,
+      "bar": 89,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 17136,
+      "bar": 90,
+      "pitch": 56,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 17184,
+      "bar": 90,
+      "pitch": 60,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 17232,
+      "bar": 90,
+      "pitch": 56,
+      "old": 30,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 17328,
+      "bar": 91,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 17376,
+      "bar": 91,
+      "pitch": 63,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 17424,
+      "bar": 91,
+      "pitch": 60,
+      "old": 29,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 17520,
+      "bar": 92,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 17568,
+      "bar": 92,
+      "pitch": 63,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 17616,
+      "bar": 92,
+      "pitch": 60,
+      "old": 28,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 17712,
+      "bar": 93,
+      "pitch": 60,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 17760,
+      "bar": 93,
+      "pitch": 62,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 17808,
+      "bar": 93,
+      "pitch": 60,
+      "old": 26,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 17904,
+      "bar": 94,
+      "pitch": 56,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 17952,
+      "bar": 94,
+      "pitch": 60,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 18000,
+      "bar": 94,
+      "pitch": 56,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 18096,
+      "bar": 95,
+      "pitch": 59,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 18144,
+      "bar": 95,
+      "pitch": 62,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 18192,
+      "bar": 95,
+      "pitch": 59,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 21360,
+      "bar": 112,
+      "pitch": 62,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 21408,
+      "bar": 112,
+      "pitch": 63,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 21456,
+      "bar": 112,
+      "pitch": 62,
+      "old": 19,
+      "new": 18
+    },
+    {
+      "part": "Filigree",
+      "tick": 21552,
+      "bar": 113,
+      "pitch": 60,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 21600,
+      "bar": 113,
+      "pitch": 63,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 21648,
+      "bar": 113,
+      "pitch": 60,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 21744,
+      "bar": 114,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 21792,
+      "bar": 114,
+      "pitch": 63,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 21936,
+      "bar": 115,
+      "pitch": 60,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 21984,
+      "bar": 115,
+      "pitch": 63,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 22032,
+      "bar": 115,
+      "pitch": 60,
+      "old": 23,
+      "new": 22
+    },
+    {
+      "part": "Filigree",
+      "tick": 22128,
+      "bar": 116,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22176,
+      "bar": 116,
+      "pitch": 62,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22224,
+      "bar": 116,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22320,
+      "bar": 117,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22368,
+      "bar": 117,
+      "pitch": 63,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22416,
+      "bar": 117,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22512,
+      "bar": 118,
+      "pitch": 60,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22560,
+      "bar": 118,
+      "pitch": 63,
+      "old": 24,
+      "new": 23
+    },
+    {
+      "part": "Filigree",
+      "tick": 22704,
+      "bar": 119,
+      "pitch": 60,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 22752,
+      "bar": 119,
+      "pitch": 63,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 22800,
+      "bar": 119,
+      "pitch": 60,
+      "old": 25,
+      "new": 24
+    },
+    {
+      "part": "Filigree",
+      "tick": 22896,
+      "bar": 120,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 22944,
+      "bar": 120,
+      "pitch": 63,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 22992,
+      "bar": 120,
+      "pitch": 60,
+      "old": 22,
+      "new": 21
+    },
+    {
+      "part": "Filigree",
+      "tick": 23088,
+      "bar": 121,
+      "pitch": 59,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 23184,
+      "bar": 121,
+      "pitch": 59,
+      "old": 20,
+      "new": 19
+    },
+    {
+      "part": "Filigree",
+      "tick": 26496,
+      "bar": 139,
+      "pitch": 67,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 26520,
+      "bar": 139,
+      "pitch": 72,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 26544,
+      "bar": 139,
+      "pitch": 75,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 26568,
+      "bar": 139,
+      "pitch": 72,
+      "old": 32,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 26592,
+      "bar": 139,
+      "pitch": 66,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 26616,
+      "bar": 139,
+      "pitch": 72,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 26640,
+      "bar": 139,
+      "pitch": 75,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 26664,
+      "bar": 139,
+      "pitch": 72,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 26688,
+      "bar": 140,
+      "pitch": 67,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 26712,
+      "bar": 140,
+      "pitch": 72,
+      "old": 33,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 26736,
+      "bar": 140,
+      "pitch": 75,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 26760,
+      "bar": 140,
+      "pitch": 72,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 26784,
+      "bar": 140,
+      "pitch": 79,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 26808,
+      "bar": 140,
+      "pitch": 72,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 26832,
+      "bar": 140,
+      "pitch": 74,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 26856,
+      "bar": 140,
+      "pitch": 72,
+      "old": 34,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 26880,
+      "bar": 141,
+      "pitch": 67,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 26904,
+      "bar": 141,
+      "pitch": 72,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 26928,
+      "bar": 141,
+      "pitch": 75,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 26952,
+      "bar": 141,
+      "pitch": 72,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 26976,
+      "bar": 141,
+      "pitch": 70,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 27000,
+      "bar": 141,
+      "pitch": 75,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 27024,
+      "bar": 141,
+      "pitch": 79,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 27048,
+      "bar": 141,
+      "pitch": 75,
+      "old": 35,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 27072,
+      "bar": 142,
+      "pitch": 67,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 27096,
+      "bar": 142,
+      "pitch": 74,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27120,
+      "bar": 142,
+      "pitch": 79,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27144,
+      "bar": 142,
+      "pitch": 75,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27168,
+      "bar": 142,
+      "pitch": 72,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27192,
+      "bar": 142,
+      "pitch": 70,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27216,
+      "bar": 142,
+      "pitch": 75,
+      "old": 36,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27240,
+      "bar": 142,
+      "pitch": 72,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27264,
+      "bar": 143,
+      "pitch": 72,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 27276,
+      "bar": 143,
+      "pitch": 75,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27288,
+      "bar": 143,
+      "pitch": 79,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27300,
+      "bar": 143,
+      "pitch": 84,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27312,
+      "bar": 143,
+      "pitch": 87,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27324,
+      "bar": 143,
+      "pitch": 84,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27336,
+      "bar": 143,
+      "pitch": 79,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27348,
+      "bar": 143,
+      "pitch": 75,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27360,
+      "bar": 143,
+      "pitch": 65,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27372,
+      "bar": 143,
+      "pitch": 68,
+      "old": 37,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 27384,
+      "bar": 143,
+      "pitch": 72,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27396,
+      "bar": 143,
+      "pitch": 77,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27408,
+      "bar": 143,
+      "pitch": 80,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27420,
+      "bar": 143,
+      "pitch": 77,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27432,
+      "bar": 143,
+      "pitch": 72,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27444,
+      "bar": 143,
+      "pitch": 68,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27456,
+      "bar": 144,
+      "pitch": 60,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 27468,
+      "bar": 144,
+      "pitch": 63,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 27480,
+      "bar": 144,
+      "pitch": 67,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 27492,
+      "bar": 144,
+      "pitch": 72,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 27504,
+      "bar": 144,
+      "pitch": 75,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 27516,
+      "bar": 144,
+      "pitch": 72,
+      "old": 40,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 27528,
+      "bar": 144,
+      "pitch": 67,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 27540,
+      "bar": 144,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 27552,
+      "bar": 144,
+      "pitch": 53,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 27564,
+      "bar": 144,
+      "pitch": 56,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 27576,
+      "bar": 144,
+      "pitch": 60,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 27588,
+      "bar": 144,
+      "pitch": 65,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 27600,
+      "bar": 144,
+      "pitch": 68,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 27612,
+      "bar": 144,
+      "pitch": 65,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 27624,
+      "bar": 144,
+      "pitch": 60,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 27636,
+      "bar": 144,
+      "pitch": 56,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 27672,
+      "bar": 145,
+      "pitch": 55,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 27696,
+      "bar": 145,
+      "pitch": 60,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 27720,
+      "bar": 145,
+      "pitch": 63,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 27768,
+      "bar": 145,
+      "pitch": 55,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 27792,
+      "bar": 145,
+      "pitch": 63,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 27816,
+      "bar": 145,
+      "pitch": 60,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 27864,
+      "bar": 146,
+      "pitch": 55,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 27888,
+      "bar": 146,
+      "pitch": 60,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 27912,
+      "bar": 146,
+      "pitch": 63,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 27960,
+      "bar": 146,
+      "pitch": 55,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 27984,
+      "bar": 146,
+      "pitch": 63,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 28008,
+      "bar": 146,
+      "pitch": 60,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 28056,
+      "bar": 147,
+      "pitch": 55,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28080,
+      "bar": 147,
+      "pitch": 60,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 28080,
+      "bar": 147,
+      "pitch": 84,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28104,
+      "bar": 147,
+      "pitch": 63,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28104,
+      "bar": 147,
+      "pitch": 82,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28128,
+      "bar": 147,
+      "pitch": 91,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28152,
+      "bar": 147,
+      "pitch": 55,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28152,
+      "bar": 147,
+      "pitch": 89,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28164,
+      "bar": 147,
+      "pitch": 87,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28176,
+      "bar": 147,
+      "pitch": 63,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 28176,
+      "bar": 147,
+      "pitch": 86,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28200,
+      "bar": 147,
+      "pitch": 60,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28200,
+      "bar": 147,
+      "pitch": 86,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28212,
+      "bar": 147,
+      "pitch": 86,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 28248,
+      "bar": 148,
+      "pitch": 55,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28272,
+      "bar": 148,
+      "pitch": 60,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 28296,
+      "bar": 148,
+      "pitch": 63,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28344,
+      "bar": 148,
+      "pitch": 55,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28368,
+      "bar": 148,
+      "pitch": 63,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 28392,
+      "bar": 148,
+      "pitch": 60,
+      "old": 36,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 28440,
+      "bar": 149,
+      "pitch": 55,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 28464,
+      "bar": 149,
+      "pitch": 60,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 28488,
+      "bar": 149,
+      "pitch": 63,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 28536,
+      "bar": 149,
+      "pitch": 55,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 28560,
+      "bar": 149,
+      "pitch": 63,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 28584,
+      "bar": 149,
+      "pitch": 60,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 28632,
+      "bar": 150,
+      "pitch": 55,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 28656,
+      "bar": 150,
+      "pitch": 60,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 28656,
+      "bar": 150,
+      "pitch": 84,
+      "old": 50,
+      "new": 47
+    },
+    {
+      "part": "Filigree",
+      "tick": 28680,
+      "bar": 150,
+      "pitch": 63,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 28704,
+      "bar": 150,
+      "pitch": 87,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 28728,
+      "bar": 150,
+      "pitch": 55,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 28728,
+      "bar": 150,
+      "pitch": 86,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 28740,
+      "bar": 150,
+      "pitch": 84,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 28752,
+      "bar": 150,
+      "pitch": 63,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 28752,
+      "bar": 150,
+      "pitch": 82,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 28776,
+      "bar": 150,
+      "pitch": 60,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 28776,
+      "bar": 150,
+      "pitch": 82,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 28788,
+      "bar": 150,
+      "pitch": 82,
+      "old": 51,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 28824,
+      "bar": 151,
+      "pitch": 53,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 28848,
+      "bar": 151,
+      "pitch": 56,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 28872,
+      "bar": 151,
+      "pitch": 60,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 28920,
+      "bar": 151,
+      "pitch": 53,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 28944,
+      "bar": 151,
+      "pitch": 60,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 28944,
+      "bar": 151,
+      "pitch": 80,
+      "old": 49,
+      "new": 46
+    },
+    {
+      "part": "Filigree",
+      "tick": 28968,
+      "bar": 151,
+      "pitch": 56,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 28992,
+      "bar": 152,
+      "pitch": 80,
+      "old": 52,
+      "new": 49
+    },
+    {
+      "part": "Filigree",
+      "tick": 29016,
+      "bar": 152,
+      "pitch": 53,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 29016,
+      "bar": 152,
+      "pitch": 79,
+      "old": 49,
+      "new": 46
+    },
+    {
+      "part": "Filigree",
+      "tick": 29040,
+      "bar": 152,
+      "pitch": 56,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 29064,
+      "bar": 152,
+      "pitch": 60,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 29112,
+      "bar": 152,
+      "pitch": 53,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 29136,
+      "bar": 152,
+      "pitch": 60,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 29160,
+      "bar": 152,
+      "pitch": 56,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 29208,
+      "bar": 153,
+      "pitch": 55,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 29232,
+      "bar": 153,
+      "pitch": 58,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 29232,
+      "bar": 153,
+      "pitch": 77,
+      "old": 46,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 29256,
+      "bar": 153,
+      "pitch": 62,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 29256,
+      "bar": 153,
+      "pitch": 75,
+      "old": 46,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 29280,
+      "bar": 153,
+      "pitch": 77,
+      "old": 46,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 29304,
+      "bar": 153,
+      "pitch": 55,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 29304,
+      "bar": 153,
+      "pitch": 79,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 29328,
+      "bar": 153,
+      "pitch": 62,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 29328,
+      "bar": 153,
+      "pitch": 79,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 29352,
+      "bar": 153,
+      "pitch": 58,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 29352,
+      "bar": 153,
+      "pitch": 79,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 29364,
+      "bar": 153,
+      "pitch": 79,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 29400,
+      "bar": 154,
+      "pitch": 54,
+      "old": 32,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 29424,
+      "bar": 154,
+      "pitch": 57,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 29448,
+      "bar": 154,
+      "pitch": 62,
+      "old": 32,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 29496,
+      "bar": 154,
+      "pitch": 54,
+      "old": 32,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 29520,
+      "bar": 154,
+      "pitch": 62,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 29544,
+      "bar": 154,
+      "pitch": 57,
+      "old": 32,
+      "new": 29
+    },
+    {
+      "part": "Filigree",
+      "tick": 29592,
+      "bar": 155,
+      "pitch": 53,
+      "old": 30,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 29616,
+      "bar": 155,
+      "pitch": 58,
+      "old": 33,
+      "new": 30
+    },
+    {
+      "part": "Filigree",
+      "tick": 29640,
+      "bar": 155,
+      "pitch": 62,
+      "old": 30,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 29688,
+      "bar": 155,
+      "pitch": 53,
+      "old": 30,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 29712,
+      "bar": 155,
+      "pitch": 62,
+      "old": 33,
+      "new": 30
+    },
+    {
+      "part": "Filigree",
+      "tick": 29736,
+      "bar": 155,
+      "pitch": 58,
+      "old": 30,
+      "new": 27
+    },
+    {
+      "part": "Filigree",
+      "tick": 29784,
+      "bar": 156,
+      "pitch": 55,
+      "old": 28,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 29808,
+      "bar": 156,
+      "pitch": 60,
+      "old": 31,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 29832,
+      "bar": 156,
+      "pitch": 63,
+      "old": 28,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 29880,
+      "bar": 156,
+      "pitch": 55,
+      "old": 28,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 29904,
+      "bar": 156,
+      "pitch": 63,
+      "old": 31,
+      "new": 28
+    },
+    {
+      "part": "Filigree",
+      "tick": 29928,
+      "bar": 156,
+      "pitch": 60,
+      "old": 28,
+      "new": 25
+    },
+    {
+      "part": "Filigree",
+      "tick": 30096,
+      "bar": 157,
+      "pitch": 63,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 30108,
+      "bar": 157,
+      "pitch": 67,
+      "old": 43,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 30120,
+      "bar": 157,
+      "pitch": 72,
+      "old": 44,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 30132,
+      "bar": 157,
+      "pitch": 79,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 30168,
+      "bar": 158,
+      "pitch": 55,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 30192,
+      "bar": 158,
+      "pitch": 60,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 30216,
+      "bar": 158,
+      "pitch": 63,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 30264,
+      "bar": 158,
+      "pitch": 55,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 30288,
+      "bar": 158,
+      "pitch": 63,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 30312,
+      "bar": 158,
+      "pitch": 60,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 30360,
+      "bar": 159,
+      "pitch": 55,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 30384,
+      "bar": 159,
+      "pitch": 60,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 30408,
+      "bar": 159,
+      "pitch": 63,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 30456,
+      "bar": 159,
+      "pitch": 55,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 30480,
+      "bar": 159,
+      "pitch": 63,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 30480,
+      "bar": 159,
+      "pitch": 84,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 30504,
+      "bar": 159,
+      "pitch": 60,
+      "old": 35,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 30504,
+      "bar": 159,
+      "pitch": 84,
+      "old": 49,
+      "new": 46
+    },
+    {
+      "part": "Filigree",
+      "tick": 30552,
+      "bar": 160,
+      "pitch": 53,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 30576,
+      "bar": 160,
+      "pitch": 56,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 30600,
+      "bar": 160,
+      "pitch": 60,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 30648,
+      "bar": 160,
+      "pitch": 53,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 30672,
+      "bar": 160,
+      "pitch": 60,
+      "old": 40,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 30696,
+      "bar": 160,
+      "pitch": 56,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 30744,
+      "bar": 161,
+      "pitch": 53,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 30768,
+      "bar": 161,
+      "pitch": 58,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 30792,
+      "bar": 161,
+      "pitch": 62,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 30840,
+      "bar": 161,
+      "pitch": 53,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 30864,
+      "bar": 161,
+      "pitch": 62,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 30888,
+      "bar": 161,
+      "pitch": 58,
+      "old": 38,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 30936,
+      "bar": 162,
+      "pitch": 55,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 30960,
+      "bar": 162,
+      "pitch": 60,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 30984,
+      "bar": 162,
+      "pitch": 63,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 31032,
+      "bar": 162,
+      "pitch": 55,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 31056,
+      "bar": 162,
+      "pitch": 63,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 31080,
+      "bar": 162,
+      "pitch": 60,
+      "old": 39,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 31128,
+      "bar": 163,
+      "pitch": 55,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 31152,
+      "bar": 163,
+      "pitch": 60,
+      "old": 44,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 31176,
+      "bar": 163,
+      "pitch": 63,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 31224,
+      "bar": 163,
+      "pitch": 55,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 31248,
+      "bar": 163,
+      "pitch": 63,
+      "old": 44,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 31248,
+      "bar": 163,
+      "pitch": 84,
+      "old": 48,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 31272,
+      "bar": 163,
+      "pitch": 60,
+      "old": 41,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 31272,
+      "bar": 163,
+      "pitch": 87,
+      "old": 49,
+      "new": 46
+    },
+    {
+      "part": "Filigree",
+      "tick": 31320,
+      "bar": 164,
+      "pitch": 53,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 31344,
+      "bar": 164,
+      "pitch": 58,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 31368,
+      "bar": 164,
+      "pitch": 62,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 31416,
+      "bar": 164,
+      "pitch": 53,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 31440,
+      "bar": 164,
+      "pitch": 62,
+      "old": 45,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 31464,
+      "bar": 164,
+      "pitch": 58,
+      "old": 42,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 31512,
+      "bar": 165,
+      "pitch": 56,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 31536,
+      "bar": 165,
+      "pitch": 60,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 31560,
+      "bar": 165,
+      "pitch": 63,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 31608,
+      "bar": 165,
+      "pitch": 56,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 31632,
+      "bar": 165,
+      "pitch": 63,
+      "old": 37,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 31656,
+      "bar": 165,
+      "pitch": 60,
+      "old": 34,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 32064,
+      "bar": 168,
+      "pitch": 72,
+      "old": 38,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 32088,
+      "bar": 168,
+      "pitch": 79,
+      "old": 34,
+      "new": 30
+    },
+    {
+      "part": "Filigree",
+      "tick": 32112,
+      "bar": 168,
+      "pitch": 72,
+      "old": 38,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 32136,
+      "bar": 168,
+      "pitch": 79,
+      "old": 34,
+      "new": 30
+    },
+    {
+      "part": "Filigree",
+      "tick": 32160,
+      "bar": 168,
+      "pitch": 72,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32184,
+      "bar": 168,
+      "pitch": 79,
+      "old": 35,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 32208,
+      "bar": 168,
+      "pitch": 84,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32232,
+      "bar": 168,
+      "pitch": 79,
+      "old": 35,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 32256,
+      "bar": 169,
+      "pitch": 79,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32280,
+      "bar": 169,
+      "pitch": 84,
+      "old": 35,
+      "new": 31
+    },
+    {
+      "part": "Filigree",
+      "tick": 32304,
+      "bar": 169,
+      "pitch": 79,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32328,
+      "bar": 169,
+      "pitch": 72,
+      "old": 36,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 32352,
+      "bar": 169,
+      "pitch": 74,
+      "old": 40,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 32376,
+      "bar": 169,
+      "pitch": 79,
+      "old": 36,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 32400,
+      "bar": 169,
+      "pitch": 65,
+      "old": 40,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 32424,
+      "bar": 169,
+      "pitch": 70,
+      "old": 36,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 32448,
+      "bar": 170,
+      "pitch": 79,
+      "old": 40,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 32472,
+      "bar": 170,
+      "pitch": 72,
+      "old": 36,
+      "new": 32
+    },
+    {
+      "part": "Filigree",
+      "tick": 32496,
+      "bar": 170,
+      "pitch": 67,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 32520,
+      "bar": 170,
+      "pitch": 72,
+      "old": 37,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 32544,
+      "bar": 170,
+      "pitch": 79,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 32568,
+      "bar": 170,
+      "pitch": 67,
+      "old": 37,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 32592,
+      "bar": 170,
+      "pitch": 75,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 32616,
+      "bar": 170,
+      "pitch": 72,
+      "old": 37,
+      "new": 33
+    },
+    {
+      "part": "Filigree",
+      "tick": 32640,
+      "bar": 171,
+      "pitch": 72,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 32664,
+      "bar": 171,
+      "pitch": 79,
+      "old": 38,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 32688,
+      "bar": 171,
+      "pitch": 72,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 32712,
+      "bar": 171,
+      "pitch": 79,
+      "old": 38,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 32736,
+      "bar": 171,
+      "pitch": 72,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 32760,
+      "bar": 171,
+      "pitch": 84,
+      "old": 38,
+      "new": 34
+    },
+    {
+      "part": "Filigree",
+      "tick": 32784,
+      "bar": 171,
+      "pitch": 82,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 32808,
+      "bar": 171,
+      "pitch": 72,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32832,
+      "bar": 172,
+      "pitch": 79,
+      "old": 43,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 32856,
+      "bar": 172,
+      "pitch": 77,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32880,
+      "bar": 172,
+      "pitch": 75,
+      "old": 43,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 32904,
+      "bar": 172,
+      "pitch": 70,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32928,
+      "bar": 172,
+      "pitch": 74,
+      "old": 43,
+      "new": 39
+    },
+    {
+      "part": "Filigree",
+      "tick": 32952,
+      "bar": 172,
+      "pitch": 72,
+      "old": 39,
+      "new": 35
+    },
+    {
+      "part": "Filigree",
+      "tick": 32976,
+      "bar": 172,
+      "pitch": 70,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 33000,
+      "bar": 172,
+      "pitch": 77,
+      "old": 40,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 33024,
+      "bar": 173,
+      "pitch": 72,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 33048,
+      "bar": 173,
+      "pitch": 67,
+      "old": 40,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 33072,
+      "bar": 173,
+      "pitch": 72,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 33096,
+      "bar": 173,
+      "pitch": 79,
+      "old": 40,
+      "new": 36
+    },
+    {
+      "part": "Filigree",
+      "tick": 33120,
+      "bar": 173,
+      "pitch": 72,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 33144,
+      "bar": 173,
+      "pitch": 67,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33168,
+      "bar": 173,
+      "pitch": 72,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33192,
+      "bar": 173,
+      "pitch": 72,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33216,
+      "bar": 174,
+      "pitch": 80,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33240,
+      "bar": 174,
+      "pitch": 84,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33264,
+      "bar": 174,
+      "pitch": 79,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33288,
+      "bar": 174,
+      "pitch": 75,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33312,
+      "bar": 174,
+      "pitch": 77,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33336,
+      "bar": 174,
+      "pitch": 72,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33360,
+      "bar": 174,
+      "pitch": 77,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33384,
+      "bar": 174,
+      "pitch": 80,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33408,
+      "bar": 175,
+      "pitch": 77,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33432,
+      "bar": 175,
+      "pitch": 75,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33456,
+      "bar": 175,
+      "pitch": 77,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33480,
+      "bar": 175,
+      "pitch": 74,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33504,
+      "bar": 175,
+      "pitch": 80,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33528,
+      "bar": 175,
+      "pitch": 74,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33552,
+      "bar": 175,
+      "pitch": 84,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33576,
+      "bar": 175,
+      "pitch": 77,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33600,
+      "bar": 176,
+      "pitch": 79,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33624,
+      "bar": 176,
+      "pitch": 77,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33648,
+      "bar": 176,
+      "pitch": 79,
+      "old": 45,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 33672,
+      "bar": 176,
+      "pitch": 84,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 33696,
+      "bar": 176,
+      "pitch": 79,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 33720,
+      "bar": 176,
+      "pitch": 79,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33744,
+      "bar": 176,
+      "pitch": 80,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 33768,
+      "bar": 176,
+      "pitch": 79,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33780,
+      "bar": 176,
+      "pitch": 80,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33792,
+      "bar": 177,
+      "pitch": 79,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 33816,
+      "bar": 177,
+      "pitch": 75,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33840,
+      "bar": 177,
+      "pitch": 77,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 33864,
+      "bar": 177,
+      "pitch": 74,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33888,
+      "bar": 177,
+      "pitch": 77,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 33912,
+      "bar": 177,
+      "pitch": 77,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33936,
+      "bar": 177,
+      "pitch": 77,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 33960,
+      "bar": 177,
+      "pitch": 74,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 33984,
+      "bar": 178,
+      "pitch": 77,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 34008,
+      "bar": 178,
+      "pitch": 77,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34032,
+      "bar": 178,
+      "pitch": 77,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 34056,
+      "bar": 178,
+      "pitch": 79,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34080,
+      "bar": 178,
+      "pitch": 80,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 34104,
+      "bar": 178,
+      "pitch": 82,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34128,
+      "bar": 178,
+      "pitch": 84,
+      "old": 46,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 34152,
+      "bar": 178,
+      "pitch": 82,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34164,
+      "bar": 178,
+      "pitch": 84,
+      "old": 42,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34176,
+      "bar": 179,
+      "pitch": 79,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34200,
+      "bar": 179,
+      "pitch": 83,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34224,
+      "bar": 179,
+      "pitch": 86,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34248,
+      "bar": 179,
+      "pitch": 83,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34272,
+      "bar": 179,
+      "pitch": 79,
+      "old": 44,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34296,
+      "bar": 179,
+      "pitch": 77,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34344,
+      "bar": 179,
+      "pitch": 71,
+      "old": 41,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34392,
+      "bar": 180,
+      "pitch": 55,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34416,
+      "bar": 180,
+      "pitch": 60,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34440,
+      "bar": 180,
+      "pitch": 63,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34488,
+      "bar": 180,
+      "pitch": 55,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34512,
+      "bar": 180,
+      "pitch": 63,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34536,
+      "bar": 180,
+      "pitch": 60,
+      "old": 38,
+      "new": 37
+    },
+    {
+      "part": "Filigree",
+      "tick": 34584,
+      "bar": 181,
+      "pitch": 55,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34608,
+      "bar": 181,
+      "pitch": 60,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 34632,
+      "bar": 181,
+      "pitch": 63,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34680,
+      "bar": 181,
+      "pitch": 55,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34704,
+      "bar": 181,
+      "pitch": 63,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 34728,
+      "bar": 181,
+      "pitch": 60,
+      "old": 39,
+      "new": 38
+    },
+    {
+      "part": "Filigree",
+      "tick": 34776,
+      "bar": 182,
+      "pitch": 53,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34800,
+      "bar": 182,
+      "pitch": 56,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 34824,
+      "bar": 182,
+      "pitch": 60,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34872,
+      "bar": 182,
+      "pitch": 53,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34896,
+      "bar": 182,
+      "pitch": 60,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 34920,
+      "bar": 182,
+      "pitch": 56,
+      "old": 41,
+      "new": 40
+    },
+    {
+      "part": "Filigree",
+      "tick": 34968,
+      "bar": 183,
+      "pitch": 53,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 34992,
+      "bar": 183,
+      "pitch": 58,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35016,
+      "bar": 183,
+      "pitch": 62,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 35064,
+      "bar": 183,
+      "pitch": 53,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 35088,
+      "bar": 183,
+      "pitch": 62,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35112,
+      "bar": 183,
+      "pitch": 58,
+      "old": 42,
+      "new": 41
+    },
+    {
+      "part": "Filigree",
+      "tick": 35160,
+      "bar": 184,
+      "pitch": 55,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 35184,
+      "bar": 184,
+      "pitch": 60,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 35208,
+      "bar": 184,
+      "pitch": 63,
+      "old": 43,
+      "new": 42
+    },
+    {
+      "part": "Filigree",
+      "tick": 35256,
+      "bar": 184,
+      "pitch": 55,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 35280,
+      "bar": 184,
+      "pitch": 58,
+      "old": 47,
+      "new": 46
+    },
+    {
+      "part": "Filigree",
+      "tick": 35304,
+      "bar": 184,
+      "pitch": 63,
+      "old": 44,
+      "new": 43
+    },
+    {
+      "part": "Filigree",
+      "tick": 35352,
+      "bar": 185,
+      "pitch": 53,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35376,
+      "bar": 185,
+      "pitch": 58,
+      "old": 48,
+      "new": 47
+    },
+    {
+      "part": "Filigree",
+      "tick": 35400,
+      "bar": 185,
+      "pitch": 62,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35448,
+      "bar": 185,
+      "pitch": 53,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35472,
+      "bar": 185,
+      "pitch": 62,
+      "old": 48,
+      "new": 47
+    },
+    {
+      "part": "Filigree",
+      "tick": 35496,
+      "bar": 185,
+      "pitch": 58,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35544,
+      "bar": 186,
+      "pitch": 55,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 35568,
+      "bar": 186,
+      "pitch": 58,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 35592,
+      "bar": 186,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 35640,
+      "bar": 186,
+      "pitch": 55,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 35664,
+      "bar": 186,
+      "pitch": 60,
+      "old": 49,
+      "new": 48
+    },
+    {
+      "part": "Filigree",
+      "tick": 35688,
+      "bar": 186,
+      "pitch": 63,
+      "old": 46,
+      "new": 45
+    },
+    {
+      "part": "Filigree",
+      "tick": 35736,
+      "bar": 187,
+      "pitch": 53,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35760,
+      "bar": 187,
+      "pitch": 59,
+      "old": 48,
+      "new": 47
+    },
+    {
+      "part": "Filigree",
+      "tick": 35784,
+      "bar": 187,
+      "pitch": 62,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35832,
+      "bar": 187,
+      "pitch": 53,
+      "old": 45,
+      "new": 44
+    },
+    {
+      "part": "Filigree",
+      "tick": 35856,
+      "bar": 187,
+      "pitch": 62,
+      "old": 48,
+      "new": 47
+    },
+    {
+      "part": "Filigree",
+      "tick": 35880,
+      "bar": 187,
+      "pitch": 59,
+      "old": 45,
+      "new": 44
+    }
+  ]
+}

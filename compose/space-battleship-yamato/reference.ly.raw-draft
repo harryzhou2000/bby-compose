@@ -1,0 +1,2199 @@
+\version "2.26.0"
+
+\language "nederlands"
+
+% MACHINE DRAFT: review against reference.wav. Not an authoritative score.
+
+% Times quantized to sixteenths; raw unquantized events are in raw-notes.json.
+
+% Reference time at score zero: -0.371519 seconds. Flat spellings are provisional.
+
+\header { title = "Space Battleship Yamato — reference transcription"
+
+  subtitle = "Machine draft — KSM Anime / Star Blazers 2199 opening"
+
+  tagline = "Automatic transcription — requires review" }
+
+tempoMap = {
+  \tempo 4 = 129
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 534059)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 510839)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 510839)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 487619)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 417959)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 441179)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+  \set Score.tempoWholesPerMinute = #(/ 15000000 464399)
+  s4
+}
+
+vocalsA = \absolute {
+  r1*7/4
+  aes16 % reference 2.972s; sixteenth 28
+  e''16 % reference 3.088s; sixteenth 29
+  r1*11/8
+  f16 % reference 5.828s; sixteenth 52
+  f8 % reference 5.944s; sixteenth 53
+  r1*13/16
+  g16 % reference 7.709s; sixteenth 68
+  g8. % reference 7.825s; sixteenth 69
+  aes16 % reference 8.173s; sixteenth 72
+  r16
+  aes16 % reference 8.417s; sixteenth 74
+  r1*15/16
+  aes'8 % reference 10.333s; sixteenth 90
+  r8
+  f'8 % reference 10.809s; sixteenth 94
+  r2
+  g4 % reference 12.028s; sixteenth 104
+  g8 % reference 12.492s; sixteenth 108
+  r4
+  g16 % reference 13.189s; sixteenth 114
+  g16 % reference 13.305s; sixteenth 115
+  r1*13/8
+  a'8 % reference 16.475s; sixteenth 142
+  r16
+  a'4 % reference 16.811s; sixteenth 145
+  r8.
+  g8 % reference 17.624s; sixteenth 152
+  ees'8 % reference 17.845s; sixteenth 154
+  r2.
+  b,8 % reference 19.435s; sixteenth 168
+  des16 % reference 19.667s; sixteenth 170
+  des8. % reference 19.783s; sixteenth 171
+  r1*11/16
+  des8 % reference 21.362s; sixteenth 185
+  r1*9/16
+  a16 % reference 22.639s; sixteenth 196
+  a8 % reference 22.750s; sixteenth 197
+  r16
+  b,8 % reference 23.081s; sixteenth 200
+  des8 % reference 23.313s; sixteenth 202
+  r2.
+  g8 % reference 24.915s; sixteenth 216
+  g16 % reference 25.147s; sixteenth 218
+  r1*9/16
+  aes16 % reference 26.285s; sixteenth 228
+  r8.
+  f8 % reference 26.749s; sixteenth 232
+  f8. % reference 26.970s; sixteenth 234
+  f8 % reference 27.307s; sixteenth 237
+  f16 % reference 27.539s; sixteenth 239
+  f8 % reference 27.655s; sixteenth 240
+  f16 % reference 27.876s; sixteenth 242
+  r16
+  ees16 % reference 28.096s; sixteenth 244
+  r16
+  f16 % reference 28.340s; sixteenth 246
+  r16
+  g8 % reference 28.584s; sixteenth 248
+  ges8. % reference 28.816s; sixteenth 250
+  ges8 % reference 29.164s; sixteenth 253
+  r16
+  g8. % reference 29.513s; sixteenth 256
+  ges8 % reference 29.878s; sixteenth 259
+  r1*5/16
+  d16 % reference 30.743s; sixteenth 266
+  r8
+  d16 % reference 31.092s; sixteenth 269
+  r8
+  bes,16 % reference 31.440s; sixteenth 272
+  bes,8 % reference 31.550s; sixteenth 273
+  bes,8 % reference 31.771s; sixteenth 275
+  bes,8 % reference 31.997s; sixteenth 277
+  r8.
+  c8. % reference 32.589s; sixteenth 282
+  c16 % reference 32.949s; sixteenth 285
+  c8. % reference 33.065s; sixteenth 286
+  c8. % reference 33.414s; sixteenth 289
+  c8. % reference 33.762s; sixteenth 292
+  c4 % reference 34.093s; sixteenth 295
+  c8 % reference 34.551s; sixteenth 299
+  c8 % reference 34.778s; sixteenth 301
+  c8 % reference 34.998s; sixteenth 303
+  c8. % reference 35.225s; sixteenth 305
+  r8.
+  c8 % reference 35.921s; sixteenth 311
+  c8 % reference 36.148s; sixteenth 313
+  des8 % reference 36.368s; sixteenth 315
+  r16
+  c8 % reference 36.699s; sixteenth 318
+  c8 % reference 36.920s; sixteenth 320
+  ees16 % reference 37.152s; sixteenth 322
+  r8
+  g16 % reference 37.500s; sixteenth 325
+  r1*7/16
+  ees8 % reference 38.406s; sixteenth 333
+  d16 % reference 38.638s; sixteenth 335
+  d8. % reference 38.754s; sixteenth 336
+  r1*5/16
+  des8 % reference 39.660s; sixteenth 344
+  c8 % reference 39.892s; sixteenth 346
+  c16 % reference 40.124s; sixteenth 348
+  r4
+  c16 % reference 40.681s; sixteenth 353
+  r16
+  d16 % reference 40.914s; sixteenth 355
+  r4
+  bes8 % reference 41.494s; sixteenth 360
+  bes8 % reference 41.726s; sixteenth 362
+  b16 % reference 41.958s; sixteenth 364
+  r1*11/16
+  g8 % reference 43.328s; sixteenth 376
+  g16 % reference 43.561s; sixteenth 378
+  r4
+  bes16 % reference 44.141s; sixteenth 383
+  r1*5/16
+  g8 % reference 44.861s; sixteenth 389
+  r16
+  b8 % reference 45.209s; sixteenth 392
+  c'4 % reference 45.441s; sixteenth 394
+  c'8 % reference 45.894s; sixteenth 398
+  c'8. % reference 46.115s; sixteenth 400
+  r1*7/16
+  des'16 % reference 47.264s; sixteenth 410
+  des'8. % reference 47.386s; sixteenth 411
+  r1*5/8
+  c'1*5/16 % reference 48.878s; sixteenth 424
+  r16
+  des'8 % reference 49.551s; sixteenth 430
+  r8
+  ees'16 % reference 50.004s; sixteenth 434
+  r1*5/16
+  bes8 % reference 50.689s; sixteenth 440
+  c'8 % reference 50.921s; sixteenth 442
+  des'8. % reference 51.154s; sixteenth 444
+  r1*5/16
+  aes8 % reference 52.059s; sixteenth 452
+  r8.
+  f8 % reference 52.657s; sixteenth 457
+  r1*5/8
+  aes'16 % reference 53.986s; sixteenth 469
+  r8.
+  g8 % reference 54.445s; sixteenth 473
+  g8 % reference 54.666s; sixteenth 475
+  g8. % reference 54.892s; sixteenth 477
+  r4
+  aes16 % reference 55.681s; sixteenth 484
+  r16
+  g16 % reference 55.914s; sixteenth 486
+  r16
+  f8 % reference 56.146s; sixteenth 488
+  r4.
+  f8 % reference 57.075s; sixteenth 496
+  r4.
+  c'8. % reference 58.003s; sixteenth 504
+  d'8. % reference 58.352s; sixteenth 507
+  d'8 % reference 58.700s; sixteenth 510
+  d'8 % reference 58.932s; sixteenth 512
+  d'16 % reference 59.153s; sixteenth 514
+  d'8 % reference 59.263s; sixteenth 515
+  d'8 % reference 59.490s; sixteenth 517
+  d'4 % reference 59.722s; sixteenth 519
+  d'8 % reference 60.204s; sixteenth 523
+  d'8. % reference 60.436s; sixteenth 525
+  r2.
+  c8 % reference 62.137s; sixteenth 540
+  c16 % reference 62.369s; sixteenth 542
+  r16
+  c16 % reference 62.601s; sixteenth 544
+  r16
+  ees8 % reference 62.822s; sixteenth 546
+  r4
+  ges8 % reference 63.507s; sixteenth 552
+  r8
+  f8 % reference 63.948s; sixteenth 556
+  r16
+  d8 % reference 64.279s; sixteenth 559
+  r16
+  d16 % reference 64.610s; sixteenth 562
+  r1*5/16
+  c8. % reference 65.271s; sixteenth 568
+  c16 % reference 65.620s; sixteenth 571
+  ees'8 % reference 65.736s; sixteenth 572
+  r2
+  b,8 % reference 66.839s; sixteenth 582
+  r4
+  f16 % reference 67.500s; sixteenth 588
+  r16
+  aes16 % reference 67.733s; sixteenth 590
+  r8
+  ges8. % reference 68.081s; sixteenth 593
+  <d a>16 % reference 68.429s; sixteenth 596
+  r1*5/16
+  d'8 % reference 69.126s; sixteenth 602
+  d'8 % reference 69.358s; sixteenth 604
+  ees'8. % reference 69.579s; sixteenth 606
+  d'8 % reference 69.915s; sixteenth 609
+  r1*7/16
+  ees'16 % reference 70.960s; sixteenth 618
+  ees'8. % reference 71.076s; sixteenth 619
+  r8
+  d''8 % reference 71.657s; sixteenth 624
+  r16
+  d'8 % reference 72.005s; sixteenth 627
+  r1*7/16
+  c''8. % reference 73.073s; sixteenth 636
+  r16
+  c'''8 % reference 73.538s; sixteenth 640
+  r8
+  c'8 % reference 73.979s; sixteenth 644
+  r8.
+  c''8 % reference 74.530s; sixteenth 649
+  r8.
+  des'4 % reference 75.093s; sixteenth 654
+  r16
+  c''16 % reference 75.656s; sixteenth 659
+  r2.
+  ees'16 % reference 77.137s; sixteenth 672
+  r8.
+  ees'8 % reference 77.578s; sixteenth 676
+  r16
+  ees''16 % reference 77.909s; sixteenth 679
+  r1*5/16
+  ees''8 % reference 78.576s; sixteenth 685
+  r8.
+  ees'8 % reference 79.145s; sixteenth 690
+  r4.
+  e''16 % reference 80.051s; sixteenth 698
+  r1*15/16
+  e''16 % reference 81.862s; sixteenth 714
+  e'1*5/16 % reference 81.972s; sixteenth 715
+  r8
+  c'8. % reference 82.768s; sixteenth 722
+  r16
+  <e' e''>16 % reference 83.209s; sixteenth 726
+  e''8 % reference 83.319s; sixteenth 727
+  r8
+  ees'8 % reference 83.760s; sixteenth 731
+  ees'8. % reference 83.987s; sixteenth 733
+  ges'8 % reference 84.335s; sixteenth 736
+  r16
+  ees''8 % reference 84.666s; sixteenth 739
+  r8
+  ees'8. % reference 85.124s; sixteenth 743
+  r2
+  e'16 % reference 86.355s; sixteenth 754
+  r1*9/16
+  e''8. % reference 87.516s; sixteenth 764
+  r1*33/16
+}
+
+vocalsB = \absolute {
+  r1*39/2
+  c'16 % reference 36.037s; sixteenth 312
+  r8.
+  b,8 % reference 36.479s; sixteenth 316
+  r1*255/16
+  des8. % reference 65.846s; sixteenth 573
+  r1*49/16
+  d'8 % reference 71.773s; sixteenth 625
+  r1*5/8
+  c'8. % reference 73.189s; sixteenth 637
+  c''8. % reference 73.538s; sixteenth 640
+  r1*7/16
+  c'8. % reference 74.641s; sixteenth 650
+  r1*19/16
+  ges'8 % reference 77.137s; sixteenth 672
+  r8
+  ees''8. % reference 77.578s; sixteenth 676
+  r1*9/4
+  e''2 % reference 81.972s; sixteenth 715
+  c''8 % reference 82.878s; sixteenth 723
+  r8
+  e'4 % reference 83.319s; sixteenth 727
+  r16
+  ges'8 % reference 83.870s; sixteenth 732
+  ges'8 % reference 84.103s; sixteenth 734
+  r16
+  ees'8. % reference 84.445s; sixteenth 737
+  ees'8 % reference 84.776s; sixteenth 740
+  r1*29/8
+}
+
+vocalsC = \absolute {
+  r1*40/1
+  c'4 % reference 73.538s; sixteenth 640
+  r1*39/4
+}
+
+bassA = \absolute {
+  r2
+  <bes,, bes,>16 % reference 0.557s; sixteenth 8
+  bes,16 % reference 0.691s; sixteenth 9
+  bes,8 % reference 0.824s; sixteenth 10
+  bes,,8 % reference 1.091s; sixteenth 12
+  bes,,8. % reference 1.324s; sixteenth 14
+  bes,8 % reference 1.672s; sixteenth 17
+  <bes,, bes,>8 % reference 1.904s; sixteenth 19
+  r4
+  bes,,16 % reference 2.606s; sixteenth 25
+  bes,8 % reference 2.728s; sixteenth 26
+  bes,8 % reference 2.972s; sixteenth 28
+  <bes,, bes,>8 % reference 3.204s; sixteenth 30
+  bes,8 % reference 3.437s; sixteenth 32
+  <bes,, bes,>8 % reference 3.680s; sixteenth 34
+  bes,8 % reference 3.924s; sixteenth 36
+  r8
+  bes,8 % reference 4.412s; sixteenth 40
+  bes,16 % reference 4.656s; sixteenth 42
+  r16
+  bes,,8. % reference 4.899s; sixteenth 44
+  r16
+  bes,16 % reference 5.364s; sixteenth 48
+  r1*11/16
+  bes,8 % reference 6.780s; sixteenth 60
+  r1*7/16
+  g,8 % reference 7.825s; sixteenth 69
+  r16
+  aes,8 % reference 8.173s; sixteenth 72
+  aes,8 % reference 8.417s; sixteenth 74
+  r4
+  g,8 % reference 9.172s; sixteenth 80
+  r1*9/8
+  c16 % reference 11.540s; sixteenth 100
+  r1*7/16
+  g,4 % reference 12.492s; sixteenth 108
+  g,16 % reference 12.957s; sixteenth 112
+  g,8 % reference 13.073s; sixteenth 113
+  g,8. % reference 13.305s; sixteenth 115
+  r8
+  g,8 % reference 13.886s; sixteenth 120
+  r8
+  g,8 % reference 14.350s; sixteenth 124
+  r8
+  g,8. % reference 14.814s; sixteenth 128
+  g,8 % reference 15.163s; sixteenth 131
+  aes,8 % reference 15.401s; sixteenth 133
+  aes,16 % reference 15.644s; sixteenth 135
+  c,8. % reference 15.766s; sixteenth 136
+  r16
+  g,8. % reference 16.254s; sixteenth 140
+  r16
+  c8. % reference 16.695s; sixteenth 144
+  r16
+  g,16 % reference 17.160s; sixteenth 148
+  g,8 % reference 17.276s; sixteenth 149
+  r8
+  c16 % reference 17.734s; sixteenth 153
+  r8.
+  g,8 % reference 18.175s; sixteenth 157
+  r16
+  c8. % reference 18.506s; sixteenth 160
+  r16
+  g,8. % reference 18.994s; sixteenth 164
+  r16
+  <c, c>8 % reference 19.435s; sixteenth 168
+  r8
+  g,8. % reference 19.900s; sixteenth 172
+  r8
+  c8 % reference 20.474s; sixteenth 177
+  r16
+  g16 % reference 20.805s; sixteenth 180
+  r8
+  f,8 % reference 21.136s; sixteenth 183
+  f,8 % reference 21.362s; sixteenth 185
+  r16
+  <c, c>8 % reference 21.711s; sixteenth 188
+  r8
+  f,8. % reference 22.175s; sixteenth 192
+  r16
+  <c, c>8 % reference 22.639s; sixteenth 196
+  r8
+  c8 % reference 23.081s; sixteenth 200
+  r8
+  g,8. % reference 23.545s; sixteenth 204
+  r16
+  c8. % reference 24.009s; sixteenth 208
+  r16
+  g16 % reference 24.451s; sixteenth 212
+  r8.
+  ees,8. % reference 24.915s; sixteenth 216
+  r16
+  <bes,, bes,>8. % reference 25.379s; sixteenth 220
+  r16
+  ees,16 % reference 25.821s; sixteenth 224
+  ees,8 % reference 25.937s; sixteenth 225
+  r16
+  bes,,8 % reference 26.285s; sixteenth 228
+  r16
+  aes,8 % reference 26.633s; sixteenth 231
+  aes,8 % reference 26.860s; sixteenth 233
+  r16
+  ees,8. % reference 27.191s; sixteenth 236
+  r8
+  aes,8 % reference 27.765s; sixteenth 241
+  r16
+  <ees, ees>8 % reference 28.096s; sixteenth 244
+  ees,16 % reference 28.340s; sixteenth 246
+  r16
+  g,8 % reference 28.584s; sixteenth 248
+  f,16 % reference 28.816s; sixteenth 250
+  f,8 % reference 28.932s; sixteenth 251
+  r16
+  ges,8. % reference 29.280s; sixteenth 254
+  g,16 % reference 29.634s; sixteenth 257
+  aes,8 % reference 29.756s; sixteenth 258
+  aes,16 % reference 30.000s; sixteenth 260
+  a,,8 % reference 30.128s; sixteenth 261
+  r16
+  bes,4 % reference 30.511s; sixteenth 264
+  r4
+  g,,8 % reference 31.440s; sixteenth 272
+  g,,4 % reference 31.660s; sixteenth 274
+  r4
+  c,16 % reference 32.589s; sixteenth 282
+  <c, g,>8 % reference 32.711s; sixteenth 283
+  g,8 % reference 32.949s; sixteenth 285
+  r1*5/16
+  g,8. % reference 33.762s; sixteenth 292
+  r4
+  g,4 % reference 34.551s; sixteenth 299
+  r1*5/16
+  g,8. % reference 35.573s; sixteenth 308
+  r16
+  c16 % reference 36.037s; sixteenth 312
+  r4
+  g,8 % reference 36.589s; sixteenth 317
+  r16
+  c8. % reference 36.920s; sixteenth 320
+  r16
+  g,8. % reference 37.384s; sixteenth 324
+  r16
+  bes,8 % reference 37.849s; sixteenth 328
+  r8
+  f,8 % reference 38.290s; sixteenth 332
+  r8
+  bes,8. % reference 38.754s; sixteenth 336
+  r16
+  f,8. % reference 39.195s; sixteenth 340
+  r8
+  aes,8 % reference 39.776s; sixteenth 345
+  r16
+  ees,8. % reference 40.124s; sixteenth 348
+  r16
+  aes,8. % reference 40.565s; sixteenth 352
+  r16
+  ees,8. % reference 41.030s; sixteenth 356
+  r16
+  bes,8. % reference 41.494s; sixteenth 360
+  r16
+  f,8. % reference 41.958s; sixteenth 364
+  r16
+  bes,8. % reference 42.400s; sixteenth 368
+  f,8 % reference 42.748s; sixteenth 371
+  f,8 % reference 42.980s; sixteenth 373
+  r16
+  ees,8 % reference 43.328s; sixteenth 376
+  ees,8. % reference 43.561s; sixteenth 378
+  ees,8 % reference 43.909s; sixteenth 381
+  r16
+  d,16 % reference 44.257s; sixteenth 384
+  d,8. % reference 44.379s; sixteenth 385
+  d16 % reference 44.745s; sixteenth 388
+  r8.
+  c,16 % reference 45.209s; sixteenth 392
+  c,8 % reference 45.325s; sixteenth 393
+  r8
+  g,8 % reference 45.784s; sixteenth 397
+  r1*5/16
+  g,8. % reference 46.579s; sixteenth 404
+  r16
+  <c, c>8 % reference 47.020s; sixteenth 408
+  r8
+  g,16 % reference 47.508s; sixteenth 412
+  g,8 % reference 47.618s; sixteenth 413
+  r16
+  c,8 % reference 47.949s; sixteenth 416
+  r8
+  g,8 % reference 48.414s; sixteenth 420
+  g,16 % reference 48.646s; sixteenth 422
+  r16
+  aes,8. % reference 48.878s; sixteenth 424
+  r8
+  ees,8 % reference 49.435s; sixteenth 429
+  r16
+  aes,16 % reference 49.784s; sixteenth 432
+  aes,8 % reference 49.894s; sixteenth 433
+  r16
+  ees,8. % reference 50.225s; sixteenth 436
+  aes,8 % reference 50.573s; sixteenth 439
+  aes,8 % reference 50.805s; sixteenth 441
+  r16
+  ees,8. % reference 51.154s; sixteenth 444
+  r16
+  aes,8 % reference 51.595s; sixteenth 448
+  aes,16 % reference 51.827s; sixteenth 450
+  r16
+  ees,16 % reference 52.059s; sixteenth 452
+  ees,8 % reference 52.181s; sixteenth 453
+  r16
+  des,8 % reference 52.547s; sixteenth 456
+  r8
+  <aes,, aes,>8. % reference 52.988s; sixteenth 460
+  r16
+  des8 % reference 53.429s; sixteenth 464
+  r8
+  aes,,8. % reference 53.870s; sixteenth 468
+  r16
+  c8 % reference 54.335s; sixteenth 472
+  r8
+  g,8 % reference 54.776s; sixteenth 476
+  g,16 % reference 55.008s; sixteenth 478
+  r16
+  c8. % reference 55.240s; sixteenth 480
+  r16
+  g,8. % reference 55.681s; sixteenth 484
+  r16
+  d,1*5/16 % reference 56.146s; sixteenth 488
+  d,4 % reference 56.726s; sixteenth 493
+  d,8 % reference 57.191s; sixteenth 497
+  r8
+  f,8 % reference 57.655s; sixteenth 501
+  r16
+  g,8 % reference 58.003s; sixteenth 504
+  d,16 % reference 58.236s; sixteenth 506
+  r16
+  g,16 % reference 58.468s; sixteenth 508
+  g,8. % reference 58.584s; sixteenth 509
+  g,8. % reference 58.932s; sixteenth 512
+  g,8 % reference 59.263s; sixteenth 515
+  r16
+  g,8. % reference 59.606s; sixteenth 518
+  g,16 % reference 59.960s; sixteenth 521
+  r16
+  aes,8 % reference 60.204s; sixteenth 523
+  r8.
+  aes,8 % reference 60.767s; sixteenth 528
+  g,1*5/16 % reference 60.999s; sixteenth 530
+  r16
+  c,8. % reference 61.695s; sixteenth 536
+  r8
+  g,8 % reference 62.253s; sixteenth 541
+  r16
+  c8 % reference 62.601s; sixteenth 544
+  r8
+  g,16 % reference 63.042s; sixteenth 548
+  g,8 % reference 63.158s; sixteenth 549
+  r16
+  bes,8. % reference 63.507s; sixteenth 552
+  r16
+  <f, f>8 % reference 63.948s; sixteenth 556
+  r8
+  bes,8. % reference 64.389s; sixteenth 560
+  f,16 % reference 64.720s; sixteenth 563
+  r16
+  f,8 % reference 64.940s; sixteenth 565
+  aes,8 % reference 65.161s; sixteenth 567
+  aes,16 % reference 65.387s; sixteenth 569
+  r16
+  ees,8 % reference 65.620s; sixteenth 571
+  ees,16 % reference 65.846s; sixteenth 573
+  r8
+  aes,8 % reference 66.177s; sixteenth 576
+  r16
+  ees,8 % reference 66.508s; sixteenth 579
+  ees,8 % reference 66.728s; sixteenth 581
+  r16
+  f,16 % reference 67.059s; sixteenth 584
+  f,8 % reference 67.170s; sixteenth 585
+  r16
+  c8 % reference 67.500s; sixteenth 588
+  r8
+  g,8. % reference 67.965s; sixteenth 592
+  r16
+  d,8 % reference 68.429s; sixteenth 596
+  r8.
+  aes,,16 % reference 69.010s; sixteenth 601
+  r1*17/16
+  aes,,8 % reference 71.076s; sixteenth 619
+  aes,,8. % reference 71.308s; sixteenth 621
+  aes,,8 % reference 71.657s; sixteenth 624
+  r8.
+  bes,,16 % reference 72.237s; sixteenth 629
+  r8
+  c,16 % reference 72.586s; sixteenth 632
+  r8.
+  g,8. % reference 73.073s; sixteenth 636
+  r16
+  <c, c>8. % reference 73.538s; sixteenth 640
+  r16
+  g,8. % reference 73.979s; sixteenth 644
+  r16
+  c8. % reference 74.420s; sixteenth 648
+  r16
+  g,8. % reference 74.861s; sixteenth 652
+  r16
+  c8. % reference 75.326s; sixteenth 656
+  r16
+  g,8. % reference 75.767s; sixteenth 660
+  r16
+  c,8. % reference 76.231s; sixteenth 664
+  r16
+  g,8. % reference 76.672s; sixteenth 668
+  r16
+  <c, c>8 % reference 77.137s; sixteenth 672
+  r8
+  g,4 % reference 77.578s; sixteenth 676
+  <c, c>8 % reference 78.019s; sixteenth 680
+  r8.
+  g,8 % reference 78.576s; sixteenth 685
+  r16
+  <c, c>8 % reference 78.925s; sixteenth 688
+  r8
+  g,8. % reference 79.366s; sixteenth 692
+  r16
+  c,8. % reference 79.830s; sixteenth 696
+  r16
+  g,8. % reference 80.271s; sixteenth 700
+  r16
+  c,8 % reference 80.736s; sixteenth 704
+  r8.
+  g,8 % reference 81.293s; sixteenth 709
+  r16
+  c8. % reference 81.641s; sixteenth 712
+  r16
+  g,8. % reference 82.083s; sixteenth 716
+  r16
+  c8 % reference 82.547s; sixteenth 720
+  r8
+  g,8. % reference 82.988s; sixteenth 724
+  r16
+  c,4 % reference 83.429s; sixteenth 728
+  g,8. % reference 83.870s; sixteenth 732
+  r16
+  c8 % reference 84.335s; sixteenth 736
+  r8
+  g,8. % reference 84.776s; sixteenth 740
+  c,4 % reference 85.124s; sixteenth 743
+  r16
+  g,8. % reference 85.658s; sixteenth 748
+  r16
+  c8 % reference 86.123s; sixteenth 752
+  r8
+  g,8 % reference 86.587s; sixteenth 756
+  r16
+  c,8 % reference 86.936s; sixteenth 759
+  c,8 % reference 87.168s; sixteenth 761
+  g,8 % reference 87.400s; sixteenth 763
+  g,8 % reference 87.632s; sixteenth 765
+  c8. % reference 87.864s; sixteenth 767
+  r8
+  g,8. % reference 88.422s; sixteenth 772
+  r16
+  c8 % reference 88.863s; sixteenth 776
+  r1*11/8
+}
+
+bassB = \absolute {
+  r2.
+  bes,8. % reference 1.091s; sixteenth 12
+  r1*21/16
+  bes,,4 % reference 3.924s; sixteenth 36
+  bes,,8. % reference 4.412s; sixteenth 40
+  r8
+  bes,8 % reference 5.016s; sixteenth 45
+  r16
+  bes,,8. % reference 5.364s; sixteenth 48
+  r1*49/16
+  c,8. % reference 11.540s; sixteenth 100
+  r1*77/16
+  g,8. % reference 20.805s; sixteenth 180
+  r1*29/16
+  g,8. % reference 24.451s; sixteenth 212
+  r1*13/16
+  bes,8. % reference 26.285s; sixteenth 228
+  r1*7/4
+  aes,,8 % reference 29.878s; sixteenth 259
+  r16
+  a,16 % reference 30.256s; sixteenth 262
+  r8
+  bes,,1*5/16 % reference 30.627s; sixteenth 265
+  r8
+  g,8. % reference 31.440s; sixteenth 272
+  d16 % reference 31.771s; sixteenth 275
+  r16
+  g,8 % reference 31.997s; sixteenth 277
+  r1*109/16
+  d,8. % reference 44.745s; sixteenth 388
+  r16
+  c8 % reference 45.209s; sixteenth 392
+  r1*11/8
+  c8. % reference 47.949s; sixteenth 416
+  r1*45/16
+  des,8. % reference 53.429s; sixteenth 464
+  r4.
+  c,16 % reference 54.445s; sixteenth 473
+  r1*9/4
+  d,16 % reference 58.700s; sixteenth 510
+  r1*25/8
+  bes16 % reference 64.499s; sixteenth 561
+  r1*35/16
+  aes,4 % reference 68.545s; sixteenth 597
+  aes,8. % reference 69.010s; sixteenth 601
+  r1*7/4
+  c8 % reference 72.586s; sixteenth 632
+  r1*35/8
+  c8. % reference 80.736s; sixteenth 704
+  r1*29/16
+  c,8. % reference 84.335s; sixteenth 736
+  r1*5/16
+  c8 % reference 85.240s; sixteenth 744
+  r8.
+  c,8. % reference 85.775s; sixteenth 749
+  c,8. % reference 86.123s; sixteenth 752
+  r1*5/16
+  c8 % reference 87.052s; sixteenth 760
+  r1*19/8
+}
+
+bassC = \absolute {
+  r1*275/16
+  g,8 % reference 31.771s; sixteenth 275
+  r1*523/16
+}
+
+otherA = \absolute {
+  r2
+  bes8 % reference 0.557s; sixteenth 8
+  bes16 % reference 0.824s; sixteenth 10
+  r1*5/16
+  ees'8 % reference 1.556s; sixteenth 16
+  ees'16 % reference 1.788s; sixteenth 18
+  r16
+  f'8 % reference 2.020s; sixteenth 20
+  r16
+  f'8 % reference 2.368s; sixteenth 23
+  bes,16 % reference 2.606s; sixteenth 25
+  r16
+  bes''16 % reference 2.850s; sixteenth 27
+  bes'16 % reference 2.972s; sixteenth 28
+  bes'8 % reference 3.088s; sixteenth 29
+  <bes bes'>16 % reference 3.320s; sixteenth 31
+  bes'8 % reference 3.437s; sixteenth 32
+  <bes' g''>8 % reference 3.680s; sixteenth 34
+  bes,16 % reference 3.924s; sixteenth 36
+  r8.
+  bes'16 % reference 4.412s; sixteenth 40
+  bes'8 % reference 4.534s; sixteenth 41
+  r1*5/16
+  d''16 % reference 5.364s; sixteenth 48
+  d''8 % reference 5.480s; sixteenth 49
+  r1*5/16
+  bes'16 % reference 6.293s; sixteenth 56
+  bes,16 % reference 6.415s; sixteenth 57
+  r16
+  bes'16 % reference 6.658s; sixteenth 59
+  bes'16 % reference 6.780s; sixteenth 60
+  bes'8. % reference 6.891s; sixteenth 61
+  r4
+  b'8 % reference 7.709s; sixteenth 68
+  r8
+  c''8 % reference 8.173s; sixteenth 72
+  c''16 % reference 8.417s; sixteenth 74
+  r1*5/16
+  bes'16 % reference 9.172s; sixteenth 80
+  ees'16 % reference 9.288s; sixteenth 81
+  g'8 % reference 9.404s; sixteenth 82
+  g'16 % reference 9.636s; sixteenth 84
+  r4
+  aes'16 % reference 10.217s; sixteenth 89
+  r4
+  f'16 % reference 10.809s; sixteenth 94
+  r16
+  ees16 % reference 11.053s; sixteenth 96
+  <ees ees'>16 % reference 11.175s; sixteenth 97
+  r8
+  <c c' ees' g'>16 % reference 11.540s; sixteenth 100
+  c8. % reference 11.662s; sixteenth 101
+  r8.
+  g'16 % reference 12.376s; sixteenth 107
+  c'16 % reference 12.492s; sixteenth 108
+  c'8 % reference 12.608s; sixteenth 109
+  r16
+  c'8 % reference 12.957s; sixteenth 112
+  r16
+  g16 % reference 13.305s; sixteenth 115
+  c'16 % reference 13.421s; sixteenth 116
+  c'8 % reference 13.537s; sixteenth 117
+  r16
+  d'16 % reference 13.886s; sixteenth 120
+  g''8 % reference 14.002s; sixteenth 121
+  r8
+  g'8. % reference 14.466s; sixteenth 125
+  r8.
+  d''16 % reference 15.163s; sixteenth 131
+  r16
+  <b, g''>8 % reference 15.401s; sixteenth 133
+  r16
+  c8 % reference 15.766s; sixteenth 136
+  <ees' g''>4 % reference 16.010s; sixteenth 138
+  ees'16 % reference 16.475s; sixteenth 142
+  ees'8. % reference 16.585s; sixteenth 143
+  g16 % reference 16.927s; sixteenth 146
+  r16
+  ees'8. % reference 17.160s; sixteenth 148
+  a'8 % reference 17.508s; sixteenth 151
+  g8. % reference 17.734s; sixteenth 153
+  ees'8 % reference 18.065s; sixteenth 156
+  <c ees' c''>8 % reference 18.286s; sixteenth 158
+  c8 % reference 18.506s; sixteenth 160
+  <c' ees'>16 % reference 18.750s; sixteenth 162
+  r8.
+  <c c'>8 % reference 19.215s; sixteenth 166
+  r8
+  <c' ees'>16 % reference 19.667s; sixteenth 170
+  r8.
+  <ees' g' c''>16 % reference 20.132s; sixteenth 174
+  r8.
+  <ees' g'>16 % reference 20.584s; sixteenth 178
+  r8.
+  ees'16 % reference 21.026s; sixteenth 182
+  r8.
+  c'16 % reference 21.478s; sixteenth 186
+  r8
+  bes8. % reference 21.827s; sixteenth 189
+  a8 % reference 22.175s; sixteenth 192
+  a8. % reference 22.407s; sixteenth 194
+  r16
+  f'16 % reference 22.860s; sixteenth 198
+  a16 % reference 22.970s; sixteenth 199
+  r8
+  c''8 % reference 23.313s; sixteenth 202
+  r8
+  c'16 % reference 23.777s; sixteenth 206
+  r8.
+  c'16 % reference 24.230s; sixteenth 210
+  r1*7/16
+  bes16 % reference 25.147s; sixteenth 218
+  r16
+  d'8 % reference 25.379s; sixteenth 220
+  d'8 % reference 25.600s; sixteenth 222
+  des'8 % reference 25.821s; sixteenth 224
+  des'2 % reference 26.053s; sixteenth 226
+  c'8 % reference 26.970s; sixteenth 234
+  r8
+  c'8 % reference 27.423s; sixteenth 238
+  r8
+  c'16 % reference 27.876s; sixteenth 242
+  r4
+  b8. % reference 28.462s; sixteenth 247
+  c'8 % reference 28.816s; sixteenth 250
+  c'16 % reference 29.048s; sixteenth 252
+  ges'8 % reference 29.164s; sixteenth 253
+  r16
+  <d' g'>16 % reference 29.513s; sixteenth 256
+  d''16 % reference 29.634s; sixteenth 257
+  r16
+  ees''16 % reference 29.878s; sixteenth 259
+  r16
+  e'16 % reference 30.128s; sixteenth 261
+  <des' des''>16 % reference 30.256s; sixteenth 262
+  bes,16 % reference 30.383s; sixteenth 263
+  bes,8 % reference 30.511s; sixteenth 264
+  <bes, bes bes'>8. % reference 30.743s; sixteenth 266
+  <bes, bes>8 % reference 31.092s; sixteenth 269
+  bes,2 % reference 31.324s; sixteenth 271
+  r16
+  c16 % reference 32.345s; sixteenth 280
+  c16 % reference 32.467s; sixteenth 281
+  c'16 % reference 32.589s; sixteenth 282
+  r16
+  c''16 % reference 32.833s; sixteenth 284
+  r16
+  ges'8 % reference 33.065s; sixteenth 286
+  ges'16 % reference 33.297s; sixteenth 288
+  c8 % reference 33.414s; sixteenth 289
+  c8. % reference 33.646s; sixteenth 291
+  e'16 % reference 33.982s; sixteenth 294
+  c''8 % reference 34.093s; sixteenth 295
+  r16
+  g'8 % reference 34.435s; sixteenth 298
+  ges'16 % reference 34.667s; sixteenth 300
+  ges''8 % reference 34.778s; sixteenth 301
+  r8
+  ges'16 % reference 35.225s; sixteenth 305
+  ees'16 % reference 35.341s; sixteenth 306
+  ges''8 % reference 35.457s; sixteenth 307
+  <c c''>16 % reference 35.689s; sixteenth 309
+  r16
+  c''8 % reference 35.921s; sixteenth 311
+  r16
+  c'8. % reference 36.258s; sixteenth 314
+  c'16 % reference 36.589s; sixteenth 317
+  c'16 % reference 36.699s; sixteenth 318
+  c'8. % reference 36.809s; sixteenth 319
+  c'16 % reference 37.152s; sixteenth 322
+  <c' c'''>8. % reference 37.268s; sixteenth 323
+  c''8 % reference 37.616s; sixteenth 326
+  r16
+  d''8 % reference 37.959s; sixteenth 329
+  bes,16 % reference 38.179s; sixteenth 331
+  r16
+  <f' d''>16 % reference 38.406s; sixteenth 333
+  bes8. % reference 38.522s; sixteenth 334
+  bes8 % reference 38.864s; sixteenth 337
+  d''8 % reference 39.085s; sixteenth 339
+  d''8 % reference 39.311s; sixteenth 341
+  d'8 % reference 39.544s; sixteenth 343
+  ees'8 % reference 39.776s; sixteenth 345
+  ees'''16 % reference 40.008s; sixteenth 347
+  c''16 % reference 40.124s; sixteenth 348
+  f''8 % reference 40.234s; sixteenth 349
+  <ees' ees''>16 % reference 40.455s; sixteenth 351
+  ees'8 % reference 40.565s; sixteenth 352
+  ees'16 % reference 40.797s; sixteenth 354
+  ees''8 % reference 40.914s; sixteenth 355
+  ees''16 % reference 41.146s; sixteenth 357
+  c'16 % reference 41.262s; sixteenth 358
+  r16
+  f'8 % reference 41.494s; sixteenth 360
+  <f f'>8 % reference 41.726s; sixteenth 362
+  f'8 % reference 41.958s; sixteenth 364
+  f'4 % reference 42.179s; sixteenth 366
+  f''16 % reference 42.632s; sixteenth 370
+  f''8. % reference 42.748s; sixteenth 371
+  f'8 % reference 43.096s; sixteenth 374
+  <ees bes>8 % reference 43.328s; sixteenth 376
+  ees16 % reference 43.561s; sixteenth 378
+  bes''16 % reference 43.677s; sixteenth 379
+  <bes, bes'>16 % reference 43.793s; sixteenth 380
+  bes'8 % reference 43.909s; sixteenth 381
+  g''16 % reference 44.141s; sixteenth 383
+  g''16 % reference 44.257s; sixteenth 384
+  b16 % reference 44.379s; sixteenth 385
+  <g b'>16 % reference 44.501s; sixteenth 386
+  g''16 % reference 44.623s; sixteenth 387
+  <b g''>16 % reference 44.745s; sixteenth 388
+  c''16 % reference 44.861s; sixteenth 389
+  r16
+  d''16 % reference 45.093s; sixteenth 391
+  c'16 % reference 45.209s; sixteenth 392
+  <g g'>8 % reference 45.325s; sixteenth 393
+  g16 % reference 45.558s; sixteenth 395
+  g16 % reference 45.674s; sixteenth 396
+  ees'8 % reference 45.784s; sixteenth 397
+  c'16 % reference 46.005s; sixteenth 399
+  c''16 % reference 46.115s; sixteenth 400
+  <ees' c''>8. % reference 46.231s; sixteenth 401
+  <c' c''>16 % reference 46.579s; sixteenth 404
+  c'16 % reference 46.690s; sixteenth 405
+  ees'16 % reference 46.800s; sixteenth 406
+  r16
+  c'''16 % reference 47.020s; sixteenth 408
+  <c c''>8 % reference 47.142s; sixteenth 409
+  <c'' ees''>16 % reference 47.386s; sixteenth 411
+  c'4. % reference 47.508s; sixteenth 412
+  <g ees'>16 % reference 48.181s; sixteenth 418
+  r16
+  g'8 % reference 48.414s; sixteenth 420
+  g'8 % reference 48.646s; sixteenth 422
+  r16
+  aes'16 % reference 48.988s; sixteenth 425
+  <aes c''>8 % reference 49.099s; sixteenth 426
+  c''16 % reference 49.319s; sixteenth 428
+  aes'16 % reference 49.435s; sixteenth 429
+  aes8 % reference 49.551s; sixteenth 430
+  c'16 % reference 49.784s; sixteenth 432
+  <ees c'>8 % reference 49.894s; sixteenth 433
+  r16
+  ees''8 % reference 50.225s; sixteenth 436
+  bes''16 % reference 50.457s; sixteenth 438
+  bes'16 % reference 50.573s; sixteenth 439
+  ees16 % reference 50.689s; sixteenth 440
+  bes'8 % reference 50.805s; sixteenth 441
+  <c' ees' c'' ees''>8 % reference 51.037s; sixteenth 443
+  r16
+  c'''16 % reference 51.374s; sixteenth 446
+  r16
+  aes'8 % reference 51.595s; sixteenth 448
+  <c' aes'>8 % reference 51.827s; sixteenth 450
+  aes'8 % reference 52.059s; sixteenth 452
+  aes'16 % reference 52.303s; sixteenth 454
+  aes'8. % reference 52.425s; sixteenth 455
+  <des aes aes'>8 % reference 52.767s; sixteenth 458
+  <aes c''>8 % reference 52.988s; sixteenth 460
+  <aes c'>8 % reference 53.209s; sixteenth 462
+  <aes aes' c''>8 % reference 53.429s; sixteenth 464
+  aes'16 % reference 53.650s; sixteenth 466
+  c'16 % reference 53.760s; sixteenth 467
+  <c' f' c''>8 % reference 53.870s; sixteenth 468
+  <f aes c'>16 % reference 54.102s; sixteenth 470
+  c'8. % reference 54.219s; sixteenth 471
+  <c ees'>8 % reference 54.555s; sixteenth 474
+  g'8 % reference 54.776s; sixteenth 476
+  g'8 % reference 55.008s; sixteenth 478
+  c8. % reference 55.240s; sixteenth 480
+  <g c'>16 % reference 55.571s; sixteenth 483
+  c'4 % reference 55.681s; sixteenth 484
+  d8 % reference 56.146s; sixteenth 488
+  d16 % reference 56.378s; sixteenth 490
+  f'16 % reference 56.494s; sixteenth 491
+  f'8 % reference 56.610s; sixteenth 492
+  c'16 % reference 56.842s; sixteenth 494
+  c'8 % reference 56.959s; sixteenth 495
+  c'16 % reference 57.191s; sixteenth 497
+  <f f' aes' f''>16 % reference 57.307s; sixteenth 498
+  f'8. % reference 57.423s; sixteenth 499
+  c'8 % reference 57.771s; sixteenth 502
+  r16
+  d''16 % reference 58.120s; sixteenth 505
+  g'16 % reference 58.236s; sixteenth 506
+  r8.
+  g'8 % reference 58.700s; sixteenth 510
+  g'16 % reference 58.932s; sixteenth 512
+  g'8 % reference 59.043s; sixteenth 513
+  g16 % reference 59.263s; sixteenth 515
+  r4
+  g4 % reference 59.838s; sixteenth 520
+  g8. % reference 60.325s; sixteenth 524
+  g16 % reference 60.656s; sixteenth 527
+  g'8 % reference 60.767s; sixteenth 528
+  g''8 % reference 60.999s; sixteenth 530
+  r4
+  c''8 % reference 61.695s; sixteenth 536
+  <c' c''>8. % reference 61.916s; sixteenth 538
+  c'8 % reference 62.253s; sixteenth 541
+  c'8 % reference 62.485s; sixteenth 543
+  c'8 % reference 62.711s; sixteenth 545
+  c'16 % reference 62.932s; sixteenth 547
+  c'8 % reference 63.042s; sixteenth 548
+  c'16 % reference 63.274s; sixteenth 550
+  r16
+  d''16 % reference 63.507s; sixteenth 552
+  d''16 % reference 63.617s; sixteenth 553
+  f16 % reference 63.727s; sixteenth 554
+  r16
+  d''16 % reference 63.948s; sixteenth 556
+  d'16 % reference 64.058s; sixteenth 557
+  d'8 % reference 64.168s; sixteenth 558
+  bes,16 % reference 64.389s; sixteenth 560
+  f''8 % reference 64.499s; sixteenth 561
+  d'8. % reference 64.720s; sixteenth 563
+  <f bes>16 % reference 65.051s; sixteenth 566
+  d''8 % reference 65.161s; sixteenth 567
+  ees''16 % reference 65.387s; sixteenth 569
+  c'16 % reference 65.503s; sixteenth 570
+  r16
+  ees'''16 % reference 65.736s; sixteenth 572
+  ees'8 % reference 65.846s; sixteenth 573
+  ees'4 % reference 66.067s; sixteenth 575
+  ees'8 % reference 66.508s; sixteenth 579
+  <ees' ees''>16 % reference 66.728s; sixteenth 581
+  ees''16 % reference 66.839s; sixteenth 582
+  r16
+  f'8 % reference 67.059s; sixteenth 584
+  f'16 % reference 67.280s; sixteenth 586
+  f'8. % reference 67.390s; sixteenth 587
+  f'8 % reference 67.733s; sixteenth 590
+  g'8 % reference 67.965s; sixteenth 592
+  <g' g''>16 % reference 68.197s; sixteenth 594
+  g'8 % reference 68.313s; sixteenth 595
+  f'8 % reference 68.545s; sixteenth 597
+  g''16 % reference 68.778s; sixteenth 599
+  <g g'>16 % reference 68.894s; sixteenth 600
+  g8 % reference 69.010s; sixteenth 601
+  r1
+  c'8 % reference 71.076s; sixteenth 619
+  <c' aes'>16 % reference 71.308s; sixteenth 621
+  ees'16 % reference 71.425s; sixteenth 622
+  r1*5/16
+  f'8 % reference 72.121s; sixteenth 628
+  r8
+  c''16 % reference 72.586s; sixteenth 632
+  <e' e''>8 % reference 72.707s; sixteenth 633
+  e'8 % reference 72.951s; sixteenth 635
+  e'8. % reference 73.189s; sixteenth 637
+  e'8 % reference 73.538s; sixteenth 640
+  e'16 % reference 73.758s; sixteenth 642
+  c'4 % reference 73.868s; sixteenth 643
+  e''8. % reference 74.310s; sixteenth 647
+  e''8 % reference 74.641s; sixteenth 650
+  e''8 % reference 74.861s; sixteenth 652
+  e''8 % reference 75.093s; sixteenth 654
+  e''8 % reference 75.326s; sixteenth 656
+  e''8 % reference 75.546s; sixteenth 658
+  e''16 % reference 75.767s; sixteenth 660
+  c''16 % reference 75.883s; sixteenth 661
+  c''16 % reference 75.999s; sixteenth 662
+  e''16 % reference 76.115s; sixteenth 663
+  <c' c'' ees''>8 % reference 76.231s; sixteenth 664
+  ees''16 % reference 76.452s; sixteenth 666
+  ees''16 % reference 76.562s; sixteenth 667
+  <ees'' ees'''>8 % reference 76.672s; sixteenth 668
+  ees''8 % reference 76.904s; sixteenth 670
+  <ees'' g''>16 % reference 77.137s; sixteenth 672
+  <ees' ges'>16 % reference 77.247s; sixteenth 673
+  <ees' g''>16 % reference 77.357s; sixteenth 674
+  <ees' ees'' c'''>8 % reference 77.468s; sixteenth 675
+  <ees' ees''>8 % reference 77.688s; sixteenth 677
+  ees''16 % reference 77.909s; sixteenth 679
+  <ees'' ees'''>8 % reference 78.019s; sixteenth 680
+  ees''8 % reference 78.240s; sixteenth 682
+  c''16 % reference 78.460s; sixteenth 684
+  c'8 % reference 78.576s; sixteenth 685
+  c'16 % reference 78.809s; sixteenth 687
+  r16
+  <c' ees''>8 % reference 79.035s; sixteenth 689
+  ees''16 % reference 79.256s; sixteenth 691
+  ees''8 % reference 79.366s; sixteenth 692
+  r16
+  d16 % reference 79.714s; sixteenth 695
+  e''16 % reference 79.830s; sixteenth 696
+  <c' e' e''>8 % reference 79.940s; sixteenth 697
+  <c'' e''>16 % reference 80.161s; sixteenth 699
+  <c e''>8 % reference 80.271s; sixteenth 700
+  e'8 % reference 80.504s; sixteenth 702
+  e'8 % reference 80.736s; sixteenth 704
+  e'8 % reference 80.956s; sixteenth 706
+  e'8. % reference 81.177s; sixteenth 708
+  e''16 % reference 81.525s; sixteenth 711
+  e''4 % reference 81.641s; sixteenth 712
+  c''16 % reference 82.083s; sixteenth 716
+  ges'8. % reference 82.199s; sixteenth 717
+  c''16 % reference 82.547s; sixteenth 720
+  r16
+  <ges'' c'''>8. % reference 82.768s; sixteenth 722
+  c''8. % reference 83.098s; sixteenth 725
+  c'8 % reference 83.429s; sixteenth 728
+  c'16 % reference 83.650s; sixteenth 730
+  ees'8 % reference 83.760s; sixteenth 731
+  ees''16 % reference 83.987s; sixteenth 733
+  c''8 % reference 84.103s; sixteenth 734
+  g''16 % reference 84.335s; sixteenth 736
+  ees'8. % reference 84.445s; sixteenth 737
+  <ees' ees''>8 % reference 84.776s; sixteenth 740
+  <ees' ees''>8. % reference 85.008s; sixteenth 742
+  c''16 % reference 85.345s; sixteenth 745
+  c''8 % reference 85.449s; sixteenth 746
+  ges'8. % reference 85.658s; sixteenth 748
+  ges'8 % reference 86.007s; sixteenth 751
+  ges'8. % reference 86.239s; sixteenth 753
+  r4
+  <e'' c'''>16 % reference 87.052s; sixteenth 760
+  c''16 % reference 87.168s; sixteenth 761
+  g''16 % reference 87.284s; sixteenth 762
+  <c e'>8 % reference 87.400s; sixteenth 763
+  <c c' e' c'' e''>8 % reference 87.632s; sixteenth 765
+  <c' e' c'' e''>8 % reference 87.864s; sixteenth 767
+  e'8 % reference 88.091s; sixteenth 769
+  r8
+  c''8 % reference 88.532s; sixteenth 773
+  <e' g' c''>8. % reference 88.752s; sixteenth 775
+  <e' g''>16 % reference 89.095s; sixteenth 778
+  r1*21/16
+}
+
+otherB = \absolute {
+  r1*9/16
+  bes,8 % reference 0.691s; sixteenth 9
+  r1
+  bes,8 % reference 2.850s; sixteenth 27
+  r8
+  bes''8 % reference 3.320s; sixteenth 31
+  r1*7/16
+  bes8 % reference 4.412s; sixteenth 40
+  r4.
+  d'8. % reference 5.364s; sixteenth 48
+  r1*5/16
+  d'8 % reference 6.293s; sixteenth 56
+  r1*11/16
+  g'16 % reference 7.825s; sixteenth 69
+  r8
+  ees''8. % reference 8.173s; sixteenth 72
+  r1*5/16
+  g'8 % reference 9.172s; sixteenth 80
+  r8
+  bes'8 % reference 9.636s; sixteenth 84
+  r1*5/8
+  g'8 % reference 11.053s; sixteenth 96
+  r1*5/16
+  g8 % reference 11.906s; sixteenth 103
+  r8.
+  g'8 % reference 12.492s; sixteenth 108
+  r2.
+  g'8. % reference 14.118s; sixteenth 122
+  r16
+  g''8 % reference 14.582s; sixteenth 126
+  r2
+  g'4. % reference 15.766s; sixteenth 136
+  <g c' g' g''>8 % reference 16.475s; sixteenth 142
+  g''16 % reference 16.695s; sixteenth 144
+  g''8. % reference 16.811s; sixteenth 145
+  g''1*9/16 % reference 17.160s; sixteenth 148
+  g'8 % reference 18.175s; sixteenth 157
+  r8.
+  <c g'>8 % reference 18.750s; sixteenth 162
+  r1*5/8
+  c'8 % reference 20.132s; sixteenth 174
+  r8
+  <c' c''>8 % reference 20.584s; sixteenth 178
+  r8
+  c'8 % reference 21.026s; sixteenth 182
+  r2
+  a'8. % reference 22.175s; sixteenth 192
+  a'8. % reference 22.523s; sixteenth 195
+  a'8 % reference 22.860s; sixteenth 198
+  r8
+  c'4 % reference 23.313s; sixteenth 202
+  r1*21/8
+  d16 % reference 28.584s; sixteenth 248
+  r8
+  <c a f' a'>8 % reference 28.932s; sixteenth 251
+  r16
+  bes16 % reference 29.280s; sixteenth 254
+  r16
+  <b, b>8 % reference 29.513s; sixteenth 256
+  r16
+  <ees' aes'>8 % reference 29.878s; sixteenth 259
+  <a, a'>8 % reference 30.128s; sixteenth 261
+  <bes bes'>8 % reference 30.383s; sixteenth 263
+  <bes bes'>16 % reference 30.627s; sixteenth 265
+  r8.
+  bes'8. % reference 31.092s; sixteenth 269
+  <g d' bes'>8 % reference 31.440s; sixteenth 272
+  <g d'>8 % reference 31.660s; sixteenth 274
+  g8 % reference 31.881s; sixteenth 276
+  r8
+  c'8 % reference 32.345s; sixteenth 280
+  <c g'>8 % reference 32.589s; sixteenth 282
+  <c ges'>8 % reference 32.833s; sixteenth 284
+  c8. % reference 33.065s; sixteenth 286
+  r1*5/16
+  c8 % reference 33.982s; sixteenth 294
+  c2 % reference 34.203s; sixteenth 296
+  r16
+  ges''8 % reference 35.225s; sixteenth 305
+  r8
+  ees'8 % reference 35.689s; sixteenth 309
+  r4
+  c'''16 % reference 36.368s; sixteenth 315
+  r1*5/8
+  c'8. % reference 37.616s; sixteenth 326
+  r16
+  <bes d'>16 % reference 38.069s; sixteenth 330
+  d''8 % reference 38.179s; sixteenth 331
+  r16
+  d'4 % reference 38.522s; sixteenth 334
+  d''16 % reference 38.975s; sixteenth 338
+  r16
+  d'8 % reference 39.195s; sixteenth 340
+  <bes d'>16 % reference 39.427s; sixteenth 342
+  d''8. % reference 39.544s; sixteenth 343
+  ees''8. % reference 39.892s; sixteenth 346
+  ees'''4 % reference 40.234s; sixteenth 349
+  r8
+  ees'8. % reference 40.914s; sixteenth 355
+  <ees' ees''>8 % reference 41.262s; sixteenth 358
+  r16
+  f''8. % reference 41.610s; sixteenth 361
+  f''4. % reference 41.958s; sixteenth 364
+  f'8 % reference 42.632s; sixteenth 370
+  f'8 % reference 42.864s; sixteenth 372
+  r16
+  f''16 % reference 43.212s; sixteenth 375
+  r16
+  bes'16 % reference 43.445s; sixteenth 377
+  <bes bes'>8 % reference 43.561s; sixteenth 378
+  bes8. % reference 43.793s; sixteenth 380
+  r16
+  b'8 % reference 44.257s; sixteenth 384
+  b8 % reference 44.501s; sixteenth 386
+  f'8 % reference 44.745s; sixteenth 388
+  r16
+  g8 % reference 45.093s; sixteenth 391
+  r16
+  c''16 % reference 45.441s; sixteenth 394
+  <c' g' c''>8. % reference 45.558s; sixteenth 395
+  c'16 % reference 45.894s; sixteenth 398
+  ees'8 % reference 46.005s; sixteenth 399
+  r16
+  g16 % reference 46.347s; sixteenth 402
+  r16
+  c8 % reference 46.579s; sixteenth 404
+  <c c'>8 % reference 46.800s; sixteenth 406
+  c'8 % reference 47.020s; sixteenth 408
+  c'8 % reference 47.264s; sixteenth 410
+  r16
+  g8 % reference 47.618s; sixteenth 413
+  r16
+  <g' g''>8 % reference 47.949s; sixteenth 416
+  g'8 % reference 48.181s; sixteenth 418
+  r1*7/16
+  aes'8 % reference 49.209s; sixteenth 427
+  c'8 % reference 49.435s; sixteenth 429
+  r16
+  c''8. % reference 49.784s; sixteenth 432
+  r16
+  ees'4 % reference 50.225s; sixteenth 436
+  <c' c'' c'''>8 % reference 50.689s; sixteenth 440
+  aes8. % reference 50.921s; sixteenth 442
+  r16
+  c''8 % reference 51.374s; sixteenth 446
+  c''8. % reference 51.595s; sixteenth 448
+  r8
+  aes''16 % reference 52.181s; sixteenth 453
+  aes''8 % reference 52.303s; sixteenth 454
+  <des f'>8 % reference 52.547s; sixteenth 456
+  f'4. % reference 52.767s; sixteenth 458
+  c'8. % reference 53.429s; sixteenth 464
+  r8
+  des4 % reference 53.986s; sixteenth 469
+  r16
+  c'1*9/16 % reference 54.555s; sixteenth 474
+  c8 % reference 55.571s; sixteenth 483
+  aes'8 % reference 55.798s; sixteenth 485
+  r16
+  c'8. % reference 56.146s; sixteenth 488
+  <c' f''>8. % reference 56.494s; sixteenth 491
+  <f f' f''>8 % reference 56.842s; sixteenth 494
+  <f f' f''>8 % reference 57.075s; sixteenth 496
+  c'4 % reference 57.307s; sixteenth 498
+  r1*11/16
+  c'1*5/16 % reference 59.043s; sixteenth 513
+  r2
+  g''16 % reference 60.546s; sixteenth 526
+  g''8 % reference 60.656s; sixteenth 527
+  g''16 % reference 60.883s; sixteenth 529
+  r1*9/16
+  c'''16 % reference 62.026s; sixteenth 539
+  r8
+  ees'16 % reference 62.369s; sixteenth 542
+  r1*5/16
+  c''4 % reference 63.042s; sixteenth 548
+  r16
+  bes1*5/8 % reference 63.617s; sixteenth 553
+  r8
+  <d'' d'''>8 % reference 64.940s; sixteenth 565
+  r16
+  <ees' c''>8 % reference 65.271s; sixteenth 568
+  ees''8 % reference 65.503s; sixteenth 570
+  ees''8 % reference 65.736s; sixteenth 572
+  g16 % reference 65.956s; sixteenth 574
+  r8
+  c'8 % reference 66.287s; sixteenth 577
+  r16
+  c''8 % reference 66.618s; sixteenth 580
+  ees'8 % reference 66.839s; sixteenth 582
+  r16
+  f''8 % reference 67.170s; sixteenth 585
+  f''4 % reference 67.390s; sixteenth 587
+  r1*7/16
+  b8 % reference 68.661s; sixteenth 598
+  g''8 % reference 68.894s; sixteenth 600
+  g''8. % reference 69.126s; sixteenth 602
+  r1*15/16
+  aes'16 % reference 71.192s; sixteenth 620
+  ees''8 % reference 71.308s; sixteenth 621
+  r4.
+  bes8 % reference 72.237s; sixteenth 629
+  r16
+  c'1*5/16 % reference 72.586s; sixteenth 632
+  r16
+  c8 % reference 73.305s; sixteenth 638
+  r16
+  e''16 % reference 73.648s; sixteenth 641
+  e''8 % reference 73.758s; sixteenth 642
+  c''16 % reference 73.979s; sixteenth 644
+  c''8. % reference 74.089s; sixteenth 645
+  <g' c''>8 % reference 74.420s; sixteenth 648
+  e'8. % reference 74.641s; sixteenth 650
+  e'4. % reference 74.977s; sixteenth 653
+  c''8 % reference 75.656s; sixteenth 659
+  e''8 % reference 75.883s; sixteenth 661
+  r16
+  ees'1*7/16 % reference 76.231s; sixteenth 664
+  ees'8 % reference 77.021s; sixteenth 671
+  ees''8 % reference 77.247s; sixteenth 673
+  c'8. % reference 77.468s; sixteenth 675
+  c'8 % reference 77.798s; sixteenth 678
+  c'8. % reference 78.019s; sixteenth 680
+  ees'16 % reference 78.350s; sixteenth 683
+  ees''8 % reference 78.460s; sixteenth 684
+  <ees' ees''>16 % reference 78.692s; sixteenth 686
+  ees''8 % reference 78.809s; sixteenth 687
+  ges'8. % reference 79.035s; sixteenth 689
+  r1*7/16
+  e'8. % reference 80.161s; sixteenth 699
+  <c c'>8. % reference 80.504s; sixteenth 702
+  <c' c''>8 % reference 80.846s; sixteenth 705
+  c'''16 % reference 81.067s; sixteenth 707
+  r16
+  c''16 % reference 81.293s; sixteenth 709
+  c'''16 % reference 81.409s; sixteenth 710
+  e'4 % reference 81.525s; sixteenth 711
+  e'4 % reference 81.972s; sixteenth 715
+  r16
+  e''8 % reference 82.547s; sixteenth 720
+  c'4. % reference 82.768s; sixteenth 722
+  r16
+  <ees' g'>8 % reference 83.540s; sixteenth 729
+  c'8. % reference 83.760s; sixteenth 731
+  c'4 % reference 84.103s; sixteenth 734
+  c''16 % reference 84.555s; sixteenth 738
+  <c' c'''>8 % reference 84.666s; sixteenth 739
+  <c' ees'''>8 % reference 84.892s; sixteenth 741
+  c'4 % reference 85.124s; sixteenth 743
+  g'16 % reference 85.554s; sixteenth 747
+  r16
+  <ees' ees''>1*5/16 % reference 85.775s; sixteenth 749
+  ees''8. % reference 86.355s; sixteenth 754
+  r8.
+  g'8 % reference 87.052s; sixteenth 760
+  c'8. % reference 87.284s; sixteenth 762
+  r8
+  c2 % reference 87.864s; sixteenth 767
+  c4. % reference 88.752s; sixteenth 775
+  r1*19/16
+}
+
+otherC = \absolute {
+  r1*57/16
+  bes'8 % reference 6.415s; sixteenth 57
+  r1*5/8
+  f'8 % reference 7.825s; sixteenth 69
+  r8
+  ees'16 % reference 8.295s; sixteenth 73
+  r1*7/16
+  bes'8 % reference 9.288s; sixteenth 81
+  r1*27/8
+  g''16 % reference 15.888s; sixteenth 137
+  r16
+  g8 % reference 16.132s; sixteenth 139
+  r16
+  c8. % reference 16.475s; sixteenth 142
+  r16
+  ees'8 % reference 16.927s; sixteenth 146
+  r16
+  d''1*9/16 % reference 17.276s; sixteenth 149
+  r1*6/1
+  bes'8 % reference 29.280s; sixteenth 254
+  r1*7/16
+  d''2 % reference 30.383s; sixteenth 263
+  r8.
+  bes'8. % reference 31.660s; sixteenth 274
+  bes'8 % reference 31.997s; sixteenth 277
+  r16
+  e'8. % reference 32.345s; sixteenth 280
+  r1*11/16
+  c'4 % reference 33.982s; sixteenth 294
+  ees'4 % reference 34.435s; sixteenth 298
+  ees'4 % reference 34.888s; sixteenth 302
+  ges'1*5/16 % reference 35.341s; sixteenth 306
+  r4
+  c''4 % reference 36.368s; sixteenth 315
+  r2.
+  d'8. % reference 38.179s; sixteenth 331
+  r16
+  d''8. % reference 38.638s; sixteenth 335
+  d'8 % reference 38.975s; sixteenth 338
+  r1*7/16
+  ees'4 % reference 40.008s; sixteenth 347
+  r16
+  ees''8. % reference 40.565s; sixteenth 352
+  r16
+  c''16 % reference 41.030s; sixteenth 356
+  r1*5/4
+  g''8 % reference 43.445s; sixteenth 377
+  g8 % reference 43.677s; sixteenth 379
+  g'8. % reference 43.909s; sixteenth 381
+  r16
+  <g' g''>8 % reference 44.379s; sixteenth 385
+  b'8 % reference 44.623s; sixteenth 387
+  g''8 % reference 44.861s; sixteenth 389
+  r4.
+  g8. % reference 45.784s; sixteenth 397
+  g'8 % reference 46.115s; sixteenth 400
+  g'8. % reference 46.347s; sixteenth 402
+  c''8 % reference 46.690s; sixteenth 405
+  r4
+  ees'8. % reference 47.386s; sixteenth 411
+  ees'8 % reference 47.729s; sixteenth 414
+  r16
+  c''8 % reference 48.065s; sixteenth 417
+  r2
+  ees'8. % reference 49.209s; sixteenth 427
+  r8.
+  <ees' ees''>8. % reference 49.894s; sixteenth 433
+  aes1*5/16 % reference 50.225s; sixteenth 436
+  r8.
+  c'''8 % reference 51.154s; sixteenth 444
+  c'4 % reference 51.374s; sixteenth 446
+  r1*7/16
+  c'8 % reference 52.657s; sixteenth 457
+  c'8. % reference 52.878s; sixteenth 459
+  r16
+  des8. % reference 53.319s; sixteenth 463
+  aes8 % reference 53.650s; sixteenth 466
+  r8
+  <f' aes'>8 % reference 54.102s; sixteenth 470
+  r4
+  c4 % reference 54.776s; sixteenth 476
+  r8
+  ees'16 % reference 55.461s; sixteenth 482
+  r4.
+  <aes f' f''>8 % reference 56.262s; sixteenth 489
+  r4.
+  d8 % reference 57.191s; sixteenth 497
+  r16
+  f8 % reference 57.539s; sixteenth 500
+  r1*13/16
+  g'8 % reference 59.263s; sixteenth 515
+  r1*9/16
+  g'8 % reference 60.546s; sixteenth 526
+  r1*7/8
+  c'''1*7/16 % reference 62.369s; sixteenth 542
+  r1*5/16
+  d''8 % reference 63.727s; sixteenth 554
+  f4 % reference 63.948s; sixteenth 556
+  <d' d''>8 % reference 64.389s; sixteenth 560
+  d'16 % reference 64.610s; sixteenth 562
+  r8.
+  d'8 % reference 65.051s; sixteenth 566
+  r8
+  ees'8. % reference 65.503s; sixteenth 570
+  r16
+  ees''4 % reference 65.956s; sixteenth 574
+  ees''8. % reference 66.397s; sixteenth 578
+  r1*5/4
+  g'4 % reference 69.010s; sixteenth 601
+  r1*17/16
+  c'1*5/16 % reference 71.425s; sixteenth 622
+  r8
+  bes,8. % reference 72.237s; sixteenth 629
+  r8
+  g''16 % reference 72.829s; sixteenth 634
+  e''8. % reference 72.951s; sixteenth 635
+  e''8. % reference 73.305s; sixteenth 638
+  r16
+  c4. % reference 73.758s; sixteenth 642
+  r4
+  c'2. % reference 74.861s; sixteenth 652
+  r8
+  c'1*9/16 % reference 76.452s; sixteenth 666
+  r16
+  ees'''16 % reference 77.578s; sixteenth 676
+  c'''8. % reference 77.688s; sixteenth 677
+  r16
+  c''8. % reference 78.129s; sixteenth 681
+  r16
+  ges'4 % reference 78.576s; sixteenth 685
+  r16
+  ees'8. % reference 79.145s; sixteenth 690
+  r1*7/16
+  c''8. % reference 80.271s; sixteenth 700
+  r4
+  c''8 % reference 81.067s; sixteenth 707
+  r16
+  c'8 % reference 81.409s; sixteenth 710
+  r16
+  c''16 % reference 81.752s; sixteenth 713
+  <c'' g''>8 % reference 81.862s; sixteenth 714
+  <e'' ges''>8 % reference 82.083s; sixteenth 716
+  e''8 % reference 82.315s; sixteenth 718
+  ges'8. % reference 82.547s; sixteenth 720
+  e'''8 % reference 82.878s; sixteenth 723
+  r16
+  e'16 % reference 83.209s; sixteenth 726
+  r4.
+  ees'4 % reference 83.987s; sixteenth 733
+  ees'''4 % reference 84.445s; sixteenth 737
+  r4
+  <ees' ees'' ees'''>4 % reference 85.345s; sixteenth 745
+  r1*5/16
+  ees'1*5/16 % reference 86.355s; sixteenth 754
+  r16
+  e'8. % reference 87.052s; sixteenth 760
+  ges''1*7/16 % reference 87.400s; sixteenth 763
+  c''8. % reference 88.201s; sixteenth 770
+  e''4. % reference 88.532s; sixteenth 773
+  r1*21/16
+}
+
+otherD = \absolute {
+  r1*137/16
+  <g a'>8 % reference 15.888s; sixteenth 137
+  a'4 % reference 16.132s; sixteenth 139
+  r16
+  <g g'>8 % reference 16.695s; sixteenth 144
+  g'4 % reference 16.927s; sixteenth 146
+  g'8 % reference 17.392s; sixteenth 150
+  g'8 % reference 17.624s; sixteenth 152
+  c'8 % reference 17.845s; sixteenth 154
+  r1*27/4
+  f'1*9/16 % reference 30.511s; sixteenth 264
+  r16
+  d4 % reference 31.660s; sixteenth 274
+  r1*11/8
+  c''4 % reference 34.667s; sixteenth 300
+  r1*2/1
+  bes,8 % reference 38.754s; sixteenth 336
+  r2.
+  g16 % reference 40.345s; sixteenth 350
+  r1*7/4
+  g''4 % reference 43.677s; sixteenth 379
+  r8
+  f'8. % reference 44.379s; sixteenth 385
+  r1*5/8
+  g'8 % reference 45.894s; sixteenth 398
+  c8. % reference 46.115s; sixteenth 400
+  r8.
+  g4 % reference 46.800s; sixteenth 406
+  r8.
+  g'8. % reference 47.618s; sixteenth 413
+  r8
+  g''4. % reference 48.181s; sixteenth 418
+  r4
+  aes8 % reference 49.319s; sixteenth 428
+  r1*7/16
+  c'8 % reference 50.341s; sixteenth 437
+  r16
+  ees'8. % reference 50.689s; sixteenth 440
+  r4.
+  ees'8 % reference 51.711s; sixteenth 449
+  r1*9/16
+  des8. % reference 52.988s; sixteenth 460
+  r16
+  f'4 % reference 53.429s; sixteenth 464
+  r8
+  c''1*9/16 % reference 54.102s; sixteenth 470
+  r1*75/16
+  d'8. % reference 63.727s; sixteenth 554
+  d''8 % reference 64.058s; sixteenth 557
+  d''16 % reference 64.279s; sixteenth 559
+  r8
+  f'8 % reference 64.610s; sixteenth 562
+  r1*13/16
+  ees'''8. % reference 66.287s; sixteenth 577
+  r1*59/16
+  c'4 % reference 73.421s; sixteenth 639
+  r16
+  e''8. % reference 73.979s; sixteenth 644
+  c'1*5/16 % reference 74.310s; sixteenth 647
+  r16
+  ges''1*7/16 % reference 74.977s; sixteenth 653
+  r16
+  g''8. % reference 75.883s; sixteenth 661
+  r8.
+  c''8 % reference 76.562s; sixteenth 667
+  c''1*7/16 % reference 76.788s; sixteenth 669
+  r8.
+  c''8 % reference 77.909s; sixteenth 679
+  r8
+  c'8 % reference 78.350s; sixteenth 683
+  r8
+  ees'8. % reference 78.809s; sixteenth 687
+  r1*5/8
+  ges'1*5/16 % reference 80.271s; sixteenth 700
+  r8
+  c'8. % reference 81.067s; sixteenth 707
+  c''8. % reference 81.409s; sixteenth 710
+  g'8 % reference 81.752s; sixteenth 713
+  r16
+  c'4. % reference 82.083s; sixteenth 716
+  r4
+  <g' e''>8 % reference 83.209s; sixteenth 726
+  r4.
+  ees''4. % reference 84.103s; sixteenth 734
+  r1*7/16
+  c'1*9/16 % reference 85.554s; sixteenth 747
+  r1*5/16
+  e''8. % reference 87.168s; sixteenth 761
+  <c'' e''>16 % reference 87.516s; sixteenth 764
+  r4
+  <c' e''>4 % reference 88.091s; sixteenth 769
+  c'2 % reference 88.532s; sixteenth 773
+  r1*19/16
+}
+
+otherE = \absolute {
+  r1*137/16
+  c'1*5/16 % reference 15.888s; sixteenth 137
+  r8
+  a'4 % reference 16.695s; sixteenth 144
+  r8
+  c'4 % reference 17.392s; sixteenth 150
+  r1*61/8
+  g'8. % reference 31.881s; sixteenth 276
+  r1*11/8
+  ges'4 % reference 34.778s; sixteenth 301
+  r1*95/16
+  c'4 % reference 46.115s; sixteenth 400
+  r1*9/16
+  c''4 % reference 47.618s; sixteenth 413
+  r16
+  c'1*7/16 % reference 48.181s; sixteenth 418
+  r4
+  c''8. % reference 49.435s; sixteenth 429
+  r4.
+  ees''8. % reference 50.457s; sixteenth 438
+  r2
+  ees8. % reference 51.711s; sixteenth 449
+  r2
+  aes'4 % reference 52.988s; sixteenth 460
+  r8
+  <des f>8. % reference 53.650s; sixteenth 466
+  r2
+  g8 % reference 54.892s; sixteenth 477
+  r1*83/16
+  d''8. % reference 64.610s; sixteenth 562
+  r1*79/16
+  e'4. % reference 73.979s; sixteenth 644
+  r1*5/16
+  ges'16 % reference 75.209s; sixteenth 655
+  r16
+  c''8 % reference 75.436s; sixteenth 657
+  e'8. % reference 75.656s; sixteenth 659
+  e'8 % reference 75.999s; sixteenth 662
+  r4
+  ges'4 % reference 76.672s; sixteenth 668
+  r16
+  ees'''8. % reference 77.247s; sixteenth 673
+  r8.
+  ees'4 % reference 77.909s; sixteenth 679
+  r1*17/16
+  ges''4. % reference 80.271s; sixteenth 700
+  r16
+  <c e''>4 % reference 81.067s; sixteenth 707
+  r8
+  c'8. % reference 81.752s; sixteenth 713
+  r8
+  ges''4 % reference 82.315s; sixteenth 718
+  r1*17/16
+  c''1*5/16 % reference 84.666s; sixteenth 739
+  r1*5/4
+  ges'4. % reference 87.516s; sixteenth 764
+  r4
+  e'16 % reference 88.642s; sixteenth 774
+  r16
+  c'''8 % reference 88.863s; sixteenth 776
+  r1*11/8
+}
+
+otherF = \absolute {
+  r1*35/4
+  d''8 % reference 16.254s; sixteenth 140
+  r8
+  d''1*5/16 % reference 16.695s; sixteenth 144
+  r8
+  ees'1*5/16 % reference 17.508s; sixteenth 151
+  r1*293/16
+  aes''4 % reference 51.711s; sixteenth 449
+  r1*25/16
+  ees'4 % reference 55.008s; sixteenth 478
+  r1*55/4
+  e''1*5/16 % reference 80.504s; sixteenth 702
+  r4.
+  c1*11/16 % reference 81.752s; sixteenth 713
+  r1*19/4
+}
+
+otherG = \absolute {
+  r1*9/1
+  <c' g'''>4. % reference 16.695s; sixteenth 144
+  r1*325/8
+}
+
+\score {
+  <<
+    \new Staff \with { instrumentName = "Vocals (draft)" midiInstrument = "choir aahs" } { \clef treble \time 4/4 << \new Voice { \vocalsA } \new Voice { \vocalsB } \new Voice { \vocalsC } { \tempoMap } >> }
+    \new Staff \with { instrumentName = "Bass (draft)" midiInstrument = "electric bass (finger)" } { \clef bass \time 4/4 << \new Voice { \bassA } \new Voice { \bassB } \new Voice { \bassC } >> }
+    \new Staff \with { instrumentName = "Other (draft)" midiInstrument = "acoustic grand" } { \clef treble \time 4/4 << \new Voice { \otherA } \new Voice { \otherB } \new Voice { \otherC } \new Voice { \otherD } \new Voice { \otherE } \new Voice { \otherF } \new Voice { \otherG } >> }
+  >>
+  \midi {}
+}

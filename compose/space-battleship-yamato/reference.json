@@ -1,0 +1,35 @@
+{
+  "status": "canonical reference recording selected by composer",
+  "url": "https://www.youtube.com/watch?v=TWpam4WgB9w",
+  "video_id": "TWpam4WgB9w",
+  "title": "STAR BLAZERS 2199 | Opening | Uchuu Senkan Yamato - ISAO SASAKI | aniverse",
+  "uploader": "KSM Anime",
+  "channel_url": "https://www.youtube.com/channel/UCmDoIcW2_XBDS-w4ljUz4bg",
+  "upload_date": "20251010",
+  "retrieved_utc": "2026-10-17T06:09:58.599620+00:00",
+  "version": "Star Blazers 2199 opening, approximately 90 seconds; not the 1974 TV recording",
+  "format_id": "251",
+  "source_codec": "opus",
+  "source_sample_rate": 48000,
+  "source_container_duration_seconds": 90.281,
+  "decoded_duration_seconds": 90.26136054421768,
+  "decoded_sample_rate": 44100,
+  "decoded_format": "stereo float32 WAV",
+  "files": {
+    "TWpam4WgB9w.webm": {
+      "sha256": "2dd74c61a4c424901c5c0111e1ba457ae584166594e679334f261876268e9f34",
+      "bytes": 1122843
+    },
+    "reference.wav": {
+      "sha256": "edd2c4b1a0809123b976e3c81e71de94a256d7c2af6c79a4cf1fb14562f26bef",
+      "bytes": 31844300
+    }
+  },
+  "notes": [
+    "The full mix includes vocals.",
+    "Source stream and all separated audio remain local in gitignored media/.",
+    "FFmpeg logged one Error parsing Opus packet header while decoding; exit status was zero. Container and decoded durations differ by 19.64ms; the stream includes codec padding, so this is not by itself evidence of a missing passage.",
+    "Decoded WAV is for analysis; decoding cannot improve the lossy source quality.",
+    "Machine transcription is a draft, not a verified original full orchestral score."
+  ]
+}

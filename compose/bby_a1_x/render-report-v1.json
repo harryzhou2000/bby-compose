@@ -1,0 +1,148 @@
+{
+  "active_tracks": [
+    "Cantabile",
+    "Inner voice",
+    "Bass",
+    "Filigree"
+  ],
+  "excluded_tracks": [],
+  "notes": 1738,
+  "source_sha256": "e8ea6678ffd3b5fda611403bed5ca796b7c4ecf0d0b78af78ccf239f37cf60b4",
+  "project_sha256": "e8ea6678ffd3b5fda611403bed5ca796b7c4ecf0d0b78af78ccf239f37cf60b4",
+  "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/bby_a1_x/bby_a1_x.mmp",
+  "project": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x/project.mmp",
+  "sfz": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/mf-cap-resonance/PianoIn162-Calibrated.sfz",
+  "sfz_sha256": "f22b49d56c6e7bbb2cb9ad4b0d1d4d8a81a236e84c4a841ca8770a68c56661f7",
+  "musical_data_verified": true,
+  "engine": "LMMS 1.2.2 native song renderer + BBY SFZ adapter + sfizz 1.2.3",
+  "voices_per_track": 512,
+  "sample_quality": 10,
+  "freewheeling": true,
+  "instrument_manifest": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/instruments/piano-in-162/mf-cap-resonance/manifest.json",
+  "instrument_manifest_sha256": "2863880aba10e2bb13cf5cf311d11a018175f1fd2117a99e56e9e4e7fd5b91db",
+  "instrument_edition": "Ivy Audio Piano in 162, Purgatory Creek Korg edition",
+  "instrument_differences": [
+    "One recorded variant per note/layer; no round robin in this edition.",
+    "Full-duration samples played without loops; KSF start offsets retained.",
+    "KMP gain/pan/filter and PCG synthesis settings are not applied.",
+    "Close pedal-up and pedal-down samples available; ambient samples retained in original archive.",
+    "Recalibrated velocity layers; linear rather than squared velocity amplitude.",
+    "650 ms damping release; optional quiet pedal-down sampled resonance blend.",
+    "Main and resonance samples capped at mezzoforte; higher velocities retain amplitude expression using that dynamic."
+  ],
+  "instrument_profile": "calibrated-single-attack-max-mezzoforte",
+  "instrument_settings": {
+    "velocity_layer_centers": {
+      "pianissimo": 12,
+      "piano": 30,
+      "mezzopiano": 46,
+      "mezzoforte": 66
+    },
+    "amp_veltrack": 50,
+    "maximum_sample_dynamic": "mezzoforte",
+    "velocity_band_upper_limits": [
+      21,
+      38,
+      56,
+      127
+    ],
+    "crossfade": "disabled: one recorded attack per note",
+    "release_seconds": 0.65,
+    "gentle_attacks": {
+      "enabled": false,
+      "rise_seconds": 0.05,
+      "mezzoforte_start_percent": 70,
+      "forte_start_percent": 60,
+      "scope": "main recorded attacks only; resonance unchanged"
+    },
+    "resonance": {
+      "enabled": true,
+      "source": "same-pitch pedal-down recording",
+      "gain_db": -18,
+      "skip_seconds": 0.3,
+      "attack_seconds": 0.08,
+      "release_seconds": 1.2,
+      "limitation": "Recorded resonance blend, not a physical cross-string or repedaling model."
+    }
+  },
+  "command": [
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/.tools/lmms-app/lmms",
+    "-c",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x/lmmsrc.xml",
+    "render",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x/project.mmp",
+    "-o",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x/raw-float.wav",
+    "-s",
+    "48000",
+    "-a",
+    "-i",
+    "sincbest",
+    "-x",
+    "1"
+  ],
+  "lmms_binary_sha256": "5f6faa847e0b4eddf2f47b902f73ed74199cc6c0e86ba1b2a79c6703a7bf9548",
+  "adapter_sha256": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+  "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+  "native_events": [
+    {
+      "track": "Cantabile",
+      "note_on": 439,
+      "note_off": 439,
+      "rendered_frames": 16577792,
+      "active_voices": 0
+    },
+    {
+      "track": "Inner voice",
+      "note_on": 370,
+      "note_off": 370,
+      "rendered_frames": 16577792,
+      "active_voices": 0
+    },
+    {
+      "track": "Bass",
+      "note_on": 264,
+      "note_off": 264,
+      "rendered_frames": 16577792,
+      "active_voices": 0
+    },
+    {
+      "track": "Filigree",
+      "note_on": 665,
+      "note_off": 665,
+      "rendered_frames": 16577792,
+      "active_voices": 0
+    }
+  ],
+  "unsupported_opcodes": [],
+  "render_wall_seconds": 74.00173000525683,
+  "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x/lmms.log",
+  "raw_audio": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x/raw-float.wav",
+  "raw_final_second_peak_dbfs": -240.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_seconds": 338.2100208333333,
+  "raw_duration_seconds": 345.328,
+  "raw_peak": 0.30997800827026367,
+  "master_gain_db": 9.173382331421841,
+  "peak_dbfs": -1.0,
+  "tail_trim_db_below_peak": 80,
+  "rms_dbfs": -17.72999107663921,
+  "mastering": "constant peak gain only; no compressor, limiter, added reverb or chorus",
+  "audio_sha256": "abe6cb4cbb44a15454104d1c716ffa2a5c72b273f52c69b7ec6e52edb85d99c8",
+  "score_validation": {
+    "score_sha256": "b56315fd037122c865cae6a9023b9ca41c24e4487ac90988b890f7b843a81bc2",
+    "performance_sha256": "360ae38803f95061d5ba45921befce218233130fea4346ccda597dd462ef1919",
+    "midi_sha256": "a9ab68b6b2a9eaa5c131bfa8f2f3e186aaec0077d6e955551614462505c152b8",
+    "note_count": 1738,
+    "score_sidecar_missing_notes": 0,
+    "score_sidecar_added_notes": 0,
+    "native_note_pitch_time_duration_velocity_match": true,
+    "native_tempo_match": true,
+    "tempo_changes": 134,
+    "restored_velocities": 1738,
+    "new_or_moved_notes": 0
+  },
+  "listening_status": "Audio ingestion attempted; this session reported audio input unsupported. No listening approval claimed.",
+  "mp3_sha256": "39d9ed568e2890c6a266a32d2b5008b94894e832feba4936534ccbc42fe6c711"
+}

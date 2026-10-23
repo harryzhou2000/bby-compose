@@ -1,0 +1,45 @@
+{
+  "model": "htdemucs_ft",
+  "demucs_version": "4.1.0",
+  "torch_version": "2.2.2+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "seed": 0,
+  "shifts": 1,
+  "overlap": 0.25,
+  "sample_rate": 44100,
+  "duration_seconds": 90.26136054421768,
+  "elapsed_seconds": 145.72713747248054,
+  "source_sha256": "edd2c4b1a0809123b976e3c81e71de94a256d7c2af6c79a4cf1fb14562f26bef",
+  "source": "compose/space-battleship-yamato/media/reference.wav",
+  "subtype": "FLOAT",
+  "normalization": "none; model output levels preserved",
+  "mixture_reconstruction_residual_rms": 0.015625684661114782,
+  "mixture_reconstruction_residual_relative_db": -16.506976211004442,
+  "stems": {
+    "drums": {
+      "peak": 0.267036110162735,
+      "rms": 0.03075246592738773,
+      "sha256": "44dc6dccad4d02d2b982a11ece80b9d4a0b931a0fd4bc3b6f890eb056cf4832e"
+    },
+    "bass": {
+      "peak": 0.17400331795215607,
+      "rms": 0.033593911210069806,
+      "sha256": "7cea8e83126030d20acd56bd5b90ee6de51ef51de97ead64c1d3dc71b79bddb6"
+    },
+    "other": {
+      "peak": 0.4902022182941437,
+      "rms": 0.05871290709031678,
+      "sha256": "5a8f5a53bebc1683b39204c58f5c86d37df5820a37eefb167e80805e333eac4e"
+    },
+    "vocals": {
+      "peak": 0.4220193922519684,
+      "rms": 0.050986707764955834,
+      "sha256": "dd8313ad8ed1f5cec002577ffc3d70bab562909e91f9a20c8fc24f80e0f33b57"
+    }
+  },
+  "notes": [
+    "Estimated stems, not original recording session tracks.",
+    "Reconstruction residual does not measure separation or transcription accuracy."
+  ]
+}

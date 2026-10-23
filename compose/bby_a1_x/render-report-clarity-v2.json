@@ -1,0 +1,150 @@
+{
+  "active_tracks": [
+    "Cantabile",
+    "Inner voice",
+    "Bass",
+    "Filigree"
+  ],
+  "excluded_tracks": [],
+  "notes": 1738,
+  "source_sha256": "c179b7e4808f8a6455b222e025b0cdd5230b3c310634c4f510eb76e5d5673a10",
+  "project_sha256": "c179b7e4808f8a6455b222e025b0cdd5230b3c310634c4f510eb76e5d5673a10",
+  "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/bby_a1_x-clarity-v2/bby_a1_x.mmp",
+  "project": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-clarity-v2/project.mmp",
+  "sfz": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/instruments/bby_a1_x-clarity-v2/PianoIn162-Clarity.sfz",
+  "sfz_sha256": "c09ca47c6ceb49b5e4c2d659f4e2bac4ea6d5937ced2ea93d0a853374138c263",
+  "musical_data_verified": true,
+  "engine": "LMMS 1.2.2 native song renderer + BBY SFZ adapter + sfizz 1.2.3",
+  "voices_per_track": 512,
+  "sample_quality": 10,
+  "freewheeling": true,
+  "instrument_manifest": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/instruments/bby_a1_x-clarity-v2/manifest.json",
+  "instrument_manifest_sha256": "678d98dadda2855dd821c1aa63bb4ec0b21c62c121caf5f367f4e36f2bcd98b6",
+  "instrument_edition": "Ivy Audio Piano in 162, Purgatory Creek Korg edition",
+  "instrument_differences": [
+    "One recorded variant per note/layer; no round robin in this edition.",
+    "Full-duration samples played without loops; KSF start offsets retained.",
+    "KMP gain/pan/filter and PCG synthesis settings are not applied.",
+    "Close pedal-up and pedal-down samples available; ambient samples retained in original archive.",
+    "Recalibrated velocity layers; linear rather than squared velocity amplitude.",
+    "650 ms damping release; optional quiet pedal-down sampled resonance blend.",
+    "Main and resonance samples capped at mezzoforte; higher velocities retain amplitude expression using that dynamic.",
+    "A1 X clarity v2 selects pp/p/mp/mf at 1-12/13-22/23-38/39-127; all other accepted A1 SFZ settings and sample regions are unchanged."
+  ],
+  "instrument_profile": "bby-a1-x-clarity-v2-mf-cap",
+  "instrument_settings": {
+    "velocity_layer_centers": {
+      "pianissimo": 12,
+      "piano": 30,
+      "mezzopiano": 46,
+      "mezzoforte": 66
+    },
+    "amp_veltrack": 50,
+    "maximum_sample_dynamic": "mezzoforte",
+    "velocity_band_upper_limits": [
+      12,
+      22,
+      38,
+      127
+    ],
+    "crossfade": "disabled: one recorded attack per note",
+    "release_seconds": 0.65,
+    "gentle_attacks": {
+      "enabled": false,
+      "rise_seconds": 0.05,
+      "mezzoforte_start_percent": 70,
+      "forte_start_percent": 60,
+      "scope": "main recorded attacks only; resonance unchanged"
+    },
+    "resonance": {
+      "enabled": true,
+      "source": "same-pitch pedal-down recording",
+      "gain_db": -18,
+      "skip_seconds": 0.3,
+      "attack_seconds": 0.08,
+      "release_seconds": 1.2,
+      "limitation": "Recorded resonance blend, not a physical cross-string or repedaling model."
+    },
+    "sample_selection_note": "Earlier access to the same mp/mf recordings used by A1. Score touch and amp_veltrack=50 remain unchanged; no forte recordings or EQ."
+  },
+  "command": [
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/.tools/lmms-app/lmms",
+    "-c",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-clarity-v2/lmmsrc.xml",
+    "render",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-clarity-v2/project.mmp",
+    "-o",
+    "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-clarity-v2/raw-float.wav",
+    "-s",
+    "48000",
+    "-a",
+    "-i",
+    "sincbest",
+    "-x",
+    "1"
+  ],
+  "lmms_binary_sha256": "5f6faa847e0b4eddf2f47b902f73ed74199cc6c0e86ba1b2a79c6703a7bf9548",
+  "adapter_sha256": "9f90a8a70a3b81d067e223de09643febe2619e451b9c319fe02823b27c436a92",
+  "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+  "native_events": [
+    {
+      "track": "Cantabile",
+      "note_on": 439,
+      "note_off": 439,
+      "rendered_frames": 16577536,
+      "active_voices": 0
+    },
+    {
+      "track": "Inner voice",
+      "note_on": 370,
+      "note_off": 370,
+      "rendered_frames": 16577536,
+      "active_voices": 0
+    },
+    {
+      "track": "Bass",
+      "note_on": 264,
+      "note_off": 264,
+      "rendered_frames": 16577536,
+      "active_voices": 0
+    },
+    {
+      "track": "Filigree",
+      "note_on": 665,
+      "note_off": 665,
+      "rendered_frames": 16577536,
+      "active_voices": 0
+    }
+  ],
+  "unsupported_opcodes": [],
+  "render_wall_seconds": 73.1948584318161,
+  "log": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-clarity-v2/lmms.log",
+  "raw_audio": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/production/bby_a1_x-clarity-v2/raw-float.wav",
+  "raw_final_second_peak_dbfs": -240.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_seconds": 338.1959375,
+  "raw_duration_seconds": 345.328,
+  "raw_peak": 0.308462530374527,
+  "master_gain_db": 9.215951662753625,
+  "peak_dbfs": -1.0,
+  "tail_trim_db_below_peak": 80,
+  "rms_dbfs": -18.07123120032746,
+  "mastering": "constant peak gain only; no compressor, limiter, added reverb or chorus",
+  "audio_sha256": "1fdb831542d4665565fc606fd652894570a6a9503be898fa5856ec6b1f953b6f",
+  "score_validation": {
+    "score_sha256": "b56315fd037122c865cae6a9023b9ca41c24e4487ac90988b890f7b843a81bc2",
+    "performance_sha256": "360ae38803f95061d5ba45921befce218233130fea4346ccda597dd462ef1919",
+    "midi_sha256": "a9ab68b6b2a9eaa5c131bfa8f2f3e186aaec0077d6e955551614462505c152b8",
+    "note_count": 1738,
+    "score_sidecar_missing_notes": 0,
+    "score_sidecar_added_notes": 0,
+    "native_note_pitch_time_duration_velocity_match": true,
+    "native_tempo_match": true,
+    "tempo_changes": 134,
+    "restored_velocities": 1738,
+    "new_or_moved_notes": 0
+  },
+  "listening_status": "Audio ingestion attempted; this session reported audio input unsupported. No listening approval claimed.",
+  "mp3_sha256": "3457a4223fccb8ca887d26b2ae6ef712291d19b314dfacbf5efd22aac9b0dd29"
+}

@@ -1,0 +1,3415 @@
+{
+  "date": "2026-10-23",
+  "problem": "Missing prelude and later melody attacks in continuous v4",
+  "cause": "Runtime note-on normalization can fall below an exact parsed SFZ lovel; adjacent region may catch it, otherwise the main attack is absent",
+  "old_velocity_52_note_on": 0.4094488024711609,
+  "old_velocity_52_lower_bound": 0.4094488322734833,
+  "v4_pairs_by_status": {
+    "correct": 653,
+    "wrong_zone": 38,
+    "missing": 33
+  },
+  "v4_notes_by_status": {
+    "missing": 98,
+    "wrong_zone": 136
+  },
+  "v4_missing_by_part": {
+    "Cantabile": 16,
+    "Inner voice": 17,
+    "Bass": 4,
+    "Filigree": 61
+  },
+  "v4_affected_notes": [
+    {
+      "part": "Cantabile",
+      "bar": 5,
+      "seconds": 8.809516,
+      "tick": 768,
+      "duration": 96,
+      "pitch": 67,
+      "velocity": 52,
+      "channel": 0,
+      "key": 67,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 9,
+      "seconds": 18.34153,
+      "tick": 1632,
+      "duration": 48,
+      "pitch": 75,
+      "velocity": 52,
+      "channel": 0,
+      "key": 75,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 9,
+      "seconds": 18.858771,
+      "tick": 1680,
+      "duration": 48,
+      "pitch": 77,
+      "velocity": 52,
+      "channel": 0,
+      "key": 77,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 10,
+      "seconds": 19.376012,
+      "tick": 1728,
+      "duration": 192,
+      "pitch": 79,
+      "velocity": 52,
+      "channel": 0,
+      "key": 79,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 17,
+      "seconds": 35.018371,
+      "tick": 3120,
+      "duration": 48,
+      "pitch": 72,
+      "velocity": 52,
+      "channel": 0,
+      "key": 72,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 17,
+      "seconds": 35.402986000000006,
+      "tick": 3168,
+      "duration": 48,
+      "pitch": 74,
+      "velocity": 52,
+      "channel": 0,
+      "key": 74,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 27,
+      "seconds": 50.0338115,
+      "tick": 4992,
+      "duration": 192,
+      "pitch": 72,
+      "velocity": 52,
+      "channel": 0,
+      "key": 72,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 35,
+      "seconds": 62.563317,
+      "tick": 6624,
+      "duration": 48,
+      "pitch": 65,
+      "velocity": 52,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 58,
+      "seconds": 95.94592300000001,
+      "tick": 11040,
+      "duration": 96,
+      "pitch": 79,
+      "velocity": 72,
+      "channel": 0,
+      "key": 79,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 66,
+      "seconds": 108.514748,
+      "tick": 12576,
+      "duration": 144,
+      "pitch": 60,
+      "velocity": 52,
+      "channel": 0,
+      "key": 60,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 69,
+      "seconds": 112.360898,
+      "tick": 13056,
+      "duration": 48,
+      "pitch": 68,
+      "velocity": 52,
+      "channel": 0,
+      "key": 68,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 69,
+      "seconds": 113.130128,
+      "tick": 13152,
+      "duration": 144,
+      "pitch": 65,
+      "velocity": 52,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 70,
+      "seconds": 114.668588,
+      "tick": 13344,
+      "duration": 48,
+      "pitch": 63,
+      "velocity": 52,
+      "channel": 0,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 70,
+      "seconds": 115.053203,
+      "tick": 13392,
+      "duration": 48,
+      "pitch": 65,
+      "velocity": 52,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 75,
+      "seconds": 122.3478535,
+      "tick": 14304,
+      "duration": 48,
+      "pitch": 60,
+      "velocity": 52,
+      "channel": 0,
+      "key": 60,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 77,
+      "seconds": 125.12562849999999,
+      "tick": 14664,
+      "duration": 24,
+      "pitch": 67,
+      "velocity": 52,
+      "channel": 0,
+      "key": 67,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 82,
+      "seconds": 132.7182135,
+      "tick": 15648,
+      "duration": 48,
+      "pitch": 65,
+      "velocity": 52,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 93,
+      "seconds": 149.59441700000002,
+      "tick": 17808,
+      "duration": 48,
+      "pitch": 65,
+      "velocity": 52,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 94,
+      "seconds": 150.71941700000002,
+      "tick": 17952,
+      "duration": 48,
+      "pitch": 68,
+      "velocity": 52,
+      "channel": 0,
+      "key": 68,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 100,
+      "seconds": 159.41264850000005,
+      "tick": 19104,
+      "duration": 96,
+      "pitch": 75,
+      "velocity": 72,
+      "channel": 0,
+      "key": 75,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 101,
+      "seconds": 161.19835850000004,
+      "tick": 19344,
+      "duration": 48,
+      "pitch": 70,
+      "velocity": 72,
+      "channel": 0,
+      "key": 70,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 111,
+      "seconds": 176.81705850000006,
+      "tick": 21216,
+      "duration": 144,
+      "pitch": 75,
+      "velocity": 52,
+      "channel": 0,
+      "key": 75,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 117,
+      "seconds": 189.15694600000006,
+      "tick": 22368,
+      "duration": 48,
+      "pitch": 68,
+      "velocity": 52,
+      "channel": 0,
+      "key": 68,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 125,
+      "seconds": 205.91069850000005,
+      "tick": 23904,
+      "duration": 144,
+      "pitch": 60,
+      "velocity": 52,
+      "channel": 0,
+      "key": 60,
+      "selected_velocities": [
+        51
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 126,
+      "seconds": 207.53231850000006,
+      "tick": 24096,
+      "duration": 48,
+      "pitch": 62,
+      "velocity": 52,
+      "channel": 0,
+      "key": 62,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 126,
+      "seconds": 207.93772350000006,
+      "tick": 24144,
+      "duration": 48,
+      "pitch": 58,
+      "velocity": 52,
+      "channel": 0,
+      "key": 58,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 127,
+      "seconds": 209.55934350000004,
+      "tick": 24336,
+      "duration": 48,
+      "pitch": 74,
+      "velocity": 52,
+      "channel": 1,
+      "key": 74,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 150,
+      "seconds": 243.59876400000007,
+      "tick": 28608,
+      "duration": 192,
+      "pitch": 79,
+      "velocity": 72,
+      "channel": 0,
+      "key": 79,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 151,
+      "seconds": 245.05815700000008,
+      "tick": 28800,
+      "duration": 48,
+      "pitch": 80,
+      "velocity": 72,
+      "channel": 0,
+      "key": 80,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 162,
+      "seconds": 261.70460500000013,
+      "tick": 30912,
+      "duration": 72,
+      "pitch": 72,
+      "velocity": 72,
+      "channel": 0,
+      "key": 72,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 174,
+      "seconds": 280.8006175000001,
+      "tick": 33312,
+      "duration": 144,
+      "pitch": 65,
+      "velocity": 72,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 176,
+      "seconds": 283.0228375000001,
+      "tick": 33600,
+      "duration": 144,
+      "pitch": 67,
+      "velocity": 72,
+      "channel": 0,
+      "key": 67,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 176,
+      "seconds": 284.1339475000001,
+      "tick": 33744,
+      "duration": 48,
+      "pitch": 68,
+      "velocity": 72,
+      "channel": 0,
+      "key": 68,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 177,
+      "seconds": 284.50431750000007,
+      "tick": 33792,
+      "duration": 48,
+      "pitch": 67,
+      "velocity": 72,
+      "channel": 0,
+      "key": 67,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 177,
+      "seconds": 285.61542750000007,
+      "tick": 33936,
+      "duration": 48,
+      "pitch": 65,
+      "velocity": 72,
+      "channel": 0,
+      "key": 65,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 178,
+      "seconds": 287.0969075000001,
+      "tick": 34128,
+      "duration": 48,
+      "pitch": 72,
+      "velocity": 72,
+      "channel": 1,
+      "key": 72,
+      "selected_velocities": [
+        71
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Cantabile",
+      "bar": 182,
+      "seconds": 292.396793,
+      "tick": 34824,
+      "duration": 24,
+      "pitch": 79,
+      "velocity": 72,
+      "channel": 0,
+      "key": 79,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 30,
+      "seconds": 54.880404,
+      "tick": 5616,
+      "duration": 30,
+      "pitch": 44,
+      "velocity": 26,
+      "channel": 2,
+      "key": 44,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 30,
+      "seconds": 54.880404,
+      "tick": 5616,
+      "duration": 30,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 2,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 30,
+      "seconds": 55.61211,
+      "tick": 5712,
+      "duration": 30,
+      "pitch": 44,
+      "velocity": 26,
+      "channel": 2,
+      "key": 44,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 30,
+      "seconds": 55.61211,
+      "tick": 5712,
+      "duration": 30,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 2,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 36,
+      "seconds": 63.295023,
+      "tick": 6720,
+      "duration": 66,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 36,
+      "seconds": 64.026729,
+      "tick": 6816,
+      "duration": 78,
+      "pitch": 59,
+      "velocity": 26,
+      "channel": 2,
+      "key": 59,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 78,
+      "seconds": 126.42192349999999,
+      "tick": 14832,
+      "duration": 30,
+      "pitch": 46,
+      "velocity": 26,
+      "channel": 2,
+      "key": 46,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 78,
+      "seconds": 126.42192349999999,
+      "tick": 14832,
+      "duration": 30,
+      "pitch": 50,
+      "velocity": 26,
+      "channel": 2,
+      "key": 50,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 78,
+      "seconds": 127.1626635,
+      "tick": 14928,
+      "duration": 30,
+      "pitch": 46,
+      "velocity": 26,
+      "channel": 2,
+      "key": 46,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 78,
+      "seconds": 127.1626635,
+      "tick": 14928,
+      "duration": 30,
+      "pitch": 50,
+      "velocity": 26,
+      "channel": 2,
+      "key": 50,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 83,
+      "seconds": 133.4589535,
+      "tick": 15744,
+      "duration": 66,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 83,
+      "seconds": 134.1996935,
+      "tick": 15840,
+      "duration": 78,
+      "pitch": 59,
+      "velocity": 26,
+      "channel": 2,
+      "key": 59,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 98,
+      "seconds": 156.19837050000004,
+      "tick": 18672,
+      "duration": 30,
+      "pitch": 56,
+      "velocity": 36,
+      "channel": 2,
+      "key": 56,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 98,
+      "seconds": 156.19837050000004,
+      "tick": 18672,
+      "duration": 30,
+      "pitch": 60,
+      "velocity": 36,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 98,
+      "seconds": 156.91265450000003,
+      "tick": 18768,
+      "duration": 30,
+      "pitch": 56,
+      "velocity": 36,
+      "channel": 2,
+      "key": 56,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 98,
+      "seconds": 156.91265450000003,
+      "tick": 18768,
+      "duration": 30,
+      "pitch": 60,
+      "velocity": 36,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 110,
+      "seconds": 174.03257650000006,
+      "tick": 20952,
+      "duration": 138,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 3,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 110,
+      "seconds": 174.03257650000006,
+      "tick": 20952,
+      "duration": 102,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 116,
+      "seconds": 186.36033900000004,
+      "tick": 22104,
+      "duration": 138,
+      "pitch": 56,
+      "velocity": 26,
+      "channel": 2,
+      "key": 56,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 117,
+      "seconds": 188.39423500000004,
+      "tick": 22296,
+      "duration": 138,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 2,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 118,
+      "seconds": 190.42813100000006,
+      "tick": 22488,
+      "duration": 138,
+      "pitch": 56,
+      "velocity": 26,
+      "channel": 2,
+      "key": 56,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 123,
+      "seconds": 200.81217700000005,
+      "tick": 23448,
+      "duration": 138,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 2,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 131,
+      "seconds": 215.65763200000004,
+      "tick": 25056,
+      "duration": 30,
+      "pitch": 50,
+      "velocity": 26,
+      "channel": 2,
+      "key": 50,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 132,
+      "seconds": 216.87384700000004,
+      "tick": 25200,
+      "duration": 30,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 2,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 132,
+      "seconds": 216.87384700000004,
+      "tick": 25200,
+      "duration": 30,
+      "pitch": 51,
+      "velocity": 26,
+      "channel": 2,
+      "key": 51,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 132,
+      "seconds": 217.68465700000004,
+      "tick": 25296,
+      "duration": 30,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 2,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 132,
+      "seconds": 217.68465700000004,
+      "tick": 25296,
+      "duration": 30,
+      "pitch": 51,
+      "velocity": 26,
+      "channel": 2,
+      "key": 51,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 138,
+      "seconds": 225.79957550000003,
+      "tick": 26304,
+      "duration": 66,
+      "pitch": 60,
+      "velocity": 36,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 138,
+      "seconds": 226.56880550000005,
+      "tick": 26400,
+      "duration": 42,
+      "pitch": 59,
+      "velocity": 36,
+      "channel": 2,
+      "key": 59,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 193,
+      "seconds": 309.5610245,
+      "tick": 36888,
+      "duration": 138,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 2,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 193,
+      "seconds": 309.5610245,
+      "tick": 36888,
+      "duration": 138,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 2,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 194,
+      "seconds": 311.73650499999997,
+      "tick": 37068,
+      "duration": 150,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 2,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 194,
+      "seconds": 311.89275499999997,
+      "tick": 37080,
+      "duration": 150,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 3,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 194,
+      "seconds": 312.04900499999997,
+      "tick": 37092,
+      "duration": 150,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 4,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 195,
+      "seconds": 314.23650499999997,
+      "tick": 37260,
+      "duration": 150,
+      "pitch": 53,
+      "velocity": 18,
+      "channel": 2,
+      "key": 53,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 195,
+      "seconds": 314.39275499999997,
+      "tick": 37272,
+      "duration": 150,
+      "pitch": 58,
+      "velocity": 18,
+      "channel": 3,
+      "key": 58,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 195,
+      "seconds": 314.54900499999997,
+      "tick": 37284,
+      "duration": 150,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 4,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 196,
+      "seconds": 316.77850049999995,
+      "tick": 37452,
+      "duration": 150,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 2,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 196,
+      "seconds": 316.93475049999995,
+      "tick": 37464,
+      "duration": 150,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 3,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 196,
+      "seconds": 317.09100049999995,
+      "tick": 37476,
+      "duration": 150,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 4,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 197,
+      "seconds": 319.28182474999994,
+      "tick": 37644,
+      "duration": 150,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 2,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 197,
+      "seconds": 319.44139899999993,
+      "tick": 37656,
+      "duration": 150,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 3,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 197,
+      "seconds": 319.6009732499999,
+      "tick": 37668,
+      "duration": 150,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 4,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 198,
+      "seconds": 321.83501275,
+      "tick": 37836,
+      "duration": 150,
+      "pitch": 56,
+      "velocity": 18,
+      "channel": 2,
+      "key": 56,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 198,
+      "seconds": 321.99458699999997,
+      "tick": 37848,
+      "duration": 150,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 3,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Inner voice",
+      "bar": 198,
+      "seconds": 322.15416124999996,
+      "tick": 37860,
+      "duration": 150,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 4,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Bass",
+      "bar": 1,
+      "seconds": 0.0,
+      "tick": 0,
+      "duration": 156,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 8,
+      "seconds": 15.238084,
+      "tick": 1344,
+      "duration": 156,
+      "pitch": 41,
+      "velocity": 36,
+      "channel": 5,
+      "key": 41,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 13,
+      "seconds": 25.889416,
+      "tick": 2304,
+      "duration": 156,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 16,
+      "seconds": 33.095296000000005,
+      "tick": 2880,
+      "duration": 156,
+      "pitch": 43,
+      "velocity": 36,
+      "channel": 5,
+      "key": 43,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 24,
+      "seconds": 45.4184315,
+      "tick": 4416,
+      "duration": 156,
+      "pitch": 43,
+      "velocity": 36,
+      "channel": 5,
+      "key": 43,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 30,
+      "seconds": 54.514551,
+      "tick": 5568,
+      "duration": 78,
+      "pitch": 29,
+      "velocity": 36,
+      "channel": 5,
+      "key": 29,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 31,
+      "seconds": 56.709669,
+      "tick": 5856,
+      "duration": 78,
+      "pitch": 41,
+      "velocity": 36,
+      "channel": 5,
+      "key": 41,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 32,
+      "seconds": 58.173081,
+      "tick": 6048,
+      "duration": 78,
+      "pitch": 43,
+      "velocity": 36,
+      "channel": 5,
+      "key": 43,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 47,
+      "seconds": 79.420464,
+      "tick": 8832,
+      "duration": 156,
+      "pitch": 41,
+      "velocity": 36,
+      "channel": 5,
+      "key": 41,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 63,
+      "seconds": 103.1146825,
+      "tick": 11904,
+      "duration": 156,
+      "pitch": 31,
+      "velocity": 26,
+      "channel": 5,
+      "key": 31,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Bass",
+      "bar": 73,
+      "seconds": 118.51473800000001,
+      "tick": 13824,
+      "duration": 156,
+      "pitch": 34,
+      "velocity": 26,
+      "channel": 5,
+      "key": 34,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Bass",
+      "bar": 78,
+      "seconds": 126.0515535,
+      "tick": 14784,
+      "duration": 78,
+      "pitch": 34,
+      "velocity": 36,
+      "channel": 5,
+      "key": 34,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Bass",
+      "bar": 79,
+      "seconds": 128.2737735,
+      "tick": 15072,
+      "duration": 78,
+      "pitch": 43,
+      "velocity": 36,
+      "channel": 5,
+      "key": 43,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 85,
+      "seconds": 136.4547415,
+      "tick": 16128,
+      "duration": 156,
+      "pitch": 46,
+      "velocity": 36,
+      "channel": 5,
+      "key": 46,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Bass",
+      "bar": 86,
+      "seconds": 137.9547415,
+      "tick": 16320,
+      "duration": 156,
+      "pitch": 48,
+      "velocity": 36,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 112,
+      "seconds": 177.85154050000006,
+      "tick": 21312,
+      "duration": 156,
+      "pitch": 48,
+      "velocity": 26,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 132,
+      "seconds": 216.46844200000004,
+      "tick": 25152,
+      "duration": 78,
+      "pitch": 31,
+      "velocity": 36,
+      "channel": 5,
+      "key": 31,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 133,
+      "seconds": 218.87650550000004,
+      "tick": 25440,
+      "duration": 78,
+      "pitch": 48,
+      "velocity": 36,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 144,
+      "seconds": 234.89283900000007,
+      "tick": 27456,
+      "duration": 84,
+      "pitch": 48,
+      "velocity": 36,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 192,
+      "seconds": 307.272563,
+      "tick": 36672,
+      "duration": 156,
+      "pitch": 48,
+      "velocity": 36,
+      "channel": 5,
+      "key": 48,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Bass",
+      "bar": 198,
+      "seconds": 321.6754384999999,
+      "tick": 37824,
+      "duration": 186,
+      "pitch": 41,
+      "velocity": 18,
+      "channel": 5,
+      "key": 41,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 1,
+      "seconds": 0.0,
+      "tick": 0,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 1,
+      "seconds": 0.2777775,
+      "tick": 24,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 7,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 1,
+      "seconds": 0.555555,
+      "tick": 48,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 1,
+      "seconds": 0.8333325,
+      "tick": 72,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 7,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 2,
+      "seconds": 2.4999975,
+      "tick": 216,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 2,
+      "seconds": 2.777775,
+      "tick": 240,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 7,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 2,
+      "seconds": 3.0555525,
+      "tick": 264,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 2,
+      "seconds": 3.6111075,
+      "tick": 312,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 2,
+      "seconds": 3.888885,
+      "tick": 336,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 7,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 2,
+      "seconds": 4.1666625,
+      "tick": 360,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 3,
+      "seconds": 4.7222175,
+      "tick": 408,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 3,
+      "seconds": 4.999995,
+      "tick": 432,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 7,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 3,
+      "seconds": 5.8333275,
+      "tick": 504,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 3,
+      "seconds": 6.111105,
+      "tick": 528,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 7,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 3,
+      "seconds": 6.3888825,
+      "tick": 552,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 8,
+      "seconds": 16.013945500000002,
+      "tick": 1416,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 11,
+      "seconds": 21.7227535,
+      "tick": 1944,
+      "duration": 24,
+      "pitch": 53,
+      "velocity": 18,
+      "channel": 6,
+      "key": 53,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 11,
+      "seconds": 22.000531000000002,
+      "tick": 1968,
+      "duration": 24,
+      "pitch": 59,
+      "velocity": 18,
+      "channel": 7,
+      "key": 59,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 11,
+      "seconds": 22.8338635,
+      "tick": 2040,
+      "duration": 24,
+      "pitch": 59,
+      "velocity": 18,
+      "channel": 6,
+      "key": 59,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 11,
+      "seconds": 23.111641,
+      "tick": 2064,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 7,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 11,
+      "seconds": 23.3894185,
+      "tick": 2088,
+      "duration": 24,
+      "pitch": 53,
+      "velocity": 18,
+      "channel": 6,
+      "key": 53,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 12,
+      "seconds": 23.9449735,
+      "tick": 2136,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 12,
+      "seconds": 24.222751000000002,
+      "tick": 2160,
+      "duration": 24,
+      "pitch": 58,
+      "velocity": 18,
+      "channel": 7,
+      "key": 58,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 12,
+      "seconds": 24.5005285,
+      "tick": 2184,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 12,
+      "seconds": 25.0560835,
+      "tick": 2232,
+      "duration": 24,
+      "pitch": 58,
+      "velocity": 18,
+      "channel": 6,
+      "key": 58,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 12,
+      "seconds": 25.333861,
+      "tick": 2256,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 7,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 12,
+      "seconds": 25.6116385,
+      "tick": 2280,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 13,
+      "seconds": 26.1835335,
+      "tick": 2328,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 13,
+      "seconds": 26.477651,
+      "tick": 2352,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 7,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 13,
+      "seconds": 26.7717685,
+      "tick": 2376,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 13,
+      "seconds": 27.3600035,
+      "tick": 2424,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 13,
+      "seconds": 27.654121,
+      "tick": 2448,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 7,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 13,
+      "seconds": 27.948238500000002,
+      "tick": 2472,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 18,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 14,
+      "seconds": 28.5364735,
+      "tick": 2520,
+      "duration": 24,
+      "pitch": 56,
+      "velocity": 18,
+      "channel": 6,
+      "key": 56,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 14,
+      "seconds": 28.830591000000002,
+      "tick": 2544,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 7,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 14,
+      "seconds": 29.1247085,
+      "tick": 2568,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 14,
+      "seconds": 29.7129435,
+      "tick": 2616,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 14,
+      "seconds": 30.007061,
+      "tick": 2640,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 7,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 14,
+      "seconds": 30.3011785,
+      "tick": 2664,
+      "duration": 24,
+      "pitch": 56,
+      "velocity": 18,
+      "channel": 6,
+      "key": 56,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 15,
+      "seconds": 30.907796,
+      "tick": 2712,
+      "duration": 24,
+      "pitch": 53,
+      "velocity": 18,
+      "channel": 6,
+      "key": 53,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 15,
+      "seconds": 31.220296,
+      "tick": 2736,
+      "duration": 24,
+      "pitch": 59,
+      "velocity": 18,
+      "channel": 7,
+      "key": 59,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 15,
+      "seconds": 32.470296000000005,
+      "tick": 2832,
+      "duration": 24,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 15,
+      "seconds": 32.782796000000005,
+      "tick": 2856,
+      "duration": 24,
+      "pitch": 53,
+      "velocity": 18,
+      "channel": 7,
+      "key": 53,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 38,
+      "seconds": 66.418728,
+      "tick": 7128,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 38,
+      "seconds": 66.784581,
+      "tick": 7176,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 26,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 38,
+      "seconds": 67.150434,
+      "tick": 7224,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 38,
+      "seconds": 67.516287,
+      "tick": 7272,
+      "duration": 18,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 39,
+      "seconds": 67.88214,
+      "tick": 7320,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 39,
+      "seconds": 68.24799300000001,
+      "tick": 7368,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 26,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 39,
+      "seconds": 68.613846,
+      "tick": 7416,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 39,
+      "seconds": 68.9842725,
+      "tick": 7464,
+      "duration": 18,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 45,
+      "seconds": 76.6765665,
+      "tick": 8472,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 45,
+      "seconds": 77.0424195,
+      "tick": 8520,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 26,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 45,
+      "seconds": 77.4082725,
+      "tick": 8568,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 26,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 45,
+      "seconds": 77.7741255,
+      "tick": 8616,
+      "duration": 18,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 47,
+      "seconds": 79.786317,
+      "tick": 8880,
+      "duration": 24,
+      "pitch": 56,
+      "velocity": 26,
+      "channel": 7,
+      "key": 56,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 47,
+      "seconds": 80.518023,
+      "tick": 8976,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 7,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 63,
+      "seconds": 103.30699,
+      "tick": 11928,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 63,
+      "seconds": 103.691605,
+      "tick": 11976,
+      "duration": 24,
+      "pitch": 51,
+      "velocity": 18,
+      "channel": 6,
+      "key": 51,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 63,
+      "seconds": 104.07622,
+      "tick": 12024,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 63,
+      "seconds": 104.460835,
+      "tick": 12072,
+      "duration": 18,
+      "pitch": 48,
+      "velocity": 18,
+      "channel": 6,
+      "key": 48,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 64,
+      "seconds": 104.84545,
+      "tick": 12120,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 64,
+      "seconds": 105.230065,
+      "tick": 12168,
+      "duration": 24,
+      "pitch": 51,
+      "velocity": 18,
+      "channel": 6,
+      "key": 51,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 64,
+      "seconds": 105.61468,
+      "tick": 12216,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 64,
+      "seconds": 105.999295,
+      "tick": 12264,
+      "duration": 18,
+      "pitch": 48,
+      "velocity": 18,
+      "channel": 6,
+      "key": 48,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 65,
+      "seconds": 106.38391,
+      "tick": 12312,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 65,
+      "seconds": 106.768525,
+      "tick": 12360,
+      "duration": 24,
+      "pitch": 51,
+      "velocity": 18,
+      "channel": 6,
+      "key": 51,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 65,
+      "seconds": 107.15314000000001,
+      "tick": 12408,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 65,
+      "seconds": 107.5428155,
+      "tick": 12456,
+      "duration": 18,
+      "pitch": 48,
+      "velocity": 18,
+      "channel": 6,
+      "key": 48,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 72,
+      "seconds": 117.1685855,
+      "tick": 13656,
+      "duration": 24,
+      "pitch": 42,
+      "velocity": 18,
+      "channel": 6,
+      "key": 42,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 72,
+      "seconds": 117.5532005,
+      "tick": 13704,
+      "duration": 24,
+      "pitch": 50,
+      "velocity": 18,
+      "channel": 6,
+      "key": 50,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 72,
+      "seconds": 117.9378155,
+      "tick": 13752,
+      "duration": 24,
+      "pitch": 42,
+      "velocity": 18,
+      "channel": 6,
+      "key": 42,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 72,
+      "seconds": 118.3224305,
+      "tick": 13800,
+      "duration": 18,
+      "pitch": 45,
+      "velocity": 18,
+      "channel": 6,
+      "key": 45,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 73,
+      "seconds": 118.7070455,
+      "tick": 13848,
+      "duration": 24,
+      "pitch": 41,
+      "velocity": 18,
+      "channel": 6,
+      "key": 41,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 73,
+      "seconds": 119.0916605,
+      "tick": 13896,
+      "duration": 24,
+      "pitch": 50,
+      "velocity": 18,
+      "channel": 6,
+      "key": 50,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 73,
+      "seconds": 119.4762755,
+      "tick": 13944,
+      "duration": 24,
+      "pitch": 41,
+      "velocity": 18,
+      "channel": 6,
+      "key": 41,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 73,
+      "seconds": 119.86089050000001,
+      "tick": 13992,
+      "duration": 18,
+      "pitch": 46,
+      "velocity": 18,
+      "channel": 6,
+      "key": 46,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 74,
+      "seconds": 120.24550550000001,
+      "tick": 14040,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 74,
+      "seconds": 120.437813,
+      "tick": 14064,
+      "duration": 24,
+      "pitch": 48,
+      "velocity": 18,
+      "channel": 7,
+      "key": 48,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 74,
+      "seconds": 120.6301205,
+      "tick": 14088,
+      "duration": 24,
+      "pitch": 51,
+      "velocity": 18,
+      "channel": 6,
+      "key": 51,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 74,
+      "seconds": 121.0147355,
+      "tick": 14136,
+      "duration": 24,
+      "pitch": 43,
+      "velocity": 18,
+      "channel": 6,
+      "key": 43,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 74,
+      "seconds": 121.207043,
+      "tick": 14160,
+      "duration": 24,
+      "pitch": 51,
+      "velocity": 18,
+      "channel": 7,
+      "key": 51,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 74,
+      "seconds": 121.404411,
+      "tick": 14184,
+      "duration": 18,
+      "pitch": 48,
+      "velocity": 18,
+      "channel": 6,
+      "key": 48,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 85,
+      "seconds": 136.8297415,
+      "tick": 16176,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 85,
+      "seconds": 137.2047415,
+      "tick": 16224,
+      "duration": 42,
+      "pitch": 63,
+      "velocity": 26,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 85,
+      "seconds": 137.5797415,
+      "tick": 16272,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 86,
+      "seconds": 138.3297415,
+      "tick": 16368,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 26,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 86,
+      "seconds": 138.7047415,
+      "tick": 16416,
+      "duration": 42,
+      "pitch": 63,
+      "velocity": 26,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [
+        25
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 111,
+      "seconds": 176.29981750000007,
+      "tick": 21168,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 111,
+      "seconds": 176.81705850000006,
+      "tick": 21216,
+      "duration": 42,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 111,
+      "seconds": 177.33429950000007,
+      "tick": 21264,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 112,
+      "seconds": 178.36878150000007,
+      "tick": 21360,
+      "duration": 42,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 112,
+      "seconds": 178.88602250000005,
+      "tick": 21408,
+      "duration": 42,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 112,
+      "seconds": 179.40326350000007,
+      "tick": 21456,
+      "duration": 42,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 122,
+      "seconds": 198.96403300000003,
+      "tick": 23280,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 122,
+      "seconds": 199.48127400000004,
+      "tick": 23328,
+      "duration": 42,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 122,
+      "seconds": 199.99851500000003,
+      "tick": 23376,
+      "duration": 42,
+      "pitch": 60,
+      "velocity": 18,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 123,
+      "seconds": 201.08995450000003,
+      "tick": 23472,
+      "duration": 42,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 123,
+      "seconds": 201.64550950000003,
+      "tick": 23520,
+      "duration": 42,
+      "pitch": 63,
+      "velocity": 18,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 123,
+      "seconds": 202.20106450000003,
+      "tick": 23568,
+      "duration": 42,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 124,
+      "seconds": 203.33354250000002,
+      "tick": 23664,
+      "duration": 42,
+      "pitch": 59,
+      "velocity": 18,
+      "channel": 6,
+      "key": 59,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 124,
+      "seconds": 203.91046550000002,
+      "tick": 23712,
+      "duration": 42,
+      "pitch": 62,
+      "velocity": 18,
+      "channel": 6,
+      "key": 62,
+      "selected_velocities": [
+        17
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 124,
+      "seconds": 204.48738850000004,
+      "tick": 23760,
+      "duration": 42,
+      "pitch": 59,
+      "velocity": 18,
+      "channel": 6,
+      "key": 59,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 141,
+      "seconds": 230.39145900000005,
+      "tick": 26880,
+      "duration": 18,
+      "pitch": 67,
+      "velocity": 36,
+      "channel": 6,
+      "key": 67,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 142,
+      "seconds": 233.23955400000006,
+      "tick": 27240,
+      "duration": 18,
+      "pitch": 72,
+      "velocity": 36,
+      "channel": 6,
+      "key": 72,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 233.52089025000006,
+      "tick": 27276,
+      "duration": 6,
+      "pitch": 75,
+      "velocity": 36,
+      "channel": 6,
+      "key": 75,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 233.61235350000007,
+      "tick": 27288,
+      "duration": 6,
+      "pitch": 79,
+      "velocity": 36,
+      "channel": 6,
+      "key": 79,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 233.70381675000007,
+      "tick": 27300,
+      "duration": 6,
+      "pitch": 84,
+      "velocity": 36,
+      "channel": 6,
+      "key": 84,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 233.79528000000005,
+      "tick": 27312,
+      "duration": 6,
+      "pitch": 87,
+      "velocity": 36,
+      "channel": 6,
+      "key": 87,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 233.88674325000005,
+      "tick": 27324,
+      "duration": 6,
+      "pitch": 84,
+      "velocity": 36,
+      "channel": 6,
+      "key": 84,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 233.97820650000006,
+      "tick": 27336,
+      "duration": 6,
+      "pitch": 79,
+      "velocity": 36,
+      "channel": 6,
+      "key": 79,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 234.06966975000006,
+      "tick": 27348,
+      "duration": 6,
+      "pitch": 75,
+      "velocity": 36,
+      "channel": 6,
+      "key": 75,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 234.16113300000006,
+      "tick": 27360,
+      "duration": 6,
+      "pitch": 65,
+      "velocity": 36,
+      "channel": 6,
+      "key": 65,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 143,
+      "seconds": 234.25259625000007,
+      "tick": 27372,
+      "duration": 6,
+      "pitch": 68,
+      "velocity": 36,
+      "channel": 6,
+      "key": 68,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 147,
+      "seconds": 239.60925600000007,
+      "tick": 28080,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 36,
+      "channel": 8,
+      "key": 60,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 147,
+      "seconds": 240.33214600000008,
+      "tick": 28176,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 36,
+      "channel": 8,
+      "key": 63,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 151,
+      "seconds": 245.23887950000008,
+      "tick": 28824,
+      "duration": 24,
+      "pitch": 53,
+      "velocity": 36,
+      "channel": 6,
+      "key": 53,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 151,
+      "seconds": 245.60032450000008,
+      "tick": 28872,
+      "duration": 24,
+      "pitch": 60,
+      "velocity": 36,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 151,
+      "seconds": 245.9617695000001,
+      "tick": 28920,
+      "duration": 24,
+      "pitch": 53,
+      "velocity": 36,
+      "channel": 6,
+      "key": 53,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 151,
+      "seconds": 246.3232145000001,
+      "tick": 28968,
+      "duration": 18,
+      "pitch": 56,
+      "velocity": 36,
+      "channel": 6,
+      "key": 56,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 162,
+      "seconds": 261.88753150000014,
+      "tick": 30936,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 36,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 162,
+      "seconds": 262.25338450000015,
+      "tick": 30984,
+      "duration": 24,
+      "pitch": 63,
+      "velocity": 36,
+      "channel": 6,
+      "key": 63,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 162,
+      "seconds": 262.6192375000001,
+      "tick": 31032,
+      "duration": 24,
+      "pitch": 55,
+      "velocity": 36,
+      "channel": 6,
+      "key": 55,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 162,
+      "seconds": 262.9850905000001,
+      "tick": 31080,
+      "duration": 18,
+      "pitch": 60,
+      "velocity": 36,
+      "channel": 6,
+      "key": 60,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 169,
+      "seconds": 273.19433150000015,
+      "tick": 32352,
+      "duration": 18,
+      "pitch": 74,
+      "velocity": 36,
+      "channel": 6,
+      "key": 74,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 169,
+      "seconds": 273.57407750000016,
+      "tick": 32400,
+      "duration": 18,
+      "pitch": 65,
+      "velocity": 36,
+      "channel": 6,
+      "key": 65,
+      "selected_velocities": [],
+      "status": "missing"
+    },
+    {
+      "part": "Filigree",
+      "bar": 170,
+      "seconds": 273.9538235000001,
+      "tick": 32448,
+      "duration": 18,
+      "pitch": 79,
+      "velocity": 36,
+      "channel": 6,
+      "key": 79,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 172,
+      "seconds": 278.3359615000001,
+      "tick": 33000,
+      "duration": 18,
+      "pitch": 77,
+      "velocity": 36,
+      "channel": 6,
+      "key": 77,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 173,
+      "seconds": 278.7157075000001,
+      "tick": 33048,
+      "duration": 18,
+      "pitch": 67,
+      "velocity": 36,
+      "channel": 6,
+      "key": 67,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    },
+    {
+      "part": "Filigree",
+      "bar": 173,
+      "seconds": 279.09545350000013,
+      "tick": 33096,
+      "duration": 18,
+      "pitch": 79,
+      "velocity": 36,
+      "channel": 6,
+      "key": 79,
+      "selected_velocities": [
+        35
+      ],
+      "status": "wrong_zone"
+    }
+  ],
+  "fix": "Half-step velocity bounds with sfizz hivel gap filling accounted for; integer velocity 127 handled at the top edge",
+  "validation": {
+    "sfz_sha256": "62b2fc078d6904025d977effd7bb44f6e932a465951be92cae383394082c2865",
+    "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
+    "all_127_velocity_boundaries_pass": true,
+    "main_pairs_tested": 724,
+    "missing_or_duplicate_main_attacks": 0,
+    "wrong_sample_zones": 0,
+    "resonance_removed_for_probe": true,
+    "probe_frames": 5120,
+    "sample_rate": 48000,
+    "minimum_attack_peak": 0.016554100438952446,
+    "scope": "Actual sfizz triggering and finite nonzero attack output; not a listening review"
+  },
+  "native_isolated_reproduction": [
+    {
+      "version": 4,
+      "key": 67,
+      "velocity": 52,
+      "returncode": 1,
+      "raw_peak": 0.0,
+      "raw_sha256": "ae0f322e7ee80c7d741ae9d1bff848477c133240052592dcbe76c7f5e4c7097c"
+    },
+    {
+      "version": 5,
+      "key": 67,
+      "velocity": 52,
+      "returncode": 0,
+      "raw_peak": 0.018598362803459167,
+      "raw_sha256": "75eddc3d9ec131d7226736220241106db1b99178a423e53f37a63d9d2a9cf9e6"
+    }
+  ],
+  "historical_v4_rejected_by_new_validator": true,
+  "score_performance_and_midi_identical_to_v4": true,
+  "all_724_sample_hashes_and_source_hashes_identical_to_v4": true,
+  "master_gain_identical_to_v4": true,
+  "v5_mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-continuous-v5.mp3",
+  "v5_mp3_sha256": "6e0c8432410aee89f2612f2be9dadbeceef69068ffee7d98e2c19fae8746e005",
+  "v5_duration_seconds": 338.2805,
+  "v5_mp3_integrated_lufs": -15.7,
+  "v5_mp3_true_peak_dbfs": -1.0,
+  "comparison": {
+    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-v4-v5-restored-notes-check.mp3",
+    "sha256": "7ab3d4610dfbf9725acc7b6bcfabe5690537586f24f02f5b612b79b6655819c1",
+    "chapters": [
+      {
+        "start_seconds": 0.0,
+        "version": 4,
+        "passage": "Prelude",
+        "source_start_seconds": 8.0,
+        "source_end_seconds": 21.0
+      },
+      {
+        "start_seconds": 14.0,
+        "version": 5,
+        "passage": "Prelude",
+        "source_start_seconds": 8.0,
+        "source_end_seconds": 21.0
+      },
+      {
+        "start_seconds": 28.0,
+        "version": 4,
+        "passage": "Scarlet Scarf interlude",
+        "source_start_seconds": 175.7,
+        "source_end_seconds": 185.7
+      },
+      {
+        "start_seconds": 39.0,
+        "version": 5,
+        "passage": "Scarlet Scarf interlude",
+        "source_start_seconds": 175.7,
+        "source_end_seconds": 185.7
+      }
+    ],
+    "level": "Unchanged delivery gain for both versions; no clip normalization; 10 ms fades at excerpt boundaries; 1 second gaps"
+  },
+  "listening_status": "Technical loss of attacks confirmed and corrected; complete v5 remains pending composer audition"
+}
