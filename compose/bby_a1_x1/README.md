@@ -1,104 +1,115 @@
-# BBY A1 X1 — Marcia luminosa
+# BBY A1 X1 — Marcia ibrida, hybrid v2
 
-A brighter solo-piano march variation of the composer's accepted
-[BBY A1 X](../bby_a1_x/README.md), requested on 2026-10-23. The composer chose
-to keep piano while seeking more of the original A1's march-band energy.
+Solo piano combining the original march with fuller chordal melody and
+metal-inspired rhythmic passages. This revision responds to the composer's
+2026-10-23 feedback: add hybrid beats in later repetitions, strengthen and
+brighten the melody hand, and slow the third return around 3:40.
 
-The editable pitch/rhythm/tempo authority is [bby_a1_x1.ly](bby_a1_x1.ly).
-Its [performance sidecar](bby_a1_x1.performance.json) holds touch and voice
-mapping. Original A1 and accepted X are preserved as separate editions.
+The editable note/rhythm/tempo authority remains [bby_a1_x1.ly](bby_a1_x1.ly).
+Its [performance sidecar](bby_a1_x1.performance.json) supplies touch and voice
+mapping. Original A1, accepted X, and the first X1 audio remain available.
 
-## Musical changes
+## What changed
 
-- **Firm tread:** regular root/fifth bass motion and short beat-2/4 chord
-  responses replace much of X's sustained accompaniment. In bars 16–110 and
-  125–193, distinct bass attacks on quarter-note beats rise from 227 to 610.
-- **Brighter voicing:** the prelude accompaniment moves an octave higher;
-  selected long melodic arrivals receive restrained lower-octave reinforcement.
-  The intended colour is clear and buoyant, with no treble EQ boost.
-- **More forward motion:** principal marches reach 180 BPM, matching A1's
-  main tempo. Most calls and choruses are 168–176. Cadential tempo changes
-  remain, but their number falls from X's 134 to 73 so the pulse stays steadier.
-- **Developed returns:** compact eighth-note bass figures recall A1's later
-  rhythmic activity; occasional eighth-note chord pickups lead into new phrases.
-- **Singing contrast:** all 439 Cantabile notes retain their pitches, notated
-  positions and lengths. The full Scarlet Scarf interlude and coda retain all
-  note identities and holds. Tempo and touch vary, so elapsed times differ.
+**A fuller melody hand.** The original 439 Cantabile notes keep every pitch,
+notated onset and duration. An additional melody-harmony layer supplies 809
+notes: 571 close chord tones, 86 lower-octave reinforcements, 85 upper-octave
+reinforcements, 54 interior tenor-chord tones and 13 short inner responses.
+Long pillars receive triads/octaves; quick passing notes stay lighter. Low
+melody statements open upward, while louder phrases keep the tune projected
+above supporting chord tones. Inherited melodic runs around bars 139–157
+are preserved and receive a clearer touch.
 
-The 202-bar form now contains **2,310 notes**, compared with X's 1,738. More
-notes alone do not establish a stronger march; the changes specifically put
-bass and chord attacks onto a clear beat pattern, with the melody above them.
-Four named parts remain layers of one piano rather than four instruments.
+**Hybrid later repetitions.** Bars 75–83 introduce galloping rhythms using
+eighth and sixteenth notes. Bars 96–107 use 3+3+2 accents across an eighth-note
+grid. The third return and finale combine short low chugs, accented open fifths
+and syncopated chord answers. These are piano articulations and voicings, not
+added drums, distorted guitar or a separate band. Earlier march sections and
+the Scarlet Scarf interlude provide contrast.
+
+**A broader third return.** Bar 145, formerly about 3:38 in X1 v1, starts at
+approximately 3:39 in v2, with tempo reduced from **180 to 152 BPM**. The next
+march at bar 158 moves from **180 to 156 BPM**. The approach eases to 164;
+the hand exchange and finale also have more space at about 160–166 BPM.
+
+The five named layers represent one piano. Redundant accompaniment gives way
+at melody-chord onsets; selected hand-exchange bass notes move up an octave
+for reach. Same-key collisions are resolved in favour of the main line. The
+original 439-note line and the transition/third-return runs are not sacrificed
+to accommodate added chords.
 
 ## Form and intended character
 
 | Start | Bars | Character |
 | --- | --- | --- |
-| 0:00 | 1–15 | Clear, sparkling prelude over a gentle two-beat tread |
-| 0:30 | 16–27 | First call, with a brass-like singing tone |
-| 0:46 | 28–36 | Firm march, short buoyant chord answers |
-| 0:58 | 37–48 | Open, flowing chorus above a steady pulse |
-| 1:15 | 49–62 | First broad crest, then a breathing cadence |
-| 1:34 | 63–95 | Grounded tenor statement, low march, widening chorus |
-| 2:20 | 96–110 | Second crest, purposeful and spacious |
-| 2:41 | 111–124 | Scarlet Scarf: tenderness and lyrical contrast |
-| 3:10 | 125–144 | Regain the tread, then lighter call and response |
-| 3:38 | 145–167 | Moving bass under the developed return and upper march |
-| 4:09 | 168–179 | Tenor melody with treble ostinato and lean bass pulse |
-| 4:26 | 180–193 | Final drive, broad statement, strongest crest |
-| 4:46 | 194–202 | Warm retreat into X's quiet coda |
+| 0:00 | 1–15 | Sparkling prelude with gently voiced melody support |
+| 0:30 | 16–27 | First call, fuller and projected |
+| 0:46 | 28–48 | Clear march and flowing chorus |
+| 1:15 | 49–62 | Broad first crest and breathing cadence |
+| 1:34 | 63–74 | Bright octave-supported tenor statement |
+| 1:51 | 75–83 | First metal-inspired gallop |
+| 2:03 | 84–95 | Widening chordal chorus |
+| 2:20 | 96–110 | Syncopated second crest, then relaxation |
+| 2:41 | 111–124 | Scarlet Scarf: lyricism with warmer inner harmony |
+| 3:10 | 125–144 | Chordal recollection and clear melodic runs |
+| 3:39 | 145–157 | Slower, heavier third return at 152 BPM |
+| 4:00 | 158–167 | Upper melody in full chords, measured tread |
+| 4:15 | 168–179 | Reinforced tenor under treble movement |
+| 4:33 | 180–193 | Final heavy riff and broad melodic crest |
+| 4:55 | 194–202 | Original X1 coda, receding warmth |
 
+Times follow score tempo and may differ slightly from native block scheduling.
 The Scarlet Scarf attribution (真赤なスカーフ / Makka na Scarf) was supplied by
-the composer. This revision draws on the supplied A1/X scores; no new
-transcription or identification of an external recording is claimed.
+the composer. This arrangement uses the supplied A1/X material.
 
-## Instrument and checks
+## Sound and verification
 
-The local LMMS 1.2.2 / BBY SFZ adapter / patched sfizz 1.2.3 uses Piano in 162's
-Purgatory Creek Korg recordings, with the approved continuous attack blending.
-**2,284 of 2,310 notes (98.87%) use only mp–mf.** X's fourteen small mf–f
-crest blends and twelve p–mp fading-coda notes remain the only exceptions.
-See the [scoped preference](../../notes/piano-attack-preferences.md).
+There are 3,124 notes. **3,098 (99.17%) use only mp–mf recorded colours** in
+the approved continuous bank. The fourteen modest mf–f crest attacks and twelve
+p–mp fading-coda attacks are the same exceptions as before. The engine/sample
+preference remains specific to LMMS 1.2.2 + the BBY SFZ adapter + patched sfizz
+1.2.3 with Piano in 162's Purgatory Creek Korg recordings.
 
-The v5 velocity-boundary correction is retained. Before rendering,
-[validate_profile.py](validate_profile.py) checks every MIDI velocity boundary
-and all 757 used pitch/velocity combinations through the real sampler, with
-resonance removed. Each intended main attack must trigger exactly one voice
-and produce finite nonzero audio; resonance cannot conceal a missing attack.
+The v5 velocity-boundary fix and actual-sampler probes remain mandatory.
+All **837 used pitch/velocity combinations** trigger exactly one intended main
+sample with finite, nonzero attack audio in the resonance-free probe, and all
+127 velocity boundary checks pass. The existing shorter register-dependent
+releases and −24 dB sampled resonance remain; no added reverb, sustain presses,
+EQ, distortion, compressor or limiter is applied. The final gain is constant.
 
-X's shorter register-dependent releases and −24 dB sampled resonance remain.
-There are no sustain-controller presses, compressor, limiter, EQ, or added
-reverb. Mastering applies a single constant gain. Source recordings and the
-accepted A1 and X profiles are unchanged.
-
-[score-comparison.json](score-comparison.json) verifies the retained melody,
-interlude/coda identities, compiled note velocities, absence of simultaneous
-same-key duplicates or overlaps, and the beat-count comparison.
-[render-report.json](render-report.json) records the completed render and
-actual sample-trigger checks. These checks establish data and engine behavior,
-not a listening endorsement or a fully fingered concert edition. X1 awaits the
+[score-comparison.json](score-comparison.json) checks retained melody/run
+identities, exact compiled pitches/timing/velocities, tempo reduction, same-key
+collisions and a simultaneous two-hand reach screen. Each simultaneous attack
+can be divided into two groups of at most five notes within an octave. That
+screen is not a complete fingering or sustained-hand-span proof.
+[hybrid-v2-changes.json](hybrid-v2-changes.json) records the actual edits.
+[render-report.json](render-report.json) records production validation.
+These technical checks do not claim listening approval; hybrid v2 awaits the
 composer's audition.
 
-## Render and edit
+## Render and delivery
 
 ```sh
 uv run python compose/bby_a1_x1/render.py
 ```
 
-- `build/audio/bby_a1_x1-march-v1.mp3` — stereo MP3, 320 kbps.
-- `build/audio/bby_a1_x1-march-v1.wav` — stereo, 48 kHz, 24-bit.
-- `build/audio/bby_a1_x-then-x1-march-comparison.mp3` — the first march,
-  then the final return; X followed by X1 for each, matched in level.
-- [delivery.json](delivery.json) — measured loudness, hashes and comparison chapters.
-- `build/bby_a1_x1-march-v1/bby_a1_x1.midi` — compiled notes and touch.
-- `build/bby_a1_x1-march-v1/sample-trigger-audit.json` — all sample probes.
+- `build/audio/bby_a1_x1-hybrid-v2.mp3` — stereo, 320 kbps.
+- `build/audio/bby_a1_x1-hybrid-v2.wav` — stereo, 48 kHz, 24-bit.
+- `build/audio/bby_a1_x1-v1-v2-hybrid-comparison.mp3` — v1 then v2 for the
+  second-repeat gallop and the third return, with each pair matched in level.
+- [delivery.json](delivery.json) — measured delivery properties and comparison chapters.
+- `build/bby_a1_x1-hybrid-v2/sample-trigger-audit.json` — individual probes.
 
-Edit the LilyPond score first, update the sidecar's matching note identities
-and touch, then rerender. The arrangement-specific instrument rebuilds sample
-coverage when pitch/velocity pairs change. It supports no sustain CC64 bank.
-Generated audio and private samples stay outside Git.
+Edit the LilyPond score first, update matching sidecar identities/touch, and
+rerender. The instrument covers the current score's pitch/velocity pairs and
+rebuilds after edits. It has no pedal-down controller bank.
 
-First delivery: **5:12.53**. All 2,310 native note-on/off
-pairs match, all tracks decay to zero active voices, and all 757 required main
-attacks pass the sample probes. The MP3 is −16.1 LUFS integrated with a
-−1.0 dBFS true peak (see the measured delivery metadata for exact values).
+The [march-v1 checkpoint](https://github.com/harryzhou2000/bby-compose/tree/aad81fbac0691636c2c4b55ec893367ddf54ed7f/compose/bby_a1_x1)
+retains the previous score and documentation. Historical reports are also saved
+under `history/march-v1/`. Original audio stays at
+`build/audio/bby_a1_x1-march-v1.mp3`; generated audio and private samples remain
+outside Git.
+
+Current delivery: **5:20.97**, -16.3 LUFS integrated and
+-1.0 dBFS true peak measured from the MP3. All 3,124 native note-on/off pairs
+match; all tracks finish with zero active voices.

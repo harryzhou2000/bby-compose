@@ -1,63 +1,70 @@
 {
-  "title": "BBY A1 X1 \u2014 Marcia luminosa",
+  "title": "BBY A1 X1 \u2014 Marcia ibrida",
   "based_on": "../bby_a1_x/bby_a1_x.ly",
   "source_performance_sha256": "0035c78c497cc26aec1c1f02cf4832656c8c8f2d6031bfe9b5f7850a836d7a24",
-  "intent": "Brighter solo piano with original A1-like march energy; accepted X melody and form preserved",
+  "intent": "Hybrid march/metal piano, substantially fuller and brighter melody hand, slower third return",
   "bars": 202,
-  "notes": 2310,
+  "notes": 3124,
   "source_x_notes": 1738,
   "melody_notes": 439,
   "melody_pitch_onset_duration_multiset_unchanged": true,
   "parts": [
     {
       "name": "Cantabile",
+      "notes": 439,
       "midi_channels": [
         0,
         1
-      ],
-      "notes": 439
+      ]
+    },
+    {
+      "name": "Melody harmony",
+      "notes": 809,
+      "midi_channels": [
+        2
+      ]
     },
     {
       "name": "Inner voice",
+      "notes": 493,
       "midi_channels": [
-        2,
         3,
-        4
-      ],
-      "notes": 668
+        4,
+        5
+      ]
     },
     {
       "name": "Bass",
+      "notes": 1035,
       "midi_channels": [
-        5
-      ],
-      "notes": 796
+        6
+      ]
     },
     {
       "name": "Filigree",
+      "notes": 348,
       "midi_channels": [
-        6
-      ],
-      "notes": 407
+        7
+      ]
     }
   ],
   "sections": {
     "1": "Prelude: clear daylight, a gentle tread",
-    "16": "First call: brass-like singing tone",
+    "16": "First call: chordal, clearly projected",
     "28": "March: firm bass, buoyant answers",
     "37": "Chorus: open, flowing above the pulse",
     "49": "First crest: selective octave weight",
-    "63": "Tenor variation: grounded, distinct",
-    "75": "Low march: spring in the step",
+    "63": "Second statement: tenor in bright octaves",
+    "75": "Metal-inspired gallop: short chugs and open fifths",
     "84": "Chorus: widening colour",
-    "96": "Second crest: broad and purposeful",
-    "111": "Scarlet Scarf: lyrical, breathing",
+    "96": "Second crest: 3+3+2 accents under chordal song",
+    "111": "Scarlet Scarf: warm, singing inner harmony",
     "125": "The call returns: regain the tread",
     "139": "Transition: light call and response",
-    "145": "Developed return: running bass, forward motion",
-    "158": "Upper march: bright singing line",
-    "168": "Hand exchange: tenor above lean bass",
-    "180": "Final statement: momentum and breadth",
+    "145": "Third return: broad hybrid riff, 152 BPM",
+    "158": "Upper melody: full chords, measured tread",
+    "168": "Hand exchange: reinforced tenor and treble ostinato",
+    "180": "Final statement: heavy riff with broad singing chords",
     "188": "Final crest: strongest pulse",
     "194": "Coda: receding warmth",
     "201": "Morendo"
@@ -177,59 +184,59 @@
     ],
     [
       139,
-      176
+      164
     ],
     [
       145,
-      180
+      152
     ],
     [
       154,
-      176
+      149
     ],
     [
       156,
-      168
+      142
     ],
     [
       157,
-      152
+      128
     ],
     [
       158,
-      180
+      156
     ],
     [
       166,
-      172
+      149
     ],
     [
       167,
-      152
+      132
     ],
     [
       168,
-      172
+      160
     ],
     [
       174,
-      176
+      164
     ],
     [
       180,
-      180
+      166
     ],
     [
       186,
-      180
+      166
     ],
     [
       188,
-      176
+      162
     ],
     [
       190,
-      164
+      151
     ],
     [
       191,
@@ -245,6 +252,10 @@
     ],
     [
       194,
+      100
+    ],
+    [
+      196,
       100
     ],
     [
@@ -343,15 +354,15 @@
     "72": "call",
     "73": "call",
     "74": "call",
-    "75": "march",
-    "76": "march",
-    "77": "march",
-    "78": "march",
-    "79": "march",
-    "80": "march",
-    "81": "march",
-    "82": "march",
-    "83": "march",
+    "75": "gallop: eighth plus two sixteenths, answering offbeats",
+    "76": "gallop: eighth plus two sixteenths, answering offbeats",
+    "77": "gallop: eighth plus two sixteenths, answering offbeats",
+    "78": "gallop: eighth plus two sixteenths, answering offbeats",
+    "79": "gallop: eighth plus two sixteenths, answering offbeats",
+    "80": "gallop: eighth plus two sixteenths, answering offbeats",
+    "81": "gallop: eighth plus two sixteenths, answering offbeats",
+    "82": "gallop: eighth plus two sixteenths, answering offbeats",
+    "83": "gallop: eighth plus two sixteenths, answering offbeats",
     "84": "chorus",
     "85": "chorus",
     "86": "chorus",
@@ -364,18 +375,18 @@
     "93": "chorus",
     "94": "chorus",
     "95": "chorus",
-    "96": "crest",
-    "97": "crest",
-    "98": "crest",
-    "99": "crest",
-    "100": "crest",
-    "101": "crest",
-    "102": "crest",
-    "103": "crest",
-    "104": "crest",
-    "105": "crest",
-    "106": "crest",
-    "107": "crest",
+    "96": "3+3+2 accent grouping over eighth-note chugs",
+    "97": "3+3+2 accent grouping over eighth-note chugs",
+    "98": "3+3+2 accent grouping over eighth-note chugs",
+    "99": "3+3+2 accent grouping over eighth-note chugs",
+    "100": "3+3+2 accent grouping over eighth-note chugs",
+    "101": "3+3+2 accent grouping over eighth-note chugs",
+    "102": "3+3+2 accent grouping over eighth-note chugs",
+    "103": "3+3+2 accent grouping over eighth-note chugs",
+    "104": "3+3+2 accent grouping over eighth-note chugs",
+    "105": "3+3+2 accent grouping over eighth-note chugs",
+    "106": "3+3+2 accent grouping over eighth-note chugs",
+    "107": "3+3+2 accent grouping over eighth-note chugs",
     "108": "cadence",
     "109": "cadence",
     "110": "cadence",
@@ -413,27 +424,27 @@
     "142": "bridge",
     "143": "bridge",
     "144": "bridge",
-    "145": "motor",
-    "146": "motor",
-    "147": "motor",
-    "148": "motor",
-    "149": "motor",
-    "150": "motor",
-    "151": "motor",
-    "152": "motor",
-    "153": "motor",
-    "154": "motor",
-    "155": "motor",
-    "156": "motor",
+    "145": "slower hybrid riff: paired gallops and syncopated fifths",
+    "146": "slower hybrid riff: paired gallops and syncopated fifths",
+    "147": "slower hybrid riff: paired gallops and syncopated fifths",
+    "148": "slower hybrid riff: paired gallops and syncopated fifths",
+    "149": "slower hybrid riff: paired gallops and syncopated fifths",
+    "150": "slower hybrid riff: paired gallops and syncopated fifths",
+    "151": "slower hybrid riff: paired gallops and syncopated fifths",
+    "152": "slower hybrid riff: paired gallops and syncopated fifths",
+    "153": "slower hybrid riff: paired gallops and syncopated fifths",
+    "154": "slower hybrid riff: paired gallops and syncopated fifths",
+    "155": "slower hybrid riff: paired gallops and syncopated fifths",
+    "156": "slower hybrid riff: paired gallops and syncopated fifths",
     "157": "cadence",
-    "158": "march",
-    "159": "march",
-    "160": "march",
-    "161": "march",
-    "162": "march",
-    "163": "march",
-    "164": "march",
-    "165": "march",
+    "158": "slower hybrid riff: paired gallops and syncopated fifths",
+    "159": "slower hybrid riff: paired gallops and syncopated fifths",
+    "160": "slower hybrid riff: paired gallops and syncopated fifths",
+    "161": "slower hybrid riff: paired gallops and syncopated fifths",
+    "162": "slower hybrid riff: paired gallops and syncopated fifths",
+    "163": "slower hybrid riff: paired gallops and syncopated fifths",
+    "164": "slower hybrid riff: paired gallops and syncopated fifths",
+    "165": "slower hybrid riff: paired gallops and syncopated fifths",
     "166": "cadence",
     "167": "cadence",
     "168": "exchange",
@@ -448,17 +459,17 @@
     "177": "exchange",
     "178": "exchange",
     "179": "exchange",
-    "180": "motor",
-    "181": "motor",
-    "182": "motor",
-    "183": "motor",
-    "184": "motor",
-    "185": "motor",
-    "186": "motor",
-    "187": "motor",
-    "188": "crest",
-    "189": "crest",
-    "190": "crest",
+    "180": "final heavy riff, open fifths against the chordal melody",
+    "181": "final heavy riff, open fifths against the chordal melody",
+    "182": "final heavy riff, open fifths against the chordal melody",
+    "183": "final heavy riff, open fifths against the chordal melody",
+    "184": "final heavy riff, open fifths against the chordal melody",
+    "185": "final heavy riff, open fifths against the chordal melody",
+    "186": "final heavy riff, open fifths against the chordal melody",
+    "187": "final heavy riff, open fifths against the chordal melody",
+    "188": "final heavy riff, open fifths against the chordal melody",
+    "189": "final heavy riff, open fifths against the chordal melody",
+    "190": "final heavy riff, open fifths against the chordal melody",
     "191": "cadence",
     "192": "cadence",
     "193": "cadence"
@@ -813,133 +824,76 @@
       ]
     ]
   },
-  "selective_octave_doublings": [
-    {
-      "bar": 16,
-      "tick": 2880,
-      "pitch": 55,
-      "duration": 48
-    },
-    {
-      "bar": 16,
-      "tick": 2976,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 19,
-      "tick": 3456,
-      "pitch": 55,
-      "duration": 48
-    },
-    {
-      "bar": 19,
-      "tick": 3552,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 37,
-      "tick": 6912,
-      "pitch": 55,
-      "duration": 84
-    },
-    {
-      "bar": 37,
-      "tick": 7008,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 49,
-      "tick": 9216,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 49,
-      "tick": 9312,
-      "pitch": 60,
-      "duration": 48
-    },
-    {
-      "bar": 57,
-      "tick": 10752,
-      "pitch": 72,
-      "duration": 48
-    },
-    {
-      "bar": 96,
-      "tick": 18240,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 96,
-      "tick": 18336,
-      "pitch": 60,
-      "duration": 48
-    },
-    {
-      "bar": 104,
-      "tick": 19776,
-      "pitch": 72,
-      "duration": 48
-    },
-    {
-      "bar": 145,
-      "tick": 27648,
-      "pitch": 55,
-      "duration": 48
-    },
-    {
-      "bar": 145,
-      "tick": 27744,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 158,
-      "tick": 30144,
-      "pitch": 60,
-      "duration": 72
-    },
-    {
-      "bar": 158,
-      "tick": 30240,
-      "pitch": 60,
-      "duration": 48
-    },
-    {
-      "bar": 180,
-      "tick": 34368,
-      "pitch": 60,
-      "duration": 84
-    },
-    {
-      "bar": 180,
-      "tick": 34464,
-      "pitch": 60,
-      "duration": 48
-    },
-    {
-      "bar": 188,
-      "tick": 35904,
-      "pitch": 72,
-      "duration": 48
-    }
-  ],
   "conflicting_accompaniment_attacks_removed": {
-    "Filigree": 12,
-    "Bass": 1,
-    "Inner voice": 52
+    "Melody harmony": 1,
+    "Filigree": 59,
+    "Bass": 7,
+    "Inner voice": 134
   },
   "dynamics": {
-    "mp_to_mf": 2284,
+    "mp_to_mf": 3098,
     "above_mf": 14,
     "below_mp": 12
   },
   "instrument": "Piano in 162 Purgatory Creek edition, approved continuous blends; inherited v5 boundary fix and trigger probes",
   "original_A1_and_accepted_X_unchanged": true,
-  "listening_status": "Composer requested brighter piano march character; first X1 render pending composer audition."
+  "listening_status": "Revised from composer feedback: hybrid later repetitions, fuller/brighter melody, slower third return; pending audition.",
+  "current_revision": "hybrid-v2",
+  "prior_march_v1_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f",
+  "melody_harmony_notes": 809,
+  "metal_riff_bars": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190
+  ],
+  "hand_reach_edits": 36
 }

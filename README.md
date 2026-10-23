@@ -156,8 +156,8 @@ describes the form and the Scarlet Scarf interlude. Rendered audio, private
 sample libraries, tool installations and scratch workspaces remain ignored;
 the repository contains the editable sources and reproducibility records.
 
-[BBY A1 X1 — Marcia luminosa](compose/bby_a1_x1/README.md) is the new brighter
-solo-piano march variation: firmer bass beats and chord responses, a more
-forward tempo, and selective octave reinforcement while preserving X's
-complete singing line and lyrical Scarlet Scarf contrast. It is a separate
-edition pending composer audition.
+[BBY A1 X1 — Marcia ibrida](compose/bby_a1_x1/README.md) now combines a
+piano march with metal-inspired gallops and syncopated open-fifth riffs in
+later repetitions. Fuller chordal melody and octave reinforcement retain X's
+complete singing line; the third return around 3:40 is broader at 152 BPM.
+The lyrical Scarlet Scarf contrast remains. Hybrid v2 awaits composer audition.

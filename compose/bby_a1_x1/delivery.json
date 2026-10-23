@@ -1,78 +1,79 @@
 {
-  "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-march-v1.mp3",
-  "mp3_sha256": "0eddb1ce1b5c8ef8ac945b041978dccc43a537ff01e0f423c2276b6fa5c1a0b4",
-  "duration_seconds": 312.5330416666667,
-  "integrated_lufs": -16.1,
+  "revision": "hybrid-v2",
+  "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.mp3",
+  "mp3_sha256": "3994bf5c324f718c9f87b3530334a61fed2b6dfa6b268cb3649e377cf9e4985a",
+  "duration_seconds": 320.97052083333335,
+  "integrated_lufs": -16.3,
   "true_peak_dbfs": -1.0,
   "mp3_bitrate": 320000,
   "full_render_sample_trigger_checks": {
-    "sfz_sha256": "6133c03c1cabe318800652c9f3118f8c42bf2e20b6e79fc714c107f9b993acb4",
+    "sfz_sha256": "ca8a0760e5cf8bd485187de71d071a5cc071dcec42565a5b21eef2b7c210772f",
     "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
     "all_127_velocity_boundaries_pass": true,
-    "main_pairs_tested": 757,
+    "main_pairs_tested": 837,
     "missing_or_duplicate_main_attacks": 0,
     "wrong_sample_zones": 0,
     "resonance_removed_for_probe": true,
     "probe_frames": 5120,
     "sample_rate": 48000,
-    "minimum_attack_peak": 0.01622341014444828,
+    "minimum_attack_peak": 0.016773900017142296,
     "scope": "Actual sfizz triggering and finite nonzero attack output; not a listening review"
   },
   "comparison": {
-    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-then-x1-march-comparison.mp3",
-    "sha256": "9f7fa3400b2ba9b7ede66f4c707683f07d7396dcb627c0f15887ca58ba932219",
+    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-v1-v2-hybrid-comparison.mp3",
+    "sha256": "dd4a8d754ce7afd7ae82fed9e12e9495fee9fc0faa4a32ff2ca61092af28ca73",
     "chapters": [
       {
-        "start_seconds": 0,
-        "passage": "First march",
+        "start_seconds": 0.0,
+        "passage": "Second repetition: gallop and octave melody",
         "bars": [
-          28,
-          36
+          75,
+          78
         ],
-        "gain_db": -0.9895597783849874,
-        "edition": "bby_a1_x",
-        "source_start_seconds": 51.587727,
-        "source_end_seconds": 64.7723895
+        "gain_db": -0.174565506273177,
+        "version": "march-v1",
+        "source_start_seconds": 111.15626899999998,
+        "source_end_seconds": 116.61081299999998
       },
       {
-        "start_seconds": 14.184666666666667,
-        "passage": "First march",
+        "start_seconds": 6.454541666666667,
+        "passage": "Second repetition: gallop and octave melody",
         "bars": [
-          28,
-          36
+          75,
+          78
         ],
         "gain_db": 0.0,
-        "edition": "bby_a1_x1",
-        "source_start_seconds": 46.398184,
-        "source_end_seconds": 58.403918999999995
+        "version": "hybrid-v2",
+        "source_start_seconds": 111.15626899999998,
+        "source_end_seconds": 116.61081299999998
       },
       {
-        "start_seconds": 27.190395833333334,
-        "passage": "Final moving-bass return",
+        "start_seconds": 12.909083333333333,
+        "passage": "Third return: fuller melody and slower hybrid riff",
         "bars": [
-          180,
-          187
+          145,
+          150
         ],
-        "gain_db": -0.5044148247985206,
-        "edition": "bby_a1_x",
-        "source_start_seconds": 288.9630655,
-        "source_end_seconds": 300.62862649999994
+        "gain_db": -0.4368622226658281,
+        "version": "march-v1",
+        "source_start_seconds": 217.95590249999998,
+        "source_end_seconds": 225.95589449999997
       },
       {
-        "start_seconds": 39.855958333333334,
-        "passage": "Final moving-bass return",
+        "start_seconds": 21.909083333333335,
+        "passage": "Third return: fuller melody and slower hybrid riff",
         "bars": [
-          180,
-          187
+          145,
+          150
         ],
         "gain_db": 0.0,
-        "edition": "bby_a1_x1",
-        "source_start_seconds": 265.9120145,
-        "source_end_seconds": 276.58441750000003
+        "version": "hybrid-v2",
+        "source_start_seconds": 218.55455849999998,
+        "source_end_seconds": 228.02822249999997
       }
     ],
-    "method": "Same bars, natural tempi; constant RMS matching within each pair, 10 ms boundary fades, 1 second gaps; no compression"
+    "method": "Constant RMS matching within each pair, natural tempi, 10 ms boundary fades, one second gaps, no compression"
   },
-  "listening_status": "First X1 delivery pending composer audition; original A1 and accepted X preserved",
-  "prior_progress_pushed_commit": "f8cb401500ce17dba6206e9a0601612e281f72d3"
+  "listening_status": "Composer requested hybrid rhythms, fuller/brighter melody and a slower third return; hybrid v2 pending audition",
+  "previous_revision_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f"
 }
