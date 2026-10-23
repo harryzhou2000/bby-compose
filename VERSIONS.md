@@ -56,6 +56,10 @@ sha256sum -c bby-a1-x1-hybrid-v5.sha256
 
 [Machine-readable index](releases/index.json), [X manifest](releases/bby-a1-x-continuous-v8.json), [X1 manifest](releases/bby-a1-x1-hybrid-v5.json).
 
+[Remote verification record](releases/bby-a1-x-v8-x1-v5.verification.json): all
+12 uploaded asset SHA-256 digests and byte counts match the local originals,
+and all nine edition tags point to the expected render-producing commits.
+
 The full repository at each edition tag contains the shared render code. Rerendering requires the documented local LMMS/sfizz setup and privately obtained Piano in 162 recordings; those recordings and local tool binaries are not release assets.
 
 ## Version policy

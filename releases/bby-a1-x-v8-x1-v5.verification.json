@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-23T11:09:18.579956+00:00",
+  "release_url": "https://github.com/harryzhou2000/bby-compose/releases/tag/bby-a1-x-v8-x1-v5",
+  "release_id": 421746086,
+  "release_tag": "bby-a1-x-v8-x1-v5",
+  "release_snapshot_commit": "c7662070bc61a32fefe110227fdc29ca15d1f15d",
+  "published": true,
+  "github_immutable_flag": false,
+  "method": "Compared every GitHub API asset SHA-256 digest and byte count with the prepared local asset; verified peeled annotated-tag commits from the remote.",
+  "asset_count": 12,
+  "all_asset_digests_match": true,
+  "assets": [
+    {
+      "name": "bby_a1_x-continuous-v8.mp3",
+      "asset_id": 668869904,
+      "bytes": 13835694,
+      "github_sha256": "485c19f49aa3066bfcbfbbd0c36bdae1477f342c17920ad08d2b97ba95b5caa6",
+      "local_sha256": "485c19f49aa3066bfcbfbbd0c36bdae1477f342c17920ad08d2b97ba95b5caa6",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-continuous-v8.mp3"
+    },
+    {
+      "name": "bby_a1_x-continuous-v8.wav",
+      "asset_id": 668869896,
+      "bytes": 99600398,
+      "github_sha256": "91317eb4688fb11780dc208b7ef3b6825c23aa2d7b3801c78b66d121456f2f5d",
+      "local_sha256": "91317eb4688fb11780dc208b7ef3b6825c23aa2d7b3801c78b66d121456f2f5d",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-continuous-v8.wav"
+    },
+    {
+      "name": "bby_a1_x-v7-v8-interwoven-comparison.mp3",
+      "asset_id": 668869894,
+      "bytes": 1215404,
+      "github_sha256": "7184b1db54197c8b476ecfa78f67e9b14f39c67c5fa6927463a081911a9de7f5",
+      "local_sha256": "7184b1db54197c8b476ecfa78f67e9b14f39c67c5fa6927463a081911a9de7f5",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-v7-v8-interwoven-comparison.mp3"
+    },
+    {
+      "name": "bby-a1-x-continuous-v8-score-and-reports.zip",
+      "asset_id": 668869876,
+      "bytes": 57272,
+      "github_sha256": "fdf1a3eaa226cd8cb12b349c70acabc76118594f122d1ebeb89ac26f47b2f5a8",
+      "local_sha256": "fdf1a3eaa226cd8cb12b349c70acabc76118594f122d1ebeb89ac26f47b2f5a8",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x-continuous-v8-score-and-reports.zip"
+    },
+    {
+      "name": "bby-a1-x-continuous-v8.json",
+      "asset_id": 668869895,
+      "bytes": 4200,
+      "github_sha256": "3115211f28e9fcb3d9aa2acceacb692a4a419b1272d3e4ae1b7d6c9688443bd1",
+      "local_sha256": "3115211f28e9fcb3d9aa2acceacb692a4a419b1272d3e4ae1b7d6c9688443bd1",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x-continuous-v8.json"
+    },
+    {
+      "name": "bby-a1-x-continuous-v8.sha256",
+      "asset_id": 668870014,
+      "bytes": 498,
+      "github_sha256": "c82b457be1b9ba7d0f68e452db3626dbfa6fc4c8e19dd644d577bd98dc3e2349",
+      "local_sha256": "c82b457be1b9ba7d0f68e452db3626dbfa6fc4c8e19dd644d577bd98dc3e2349",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x-continuous-v8.sha256"
+    },
+    {
+      "name": "bby_a1_x1-hybrid-v5.mp3",
+      "asset_id": 668870013,
+      "bytes": 13267371,
+      "github_sha256": "8140dbcf270678c871769a95d828e733090602bc53de15b1d2e1a6091600d174",
+      "local_sha256": "8140dbcf270678c871769a95d828e733090602bc53de15b1d2e1a6091600d174",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.mp3"
+    },
+    {
+      "name": "bby_a1_x1-hybrid-v5.wav",
+      "asset_id": 668870033,
+      "bytes": 95507606,
+      "github_sha256": "b0ab96b815d5f174617234c73597046448b454a0032b835804d30e5f605569d9",
+      "local_sha256": "b0ab96b815d5f174617234c73597046448b454a0032b835804d30e5f605569d9",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.wav"
+    },
+    {
+      "name": "bby_a1_x1-v4-v5-interwoven-comparison.mp3",
+      "asset_id": 668870114,
+      "bytes": 1256684,
+      "github_sha256": "3721efb45013f5493692c7a77c3071a349a466c0683f87c75c9b6960dc0eb9aa",
+      "local_sha256": "3721efb45013f5493692c7a77c3071a349a466c0683f87c75c9b6960dc0eb9aa",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-v4-v5-interwoven-comparison.mp3"
+    },
+    {
+      "name": "bby-a1-x1-hybrid-v5-score-and-reports.zip",
+      "asset_id": 668870122,
+      "bytes": 70309,
+      "github_sha256": "c08ca0346442646e9b620e4ff4efc27a1f6551ea9bcab728fc96d05560584b12",
+      "local_sha256": "c08ca0346442646e9b620e4ff4efc27a1f6551ea9bcab728fc96d05560584b12",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x1-hybrid-v5-score-and-reports.zip"
+    },
+    {
+      "name": "bby-a1-x1-hybrid-v5.json",
+      "asset_id": 668870271,
+      "bytes": 4199,
+      "github_sha256": "d97c05c737e26e813ff4d367e0e1dc46b6b11273827de174191da5a5d963b2c6",
+      "local_sha256": "d97c05c737e26e813ff4d367e0e1dc46b6b11273827de174191da5a5d963b2c6",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x1-hybrid-v5.json"
+    },
+    {
+      "name": "bby-a1-x1-hybrid-v5.sha256",
+      "asset_id": 668870289,
+      "bytes": 487,
+      "github_sha256": "02eeb9eab04f5a9d7ff9f466587b998d0f8620227d2b9eec1fa6894840009277",
+      "local_sha256": "02eeb9eab04f5a9d7ff9f466587b998d0f8620227d2b9eec1fa6894840009277",
+      "match": true,
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x1-hybrid-v5.sha256"
+    }
+  ],
+  "source_checkpoints": [
+    {
+      "tag": "bby-a1-x-continuous-v5",
+      "verified_remote_commit": "f8cb401500ce17dba6206e9a0601612e281f72d3"
+    },
+    {
+      "tag": "bby-a1-x-continuous-v6",
+      "verified_remote_commit": "4d58e36d839c1d147e56a126a1f14b8db460fd62"
+    },
+    {
+      "tag": "bby-a1-x-continuous-v7",
+      "verified_remote_commit": "b5ce523ccd0b93d441111e1f1adef88d601a3b94"
+    },
+    {
+      "tag": "bby-a1-x-continuous-v8",
+      "verified_remote_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7"
+    },
+    {
+      "tag": "bby-a1-x1-march-v1",
+      "verified_remote_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f"
+    },
+    {
+      "tag": "bby-a1-x1-hybrid-v2",
+      "verified_remote_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd"
+    },
+    {
+      "tag": "bby-a1-x1-hybrid-v3",
+      "verified_remote_commit": "4d58e36d839c1d147e56a126a1f14b8db460fd62"
+    },
+    {
+      "tag": "bby-a1-x1-hybrid-v4",
+      "verified_remote_commit": "b5ce523ccd0b93d441111e1f1adef88d601a3b94"
+    },
+    {
+      "tag": "bby-a1-x1-hybrid-v5",
+      "verified_remote_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7"
+    }
+  ]
+}
