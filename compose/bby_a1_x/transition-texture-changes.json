@@ -1,0 +1,357 @@
+{
+  "revision": "continuous-v6",
+  "gesture": "Bass-chord accompaniment with delayed inner-chord entry",
+  "changes": [
+    {
+      "bars": [
+        19
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        20
+      ],
+      "style": "quiet broken inner chord"
+    },
+    {
+      "bars": [
+        21
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        22
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        23
+      ],
+      "style": "quiet broken inner chord"
+    },
+    {
+      "bars": [
+        24
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        61
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        62
+      ],
+      "style": "quiet broken inner chord"
+    },
+    {
+      "bars": [
+        85
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        86
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        88
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        89
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        91
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        92
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        94
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        95
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        108
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        109
+      ],
+      "style": "quiet broken inner chord"
+    },
+    {
+      "bars": [
+        110
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        112
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        113
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        114
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        115
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        116
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        117
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        119
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        120
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        121
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        122
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        123
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        124
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        166
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        167
+      ],
+      "style": "quiet broken inner chord"
+    },
+    {
+      "bars": [
+        192
+      ],
+      "style": "support arrives with the phrase"
+    },
+    {
+      "bars": [
+        193
+      ],
+      "style": "quiet broken inner chord"
+    }
+  ],
+  "connected_transition_tails": [
+    {
+      "bars": [
+        25,
+        27
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        72,
+        74
+      ],
+      "guide_pitches": [
+        54,
+        53,
+        51
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        154,
+        156
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    }
+  ],
+  "collision_release_edits": [
+    {
+      "part": "Inner voice",
+      "tick": 31920,
+      "pitch": 59,
+      "before": 108,
+      "after": 48
+    }
+  ],
+  "hand_revoices": [
+    {
+      "tick": 4032,
+      "before": 56,
+      "after": 44
+    },
+    {
+      "tick": 4416,
+      "before": 58,
+      "after": 46
+    },
+    {
+      "tick": 22080,
+      "before": 56,
+      "after": 44
+    },
+    {
+      "tick": 31680,
+      "before": 59,
+      "after": 47
+    }
+  ],
+  "sustained_halfbeat_inner_entries_before": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    61,
+    62,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    157,
+    166,
+    167,
+    191,
+    192,
+    193
+  ],
+  "sustained_halfbeat_inner_entries_after": [
+    16,
+    17,
+    18,
+    84,
+    87,
+    90,
+    93,
+    111,
+    118,
+    191
+  ],
+  "melody_pitch_onset_duration_preserved": 439,
+  "tempo_unchanged": true,
+  "prelude_all_note_events_and_touch_preserved": true
+}

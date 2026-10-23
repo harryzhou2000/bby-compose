@@ -17,7 +17,7 @@ from bby_compose.production import sha256
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'instruments/piano-in-162/sfz-custom'
-DESTINATION = ROOT / 'build/instruments/bby_a1_x-continuous-v5'
+DESTINATION = ROOT / 'build/instruments/bby_a1_x-continuous-v6'
 LAYERS = ['pianissimo', 'piano', 'mezzopiano', 'mezzoforte', 'forte']
 # The broad central range is exclusively mp--mf. Higher velocities retain mf
 # until 78; only the final crest reaches a small amount of the forte recording.
@@ -101,7 +101,7 @@ def build_profile(events):
             worst_bound = max(worst_bound, max(np.max(np.abs(a)), np.max(np.abs(b)))/minimum_rms_ratio)
         banks[key] = arrays, target
     common = min(1., 10**(-3/20)/worst_bound)
-    lines = ['// X v5: full-length derived attacks; source recordings unchanged.',
+    lines = ['// X v6: full-length derived attacks; source recordings unchanged.',
              '// Generated for the compiled score; no sustain-pedal controller support.',
              '<global> amp_veltrack=50 ampeg_release=0.65',
              '<group> locc64=0 hicc64=63']

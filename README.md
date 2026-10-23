@@ -143,9 +143,10 @@ in [compose/space-battleship-yamato](compose/space-battleship-yamato/README.md).
 ## Refined A1 X edition
 
 [BBY A1 X](compose/bby_a1_x/README.md) is the accepted, more delicate piano
-variation. On 2026-10-23 the composer confirmed that it preserves most of the
-original intentions and is a better version. Its continuous-v5 render restores
-main attacks lost at exact velocity boundaries. The LilyPond score, performance
+variation. On 2026-10-23 the composer confirmed that continuous v5 preserves most
+of the original intentions and is a better version. Continuous v6 carries the
+composer's subsequent request for connected D–B♭–C transitions and less repeated
+bass-then-chord accompaniment. The v5 missing-attack fix remains. The LilyPond score, performance
 sidecar, render scripts, sample-trigger checks, and revision reports are saved
 in `compose/bby_a1_x/`.
 
@@ -157,7 +158,9 @@ sample libraries, tool installations and scratch workspaces remain ignored;
 the repository contains the editable sources and reproducibility records.
 
 [BBY A1 X1 — Marcia ibrida](compose/bby_a1_x1/README.md) now combines a
-piano march with metal-inspired gallops and syncopated open-fifth riffs in
+piano march with metal-inspired syncopation and open-fifth riffs in
 later repetitions. Fuller chordal melody and octave reinforcement retain X's
 complete singing line; the third return around 3:40 is broader at 152 BPM.
-The lyrical Scarlet Scarf contrast remains. Hybrid v2 awaits composer audition.
+Hybrid v3 restores X's lower flowing prelude, emphasizes the recurring E-flat
+arrival and Scarlet Scarf melody, broadens the bass articulation, and shares
+X's connected transition phrasing. Both new renders await composer audition.

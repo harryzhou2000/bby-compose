@@ -2,7 +2,8 @@
 
 Recorded 2026-10-23. After receiving the continuous-v5 correction, the composer
 confirmed that the changes preserve most of their intentions and that
-`bby_a1_x` is a better version. Preserve this accepted edition.
+`bby_a1_x` is a better version. Preserve this accepted edition as a checkpoint;
+later composer-requested changes may become new numbered renders.
 
 The next edition, `bby_a1_x1`, should be brighter and more rhythmically active,
 closer to the original A1's marching character. The composer explicitly chose
@@ -22,3 +23,26 @@ chords and structures, and a slower third repetition around 3:40. Keep piano.
 Hybrid v2 translates that into gallops and syncopated fifths, voiced melody
 chords/octaves, and a 180-to-152 BPM reduction at bar 145. This revision is
 not yet listening-approved.
+
+## Flow, melody and transition feedback
+
+The composer subsequently requested X1's accepted-X prelude tune and flow,
+stronger E-flat arrivals in the G–C / E-flat–D–B-flat–C response, clearer main
+notes in Scarlet Scarf, and less harsh, clipped bass beats while retaining a
+thick background. Hybrid v3 restores the lower prelude figure, broadens bass
+holds and eighth-note riffs, and projects the melody above quieter support.
+The 152/156 BPM third-return tempi remain.
+
+The composer identified the repeated gesture near X's 0:50 as the **bass note
+followed by a delayed chord**, not the chord progression. They allow the gesture
+but want less repetition in **both X and X1**. They also clarified that the long
+D–B-flat–C tails are transitions and should be fluent and consistent. Continuous
+v6 and hybrid v3 use a shared F-sharp–F–E-flat guide line through D major,
+B-flat major and C minor at bars 25–27, 72–74 and 154–156. Chords now enter
+with the melody and sustain; X1's bass relaxes into half-note support through
+these tails. The original prelude, melody notes, harmony and tempo remain
+recognizable. Repeated delayed/offbeat replies elsewhere are used selectively.
+
+These revisions await composer audition. Accepted continuous v5 and X1 hybrid
+v2 remain recoverable at commit `09c7c1594e27e87c0eec986fdcc2285839a315cd`;
+their existing audio files are retained locally.

@@ -1,79 +1,195 @@
 {
-  "revision": "hybrid-v2",
-  "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.mp3",
-  "mp3_sha256": "3994bf5c324f718c9f87b3530334a61fed2b6dfa6b268cb3649e377cf9e4985a",
-  "duration_seconds": 320.97052083333335,
-  "integrated_lufs": -16.3,
+  "revision": "hybrid-v3",
+  "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.mp3",
+  "mp3_sha256": "5258faf939925780ec9c5900aaf63fbaa75c09c5df0dd47859d353f05f58f09e",
+  "duration_seconds": 320.97045833333334,
+  "mp3_container_duration_seconds": 320.970458,
+  "integrated_lufs": -16.7,
   "true_peak_dbfs": -1.0,
   "mp3_bitrate": 320000,
   "full_render_sample_trigger_checks": {
-    "sfz_sha256": "ca8a0760e5cf8bd485187de71d071a5cc071dcec42565a5b21eef2b7c210772f",
+    "sfz_sha256": "5126b224abadca25436a6591a8669fdbd8cec8873705b1e47ade31d2e7f41535",
     "sfizz_binary_sha256": "9ff7cdb2057f3806de1a51d8977c03e65ab44c23d50ea6d37463444221cbcad5",
     "all_127_velocity_boundaries_pass": true,
-    "main_pairs_tested": 837,
+    "main_pairs_tested": 797,
     "missing_or_duplicate_main_attacks": 0,
     "wrong_sample_zones": 0,
     "resonance_removed_for_probe": true,
     "probe_frames": 5120,
     "sample_rate": 48000,
-    "minimum_attack_peak": 0.016773900017142296,
+    "minimum_attack_peak": 0.015348208136856556,
     "scope": "Actual sfizz triggering and finite nonzero attack output; not a listening review"
   },
-  "comparison": {
-    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-v1-v2-hybrid-comparison.mp3",
-    "sha256": "dd4a8d754ce7afd7ae82fed9e12e9495fee9fc0faa4a32ff2ca61092af28ca73",
+  "transition_comparison": {
+    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1-x-and-x1-transition-comparison.mp3",
+    "sha256": "71d34cde45c43989171330571b90a2dec7d28efa710b4f7783ed4087df52dbec",
     "chapters": [
       {
         "start_seconds": 0.0,
-        "passage": "Second repetition: gallop and octave melody",
+        "passage": "X first D-Bb-C transition and march entry",
         "bars": [
-          75,
-          78
+          24,
+          28
         ],
-        "gain_db": -0.174565506273177,
-        "version": "march-v1",
-        "source_start_seconds": 111.15626899999998,
-        "source_end_seconds": 116.61081299999998
+        "gain_db": -0.38327559197702593,
+        "version": "X continuous v5",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-continuous-v5.wav",
+        "source_start_seconds": 45.4184315,
+        "source_end_seconds": 53.051139
       },
       {
-        "start_seconds": 6.454541666666667,
-        "passage": "Second repetition: gallop and octave melody",
+        "start_seconds": 8.632708333333333,
+        "passage": "X first D-Bb-C transition and march entry",
         "bars": [
-          75,
-          78
+          24,
+          28
         ],
         "gain_db": 0.0,
-        "version": "hybrid-v2",
-        "source_start_seconds": 111.15626899999998,
-        "source_end_seconds": 116.61081299999998
+        "version": "X continuous v6",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x-continuous-v6.wav",
+        "source_start_seconds": 45.4184315,
+        "source_end_seconds": 53.051139
       },
       {
-        "start_seconds": 12.909083333333333,
-        "passage": "Third return: fuller melody and slower hybrid riff",
+        "start_seconds": 17.265416666666667,
+        "passage": "X1 first D-Bb-C transition and march entry",
         "bars": [
-          145,
-          150
+          24,
+          28
         ],
-        "gain_db": -0.4368622226658281,
-        "version": "march-v1",
-        "source_start_seconds": 217.95590249999998,
-        "source_end_seconds": 225.95589449999997
+        "gain_db": -1.6981470265636092,
+        "version": "X1 hybrid v2",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.wav",
+        "source_start_seconds": 40.810488,
+        "source_end_seconds": 47.731516
       },
       {
-        "start_seconds": 21.909083333333335,
-        "passage": "Third return: fuller melody and slower hybrid riff",
+        "start_seconds": 25.1864375,
+        "passage": "X1 first D-Bb-C transition and march entry",
         "bars": [
-          145,
-          150
+          24,
+          28
         ],
         "gain_db": 0.0,
-        "version": "hybrid-v2",
-        "source_start_seconds": 218.55455849999998,
-        "source_end_seconds": 228.02822249999997
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 40.810488,
+        "source_end_seconds": 47.731516
       }
     ],
-    "method": "Constant RMS matching within each pair, natural tempi, 10 ms boundary fades, one second gaps, no compression"
+    "method": "Constant RMS matching within each pair, original tempi, 10 ms boundary fades, one second gaps, no compression"
   },
-  "listening_status": "Composer requested hybrid rhythms, fuller/brighter melody and a slower third return; hybrid v2 pending audition",
-  "previous_revision_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f"
+  "listening_status": "Composer-requested revision, pending audition",
+  "previous_revision_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd",
+  "phrasing_comparison": {
+    "mp3": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-v2-v3-phrasing-comparison.mp3",
+    "sha256": "292d2fa4bbe522433b28b0c7cd96c2e62975c397a1c36478403da67183c07c5c",
+    "chapters": [
+      {
+        "start_seconds": 0.0,
+        "passage": "Prelude",
+        "bars": [
+          1,
+          7
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v2",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.wav",
+        "source_start_seconds": 0.0,
+        "source_end_seconds": 13.74192
+      },
+      {
+        "start_seconds": 14.741916666666667,
+        "passage": "Prelude",
+        "bars": [
+          1,
+          7
+        ],
+        "gain_db": -0.263707472462472,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 0.0,
+        "source_end_seconds": 13.74192
+      },
+      {
+        "start_seconds": 29.483833333333333,
+        "passage": "Broader bass riff",
+        "bars": [
+          75,
+          78
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v2",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.wav",
+        "source_start_seconds": 111.15626899999998,
+        "source_end_seconds": 116.61081299999998
+      },
+      {
+        "start_seconds": 35.938375,
+        "passage": "Broader bass riff",
+        "bars": [
+          75,
+          78
+        ],
+        "gain_db": -0.38067573849778447,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 111.15626899999998,
+        "source_end_seconds": 116.61081299999998
+      },
+      {
+        "start_seconds": 42.392916666666665,
+        "passage": "E-flat phrase arrival",
+        "bars": [
+          87,
+          90
+        ],
+        "gain_db": -0.6239641308045065,
+        "version": "X1 hybrid v2",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.wav",
+        "source_start_seconds": 127.62105299999997,
+        "source_end_seconds": 133.20244499999998
+      },
+      {
+        "start_seconds": 48.974312499999996,
+        "passage": "E-flat phrase arrival",
+        "bars": [
+          87,
+          90
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 127.62105299999997,
+        "source_end_seconds": 133.20244499999998
+      },
+      {
+        "start_seconds": 55.55570833333333,
+        "passage": "Scarlet Scarf main line",
+        "bars": [
+          111,
+          115
+        ],
+        "gain_db": -0.41623806098260024,
+        "version": "X1 hybrid v2",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v2.wav",
+        "source_start_seconds": 161.29376099999996,
+        "source_end_seconds": 171.47216149999997
+      },
+      {
+        "start_seconds": 66.73410416666667,
+        "passage": "Scarlet Scarf main line",
+        "bars": [
+          111,
+          115
+        ],
+        "gain_db": 0.0,
+        "version": "X1 hybrid v3",
+        "source": "/mnt/ssd-SATARAID5/harry/projects/bby-compose/build/audio/bby_a1_x1-hybrid-v3.wav",
+        "source_start_seconds": 161.29376099999996,
+        "source_end_seconds": 171.47216149999997
+      }
+    ],
+    "method": "Constant RMS matching within each pair, original tempi, 10 ms boundary fades, one second gaps, no compression"
+  }
 }

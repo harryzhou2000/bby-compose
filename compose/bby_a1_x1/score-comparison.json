@@ -1,318 +1,105 @@
 {
-  "score_sha256": "ad3e42528d4051c6a58a7a7d73763973732f9897f665a1192ed95e51b935137b",
-  "performance_sha256": "bf2442e196f25e6fe8a0b823b82f5ca91d127d828dc145532c7149c335d6a365",
-  "previous_revision": "march-v1",
-  "revision": "hybrid-v2",
-  "notes": 3124,
+  "revision": "hybrid-v3",
+  "score_sha256": "b1270506cdfe215e82b1e7b82f14d27d5d62ec9aa3cbc9e6cecd658a8e2a2826",
+  "performance_sha256": "44548e4558f56cd56ac7a0fc8933c41611b57e0ab1ad0a4c16311e75ced1cf60",
+  "notes": 2830,
   "melody_notes_preserved": 439,
   "melody_pitch_onset_duration_multiset_identical": true,
-  "coda_note_identities_preserved": true,
-  "transition_and_third_return_melodic_runs_preserved": 93,
-  "new_melody_harmony_notes": 809,
-  "harmony_types": {
-    "close chord tone": 571,
-    "inner chord response": 13,
-    "lower octave": 86,
-    "upper octave": 85,
-    "tenor chord tone": 54
-  },
+  "tempo_unchanged": true,
   "exact_compiled_note_velocity_multiset_match": true,
   "duplicate_simultaneous_keys": 0,
   "overlapping_same_key_notes": 0,
-  "simultaneous_attacks_fit_two_hands_within_octave": true,
+  "coda_note_events_and_touch_preserved": true,
+  "short_melodic_run_notes_preserved": 47,
+  "simultaneous_attack_span_exceptions": [],
   "maximum_simultaneous_attacks": 7,
-  "maximum_octave_hand_span": 12,
-  "hand_reach_limit": "Simultaneous attack screen only; not a complete fingering or sustained-hand-span proof",
-  "mp_mf_notes": 3098,
-  "mp_mf_fraction": 0.9916773367477593,
-  "outside_mp_mf_notes": [
+  "reach_screen_limit": "Simultaneous attacks split into two hands of at most five notes, each within an octave; not a complete sustained-hand or fingering proof.",
+  "mp_mf_notes": 2804,
+  "outside_mp_mf_notes": 26,
+  "mp_mf_fraction": 0.9908127208480565,
+  "connected_transition_tails": [
     {
-      "part": "Cantabile",
-      "bar": 183,
-      "pitch": 74,
-      "velocity": 79
+      "bars": [
+        25,
+        27
+      ],
+      "start_seconds": 42.205836,
+      "guide": "F#-F-Eb",
+      "guide_hold_beats": 3.75
     },
     {
-      "part": "Cantabile",
-      "bar": 184,
-      "pitch": 72,
-      "velocity": 82
+      "bars": [
+        72,
+        74
+      ],
+      "start_seconds": 106.86395099999997,
+      "guide": "F#-F-Eb",
+      "guide_hold_beats": 3.75
     },
     {
-      "part": "Cantabile",
-      "bar": 184,
-      "pitch": 75,
-      "velocity": 80
-    },
-    {
-      "part": "Cantabile",
-      "bar": 185,
-      "pitch": 74,
-      "velocity": 84
-    },
-    {
-      "part": "Cantabile",
-      "bar": 185,
-      "pitch": 70,
-      "velocity": 81
-    },
-    {
-      "part": "Cantabile",
-      "bar": 186,
-      "pitch": 75,
-      "velocity": 87
-    },
-    {
-      "part": "Cantabile",
-      "bar": 186,
-      "pitch": 80,
-      "velocity": 83
-    },
-    {
-      "part": "Cantabile",
-      "bar": 187,
-      "pitch": 79,
-      "velocity": 87
-    },
-    {
-      "part": "Cantabile",
-      "bar": 188,
-      "pitch": 84,
-      "velocity": 85
-    },
-    {
-      "part": "Cantabile",
-      "bar": 188,
-      "pitch": 84,
-      "velocity": 82
-    },
-    {
-      "part": "Cantabile",
-      "bar": 188,
-      "pitch": 86,
-      "velocity": 80
-    },
-    {
-      "part": "Cantabile",
-      "bar": 189,
-      "pitch": 84,
-      "velocity": 84
-    },
-    {
-      "part": "Cantabile",
-      "bar": 189,
-      "pitch": 79,
-      "velocity": 80
-    },
-    {
-      "part": "Cantabile",
-      "bar": 190,
-      "pitch": 87,
-      "velocity": 85
-    },
-    {
-      "part": "Inner voice",
-      "bar": 199,
-      "pitch": 56,
-      "velocity": 17
-    },
-    {
-      "part": "Inner voice",
-      "bar": 199,
-      "pitch": 60,
-      "velocity": 17
-    },
-    {
-      "part": "Inner voice",
-      "bar": 199,
-      "pitch": 62,
-      "velocity": 17
-    },
-    {
-      "part": "Inner voice",
-      "bar": 200,
-      "pitch": 53,
-      "velocity": 16
-    },
-    {
-      "part": "Inner voice",
-      "bar": 200,
-      "pitch": 59,
-      "velocity": 16
-    },
-    {
-      "part": "Inner voice",
-      "bar": 200,
-      "pitch": 62,
-      "velocity": 16
-    },
-    {
-      "part": "Inner voice",
-      "bar": 201,
-      "pitch": 55,
-      "velocity": 15
-    },
-    {
-      "part": "Inner voice",
-      "bar": 201,
-      "pitch": 62,
-      "velocity": 15
-    },
-    {
-      "part": "Inner voice",
-      "bar": 201,
-      "pitch": 63,
-      "velocity": 15
-    },
-    {
-      "part": "Bass",
-      "bar": 199,
-      "pitch": 41,
-      "velocity": 17
-    },
-    {
-      "part": "Bass",
-      "bar": 200,
-      "pitch": 43,
-      "velocity": 16
-    },
-    {
-      "part": "Bass",
-      "bar": 201,
-      "pitch": 48,
-      "velocity": 15
+      "bars": [
+        154,
+        156
+      ],
+      "start_seconds": 232.7650545,
+      "guide": "F#-F-Eb",
+      "guide_hold_beats": 3.75
     }
   ],
-  "riff_sections": [
-    [
-      75,
-      83
+  "listening_status": "Score and production checks only; revised editions await composer audition.",
+  "prelude": {
+    "melody_notes_retained": 29,
+    "restored_lower_filigree_attacks": 86,
+    "bass_attacks": 15,
+    "bass_hold_beats": 3.75
+  },
+  "eb_motif_accents": [
+    {
+      "bar": 41,
+      "beat": 2.0,
+      "seconds": 64.199372,
+      "velocity": 78
+    },
+    {
+      "bar": 88,
+      "beat": 2.0,
+      "seconds": 129.36523799999998,
+      "velocity": 78
+    },
+    {
+      "bar": 130,
+      "beat": 2.0,
+      "seconds": 197.4671325,
+      "velocity": 78
+    },
+    {
+      "bar": 131,
+      "beat": 4.0,
+      "seconds": 199.6099845,
+      "velocity": 78
+    },
+    {
+      "bar": 172,
+      "beat": 2.0,
+      "seconds": 261.686288,
+      "velocity": 78
+    }
+  ],
+  "scarlet_scarf": {
+    "melody_notes": 32,
+    "before_velocity_range": [
+      51,
+      66
     ],
-    [
-      96,
-      107
-    ],
-    [
-      145,
-      156
-    ],
-    [
-      158,
-      165
-    ],
-    [
-      180,
-      190
+    "after_velocity_range": [
+      66,
+      76
     ]
-  ],
-  "third_return": {
-    "bar": 145,
-    "previous_bpm": 180,
-    "new_bpm": 152,
-    "previous_seconds": 217.95590249999998,
-    "new_seconds": 218.55455849999998
   },
-  "next_march": {
-    "bar": 158,
-    "previous_bpm": 180,
-    "new_bpm": 156
+  "heavy_bass": {
+    "shortest_hold_ticks": 21,
+    "previous_shortest_hold_ticks": 9
   },
-  "sections": [
-    {
-      "bar": 1,
-      "seconds": 0.0,
-      "description": "Prelude: clear daylight, a gentle tread"
-    },
-    {
-      "bar": 16,
-      "seconds": 29.647703999999997,
-      "description": "First call: chordal, clearly projected"
-    },
-    {
-      "bar": 28,
-      "seconds": 46.398184,
-      "description": "March: firm bass, buoyant answers"
-    },
-    {
-      "bar": 37,
-      "seconds": 58.403918999999995,
-      "description": "Chorus: open, flowing above the pulse"
-    },
-    {
-      "bar": 49,
-      "seconds": 74.77356699999999,
-      "description": "First crest: selective octave weight"
-    },
-    {
-      "bar": 63,
-      "seconds": 94.00683899999997,
-      "description": "Second statement: tenor in bright octaves"
-    },
-    {
-      "bar": 75,
-      "seconds": 111.15626899999998,
-      "description": "Metal-inspired gallop: short chugs and open fifths"
-    },
-    {
-      "bar": 84,
-      "seconds": 123.43500899999998,
-      "description": "Chorus: widening colour"
-    },
-    {
-      "bar": 96,
-      "seconds": 140.185489,
-      "description": "Second crest: 3+3+2 accents under chordal song"
-    },
-    {
-      "bar": 111,
-      "seconds": 161.29376099999996,
-      "description": "Scarlet Scarf: warm, singing inner harmony"
-    },
-    {
-      "bar": 125,
-      "seconds": 189.9671505,
-      "description": "The call returns: regain the tread"
-    },
-    {
-      "bar": 139,
-      "seconds": 209.77408649999998,
-      "description": "Transition: light call and response"
-    },
-    {
-      "bar": 145,
-      "seconds": 218.55455849999998,
-      "description": "Third return: broad hybrid riff, 152 BPM"
-    },
-    {
-      "bar": 158,
-      "seconds": 239.55937699999998,
-      "description": "Upper melody: full chords, measured tread"
-    },
-    {
-      "bar": 168,
-      "seconds": 255.311288,
-      "description": "Hand exchange: reinforced tenor and treble ostinato"
-    },
-    {
-      "bar": 180,
-      "seconds": 273.0987065,
-      "description": "Final statement: heavy riff with broad singing chords"
-    },
-    {
-      "bar": 188,
-      "seconds": 284.671724,
-      "description": "Final crest: strongest pulse"
-    },
-    {
-      "bar": 194,
-      "seconds": 294.813544,
-      "description": "Coda: receding warmth"
-    },
-    {
-      "bar": 201,
-      "seconds": 312.786639,
-      "description": "Morendo"
-    }
-  ],
-  "listening_status": "Compositional/routing verification; new full hybrid render pending composer audition"
+  "third_return_bpm": 152,
+  "next_march_bpm": 156
 }

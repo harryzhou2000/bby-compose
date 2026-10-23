@@ -2,63 +2,64 @@
   "title": "BBY A1 X1 \u2014 Marcia ibrida",
   "based_on": "../bby_a1_x/bby_a1_x.ly",
   "source_performance_sha256": "0035c78c497cc26aec1c1f02cf4832656c8c8f2d6031bfe9b5f7850a836d7a24",
-  "intent": "Hybrid march/metal piano, substantially fuller and brighter melody hand, slower third return",
+  "intent": "Original X prelude flow; Eb motif emphasis; human, full-bodied bass support; clearly projected Scarlet Scarf; connected D-Bb-C transitions and fewer repeated offbeat chord answers",
   "bars": 202,
-  "notes": 3124,
+  "notes": 2830,
   "source_x_notes": 1738,
   "melody_notes": 439,
   "melody_pitch_onset_duration_multiset_unchanged": true,
   "parts": [
     {
       "name": "Cantabile",
-      "notes": 439,
       "midi_channels": [
         0,
         1
-      ]
+      ],
+      "notes": 439
     },
     {
       "name": "Melody harmony",
-      "notes": 809,
       "midi_channels": [
         2
-      ]
+      ],
+      "notes": 793
     },
     {
       "name": "Inner voice",
-      "notes": 493,
       "midi_channels": [
         3,
         4,
         5
-      ]
+      ],
+      "notes": 365
     },
     {
       "name": "Bass",
-      "notes": 1035,
       "midi_channels": [
         6
-      ]
+      ],
+      "notes": 866
     },
     {
       "name": "Filigree",
-      "notes": 348,
       "midi_channels": [
-        7
-      ]
+        7,
+        8
+      ],
+      "notes": 367
     }
   ],
   "sections": {
-    "1": "Prelude: clear daylight, a gentle tread",
+    "1": "Prelude: accepted X melody and lower flowing arpeggios",
     "16": "First call: chordal, clearly projected",
     "28": "March: firm bass, buoyant answers",
     "37": "Chorus: open, flowing above the pulse",
     "49": "First crest: selective octave weight",
     "63": "Second statement: tenor in bright octaves",
-    "75": "Metal-inspired gallop: short chugs and open fifths",
+    "75": "Broad syncopated riff, warm bass support",
     "84": "Chorus: widening colour",
     "96": "Second crest: 3+3+2 accents under chordal song",
-    "111": "Scarlet Scarf: warm, singing inner harmony",
+    "111": "Scarlet Scarf: projected melody above restrained inner harmony",
     "125": "The call returns: regain the tread",
     "139": "Transition: light call and response",
     "145": "Third return: broad hybrid riff, 152 BPM",
@@ -304,9 +305,9 @@
     "22": "call",
     "23": "call",
     "24": "call",
-    "25": "call",
-    "26": "call",
-    "27": "call",
+    "25": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "26": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "27": "Connected transition: sustained melodic harmony and broad half-note bass support",
     "28": "march",
     "29": "march",
     "30": "march",
@@ -351,18 +352,18 @@
     "69": "call",
     "70": "call",
     "71": "call",
-    "72": "call",
-    "73": "call",
-    "74": "call",
-    "75": "gallop: eighth plus two sixteenths, answering offbeats",
-    "76": "gallop: eighth plus two sixteenths, answering offbeats",
-    "77": "gallop: eighth plus two sixteenths, answering offbeats",
-    "78": "gallop: eighth plus two sixteenths, answering offbeats",
-    "79": "gallop: eighth plus two sixteenths, answering offbeats",
-    "80": "gallop: eighth plus two sixteenths, answering offbeats",
-    "81": "gallop: eighth plus two sixteenths, answering offbeats",
-    "82": "gallop: eighth plus two sixteenths, answering offbeats",
-    "83": "gallop: eighth plus two sixteenths, answering offbeats",
+    "72": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "73": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "74": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "75": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "76": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "77": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "78": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "79": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "80": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "81": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "82": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "83": "broader syncopated eighth-note riff, open fifths on structural beats",
     "84": "chorus",
     "85": "chorus",
     "86": "chorus",
@@ -375,18 +376,18 @@
     "93": "chorus",
     "94": "chorus",
     "95": "chorus",
-    "96": "3+3+2 accent grouping over eighth-note chugs",
-    "97": "3+3+2 accent grouping over eighth-note chugs",
-    "98": "3+3+2 accent grouping over eighth-note chugs",
-    "99": "3+3+2 accent grouping over eighth-note chugs",
-    "100": "3+3+2 accent grouping over eighth-note chugs",
-    "101": "3+3+2 accent grouping over eighth-note chugs",
-    "102": "3+3+2 accent grouping over eighth-note chugs",
-    "103": "3+3+2 accent grouping over eighth-note chugs",
-    "104": "3+3+2 accent grouping over eighth-note chugs",
-    "105": "3+3+2 accent grouping over eighth-note chugs",
-    "106": "3+3+2 accent grouping over eighth-note chugs",
-    "107": "3+3+2 accent grouping over eighth-note chugs",
+    "96": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "97": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "98": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "99": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "100": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "101": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "102": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "103": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "104": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "105": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "106": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "107": "broader syncopated eighth-note riff, open fifths on structural beats",
     "108": "cadence",
     "109": "cadence",
     "110": "cadence",
@@ -424,27 +425,27 @@
     "142": "bridge",
     "143": "bridge",
     "144": "bridge",
-    "145": "slower hybrid riff: paired gallops and syncopated fifths",
-    "146": "slower hybrid riff: paired gallops and syncopated fifths",
-    "147": "slower hybrid riff: paired gallops and syncopated fifths",
-    "148": "slower hybrid riff: paired gallops and syncopated fifths",
-    "149": "slower hybrid riff: paired gallops and syncopated fifths",
-    "150": "slower hybrid riff: paired gallops and syncopated fifths",
-    "151": "slower hybrid riff: paired gallops and syncopated fifths",
-    "152": "slower hybrid riff: paired gallops and syncopated fifths",
-    "153": "slower hybrid riff: paired gallops and syncopated fifths",
-    "154": "slower hybrid riff: paired gallops and syncopated fifths",
-    "155": "slower hybrid riff: paired gallops and syncopated fifths",
-    "156": "slower hybrid riff: paired gallops and syncopated fifths",
+    "145": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "146": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "147": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "148": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "149": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "150": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "151": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "152": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "153": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "154": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "155": "Connected transition: sustained melodic harmony and broad half-note bass support",
+    "156": "Connected transition: sustained melodic harmony and broad half-note bass support",
     "157": "cadence",
-    "158": "slower hybrid riff: paired gallops and syncopated fifths",
-    "159": "slower hybrid riff: paired gallops and syncopated fifths",
-    "160": "slower hybrid riff: paired gallops and syncopated fifths",
-    "161": "slower hybrid riff: paired gallops and syncopated fifths",
-    "162": "slower hybrid riff: paired gallops and syncopated fifths",
-    "163": "slower hybrid riff: paired gallops and syncopated fifths",
-    "164": "slower hybrid riff: paired gallops and syncopated fifths",
-    "165": "slower hybrid riff: paired gallops and syncopated fifths",
+    "158": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "159": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "160": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "161": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "162": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "163": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "164": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "165": "broader syncopated eighth-note riff, open fifths on structural beats",
     "166": "cadence",
     "167": "cadence",
     "168": "exchange",
@@ -459,17 +460,17 @@
     "177": "exchange",
     "178": "exchange",
     "179": "exchange",
-    "180": "final heavy riff, open fifths against the chordal melody",
-    "181": "final heavy riff, open fifths against the chordal melody",
-    "182": "final heavy riff, open fifths against the chordal melody",
-    "183": "final heavy riff, open fifths against the chordal melody",
-    "184": "final heavy riff, open fifths against the chordal melody",
-    "185": "final heavy riff, open fifths against the chordal melody",
-    "186": "final heavy riff, open fifths against the chordal melody",
-    "187": "final heavy riff, open fifths against the chordal melody",
-    "188": "final heavy riff, open fifths against the chordal melody",
-    "189": "final heavy riff, open fifths against the chordal melody",
-    "190": "final heavy riff, open fifths against the chordal melody",
+    "180": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "181": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "182": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "183": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "184": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "185": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "186": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "187": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "188": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "189": "broader syncopated eighth-note riff, open fifths on structural beats",
+    "190": "broader syncopated eighth-note riff, open fifths on structural beats",
     "191": "cadence",
     "192": "cadence",
     "193": "cadence"
@@ -824,23 +825,16 @@
       ]
     ]
   },
-  "conflicting_accompaniment_attacks_removed": {
-    "Melody harmony": 1,
-    "Filigree": 59,
-    "Bass": 7,
-    "Inner voice": 134
-  },
   "dynamics": {
-    "mp_to_mf": 3098,
+    "mp_to_mf": 2804,
     "above_mf": 14,
     "below_mp": 12
   },
   "instrument": "Piano in 162 Purgatory Creek edition, approved continuous blends; inherited v5 boundary fix and trigger probes",
-  "original_A1_and_accepted_X_unchanged": true,
-  "listening_status": "Revised from composer feedback: hybrid later repetitions, fuller/brighter melody, slower third return; pending audition.",
-  "current_revision": "hybrid-v2",
+  "listening_status": "Hybrid v3 including transition revision, pending composer audition.",
+  "current_revision": "hybrid-v3",
   "prior_march_v1_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f",
-  "melody_harmony_notes": 809,
+  "melody_harmony_notes": 793,
   "metal_riff_bars": [
     75,
     76,
@@ -872,9 +866,6 @@
     151,
     152,
     153,
-    154,
-    155,
-    156,
     158,
     159,
     160,
@@ -895,5 +886,59 @@
     189,
     190
   ],
-  "hand_reach_edits": 36
+  "transition_tails": [
+    {
+      "bars": [
+        25,
+        27
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        72,
+        74
+      ],
+      "guide_pitches": [
+        54,
+        53,
+        51
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        154,
+        156
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    }
+  ],
+  "hybrid_v2_conflicting_accompaniment_attacks_removed": {
+    "Melody harmony": 1,
+    "Filigree": 59,
+    "Bass": 7,
+    "Inner voice": 134
+  },
+  "hybrid_v2_hand_reach_edits": 36,
+  "original_A1_unchanged": true,
+  "accepted_X_v5_preserved_at_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd",
+  "source_x_revision": "accepted continuous-v5",
+  "source_x_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd"
 }

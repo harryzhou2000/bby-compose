@@ -22,8 +22,8 @@ from validate_profile import validate_profile
 ROOT = Path(__file__).resolve().parents[2]
 SCORE = Path(__file__).with_name('bby_a1_x.ly')
 PERFORMANCE = SCORE.with_suffix('.performance.json')
-WORK = ROOT / 'build/bby_a1_x-continuous-v5'
-WAV = ROOT / 'build/audio/bby_a1_x-continuous-v5.wav'
+WORK = ROOT / 'build/bby_a1_x-continuous-v6'
+WAV = ROOT / 'build/audio/bby_a1_x-continuous-v6.wav'
 
 
 def digest(path):
@@ -129,8 +129,8 @@ def main():
     subprocess.run([sys.executable,'-m','bby_compose.production',str(project),
                     '--sfz',str(sfz),'-o',str(WAV)],cwd=ROOT,check=True)
     subprocess.run(['ffmpeg','-nostdin','-y','-v','error','-i',str(WAV),
-                    '-c:a','libmp3lame','-b:a','320k','-metadata','title=BBY A1 X - Continuous v5',
-                    '-metadata','comment=Refined phrasing and continuous attack blends; predominantly mp to mf',
+                    '-c:a','libmp3lame','-b:a','320k','-metadata','title=BBY A1 X - Continuous v6',
+                    '-metadata','comment=Connected D-Bb-C transitions and varied accompaniment; predominantly mp to mf',
                     str(WAV.with_suffix('.mp3'))],check=True)
     if (digest(SCORE),digest(PERFORMANCE)) != (score_hash,performance_hash):
         raise ValueError('Score or touch changed during rendering; rerender the current revision')
@@ -143,7 +143,7 @@ def main():
     report['sample_trigger_validation']=sample_audit
     report['instrument_manifest'] = str(sfz.with_name('manifest.json'))
     report['instrument_manifest_sha256'] = digest(sfz.with_name('manifest.json'))
-    report['listening_status']='Intermediate samples approved; v5 fixes confirmed missing attacks; full v5 performance pending composer audition.'
+    report['listening_status']=data['listening_status']
     report['mp3_sha256']=digest(WAV.with_suffix('.mp3'))
     WAV.with_suffix('.render.json').write_text(json.dumps(report,indent=2)+'\n')
     SCORE.with_name('render-report.json').write_text(json.dumps(report,indent=2)+'\n')

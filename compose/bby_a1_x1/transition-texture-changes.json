@@ -1,0 +1,160 @@
+{
+  "revision": "hybrid-v3",
+  "gesture": "Bass-chord accompaniment with delayed inner-chord entry",
+  "changes": [
+    {
+      "bars": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        63,
+        64,
+        65,
+        69,
+        70,
+        71,
+        85,
+        86,
+        88,
+        89,
+        91,
+        92,
+        94,
+        95,
+        108,
+        109,
+        110,
+        149,
+        150,
+        151,
+        152,
+        153,
+        166,
+        191,
+        192
+      ],
+      "style": "melodic chords carry harmony above retained bass pulse; omit repeated offbeat replies"
+    }
+  ],
+  "connected_transition_tails": [
+    {
+      "bars": [
+        25,
+        27
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        72,
+        74
+      ],
+      "guide_pitches": [
+        54,
+        53,
+        51
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        154,
+        156
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    }
+  ],
+  "collision_release_edits": [
+    {
+      "part": "Melody harmony",
+      "tick": 3552,
+      "pitch": 67,
+      "before": 138,
+      "after": 96
+    },
+    {
+      "part": "Melody harmony",
+      "tick": 12288,
+      "pitch": 67,
+      "before": 156,
+      "after": 96
+    },
+    {
+      "part": "Melody harmony",
+      "tick": 16320,
+      "pitch": 67,
+      "before": 156,
+      "after": 96
+    },
+    {
+      "part": "Melody harmony",
+      "tick": 28608,
+      "pitch": 75,
+      "before": 156,
+      "after": 96
+    },
+    {
+      "part": "Melody harmony",
+      "tick": 3552,
+      "pitch": 63,
+      "before": 138,
+      "after": 96
+    },
+    {
+      "part": "Melody harmony",
+      "tick": 16320,
+      "pitch": 63,
+      "before": 156,
+      "after": 96
+    }
+  ],
+  "hand_revoices": [
+    {
+      "tick": 11520,
+      "before": 63,
+      "after": 51
+    },
+    {
+      "tick": 22080,
+      "before": 56,
+      "after": 44
+    }
+  ],
+  "sustained_halfbeat_inner_entries_before": [
+    112,
+    113,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    124
+  ],
+  "sustained_halfbeat_inner_entries_after": [
+    118
+  ],
+  "melody_pitch_onset_duration_preserved": 439,
+  "tempo_unchanged": true,
+  "prelude_all_note_events_and_touch_preserved": true
+}

@@ -7,7 +7,7 @@ The original A1 score, performance file, and BBY_A project remain unchanged.
 
 ## Composition
 
-The 202-bar, 1,738-note form combines a newly written restrained prelude,
+The 202-bar, 1,714-note form combines a newly written restrained prelude,
 recurring Yamato calls and marches, a lyrical **Scarlet Scarf** interlude
 (bars 111–124), developed returns, and a quiet nine-bar coda. The composer
 identified the interlude as **真赤なスカーフ / Makka na Scarf**, by Hiroshi
@@ -39,7 +39,23 @@ See the [section-by-section structure and style report](../../notes/bby-a1-x-str
 | 4:49 | 180–193 | Final statement |
 | 5:12 | 194–202 | Quiet coda, morendo |
 
-## Current revision: continuous v5
+## Current revision: continuous v6
+
+Continuous v6 responds to the composer's request for less repeated
+bass-then-chord accompaniment and more connected transition tails. The long
+D–B♭–C phrases at bars **25–27, 72–74 and 154–156** now share a sustained
+**F♯–F–E♭ inner line**, with their chords entering alongside the melody.
+The support holds for 3.75 beats and leads into the following section.
+The three tails begin around **0:47, 1:57 and 4:09** in this edition.
+
+The delayed half-beat inner entry remains in ten selected bars, down from 49.
+Other phrases use simultaneous support or a restrained broken inner chord.
+The accepted prelude, all 439 main melody notes and their touch, the complete
+tempo map, the short melodic runs and the coda are preserved. The three
+transition harmonies remain D major–B♭ major–C minor.
+See [the texture edits](transition-texture-changes.json) and
+[score verification](score-comparison.json). Continuous v5 remains available
+as an [accepted checkpoint](history/continuous-v5/README.md).
 
 The composer approved the intermediate-attack auditions, with **mp–mf as the
 predominant range and excursions only where needed**. This preference applies
@@ -88,10 +104,12 @@ From the repository root:
 uv run python compose/bby_a1_x/render.py
 ```
 
-- `build/audio/bby_a1_x-continuous-v5.mp3` — stereo, 320 kbps.
-- `build/audio/bby_a1_x-continuous-v5.wav` — stereo, 48 kHz, 24-bit.
-- `build/bby_a1_x-continuous-v5/bby_a1_x.midi` — compiled score with touch.
+- `build/audio/bby_a1_x-continuous-v6.mp3` — stereo, 320 kbps.
+- `build/audio/bby_a1_x-continuous-v6.wav` — stereo, 48 kHz, 24-bit.
+- `build/bby_a1_x-continuous-v6/bby_a1_x.midi` — compiled score with touch.
 - [`render-report.json`](render-report.json) — current render validation.
+- [`delivery.json`](delivery.json) — loudness, file hashes and comparison chapters.
+- `build/audio/bby_a1-x-and-x1-transition-comparison.mp3` — old/new transition pairs for X and X1.
 - `build/audio/bby_a1_x-v4-v5-restored-notes-check.mp3` — prelude: v4 at 0:00,
   v5 at 0:14; Scarlet Scarf excerpt: v4 at 0:28, v5 at 0:39.
 - [`missing-attacks-v5.json`](missing-attacks-v5.json) — confirmed affected notes and regression evidence.
@@ -105,7 +123,7 @@ and touch; rerender to rebuild sample coverage. The renderer checks exact
 note/channel/timing/velocity conversion, native engine event counts, supported
 opcodes and completed decay. Before rendering, [`validate_profile.py`](validate_profile.py)
 loads the pinned sfizz library and checks all 127 velocity boundaries, verifies
-the exact sample zones, and renders each of the 724 used main attacks with
+the exact sample zones, and renders each of the 718 used main attacks with
 resonance removed. Every pair must produce exactly one voice with finite,
 nonzero audio. This check rejects the old v4 mapping. Its arrangement-specific instrument does not
 support sustain CC64. Tempo must fit integer BPM and the 48-tick quarter grid.
@@ -127,7 +145,12 @@ This session's audio-ingestion attempt returned no usable audio input, so
 technical checks and score analysis are not presented as an assistant listening
 review. That earlier technical report did not substitute for the subsequent composer acceptance.
 
-Current delivery: **5:38.28**, −15.7 LUFS integrated, −1.0 dBFS true peak
-(measured from the MP3). Render evidence is in `render-report.json`.
-The full score has 1,738 notes. All 724 main sample combinations pass actual
-trigger/output checks, in addition to score and event-count validation.
+The accepted v5 has 1,738 notes; v6 has **1,714**. All **718** used main
+sample combinations pass actual trigger/output checks. The new transition
+phrasing awaits composer audition. Three inherited simultaneous-attack spreads
+in X exceed the conservative octave-per-hand screen; this revision adds none.
+Full fingering/engraving remains deferred.
+
+Current delivery: **5:38.28**, -15.7 LUFS integrated,
+-1.0 dBFS true peak measured from the MP3. All 1,714 native note-on/off
+pairs match and every track finishes with zero active voices.

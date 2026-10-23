@@ -1,6 +1,6 @@
 {
   "source_note_count": 1921,
-  "new_note_count": 1738,
+  "new_note_count": 1714,
   "parts": [
     {
       "name": "Cantabile",
@@ -17,7 +17,7 @@
         3,
         4
       ],
-      "notes": 370
+      "notes": 382
     },
     {
       "name": "Bass",
@@ -30,10 +30,9 @@
       "name": "Filigree",
       "midi_channels": [
         6,
-        7,
-        8
+        7
       ],
-      "notes": 665
+      "notes": 629
     }
   ],
   "bars": 202,
@@ -275,5 +274,54 @@
       124
     ]
   },
-  "current_revision": "continuous-v5"
+  "current_revision": "continuous-v6",
+  "dynamics": {
+    "mp_to_mf": 1688,
+    "above_mf": 14,
+    "below_mp": 12
+  },
+  "transition_tails": [
+    {
+      "bars": [
+        25,
+        27
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        72,
+        74
+      ],
+      "guide_pitches": [
+        54,
+        53,
+        51
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    },
+    {
+      "bars": [
+        154,
+        156
+      ],
+      "guide_pitches": [
+        66,
+        65,
+        63
+      ],
+      "guide": "F#-F-Eb",
+      "hold_ticks": 180,
+      "style": "connected D major-Bb major-C minor; melody retained; guide and bass arrive together"
+    }
+  ]
 }
