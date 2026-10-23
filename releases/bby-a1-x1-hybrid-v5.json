@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "composition": "bby_a1_x1",
+  "version": "hybrid-v5",
+  "edition_tag": "bby-a1-x1-hybrid-v5",
+  "source_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7",
+  "backup_release_tag": "bby-a1-x-v8-x1-v5",
+  "release_url": "https://github.com/harryzhou2000/bby-compose/releases/tag/bby-a1-x-v8-x1-v5",
+  "duration_seconds": 331.62347916666664,
+  "notes": 2860,
+  "listening_status": "Latest composer-requested revision; not yet listening-approved.",
+  "score_sha256": "3d7150d28bb7db51b4dc1a68a63126d9dcc4929318d0542f7a2b87c18cd5933a",
+  "performance_sha256": "45be98dccd32a4377346f882b2323230e13d720838b095fa42b41e3cd36bebf5",
+  "source_files": [
+    {
+      "path": "compose/bby_a1_x1/bby_a1_x1.ly",
+      "sha256": "3d7150d28bb7db51b4dc1a68a63126d9dcc4929318d0542f7a2b87c18cd5933a"
+    },
+    {
+      "path": "compose/bby_a1_x1/bby_a1_x1.performance.json",
+      "sha256": "45be98dccd32a4377346f882b2323230e13d720838b095fa42b41e3cd36bebf5"
+    },
+    {
+      "path": "compose/bby_a1_x1/README.md",
+      "sha256": "e15e9e993a064ad384962338ec28d0702ed144079958bd87c6e0d11defe92c5f"
+    },
+    {
+      "path": "compose/bby_a1_x1/arrangement.json",
+      "sha256": "10d2e8d59c8ce7b7ab38f6109e2bebeaf6136d818d890e597e8dd3618b30f4f2"
+    },
+    {
+      "path": "compose/bby_a1_x1/delivery.json",
+      "sha256": "1263d57224d8b8202280bd560d4645aae3ff26548ec0be91fbfb63ff5d7f4ca6"
+    },
+    {
+      "path": "compose/bby_a1_x1/render-report.json",
+      "sha256": "fef0b11f63c3b4c0fee3f148dfe3d04e6e8178e4791458478b2b80761072ea0e"
+    },
+    {
+      "path": "compose/bby_a1_x1/score-comparison.json",
+      "sha256": "774151db2430905c6760334f8c508860556fad9f2a102c914aeb403dfc5778ba"
+    },
+    {
+      "path": "compose/bby_a1_x1/render.py",
+      "sha256": "25f846d6039592155945a8e915054b14c897d3c0b482e5fb142c871305a50915"
+    },
+    {
+      "path": "compose/bby_a1_x1/continuous_profile.py",
+      "sha256": "db7c64e819260d7a469d0e73d0a052f17986ddad894d1b6a7317fd992a54b4ea"
+    },
+    {
+      "path": "compose/bby_a1_x1/validate_profile.py",
+      "sha256": "008bc7a61e4a9c1ab805d9c684e295392094c0fe57c5e94e1d8bd400d8247db2"
+    },
+    {
+      "path": "compose/bby_a1_x1/interwoven-return-changes.json",
+      "sha256": "0587a93dec546b15841f0e8a2608a9bb7244ae157349ece4287d289061dddfda"
+    },
+    {
+      "path": "compose/bby_a1_x1/interwoven-return-measurements.json",
+      "sha256": "4ef469ab79dfad13deb5fa40d7a17b03a5a9b479377a622e4d48739f549d3426"
+    }
+  ],
+  "assets": [
+    {
+      "name": "bby_a1_x1-hybrid-v5.mp3",
+      "bytes": 13267371,
+      "sha256": "8140dbcf270678c871769a95d828e733090602bc53de15b1d2e1a6091600d174",
+      "role": "Full stereo MP3, 320 kbps",
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.mp3"
+    },
+    {
+      "name": "bby_a1_x1-hybrid-v5.wav",
+      "bytes": 95507606,
+      "sha256": "b0ab96b815d5f174617234c73597046448b454a0032b835804d30e5f605569d9",
+      "role": "Lossless stereo WAV, 48 kHz / 24-bit",
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.wav"
+    },
+    {
+      "name": "bby_a1_x1-v4-v5-interwoven-comparison.mp3",
+      "bytes": 1256684,
+      "sha256": "3721efb45013f5493692c7a77c3071a349a466c0683f87c75c9b6960dc0eb9aa",
+      "role": "Previous/current excerpt comparison",
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-v4-v5-interwoven-comparison.mp3"
+    },
+    {
+      "name": "bby-a1-x1-hybrid-v5-score-and-reports.zip",
+      "bytes": 70309,
+      "sha256": "c08ca0346442646e9b620e4ff4efc27a1f6551ea9bcab728fc96d05560584b12",
+      "role": "Exact score, touch, renderer and validation records",
+      "download_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby-a1-x1-hybrid-v5-score-and-reports.zip"
+    }
+  ],
+  "restoration": "Download the MP3/WAV to recover the exact rendered edition without its private instrument library. Use the edition tag for the complete source checkout; rebuilding requires the documented local engine and recordings."
+}

@@ -2,6 +2,10 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
+**Latest editions: X continuous v8 and X1 hybrid v5.**
+See [versions, permanent source checkpoints and MP3/WAV downloads](VERSIONS.md).
+Both full renders are preserved in the [GitHub release](https://github.com/harryzhou2000/bby-compose/releases/tag/bby-a1-x-v8-x1-v5), with exact score bundles and SHA-256 checksums.
+
 The accepted original A1 render is [Piano in 162 MP3](build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3)
 or [24-bit WAV](build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav), made with native LMMS and a
 pinned sfizz adapter. It uses the Ivy-authorized Purgatory Creek Korg sample
@@ -156,12 +160,15 @@ keeps mp–mf as the predominant recorded colour, with smooth intermediate
 blends and justified excursions. [The structure report](notes/bby-a1-x-structure-and-style.md)
 describes the form and the Scarlet Scarf interlude. Rendered audio, private
 sample libraries, tool installations and scratch workspaces remain ignored;
-the repository contains the editable sources and reproducibility records.
+the repository contains the editable sources and reproducibility records. The
+latest complete MP3/WAV renders are additionally backed up as versioned GitHub
+release assets; see [the version index](VERSIONS.md).
 
 [BBY A1 X1 — Marcia ibrida](compose/bby_a1_x1/README.md) now combines a
 piano march with metal-inspired syncopation and open-fifth riffs in
 later repetitions. Fuller chordal melody and octave reinforcement retain X's
-complete singing line; the third return around 3:40 is broader at 152 BPM.
+complete singing line; the third return is broader at 152 BPM (around 3:49
+in the latest render after the slower recollection).
 Hybrid v5 keeps the lower flowing prelude, E-flat accents, clear Scarlet Scarf
 and broader bass touch. It strengthens transition continuity, restores selected
 A1 runs, slows the short recollection to interlude pace, and lowers the higher

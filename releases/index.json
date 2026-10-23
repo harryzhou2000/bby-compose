@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "backup_release_tag": "bby-a1-x-v8-x1-v5",
+  "release_url": "https://github.com/harryzhou2000/bby-compose/releases/tag/bby-a1-x-v8-x1-v5",
+  "latest": [
+    {
+      "composition": "bby_a1_x",
+      "version": "continuous-v8",
+      "tag": "bby-a1-x-continuous-v8",
+      "source_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7",
+      "manifest": "releases/bby-a1-x-continuous-v8.json",
+      "checksums": "releases/bby-a1-x-continuous-v8.sha256",
+      "mp3_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-continuous-v8.mp3",
+      "wav_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-continuous-v8.wav"
+    },
+    {
+      "composition": "bby_a1_x1",
+      "version": "hybrid-v5",
+      "tag": "bby-a1-x1-hybrid-v5",
+      "source_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7",
+      "manifest": "releases/bby-a1-x1-hybrid-v5.json",
+      "checksums": "releases/bby-a1-x1-hybrid-v5.sha256",
+      "mp3_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.mp3",
+      "wav_url": "https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.wav"
+    }
+  ],
+  "version_history": [
+    {
+      "composition": "bby_a1_x",
+      "version": "continuous-v5",
+      "tag": "bby-a1-x-continuous-v5",
+      "source_commit": "f8cb401500ce17dba6206e9a0601612e281f72d3",
+      "notes": 1738,
+      "summary": "Composer-accepted baseline",
+      "composer_accepted": true
+    },
+    {
+      "composition": "bby_a1_x",
+      "version": "continuous-v6",
+      "tag": "bby-a1-x-continuous-v6",
+      "source_commit": "4d58e36d839c1d147e56a126a1f14b8db460fd62",
+      "notes": 1714,
+      "summary": "Connected D\u2013B\u266d\u2013C transitions and varied accompaniment",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x",
+      "version": "continuous-v7",
+      "tag": "bby-a1-x-continuous-v7",
+      "source_commit": "b5ce523ccd0b93d441111e1f1adef88d601a3b94",
+      "notes": 1795,
+      "summary": "Continuous support, original runs and slower recollection",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x",
+      "version": "continuous-v8",
+      "tag": "bby-a1-x-continuous-v8",
+      "source_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7",
+      "notes": 1794,
+      "summary": "Latest X: interwoven late march and supported scale handoff",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x1",
+      "version": "march-v1",
+      "tag": "bby-a1-x1-march-v1",
+      "source_commit": "aad81fbac0691636c2c4b55ec893367ddf54ed7f",
+      "notes": 2310,
+      "summary": "First bright piano march",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x1",
+      "version": "hybrid-v2",
+      "tag": "bby-a1-x1-hybrid-v2",
+      "source_commit": "09c7c1594e27e87c0eec986fdcc2285839a315cd",
+      "notes": 3124,
+      "summary": "Fuller melody, hybrid rhythms and slower third return",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x1",
+      "version": "hybrid-v3",
+      "tag": "bby-a1-x1-hybrid-v3",
+      "source_commit": "4d58e36d839c1d147e56a126a1f14b8db460fd62",
+      "notes": 2830,
+      "summary": "Restored prelude, clearer melody, human bass and connected tails",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x1",
+      "version": "hybrid-v4",
+      "tag": "bby-a1-x1-hybrid-v4",
+      "source_commit": "b5ce523ccd0b93d441111e1f1adef88d601a3b94",
+      "notes": 2912,
+      "summary": "Continuous support, restored runs, lower second chorus and slower recollection",
+      "composer_accepted": false
+    },
+    {
+      "composition": "bby_a1_x1",
+      "version": "hybrid-v5",
+      "tag": "bby-a1-x1-hybrid-v5",
+      "source_commit": "4e01c2ab6a325eef129b181edfa371e7436246a7",
+      "notes": 2860,
+      "summary": "Latest X1: interwoven melodic march and supported scale handoff",
+      "composer_accepted": false
+    }
+  ],
+  "version_policy": "Version numbers are independent for X and X1. Preserve published tags and assets; create a new version for changed music or rendered audio. Latest does not mean composer-accepted."
+}
