@@ -155,3 +155,9 @@ blends and justified excursions. [The structure report](notes/bby-a1-x-structure
 describes the form and the Scarlet Scarf interlude. Rendered audio, private
 sample libraries, tool installations and scratch workspaces remain ignored;
 the repository contains the editable sources and reproducibility records.
+
+[BBY A1 X1 — Marcia luminosa](compose/bby_a1_x1/README.md) is the new brighter
+solo-piano march variation: firmer bass beats and chord responses, a more
+forward tempo, and selective octave reinforcement while preserving X's
+complete singing line and lyrical Scarlet Scarf contrast. It is a separate
+edition pending composer audition.

@@ -1,0 +1,190 @@
+{
+  "score_sha256": "3d937c4add7c7551418ce0812952e6f86e8f998b1e90e4ed6c6a1fbf9346ebba",
+  "performance_sha256": "03804bcc52dfee5804700ccc6a22491ca983361a8de9cc0ea347f69ec60ce371",
+  "melody_notes_preserved": 439,
+  "melody_pitch_onset_duration_multiset_identical": true,
+  "interlude_and_coda_all_note_identities_preserved": true,
+  "exact_compiled_note_velocity_multiset_match": true,
+  "total_notes": 2310,
+  "duplicate_simultaneous_keys": 0,
+  "overlapping_same_key_notes": 0,
+  "maximum_simultaneous_attacks": 5,
+  "pitch_range": [
+    26,
+    91
+  ],
+  "velocity_range": [
+    15,
+    87
+  ],
+  "mp_mf_notes": 2284,
+  "mp_mf_fraction": 0.9887445887445887,
+  "bass_pulse_comparison": [
+    {
+      "bars": [
+        16,
+        110
+      ],
+      "accepted_X": {
+        "notes": 137,
+        "quarter_note_onsets": 137
+      },
+      "X1": {
+        "notes": 413,
+        "quarter_note_onsets": 365
+      }
+    },
+    {
+      "bars": [
+        125,
+        193
+      ],
+      "accepted_X": {
+        "notes": 90,
+        "quarter_note_onsets": 90
+      },
+      "X1": {
+        "notes": 331,
+        "quarter_note_onsets": 245
+      }
+    }
+  ],
+  "tempo_changes": 73,
+  "sections": [
+    {
+      "bar": 1,
+      "end_bar": 15,
+      "seconds": 0.0,
+      "description": "Prelude: clear daylight, a gentle tread",
+      "notes": 137
+    },
+    {
+      "bar": 16,
+      "end_bar": 27,
+      "seconds": 29.647703999999997,
+      "description": "First call: brass-like singing tone",
+      "notes": 124
+    },
+    {
+      "bar": 28,
+      "end_bar": 36,
+      "seconds": 46.398184,
+      "description": "March: firm bass, buoyant answers",
+      "notes": 100
+    },
+    {
+      "bar": 37,
+      "end_bar": 48,
+      "seconds": 58.403918999999995,
+      "description": "Chorus: open, flowing above the pulse",
+      "notes": 173
+    },
+    {
+      "bar": 49,
+      "end_bar": 62,
+      "seconds": 74.77356699999999,
+      "description": "First crest: selective octave weight",
+      "notes": 176
+    },
+    {
+      "bar": 63,
+      "end_bar": 74,
+      "seconds": 94.00683899999997,
+      "description": "Tenor variation: grounded, distinct",
+      "notes": 120
+    },
+    {
+      "bar": 75,
+      "end_bar": 83,
+      "seconds": 111.15626899999998,
+      "description": "Low march: spring in the step",
+      "notes": 100
+    },
+    {
+      "bar": 84,
+      "end_bar": 95,
+      "seconds": 123.43500899999998,
+      "description": "Chorus: widening colour",
+      "notes": 171
+    },
+    {
+      "bar": 96,
+      "end_bar": 110,
+      "seconds": 140.185489,
+      "description": "Second crest: broad and purposeful",
+      "notes": 184
+    },
+    {
+      "bar": 111,
+      "end_bar": 124,
+      "seconds": 161.29376099999996,
+      "description": "Scarlet Scarf: lyrical, breathing",
+      "notes": 99
+    },
+    {
+      "bar": 125,
+      "end_bar": 138,
+      "seconds": 189.9671505,
+      "description": "The call returns: regain the tread",
+      "notes": 147
+    },
+    {
+      "bar": 139,
+      "end_bar": 144,
+      "seconds": 209.77408649999998,
+      "description": "Transition: light call and response",
+      "notes": 100
+    },
+    {
+      "bar": 145,
+      "end_bar": 157,
+      "seconds": 217.95590249999998,
+      "description": "Developed return: running bass, forward motion",
+      "notes": 191
+    },
+    {
+      "bar": 158,
+      "end_bar": 167,
+      "seconds": 235.69728849999998,
+      "description": "Upper march: bright singing line",
+      "notes": 106
+    },
+    {
+      "bar": 168,
+      "end_bar": 179,
+      "seconds": 249.3520945,
+      "description": "Hand exchange: tenor above lean bass",
+      "notes": 171
+    },
+    {
+      "bar": 180,
+      "end_bar": 187,
+      "seconds": 265.9120145,
+      "description": "Final statement: momentum and breadth",
+      "notes": 109
+    },
+    {
+      "bar": 188,
+      "end_bar": 193,
+      "seconds": 276.58441750000003,
+      "description": "Final crest: strongest pulse",
+      "notes": 53
+    },
+    {
+      "bar": 194,
+      "end_bar": 200,
+      "seconds": 286.364704,
+      "description": "Coda: receding warmth",
+      "notes": 44
+    },
+    {
+      "bar": 201,
+      "end_bar": 202,
+      "seconds": 304.337799,
+      "description": "Morendo",
+      "notes": 5
+    }
+  ],
+  "accepted_X_score_sha256": "a0bb75b41e44ddac25b8e825a374d10091981952ef08f9f758a4915547787272",
+  "musical_limits": "Score/routing checks do not establish listening approval or a fully fingered performance edition."
+}
