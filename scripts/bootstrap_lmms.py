@@ -11,6 +11,8 @@ import platform
 import shutil
 import subprocess
 import sys
+import tempfile
+import urllib.request
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,6 +26,8 @@ DEV_ROOT = TOOLS / "lmms-dev-root"
 PLUGIN_DIR = TOOLS / "lmms-plugin-dir"
 SFIZZ_PREFIX = TOOLS / "sfizz"
 LMMS_COMMIT = "94363be152f526edba4e884264d891f1361cf54b"
+# The Noble updates index no longer lists the headers used for these masters.
+SNDFILE_SNAPSHOT = "https://snapshot.ubuntu.com/ubuntu/20250301T000000Z/pool/main/libs/libsndfile/"
 
 # Ubuntu 24.04 Noble amd64 packages. Hashes are from the Noble package index.
 PACKAGES = {
@@ -56,7 +60,14 @@ def prepare_packages() -> None:
     DOWNLOADS.mkdir(parents=True, exist_ok=True)
     for name, (version, digest) in PACKAGES.items():
         package = DOWNLOADS / package_filename(name, version)
-        if not package.exists():
+        if not package.exists() and name == "libsndfile1-dev":
+            with tempfile.TemporaryDirectory(dir=DOWNLOADS) as temporary:
+                staged = Path(temporary) / package.name
+                with urllib.request.urlopen(SNDFILE_SNAPSHOT + package.name, timeout=60) as response:
+                    staged.write_bytes(response.read())
+                verify(staged, digest)
+                staged.replace(package)
+        elif not package.exists():
             run(["apt-get", "download", f"{name}={version}"], cwd=DOWNLOADS)
         verify(package, digest)
 

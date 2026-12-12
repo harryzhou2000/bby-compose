@@ -1,5 +1,76 @@
 # Production piano rendering
 
+## Rebuild the three current editions
+
+Run these commands from the repository root. Use a fresh clone for a comparison
+run. The renderers write to fixed names under `build/audio/` and can overwrite
+existing masters.
+
+**First setup** on Ubuntu 24.04 x86_64 requires Git, uv, the [native build
+dependencies](#build) and FFmpeg with libmp3lame for MP3 encoding. The download
+script verifies the separate 1.6 GB Piano in 162 Korg archive. If you have a
+verified copy already, place it at
+`instruments/downloads/PurgatoryCreek-PianoIn162-source.zip` before running the
+script. The setup generates the stereo samples and A1's capped profile locally.
+
+```sh
+git submodule update --init --recursive BBY_A vendor/sfizz
+uv sync --locked
+uv run --locked python scripts/bootstrap_tools.py
+uv run --locked python scripts/bootstrap_sfizz.py
+uv run --locked python scripts/bootstrap_lmms.py
+uv run --locked python scripts/download_piano162.py
+uv run --locked python -m bby_compose.piano162 \
+  instruments/piano-in-162/korg-original --output instruments/piano-in-162/sfz-custom
+uv run --locked python -m bby_compose.piano_profile \
+  instruments/piano-in-162/sfz-custom --output instruments/piano-in-162/mf-cap-resonance \
+  --max-layer mezzoforte
+```
+
+**Render** any of the three after setup. A1 v5 reads the original LMMS project
+directly. Its editable LilyPond import serves the preview workflow. X v8 and
+X1 v5 compile their own LilyPond scores, restore velocities from the matching
+`.performance.json` files, build their sample blends and create temporary LMMS
+projects. All three use the native BBY sfizz adapter and Piano in 162.
+
+```sh
+# A1 v5
+a1=build/audio/bby_a1-piano162-mf-cap-resonance-v5
+uv run --locked bby-production BBY_A/bby_a1.mmpz \
+  --sfz instruments/piano-in-162/mf-cap-resonance/PianoIn162-Calibrated.sfz \
+  -o "$a1.wav"
+ffmpeg -nostdin -i "$a1.wav" -c:a libmp3lame -b:a 320k "$a1.mp3"
+
+# X continuous v8 and X1 hybrid v5 each produce both WAV and MP3
+uv run --locked python compose/bby_a1_x/render.py
+uv run --locked python compose/bby_a1_x1/render.py
+```
+
+**Verify** the seven musical source files independently of any saved audio.
+
+```sh
+grep -v '  build/' releases/latest.sha256 | sha256sum -c -
+uv run --locked python -m unittest discover -s tests -v
+```
+
+Use the `.render.json` reports next to the WAVs to check note-on and note-off
+totals (1,921 / 1,794 / 2,860), zero remaining voices and duration against the
+[version guide](../VERSIONS.md). X and X1 also check notes, velocities, tempo
+and sample selection. Native renders can differ at the sample level. The full
+`sha256sum -c releases/latest.sha256` verifies the exact saved masters and
+sources.
+
+In the 2026-12-12 rebuild, all three WAVs matched the original frame counts.
+The X and X1 MIDI files matched their archived SHA-256 hashes. Subtracting
+each saved WAV from its rebuilt counterpart gave peak differences of
+−87.6 dBFS for X and −132.5 dBFS for X1. A1 varied more. A repeat using
+the original LMMS, adapter, sfizz, project and SFZ files (all verified by
+hash) had a peak difference of −12.8 dBFS near 1:35.5. Keep the local A1 masters for exact
+playback. The [X and X1 release](../VERSIONS.md#published-x-and-x1-snapshot)
+also preserves the original files.
+
+## Original A1 piano sound
+
 The accepted A1 render is `build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav`
 and `.mp3`. This caps every sample bank at mezzo-forte, including pedal-down
 and the added resonance layer. Velocities 57–127 all select mezzo-forte;
@@ -41,16 +112,11 @@ disconnected. The right hand retains its stored 68.0068% track gain.
 
 ## Build
 
-```sh
-git submodule update --init --recursive vendor/sfizz
-uv sync --locked
-uv run python scripts/bootstrap_sfizz.py
-uv run python scripts/bootstrap_lmms.py
-```
-
 The current native bootstrap targets Ubuntu 24.04 x86_64, using checksum-pinned
 Ubuntu packages for LMMS data and development headers, and compiling LMMS from
-the pinned official source tag. It requires the host C++ compiler, CMake,
+the pinned official source tag. The original `libsndfile1-dev` headers come
+from Ubuntu's snapshot archive because newer revisions replaced that version
+in the package index. The build requires the host C++ compiler, CMake,
 pkg-config, Qt5 development files,
 and the normal LMMS shared-library dependencies. It extracts packages locally
 and does not install or reconfigure any global service.

@@ -14,6 +14,11 @@ Keep each score with its matching `.performance.json`. The [version guide](VERSI
 lists the published X and X1 assets and the local checksums for all three.
 The [archive](bkp/README.md) holds earlier editions and the detailed render reports.
 
+To [render all three piano tracks](docs/production.md#rebuild-the-three-current-editions),
+use the native LMMS workflow. Git tracks the music and render code. The setup
+downloads Piano in 162 separately. Preserve the original WAVs and MP3s for
+exact playback, especially A1, whose audio is backed up locally.
+
 The accepted A1 render was made with native LMMS and a pinned sfizz adapter.
 It uses the Ivy-authorized Purgatory Creek Korg sample
 edition, privately converted to a custom SFZ mapping, with calibrated velocity
@@ -53,7 +58,7 @@ This Codex sandbox requires escalation when running FluidSynth: its linked
 PulseAudio libraries hang during initialization under the sandbox, including
 for `--help`. The actual render uses `-ni -F` and creates no playback driver.
 
-## Audio workflow
+## FluidSynth preview
 
 ```sh
 uv run bby render compose/bby_a1/bby_a1.ly -o build/audio/bby_a1.wav
