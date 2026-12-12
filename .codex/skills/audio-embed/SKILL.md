@@ -1,13 +1,24 @@
 ---
 name: audio-embed
-description: Ingest, convert, and embed local audio files into Codex's multimodal context using the global audio() helper or desktop markdown player.
+description: "Deprecated. Use the native audio() helper in functions.exec for audio input. This skill documents the legacy conversion script."
 ---
 
-# Audio Embed
+# Audio Embed (deprecated)
 
-Deliver local audio files into the multimodal LLM context. While Codex provides `view_image` for images, audio files require an RFC 2397 base64 data URL (`data:audio/mp3;base64,...`) passed to the V8 isolate's global `audio()` helper.
+Use the native `audio()` helper in `functions.exec` for new work. It accepts an
+audio data URL or an MCP audio content block. For example, pass an audio block
+from a tool result directly to `audio(block)`, or use the following form when
+you have base64-encoded MP3 bytes.
 
-## Requirements
+```javascript
+audio({ type: "audio", data: mp3Base64, mimeType: "audio/mp3" });
+```
+
+For a local file, read or transcode the desired excerpt first. The helper
+expects audio data, so a filesystem path alone is insufficient. The optional
+script below remains available for existing workflows.
+
+## Legacy script requirements
 
 The skill's helper script uses **Python standard library only**, with external command-line dependencies on `ffmpeg` and `ffprobe`:
 
@@ -37,7 +48,7 @@ const meta = JSON.parse(res.output);
 // Transfer into model multimodal input:
 audio(meta.data_url);
 
-text(\`Loaded audio: \${meta.source_path} (\${meta.duration_seconds.toFixed(1)}s, \${meta.bitrate})\`);
+text(`Loaded audio: ${meta.source_path} (${meta.duration_seconds.toFixed(1)}s, ${meta.bitrate})`);
 ```
 
 ## Script Options (`scripts/embed_audio.py`)

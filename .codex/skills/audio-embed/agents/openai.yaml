@@ -1,3 +1,5 @@
 interface:
-  display_name: "Audio Embed"
-  short_description: "Help with Audio Embed tasks"
+  display_name: "Audio Embed (deprecated)"
+  short_description: "Deprecated. Use the native audio() helper in functions.exec."
+policy:
+  allow_implicit_invocation: false
