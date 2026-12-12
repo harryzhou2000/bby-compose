@@ -146,7 +146,6 @@ def main():
     report['listening_status']=data['listening_status']
     report['mp3_sha256']=digest(WAV.with_suffix('.mp3'))
     WAV.with_suffix('.render.json').write_text(json.dumps(report,indent=2)+'\n')
-    SCORE.with_name('render-report.json').write_text(json.dumps(report,indent=2)+'\n')
     print(f'Completed: {WAV} and {WAV.with_suffix(".mp3")}')
 
 

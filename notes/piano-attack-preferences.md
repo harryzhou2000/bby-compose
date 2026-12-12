@@ -164,12 +164,12 @@ pedal-down recordings or resonance.
 ## Evidence and implementation
 
 - [Accepted A1 sound and previous crossfade experiments](../docs/production.md)
-- [A1 render manifest](../docs/renders/bby_a1-piano162-mf-cap-resonance-v5.json)
-- [Original X manifest](../compose/bby_a1_x/render-report-v1.json)
-- [Current X render manifest](../compose/bby_a1_x/render-report.json)
-- [X clarity comparison measurements](../compose/bby_a1_x/clarity-comparison.json)
+- [A1 render manifest](../bkp/records/bby_a1/bby_a1-piano162-mf-cap-resonance-v5.json)
+- [Original X manifest](../bkp/bby_a1_x/v1/render-report.json)
+- [Current X render manifest](../bkp/records/bby_a1_x/render-report.json)
+- [X clarity comparison measurements](../bkp/bby_a1_x/clarity-v2/clarity-comparison.json)
 - [General profile generator](../src/bby_compose/piano_profile.py)
-- [Historical X threshold mapping](../compose/bby_a1_x/clarity_profile.py)
+- [Historical X threshold mapping](../bkp/bby_a1_x/clarity_profile.py)
 - [Current X continuous blend builder](../compose/bby_a1_x/continuous_profile.py)
 - [SFZ velocity crossfade semantics](https://sfzformat.com/opcodes/xfin_lovel/)
 - [SFZ amplitude/velocity semantics](https://sfzformat.com/opcodes/amp_veltrack/)

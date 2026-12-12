@@ -69,8 +69,8 @@ adds the sample-level checks above. Score pitch/onset/part multisets also match
 v2 exactly (1,738 notes), ruling out deleted notes in the later score edits.
 The full render remains subject to the composer's listening judgment.
 
-Evidence: `compose/bby_a1_x/missing-attacks-v5.json`,
-`build/bby_a1_x-missing-note-audit/{v4-main-probe,v4-zone-audit}.json`,
-`build/bby_a1_x-continuous-v5/sample-trigger-audit.json`, and the current
-`compose/bby_a1_x/render-report.json`. V4's original report is preserved as
-`render-report-continuous-v4.json`.
+See the [attack audit](../bkp/bby_a1_x/continuous-v5/missing-attacks-v5.json)
+and the [v4](../bkp/bby_a1_x/continuous-v4/render-report.json) and
+[v5](../bkp/bby_a1_x/continuous-v5/render-report.json) render reports.
+The local `bkp/local/build-records.zip` preserves the v4 probe and zone audit
+and the v5 trigger audit under their original build paths.

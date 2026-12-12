@@ -25,21 +25,19 @@ matching**. They are not MIDI velocity values or claims about a pianist's
 physical strike force. The endpoints have also been gain-adjusted for fair
 comparison; they are not unmodified-volume sample-bank previews.
 
-- [Single-note ladder, MP3](../build/attack-auditions/mp-mf-intermediates/01-single-note-ladder.mp3)
+- Single-note ladder (`01-single-note-ladder.mp3`)
   — C3, C4 (middle C), G4, C5. Each pitch is played A–E before moving to the next.
   Pitch groups start at 0:00, 0:15, 0:30, 0:45; cases are three seconds apart.
-- [Chords and repeated attacks, MP3](../build/attack-auditions/mp-mf-intermediates/02-chord-and-repetition-ladder.mp3)
+- Chords and repeated attacks (`02-chord-and-repetition-ladder.mp3`)
   — each case contains a C-minor chord and repeated C-minor triads.
   A–E start at 0:00, 0:07.5, 0:15, 0:22.5, 0:30.
-- [A1 X lyrical phrase, MP3](../build/attack-auditions/mp-mf-intermediates/03-a1x-lyrical-phrase.mp3)
+- A1 X lyrical phrase (`03-a1x-lyrical-phrase.mp3`)
   — bars 111–116 with the score's original touch and local tempo.
   A–E start at 0:00, 0:16.5, 0:33, 0:49.5, 1:06.
-- [Derived B/C/D WAV sample banks, ZIP](../build/attack-auditions/mp-mf-intermediates/intermediate-samples.zip)
-  — 42 audition samples across the 14 pitches needed by the tests.
 
-Lossless 48 kHz/24-bit WAV versions sit beside every MP3. Individual musical
-phrase files are named `phrase-A-mp`, `phrase-B-mp75-mf25`,
-`phrase-C-mp50-mf50`, `phrase-D-mp25-mf75`, and `phrase-E-mf` in the same folder.
+These are historical cue points. The original diagnostic recordings and
+derived sample ZIP were pruned. The script below generates new auditions
+from the working score and the private samples.
 
 Listen for the hammer's definition, how naturally it connects to the body of
 the note, and whether the blends introduce beating, hollowness, or a doubled
@@ -101,12 +99,12 @@ uv run python scripts/make_intermediate_attack_auditions.py
 The script verifies original sample checksums, finite output, actual native
 note-on/off counts, zero remaining voices, absence of unsupported SFZ opcodes,
 and a silent final raw tail. It also verifies that the current score, touch,
-production scripts, accepted A1 instrument, and clarity-v2 MP3 remain unchanged.
+production scripts, accepted A1 instrument and available X and X1 MP3s remain unchanged.
 
 Each native render contains 20 dry-probe notes and 43 musical-phrase notes.
-The [compact manifest](intermediate-attack-auditions.json) records the engines,
-protected-file hashes, output hashes, and listening order. Full sample-level
-provenance and render logs are under
+The [compact manifest](../bkp/records/bby_a1_x/intermediate-attack-auditions.json) records the engines,
+protected-file hashes, output hashes, and listening order. The original logs and sample manifest are in
+`bkp/local/build-records.zip`. New results go to
 `build/attack-auditions/mp-mf-intermediates/`.
 
 These checks establish file/render integrity. The subsequent composer

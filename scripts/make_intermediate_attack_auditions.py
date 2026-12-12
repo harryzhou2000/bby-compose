@@ -189,9 +189,9 @@ def deliver(name,audio,chapters):
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
     protected=[ROOT/'compose/bby_a1_x/bby_a1_x.ly',ROOT/'compose/bby_a1_x/bby_a1_x.performance.json',
-               ROOT/'compose/bby_a1_x/render.py',ROOT/'compose/bby_a1_x/clarity_profile.py',
+               ROOT/'compose/bby_a1_x/render.py',ROOT/'bkp/bby_a1_x/clarity_profile.py',
                ROOT/'instruments/piano-in-162/mf-cap-resonance/PianoIn162-Calibrated.sfz',
-               ROOT/'build/audio/bby_a1_x-clarity-v2.mp3']
+               *sorted((ROOT/'build/audio').glob('bby_a1_x*.mp3'))]
     before={str(p):sha256(p) for p in protected}
     data=json.loads(protected[1].read_text())
     metadata={}
@@ -235,7 +235,7 @@ def main():
       protected_unchanged=before)
     write_json(OUT/'manifest.json',report)
     compact={k:v for k,v in report.items() if k not in ('samples','native_renders')}
-    write_json(ROOT/'notes/intermediate-attack-auditions.json',compact)
+    write_json(OUT/'intermediate-attack-auditions.json',compact)
     print('Finished audition-only package; production files are unchanged.',flush=True)
 
 

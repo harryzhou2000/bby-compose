@@ -2,13 +2,20 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
-**Latest editions: X continuous v8 and X1 hybrid v5.**
-See [versions, permanent source checkpoints and MP3/WAV downloads](VERSIONS.md).
-Both full renders are preserved in the [GitHub release](https://github.com/harryzhou2000/bby-compose/releases/tag/bby-a1-x-v8-x1-v5), with exact score bundles and SHA-256 checksums.
+## Current piano scores and renders
 
-The accepted original A1 render is [Piano in 162 MP3](build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3)
-or [24-bit WAV](build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav), made with native LMMS and a
-pinned sfizz adapter. It uses the Ivy-authorized Purgatory Creek Korg sample
+| Composition | Edition | Editable score | Audio |
+| --- | --- | --- | --- |
+| A1 · original piano adaptation | Piano in 162, mf cap and resonance v5 | [A1](compose/bby_a1/bby_a1.ly) | [MP3](build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3) · [WAV](build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav) |
+| A1 X · lyrical variation | continuous-v8 | [X](compose/bby_a1_x/bby_a1_x.ly) | [MP3](build/audio/bby_a1_x-continuous-v8.mp3) · [WAV](build/audio/bby_a1_x-continuous-v8.wav) |
+| A1 X1 · piano march | hybrid-v5 | [X1](compose/bby_a1_x1/bby_a1_x1.ly) | [MP3](build/audio/bby_a1_x1-hybrid-v5.mp3) · [WAV](build/audio/bby_a1_x1-hybrid-v5.wav) |
+
+Keep each score with its matching `.performance.json`. The [version guide](VERSIONS.md)
+lists the published X and X1 assets and the local checksums for all three.
+The [archive](bkp/README.md) holds earlier editions and the detailed render reports.
+
+The accepted A1 render was made with native LMMS and a pinned sfizz adapter.
+It uses the Ivy-authorized Purgatory Creek Korg sample
 edition, privately converted to a custom SFZ mapping, with calibrated velocity
 bands capped at mezzo-forte, longer damping release and a quiet sampled
 pedal-resonance layer. Forte recordings are excluded from that original A1 profile. See
@@ -17,7 +24,7 @@ and render commands. The FluidSynth workflow below remains the TimGM preview pat
 
 The canonical source for **BBY_A is `BBY_A/bby_a1.mmpz`**, as selected by the
 composer. `BBY_A` is a source submodule, kept unchanged. `bby_main.mmpz` and its
-derived scores and renders are retained as historical versions.
+derived [score and performance data](bkp/bby_main/) are historical versions.
 
 `compose/bby_a1/bby_a1.ly` is the editable piano-only LilyPond working score derived from
 the canonical project. Its sibling `bby_a1.performance.json` records source hash,
@@ -70,7 +77,7 @@ linear tempo automation is encoded in LilyPond and MIDI at LMMS tick resolution;
 gain envelopes follow that tempo map. This is a working
 performance overlay, not a lossless general LilyPond/LMMS round trip.
 
-The current piano render is `build/audio/bby_a1-timgm.wav`. TimGM is a small General MIDI
+The command below can regenerate the TimGM preview. TimGM is a small General MIDI
 preview instrument, not a Steinway or an emulation of the original NeoPiano VST.
 Reverb and chorus are disabled for a dry reference. No listening-based sound
 quality assessment has been performed.
@@ -152,8 +159,8 @@ of the original intentions and is a better version. Continuous v8 carries the
 subsequent transition and tempo refinements, and interweaves the late C–C–C–E♭–G
 march with its inner figures. A continuing bass and a reshaped scale entrance
 smooth the handoff near 4:35. The v5 missing-attack fix remains. The LilyPond score, performance
-sidecar, render scripts, sample-trigger checks, and revision reports are saved
-in `compose/bby_a1_x/`.
+sidecar and render scripts are in `compose/bby_a1_x/`. The
+[validation records](bkp/records/bby_a1_x/) accompany the archived reports.
 
 The [engine-specific attack preference](notes/piano-attack-preferences.md)
 keeps mp–mf as the predominant recorded colour, with smooth intermediate

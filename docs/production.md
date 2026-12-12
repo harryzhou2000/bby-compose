@@ -1,6 +1,6 @@
 # Production piano rendering
 
-Current duller A1 output: `build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav`
+The accepted A1 render is `build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav`
 and `.mp3`. This caps every sample bank at mezzo-forte, including pedal-down
 and the added resonance layer. Velocities 57–127 all select mezzo-forte;
 quieter layers, source velocities and gain automation are retained. There are
@@ -8,24 +8,18 @@ no forte sample references in this profile. Resonance remains enabled with the
 same settings; optional gentle-attack shaping is disabled. No EQ was added.
 V5 lasts 296.399 seconds, rendered in 105.886 seconds at 48 kHz/24-bit stereo.
 All 1,921 note-ons/offs match, all tracks finish with zero active voices, and the
-raw tail ends in exact silence. Its [render manifest](renders/bby_a1-piano162-mf-cap-resonance-v5.json)
+raw tail ends in exact silence. Its [render manifest](../bkp/records/bby_a1/bby_a1-piano162-mf-cap-resonance-v5.json)
 records the cap, resonance settings and source/instrument/audio hashes.
 The composer accepted v5 after comparing raw recorded dynamics: the forte
 recordings were judged too hard/noisy for this arrangement. This is the current
 playback preference; it does not assert that the library's forte recordings are
 digitally corrupt.
 
-Earlier A1 output: `build/audio/bby_a1-piano162-resonance-v4.wav` and `.mp3`,
-stereo 48 kHz/24-bit WAV, -1 dBFS sample peak. The earlier
-`bby_a1-piano162-lmms` output remains available for comparison. Render manifests
-and raw float audio are retained. No listening-based quality comparison is claimed.
-V4 lasts 296.410 seconds and took 102.189 seconds to render. All 1,921 note-ons
-and note-offs match; each track ends with zero active voices and exact silence.
-The level-matched `build/auditions/at-224-v2-then-v4.mp3` contains 2:20–2:28
-from v2, a one-second gap, then the same passage from v4. The reported rough
-attack at 2:24 is not proven resolved by these numerical checks; v4 removes the
-two-recording velocity blend as a possible source of roughness. Neither v2 nor
-v4 clips the float master. The original samples remain unchanged.
+Earlier experiments used different sample blends and attack settings.
+The [v4 report](../bkp/records/bby_a1/bby_a1-piano162-resonance-v4.json)
+records the single-attack trial. The [first LMMS report](../bkp/records/bby_a1/bby_a1-piano162-lmms.json)
+records the initial production run. Only the accepted v5 master remains in
+the active render folder.
 
 The canonical composition is `BBY_A/bby_a1.mmpz`. The submodule is read-only.
 Runtime binaries, sources for build headers, downloaded instruments and outputs
@@ -89,7 +83,7 @@ context switches). Each had 243 matching note events, zero final voices and
 948 loader-priority warnings. This points toward mixer scheduling overhead,
 but the compiler/build configurations also differ, so it does not isolate
 worker count. Outputs are not bit-identical (maximum absolute difference
-0.006847); see [compact measurements](renders/prelude-performance.json).
+0.006847); see [compact measurements](../bkp/records/bby_a1/prelude-performance.json).
 
 The full crossfade render took 195.98 s; selecting one recorded attack per note
 reduced the subsequent full run to 102.19 s with the same engine binaries and
@@ -148,10 +142,8 @@ An optional `--gentle-attacks` variant starts the main mezzo-forte recordings at
 70% amplitude and forte at 60%, rising to full amplitude over 50 ms. It leaves
 the quieter layers and resonance envelope unchanged and applies no EQ. Generate
 it into a separate directory, for example `instruments/piano-in-162/gentle-resonance`,
-to keep the v4 profile available. The short
-`build/diagnostics-220/220-original-then-gentle.mp3` compares the original and
-gentler attacks at identical gain. This is a touch preference, not an additional
-confirmed engine repair; the earlier full production render v4 remains available.
+to keep the v4 profile available. The historical gentle-attack comparison
+used identical gain for both variants.
 
 For notes played with CC64 below 64, an additional pedal-down recording supplies
 a quiet resonance blend at -18 dB. It skips the first 300 ms, fades in over
@@ -175,7 +167,8 @@ uv run bby-production BBY_A/bby_a1.mmpz \
 
 Keep the WAVs available at the paths recorded by the SFZ. `--prepare-only` writes and validates the derived MMP without
 launching LMMS. Each full run records an MMP, LMMS log, per-run config, original
-32-bit float WAV and render manifest under `build/production/<output-stem>/`.
+32-bit float WAV under `build/production/<output-stem>/`. The generated render
+manifest goes beside the output WAV.
 
 LMMS renders stereo 48 kHz float at its best sinc interpolation setting. The
 adapter uses 512 voices per track and sfizz's highest sample interpolation

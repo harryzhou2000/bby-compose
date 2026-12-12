@@ -22,7 +22,7 @@ release changes are used to conceal a gap.
 
 This revision changes only bars **158–167**. All main melody notes and touch,
 the entire tempo map and all other note events remain unchanged.
-See [the voicing and hand-assignment record](interwoven-return-changes.json).
+See [the voicing and hand-assignment record](../../bkp/records/bby_a1_x/interwoven-return-changes.json).
 
 The composer reported abrupt loss of accompaniment through the long transition
 notes, particularly before the tenor statement and in the D–B♭–C tails.
@@ -84,7 +84,7 @@ Register-dependent main releases and −24 dB sampled resonance are unchanged.
 There is no sustain-controller use, added reverb, EQ, compression or limiting;
 mastering applies constant gain.
 
-[score-comparison.json](score-comparison.json) verifies the 439-note main line,
+[score-comparison.json](../../bkp/records/bby_a1_x/score-comparison.json) verifies the 439-note main line,
 all notes outside bars 158–167, exact compiled note/velocity events, the unchanged
 tempo map, and the interwoven eighth-note sequence. There are no duplicate keys
 or same-key overlaps. In the edited passage, explicit hand assignments include
@@ -92,10 +92,10 @@ held notes: maximum span is ten semitones left and twelve right, with at most
 two keys held by either hand. This is a reach screen, not a full fingering review.
 Three inherited attack-spread exceptions elsewhere in X remain unchanged.
 
-[interwoven-return-measurements.json](interwoven-return-measurements.json)
+[interwoven-return-measurements.json](../../bkp/records/bby_a1_x/interwoven-return-measurements.json)
 compares the rendered passage and bass-register energy; the measurements do not
 substitute for listening approval. The earlier wider transition measurements
-are retained in [the v7 checkpoint](history/continuous-v7/README.md).
+are retained in [the v7 checkpoint](../../bkp/bby_a1_x/continuous-v7/README.md).
 
 The second half of bar 166 has **4.75 dB more bass-register energy** in
 the comparison below 240 Hz after matching the unchanged reference passage.
@@ -104,19 +104,23 @@ The delivered audio has no measurement filter applied.
 
 ## Delivery and editing
 
+The linked reports describe this edition. Rerendering writes a fresh
+`.render.json` beside the new audio under `build/audio/`. The archived reports
+stay fixed.
+
 ```sh
 uv run python compose/bby_a1_x/render.py
 ```
 
 - `build/audio/bby_a1_x-continuous-v8.mp3` — stereo, 320 kbps.
 - `build/audio/bby_a1_x-continuous-v8.wav` — stereo, 48 kHz, 24-bit.
-- `build/audio/bby_a1_x-v7-v8-interwoven-comparison.mp3` — previous/current excerpt pairs.
-- [delivery.json](delivery.json) — delivery measurements and comparison chapters.
-- [render-report.json](render-report.json) — engine and sample-trigger evidence.
-- [interwoven-return-changes.json](interwoven-return-changes.json) — current edits.
-- [continuous-v7 checkpoint](history/continuous-v7/README.md).
-- [continuous-v6 checkpoint](history/continuous-v6/README.md).
-- [accepted continuous-v5 checkpoint](history/continuous-v5/README.md).
+- `build/release/bby-a1-x-v8-x1-v5/bby_a1_x-v7-v8-interwoven-comparison.mp3` — previous/current excerpt pairs.
+- [delivery.json](../../bkp/records/bby_a1_x/delivery.json) — delivery measurements and comparison chapters.
+- [render-report.json](../../bkp/records/bby_a1_x/render-report.json) — engine and sample-trigger evidence.
+- [interwoven-return-changes.json](../../bkp/records/bby_a1_x/interwoven-return-changes.json) — current edits.
+- [continuous-v7 checkpoint](../../bkp/bby_a1_x/continuous-v7/README.md).
+- [continuous-v6 checkpoint](../../bkp/bby_a1_x/continuous-v6/README.md).
+- [accepted continuous-v5 checkpoint](../../bkp/bby_a1_x/continuous-v5/README.md).
 
 Edit the LilyPond score, update matching sidecar identities and touch, and rerender.
 The arrangement-specific instrument is rebuilt for the exact used sample pairs.

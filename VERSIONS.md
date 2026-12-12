@@ -1,6 +1,25 @@
 # Composition versions and secured renders
 
-**Latest X: continuous v8. Latest X1: hybrid v5.** These are separate version sequences; X1 v5 is not an older X v8.
+## Current editions
+
+| Score | Edition | Notes | Master duration | Report |
+| --- | --- | ---: | ---: | --- |
+| [A1](compose/bby_a1/) | Piano in 162 mf-cap-resonance-v5 | 1,921 | 4:56.399 | [LMMS render](bkp/records/bby_a1/bby_a1-piano162-mf-cap-resonance-v5.json) |
+| [X](compose/bby_a1_x/) | continuous-v8 | 1,794 | 5:45.835 | [Render](bkp/records/bby_a1_x/render-report.json) |
+| [X1](compose/bby_a1_x1/) | hybrid-v5 | 2,860 | 5:31.623 | [Render](bkp/records/bby_a1_x1/render-report.json) |
+
+A1 is the composer's original piano adaptation in `BBY_A/bby_a1.mmpz`.
+Its v5 identifies the accepted piano sound. The LMMS submodule is pinned to
+`452cdf9511aed07b9c1a0967ee27c840d65ddbc4`. The production checkpoint is
+`eb7875c` and `ce82281` moved the editable pair to its present directory.
+X and X1 have separate musical version sequences.
+
+Run `sha256sum -c releases/latest.sha256` from the repository root to verify
+the original LMMS project, three editable score and performance pairs and
+six local audio masters. See the [local playback links](README.md#current-piano-scores-and-renders)
+and [historical archive](bkp/README.md). The audio files live outside Git.
+
+## Published X and X1 snapshot
 
 [Download the secured snapshot](https://github.com/harryzhou2000/bby-compose/releases/tag/bby-a1-x-v8-x1-v5) — full MP3s, lossless WAVs, comparison clips, score bundles and checksums.
 
@@ -9,7 +28,7 @@
 | X | **continuous-v8** | [Download MP3](https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-continuous-v8.mp3) | [Download WAV](https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x-continuous-v8.wav) | [bby-a1-x-continuous-v8](https://github.com/harryzhou2000/bby-compose/tree/bby-a1-x-continuous-v8) |
 | X1 | **hybrid-v5** | [Download MP3](https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.mp3) | [Download WAV](https://github.com/harryzhou2000/bby-compose/releases/download/bby-a1-x-v8-x1-v5/bby_a1_x1-hybrid-v5.wav) | [bby-a1-x1-hybrid-v5](https://github.com/harryzhou2000/bby-compose/tree/bby-a1-x1-hybrid-v5) |
 
-The latest music is pinned to source commit [`4e01c2a`](https://github.com/harryzhou2000/bby-compose/commit/4e01c2ab6a325eef129b181edfa371e7436246a7). The combined release tag `bby-a1-x-v8-x1-v5` also includes this version index and the backup manifests.
+The X and X1 music is pinned to source commit [`4e01c2a`](https://github.com/harryzhou2000/bby-compose/commit/4e01c2ab6a325eef129b181edfa371e7436246a7). The combined release tag `bby-a1-x-v8-x1-v5` also includes this version index and the backup manifests.
 
 ## What is preserved
 
@@ -33,7 +52,7 @@ The latest music is pinned to source commit [`4e01c2a`](https://github.com/harry
 | X1 | [hybrid-v4](https://github.com/harryzhou2000/bby-compose/tree/bby-a1-x1-hybrid-v4) | [`b5ce523`](https://github.com/harryzhou2000/bby-compose/commit/b5ce523ccd0b93d441111e1f1adef88d601a3b94) | Continuous support, restored runs, lower second chorus and slower recollection |
 | X1 | [hybrid-v5](https://github.com/harryzhou2000/bby-compose/tree/bby-a1-x1-hybrid-v5) | [`4e01c2a`](https://github.com/harryzhou2000/bby-compose/commit/4e01c2ab6a325eef129b181edfa371e7436246a7) | Latest X1: interwoven melodic march and supported scale handoff |
 
-The earliest X v1–v4 experiments have historical render/diagnosis records, but were not committed as separate complete score checkpoints. They are not given misleading source tags here.
+The [archive](bkp/README.md) includes recovered X v1–v4 score and performance pairs. Their hashes match the historical render reports. These editions have no separate complete Git source tags.
 
 ## Restore and verify
 
@@ -54,7 +73,7 @@ sha256sum -c bby-a1-x-continuous-v8.sha256
 sha256sum -c bby-a1-x1-hybrid-v5.sha256
 ```
 
-[Machine-readable index](releases/index.json), [X manifest](releases/bby-a1-x-continuous-v8.json), [X1 manifest](releases/bby-a1-x1-hybrid-v5.json).
+[Published X and X1 index](releases/index.json), [X manifest](releases/bby-a1-x-continuous-v8.json), [X1 manifest](releases/bby-a1-x1-hybrid-v5.json).
 
 [Remote verification record](releases/bby-a1-x-v8-x1-v5.verification.json): all
 12 uploaded asset SHA-256 digests and byte counts match the local originals,

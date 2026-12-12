@@ -6,7 +6,7 @@ composer-requested transition and tempo revisions are documented in the
 
 Reference: the [accepted LilyPond score](https://github.com/harryzhou2000/bby-compose/blob/09c7c1594e27e87c0eec986fdcc2285839a315cd/compose/bby_a1_x/bby_a1_x.ly), its
 historical touch and tempo data, and the
-[continuous-v5 render](../build/audio/bby_a1_x-continuous-v5.mp3).
+[continuous-v5 render](../bkp/local/audio/bby_a1_x-continuous-v5.flac).
 Times are rounded from the score's tempo map; the final second includes release.
 The character descriptions below are compositional intentions and score-based
 interpretation, not claims from a listening review.

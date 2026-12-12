@@ -23,7 +23,7 @@ release changes are used to conceal a gap.
 
 This revision changes only bars **158–167**. All main melody notes and touch,
 the entire tempo map and all other note events remain unchanged.
-See [the voicing and hand-assignment record](interwoven-return-changes.json).
+See [the voicing and hand-assignment record](../../bkp/records/bby_a1_x1/interwoven-return-changes.json).
 
 **Continuous support through long notes.** The previous sustained chords died
 away too far during several transitions. Moving inner notes now carry the
@@ -95,7 +95,7 @@ releases and −24 dB sampled resonance are unchanged. No added reverb, EQ,
 distortion, compression, limiting or sustain presses are used; mastering is
 constant gain.
 
-[score-comparison.json](score-comparison.json) verifies that all 439 main
+[score-comparison.json](../../bkp/records/bby_a1_x1/score-comparison.json) verifies that all 439 main
 melody events and touch, all notes outside bars 158–167 and the complete tempo
 map are unchanged from hybrid v4. Exact compiled events match the sidecar;
 there are no same-key overlaps or duplicate simultaneous keys. All simultaneous
@@ -104,9 +104,9 @@ passage have maximum spans of ten semitones left and twelve right, with at most
 two left-hand and four right-hand keys held. Full fingering and audition remain
 separate from this reach check.
 
-[interwoven-return-measurements.json](interwoven-return-measurements.json)
+[interwoven-return-measurements.json](../../bkp/records/bby_a1_x1/interwoven-return-measurements.json)
 compares the new render's transition and bass-register energy. Earlier broad
-transition improvements are documented in [the v4 checkpoint](history/hybrid-v4/README.md).
+transition improvements are documented in [the v4 checkpoint](../../bkp/bby_a1_x1/hybrid-v4/README.md).
 Hybrid v5 awaits composer audition.
 
 The second half of bar 166 has **5.72 dB more bass-register energy** in
@@ -116,21 +116,25 @@ The delivered audio has no measurement filter applied.
 
 ## Delivery and editing
 
+The linked reports describe this edition. Rerendering writes a fresh
+`.render.json` beside the new audio under `build/audio/`. The archived reports
+stay fixed.
+
 ```sh
 uv run python compose/bby_a1_x1/render.py
 ```
 
 - `build/audio/bby_a1_x1-hybrid-v5.mp3` — stereo, 320 kbps.
 - `build/audio/bby_a1_x1-hybrid-v5.wav` — stereo, 48 kHz, 24-bit.
-- `build/audio/bby_a1_x1-v4-v5-interwoven-comparison.mp3` — previous/current excerpt pairs.
-- [delivery.json](delivery.json) — measured delivery and comparison chapters.
-- [render-report.json](render-report.json) — score, sampler and engine evidence.
-- [interwoven-return-changes.json](interwoven-return-changes.json) — current edits.
-- [hybrid-v4 checkpoint](history/hybrid-v4/README.md).
-- [hybrid-v3 checkpoint](history/hybrid-v3/README.md).
-- [hybrid-v2 checkpoint](history/hybrid-v2/README.md).
+- `build/release/bby-a1-x-v8-x1-v5/bby_a1_x1-v4-v5-interwoven-comparison.mp3` — previous/current excerpt pairs.
+- [delivery.json](../../bkp/records/bby_a1_x1/delivery.json) — measured delivery and comparison chapters.
+- [render-report.json](../../bkp/records/bby_a1_x1/render-report.json) — score, sampler and engine evidence.
+- [interwoven-return-changes.json](../../bkp/records/bby_a1_x1/interwoven-return-changes.json) — current edits.
+- [hybrid-v4 checkpoint](../../bkp/bby_a1_x1/hybrid-v4/README.md).
+- [hybrid-v3 checkpoint](../../bkp/bby_a1_x1/hybrid-v3/README.md).
+- [hybrid-v2 checkpoint](../../bkp/bby_a1_x1/hybrid-v2/README.md).
 
-Original A1 and earlier audio remain available. Private samples and generated
+The [archive](../../bkp/README.md) lists earlier editions. Private samples and generated
 renders stay outside Git. Scores and performance data are the editable sources.
 
 
