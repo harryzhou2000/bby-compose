@@ -2,7 +2,17 @@
 
 The reference recording is the approximately 90-second *STAR BLAZERS 2199* opening: **STAR BLAZERS 2199 | Opening | Uchuu Senkan Yamato - ISAO SASAKI | aniverse** ([YouTube TWpam4WgB9w](https://www.youtube.com/watch?v=TWpam4WgB9w)).
 
-## Editable draft score
+## Current concert score
+
+[Opening score](opening.ly) · [PDF](../../build/yamato-ear/opening.pdf) · [MP3](../../build/yamato-ear/opening.mp3)
+
+This concert edition supplies [Signal and Answer](../bby_a1_signal/) with
+the TV tempo map and vocal rhythm. The lead uses the [instrumental readings](melodies/#phrase-by-phrase)
+for the short G in bars 21 and 35, the ascents in 22, 29 and 36, and the
+passing E♭ in the title call in 38. The TV singer can be heard separately
+in the [listening comparison](../../notes/bby-a1-listen.html#signal-6).
+
+## Earlier draft score
 
 The score is edited in LilyPond at [reference.ly](reference.ly). It has been edited from the initial neural-model transcription into four parts.
 Its fidelity to the recording remains unverified; compilation and pitch-tracker

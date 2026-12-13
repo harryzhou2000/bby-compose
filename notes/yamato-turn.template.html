@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yamato · The short note between two Fs</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4eb;color:#102f3c;font:17px/1.45 system-ui,sans-serif}
+main{width:min(920px,94%);margin:4vh auto}
+header{font:bold 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.15em;color:#22645e}
+h1{font:normal clamp(30px,5vw,48px)/1.1 Georgia,serif;margin:10px 0 18px}
+nav,#takes,.row{display:flex;flex-wrap:wrap;gap:6px}
+button{font:600 14px system-ui;padding:10px 14px;border:0;border-radius:5px;background:#e1ebe3;color:inherit;cursor:pointer}
+button[aria-pressed=true],#play{background:#126258;color:white}
+button:hover{box-shadow:0 0 0 2px #7fb7aa}
+p{margin:16px 0;max-width:82ch}
+.row{align-items:center;margin:10px 0}#play{min-width:82px}
+output{margin-left:auto;font:15px ui-monospace,monospace}
+figure{margin:12px 0;padding:16px 14px 13px 0;color:#effaf5;background:#0b1f2b;border-radius:7px}
+#map{margin-left:78px;position:relative;cursor:crosshair}
+#spec{width:100%;height:clamp(218px,32vh,330px);display:block}
+#notes{height:29px;display:flex;position:relative}
+#notes span{position:absolute;text-align:center;font:bold 15px system-ui;color:#bce7dd;height:29px}
+#notes span:nth-child(2){color:#ffdc79}
+#marks{position:absolute;inset:29px 0 0 0}
+#marks span{position:absolute;width:100%;border-top:1px dashed #ffffff26}
+#marks b{position:absolute;right:calc(100% + 8px);transform:translateY(-55%);font:12px ui-monospace,monospace;white-space:nowrap}
+#marks i,#cursor{position:absolute;top:0;bottom:0;border-left:1px solid #ffffff38}
+#cursor{border-left:2px solid #ff875d;pointer-events:none;box-shadow:0 0 3px #152329}
+#ticks{height:22px;position:relative;margin-left:78px}
+#ticks span{position:absolute;top:5px;font:12px ui-monospace,monospace;color:#c9e3df;transform:translateX(-50%)}
+aside{font-size:14px;color:#38515b}
+@media(max-width:600px){body{font-size:15px}button{padding:9px 10px;font-size:13px}main{margin:18px auto}#map,#ticks{margin-left:65px}#marks b,#ticks span{font-size:10px}}
+</style>
+<main>
+<header>Space Battleship Yamato &nbsp; / &nbsp; One beat in five passages</header>
+<h1>The short note between two Fs</h1>
+<nav id="examples" aria-label="Choose a passage"></nav>
+<p id="hint"></p>
+<div id="takes" aria-label="Choose a recording"></div>
+<figure>
+<div id="map">
+<div id="notes"></div><img id="spec" alt="Three frequency bands over time, with the lowest frequencies at the bottom.">
+<div id="marks"></div><div id="cursor"></div>
+</div>
+<div id="ticks"></div>
+</figure>
+<div class="row">
+<button id="play">Play</button><button id="restart">Replay</button>
+<button id="slow" aria-pressed="false">½ speed</button><button id="loop" aria-pressed="true">Loop</button>
+<output id="clock"></output>
+</div>
+<aside>Time runs to the right. Brighter means stronger sound within each band. The bottom strip shows the melody’s pitch range. The upper strips show selected overtones. The letters above the plot give the proposed notes. Select a point to listen from there.</aside>
+</main>
+<script>
+const data=/* EXAMPLES */;
+const el=id=>document.getElementById(id);
+let passage,track=0,slow=false,loop=true;
+const audio=new Audio();
+const rate=()=>slow ? 0.5 : 1;
+function buttons(id,items,choose){
+  el(id).replaceChildren(...items.map((text,i)=>{
+    const b=document.createElement('button');b.textContent=text;b.onclick=()=>choose(i);return b
+  }))
+}
+function mark(id,index){
+  Array.from(el(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+}
+function play(){audio.play().catch(e=>{if(e.name!=='AbortError')el('hint').textContent=e.message})}
+function take(i,reset=false){
+  const time=reset?0:audio.currentTime,resume=!audio.paused;
+  track=i;mark('takes',track);
+  const item=passage.clips[i];el('spec').src=item.image;
+  audio.src=item.audio;audio.currentTime=time;audio.playbackRate=rate();audio.loop=loop;
+  if(resume)play()
+}
+function select(i){
+  mark('examples',i);passage=data[i];
+  const {pitch,start,end,times,harmonics,note,clips}=passage;
+  const x=t=>100*(t-start)/(end-start);
+  const letters=pitch%12===7?['G','A','G','F']:['F','G','F','E♭'];
+  const guide=times.slice(0,-1).map((t,k)=>'<span style="left:'+x(t)+'%;width:'+(x(times[k+1])-x(t))+'%">'+letters[k]+'</span>');
+  el('notes').innerHTML=guide.join('');
+  const center=440*2**((pitch-69)/12);
+  let marks=times.map(t=>'<i style="left:'+x(t)+'%"></i>').join('');
+  harmonics.forEach((h,j)=>{
+    for(const d of [2,0,-2]){
+      const y=100*(j+(4-d)/8)/harmonics.length,hz=Math.round(center*h*2**(d/12));
+      marks+='<span style="top:'+y+'%"><b>'+hz+' Hz</b></span>'
+    }
+    if(j)marks+='<span style="top:'+100*j/harmonics.length+'%;border-top:2px solid #7da09c"></span>'
+  });
+  el('marks').innerHTML=marks;
+  let ticks='';
+  const step=(end-start)>1.8 ? 0.5 : 0.25;
+  for(let t=Math.ceil(start/step)*step;t<end;t+=step)
+    if(x(t)<96)ticks+='<span style="left:'+x(t)+'%">'+t.toFixed(2)+'</span>';
+  el('ticks').innerHTML=ticks;
+  el('hint').textContent=note;
+  buttons('takes',clips.map(c=>c.label),take);take(0,true)
+}
+buttons('examples',data.map(p=>p.title),select);
+el('play').onclick=()=>audio.paused?play():audio.pause();
+el('restart').onclick=()=>{audio.currentTime=0;play()};
+el('slow').onclick=()=>{slow=!slow;audio.playbackRate=rate();el('slow').setAttribute('aria-pressed',slow)};
+el('loop').onclick=()=>{audio.loop=loop=!loop;el('loop').setAttribute('aria-pressed',loop)};
+el('map').onclick=e=>{
+  const box=el('map').getBoundingClientRect();
+  audio.currentTime=Math.max(0,Math.min(1,(e.clientX-box.left)/box.width))*(passage.end-passage.start);play()
+};
+function draw(){
+  el('clock').textContent=(passage.start+audio.currentTime).toFixed(2)+' s';
+  el('cursor').style.left=100*audio.currentTime/(passage.end-passage.start)+'%';
+  el('play').textContent=audio.paused?'Play':'Pause';requestAnimationFrame(draw)
+}
+select(0);draw()
+</script>
+</html>

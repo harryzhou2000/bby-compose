@@ -19,3 +19,29 @@ The [MP3](../../build/audio/bby_a1-piano162-mf-cap-resonance-v5.mp3) and
 [WAV](../../build/audio/bby_a1-piano162-mf-cap-resonance-v5.wav) come from
 the native [LMMS workflow](../../docs/production.md). The command above
 produces a preview. See the [original render report](../../bkp/records/bby_a1/bby_a1-piano162-mf-cap-resonance-v5.json).
+
+## Studio v6
+
+[MP3](../../build/audio/bby_a1-studio-v6.mp3) · [24-bit WAV](../../build/audio/bby_a1-studio-v6.wav) ·
+[Listening page](../../notes/bby-a1-listen.html) · [Pitch and performance notes](../../notes/bby-a1-piano-and-voice.md)
+
+This listening edition keeps the score, touch and LMMS automation. The
+[renderer](render.py) verifies the editable score against the original project
+before rendering from LMMS. It uses a [new Piano in 162 mapping](../../src/bby_compose/a1_piano.py),
+shorter bass releases, narrower stereo and room reflections. The aligned
+`BBY_A/bby_main.mp3` provides smoothed frequency-band and dynamics targets
+during mastering. The output contains only the freshly played piano and its
+reflections. This comparison is specific to the original A1 arrangement.
+
+After the [production setup](../../docs/production.md#rebuild-the-three-current-editions),
+run from the project root.
+
+```sh
+uv run --locked python compose/bby_a1/render.py
+```
+
+Intermediate material goes to `build/bby_a1-studio-v6/`. The native render
+report describes the take before room processing and equalization. The
+accepted v5 WAV and MP3 stay in place. The separate composition
+[Signal and Answer](../bby_a1_signal/) uses the same instrument with its own
+performance and no reference recording.

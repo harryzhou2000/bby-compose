@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yamato · Thirteen phrases in C minor</title>
+<style>
+*{box-sizing:border-box}
+body{color:#16333c;background:#f7f4eb;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1080px;margin:auto;padding:30px 4vw}
+header,small,time{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.06em;color:#496569;text-transform:uppercase}
+header{border-bottom:1px solid #b2c4bc;padding:0 0 10px;display:flex;justify-content:space-between}
+h1,h2{font:normal clamp(30px,4vw,48px)/1.15 Georgia,serif;letter-spacing:-.03em;margin:16px 0 22px}
+h2{font-size:30px;margin:3px 0 8px}
+section{display:grid;grid-template-columns:202px 1fr;gap:30px}
+button{font:inherit;color:inherit;background:transparent;cursor:pointer;padding:0;border:0;border-radius:4px}
+button:focus-visible{outline:2px solid #cb642b;outline-offset:2px}
+nav{border-right:1px solid #c1cec7;padding-right:14px}
+nav button{display:block;text-align:left;padding:7px 8px;font-size:14px;width:100%}
+nav span{font:12px monospace;color:#a14425;margin-right:8px}
+nav .current,.note:hover,nav button:hover{background:#dfe9df}
+.current{font-weight:700}
+p{margin:0 0 14px;color:#405961}
+#control{background:#102f39;color:white;display:flex;align-items:center;gap:9px;padding:12px;border-radius:6px;flex-wrap:wrap}
+#control button{font-size:14px;padding:6px 10px;color:#f5fbfa}
+#control button[aria-pressed=true]{background:#2f6267}
+#control #play{min-width:75px;background:#ffda91;color:#173538;font-weight:700}
+output{margin-left:auto;font:14px monospace;color:#d1eee9}
+#rows{margin-top:14px}
+.take{display:grid;grid-template-columns:132px 1fr;align-items:center;border-bottom:1px solid #c6d0c8;padding:9px 4px;gap:8px;min-height:67px}
+.take.selected{box-shadow:inset 3px 0 #12635f;background:#eef1e6}
+.label{display:grid;gap:2px;text-align:left;font-weight:650;font-size:15px;padding-left:7px}
+.label:hover,.selected .label{color:#086862}
+.line{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.note{font:600 17px Georgia,serif;min-width:28px;background:#fffdf6;border:1px solid #d4daca;padding:6px 5px}
+.note.on{color:white;background:#11645f;border-color:#11645f}
+.source{font-size:13px;color:#506a6c;line-height:1.7;width:100%}
+footer{font-size:13px;color:#506a6c;margin:18px 0 0}
+#warning{color:#9f3b27}
+@media(max-width:740px){
+ main{padding:18px 4vw}section{display:block}nav{display:flex;gap:5px;overflow:auto;border-right:0;margin-bottom:14px}
+ nav button{width:auto;white-space:nowrap}h1{margin:12px 0;font-size:clamp(23px,7.4vw,30px)}h2{font-size:26px}
+ .take{grid-template-columns:100px 1fr}.label{font-size:14px;padding-left:5px}
+ .line{gap:3px}.note{font-size:15px;min-width:23px;padding:3px}.source{font-size:12px}
+ #control{gap:2px;padding:9px}#control button{padding:5px 7px}#control #play{min-width:57px}
+ output{font-size:12px}header{font-size:10px}}
+</style>
+<main>
+<header><span>Space Battleship Yamato</span><span>Signal and Answer</span></header>
+<h1>Thirteen phrases in C minor</h1>
+<section>
+<nav id="nav" aria-label="Phrases"></nav>
+<article>
+<small id="number"></small><h2 id="title"></h2>
+<p id="hint"></p>
+<div id="control">
+<button id="play">Play</button><button id="replay">Replay</button>
+<button id="slow" aria-pressed="false">¾ speed</button>
+<button id="loop" aria-pressed="false">Loop</button>
+<output id="time"></output>
+</div>
+<div id="rows"></div>
+<p id="warning" role="alert"></p>
+<footer>Select a take to play the phrase, or a note to hear it in context. The orchestral recordings play a whole step lower at their original tempos. Each box marks a melody attack. Notes sounding together in other parts are omitted. III passes the tune between octaves. IV joins the comparison in phrases 12 and 13, using the instrumental pitches at A1’s broader pace.</footer>
+</article>
+</section>
+</main>
+<script>
+const {rows,titles,files}=/* MUSIC */;
+const $=id=>document.getElementById(id);
+const names="C D♭ D E♭ E F G♭ G A♭ A B♭ B".split(" ");
+const notes=[
+ "Hear the two low Gs before the leap to C. The second C ushers in D–B♭–C.",
+ "Follow D–E♭–C–G. The E♭ in the piano corresponds to F in the D-minor scores.",
+ "The repeated F turns down to E♭ and back before the long G.",
+ "Follow G–D–B♭–C above the inner voices. Sorrow adds a descending line under the G.",
+ "Count four Cs in I and III, five in II. Sorrow holds C before the leap through E♭ to G.",
+ "The second climb also goes through E♭. The high B♭ turns up to C and back down.",
+ "The two G pickups move up an octave. Sorrow bows them as one long G.",
+ "The high answer turns from C through E♭–D–B♭ and back to C. Listen for the extra articulation on B♭ in the piano.",
+ "Follow F up to A♭ and C, then back to G. Sunset repeats A♭ while Signal repeats F.",
+ "Sunset and the piano dip from F to E♭ and back. Sorrow holds F under the high strings before the same A♭–C–D ascent.",
+ "The march returns. Sunset articulates the Cs and both Ds. Sorrow draws the repeated notes into longer bows.",
+ "C–D–E♭–C is the circled D–E–F–D. Keep listening for F–A♭–G. The piano gives F two attacks.",
+ "Signal repeats the previous G for the sung pickup. The four piano statements turn D–E♭–D–B♭ and resolve E♭–D–C."
+];
+const audios=Object.fromEntries(Object.entries(files).map(([key,src])=>[key,new Audio(src)]));
+const fmt=t=>Math.floor(t/60)+":"+String((t%60).toFixed(2)).padStart(5,"0");
+let cue=0,chosen=0,speed=1,loop=false,version=0;
+const clip=()=>rows[chosen].spans[titles[cue]], player=()=>audios[rows[chosen].part];
+function button(parent,label,fn,cls=""){
+ const b=document.createElement("button");b.textContent=label;b.className=cls;b.onclick=fn;parent.append(b);return b
+}
+function start(at){
+ const v=++version,a=player();a.currentTime=at;a.playbackRate=speed;
+ $("warning").textContent="";
+ a.play().catch(err=>{if(version===v&&err.name!=="AbortError")$("warning").textContent=err.message})
+}
+function take(i,t){
+ player().pause();chosen=i;
+ [...$("rows").children].forEach((r,j)=>r.classList.toggle("selected",j===chosen));
+ start(Math.max(0,(t??clip().start)-.08))
+}
+function phrase(i,go=false){
+ ++version;player().pause();cue=i;if(!clip())chosen=0;
+ $("title").textContent=titles[i];$("number").textContent="Phrase "+String(i+1).padStart(2,"0")+" / 13";
+ $("hint").textContent=notes[i];$("rows").replaceChildren();
+ [...$("nav").children].forEach((b,j)=>b.classList.toggle("current",j===cue));
+ const nav=$("nav").children[i];if(innerWidth<=740)$("nav").scrollLeft=nav.offsetLeft-$("nav").offsetLeft-5;
+ rows.forEach(({label,part,spans},j)=>{
+  if(label==='Signal IV'&&!spans[titles[i]])return;
+  const block=document.createElement("div");block.className="take"+(j===chosen?" selected":"");$("rows").append(block);
+  const s=spans[titles[i]];
+  if(!s){block.innerHTML='<strong class="label">'+label+'</strong><span class="source">This arrangement skips the first march.</span>';return}
+  const title=button(block,label,()=>take(j),"label");title.append(document.createElement("time"));title.lastChild.textContent=fmt(s.start);
+  const line=document.createElement("div");line.className="line";block.append(line);
+  s.notes.forEach(([t,k])=>{
+   const b=button(line,names[k%12],()=>take(j,t),"note");
+   b.title=names[k%12]+(Math.floor(k/12)-1)+" · "+fmt(t)
+  });
+  if(part!=="song"){
+   const source=document.createElement("div");source.className="source";
+   source.textContent="Written in D minor   "+s.notes.map(([,k])=>names[(k+2)%12]).join(" · ");
+   line.append(source)
+  }
+ });
+ player().currentTime=clip().start;
+ if(go)start(Math.max(0,clip().start-.08))
+}
+titles.forEach((name,i)=>{
+ const b=button($("nav"),name,()=>{location.hash="p"+(i+1);phrase(i,!player().paused)});
+ const n=document.createElement("span");n.textContent=String(i+1).padStart(2,"0");b.prepend(n)
+});
+$("play").onclick=()=>player().paused?start(player().currentTime):player().pause();
+$("replay").onclick=()=>take(chosen);
+$("slow").onclick=()=>{speed=speed===1 ? .75 : 1;player().playbackRate=speed;$("slow").setAttribute("aria-pressed",speed!==1)};
+$("loop").onclick=()=>{loop=!loop;$("loop").setAttribute("aria-pressed",loop)};
+function frame(){
+ const a=player(),s=clip(),t=a.currentTime;
+ if(!a.paused&&t>=s.end){
+  a.pause();a.currentTime=s.start;if(loop)start(s.start)
+ }
+ $("play").textContent=a.paused?"Play":"Pause";
+ $("time").textContent=fmt(a.currentTime);
+ const idx=a.paused?-1:s.notes.findLastIndex(([at])=>at<=t);
+ document.querySelectorAll(".note.on").forEach(n=>n.classList.remove("on"));
+ if(idx>=0)$("rows").children[chosen].querySelectorAll(".note")[idx].classList.add("on");
+ requestAnimationFrame(frame)
+}
+function entry(){
+ const i=Number(location.hash.slice(2))-1;
+ if(Number.isInteger(i)&&i>=0&&i<titles.length)return i;
+ return 0
+}
+window.onhashchange=()=>{if(cue!==entry())phrase(entry())};
+phrase(entry());frame()
+</script></html>

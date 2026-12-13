@@ -14,6 +14,34 @@ Keep each score with its matching `.performance.json`. The [version guide](VERSI
 lists the published X and X1 assets and the local checksums for all three.
 The [archive](bkp/README.md) holds earlier editions and the detailed render reports.
 
+### New listening editions
+
+- [A1 Studio v6](compose/bby_a1/README.md#studio-v6) keeps the original music
+  and uses the BBY_A MP3 as a guide to piano tone and dynamics.
+- [Signal and Answer](compose/bby_a1_signal/) gives the song four complete
+  statements in 241 bars. The first follows the TV transcription’s timing.
+  In [III](build/bby_a1_signal/onde.mp3) the hands answer each other an
+  octave apart. The 48-bar [development](build/bby_a1_signal/development.mp3)
+  weaves fragments of the tune into bass, triplets and chords.
+  [IV](build/bby_a1_signal/come-in-a1.mp3) fits the instrumental closing
+  phrases to the fifty-bar form of A1’s third statement.
+  [Score](compose/bby_a1_signal/bby_a1_signal.ly) ·
+  [PDF](build/bby_a1_signal/signal.pdf) · [MP3](build/audio/bby_a1-signal-and-answer.mp3).
+- [Compare the recordings locally](notes/bby-a1-listen.html) or read the
+  [pitch, rhythm and performance comparison](notes/bby-a1-piano-and-voice.md).
+
+The local listening page embeds seven MP3s and the *Signal and Answer* PDF.
+The builder adds earlier takes of *Signal* when their archived MP3s are
+present in `bkp/local/`. [Passage 15](notes/bby-a1-listen.html#signal-15)
+follows the development. [Passage 18](notes/bby-a1-listen.html#signal-18)
+traces the tune between the hands and compares versions of III on the same beat.
+[Passage 20](notes/bby-a1-listen.html#signal-20) aligns IV and the BBY_A MP3.
+Git ignores the assembled page and the rendered media. After changing a render or
+the [player template](notes/bby-a1-listen.template.html), run
+`python3 scripts/build_a1_listen.py` to refresh the local copy.
+
+### Production workflow
+
 To [render all three piano tracks](docs/production.md#rebuild-the-three-current-editions),
 use the native LMMS workflow. Git tracks the music and render code. The setup
 downloads Piano in 162 separately. Preserve the original WAVs and MP3s for

@@ -5,14 +5,18 @@ This directory keeps older editions and supporting records out of the working sc
 
 ## Earlier music
 
-Each edition folder contains the LilyPond score and the matching performance file.
+Each edition folder contains the LilyPond score and its playback source.
 The [version guide](../VERSIONS.md) identifies the Git tags for complete historical checkouts.
 
 | Family | Editions |
 | --- | --- |
 | Historical main | [bby_main](bby_main/) |
+| Signal and Answer | [short v1](bby_a1_signal/short-v1/) · 64 bars, [three statements v2](bby_a1_signal/three-statements-v2/) · 173 bars, [Barcarola v3](bby_a1_signal/barcarola-v3/) · 191 bars, [Invenzione v4](bby_a1_signal/invention-v4/) · 191 bars |
 | X | [v1](bby_a1_x/v1/), [clarity v2](bby_a1_x/clarity-v2/), [continuous v3](bby_a1_x/continuous-v3/), [v4](bby_a1_x/continuous-v4/), [accepted v5](bby_a1_x/continuous-v5/), [v6](bby_a1_x/continuous-v6/), [v7](bby_a1_x/continuous-v7/) |
 | X1 | [march v1](bby_a1_x1/march-v1/), [hybrid v2](bby_a1_x1/hybrid-v2/), [v3](bby_a1_x1/hybrid-v3/), [v4](bby_a1_x1/hybrid-v4/) |
+
+Signal and Answer v2–v4 use the [106-note TV score](space-battleship-yamato/opening-106.ly)
+that predates the two restored Gs. Its timing and rests are part of those editions.
 
 X v1 and v2 share a score and touch. The same holds for v4 and v5.
 Their renders differ. The v1–v4 pairs were recovered from local snapshots
