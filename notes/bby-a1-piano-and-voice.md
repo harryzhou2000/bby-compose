@@ -135,39 +135,28 @@ The last bar brings the two hands together on C.
 | 0:16.03 · Fanfare | The piano takes all 43 attacks from the TV trumpet. The TV clock starts 15.500 s into the piece. Listen for the octave turn at 0:21 and the string answer under the held G at 0:31. |
 | 0:34.46 · I | The first 109-note statement keeps the TV tempo map. At 1:20.75 hear C–D–E♭–C. At 1:24.35 the G pickup leads into the instrumental D–E♭–D–B♭. |
 | 1:38.90 · Transition | The brass cadence opens into a descending phrase over broken chords, preparing the lower voice. |
-| 1:54.70 · II | The tune drops an octave. D–E♭–C–G returns at 1:59.77. A fifth C in each group adds two attacks to the march. The title gets both endings, the instrumental turn at 2:42.79 and A1’s answer at 2:49.85. |
+| 1:54.70 · II | The tune drops an octave. D–E♭–C–G returns at 1:59.77. At 2:11 the low octaves alternate with chords beneath A1’s five Cs. At 2:36 the tenor keeps its rhythm while the answering chords move back an eighth. The title gets both endings, the instrumental turn at 2:42.79 and A1’s answer at 2:49.85. |
 | 2:57.12 · Scarlet Scarf | The opening chords sustain the line. The bass moves under the long notes, leaving the entire fourteen-bar phrase clear of the five taps. |
 | 3:26.08 · III | In *Onde*, 41 melody notes go to the left hand and 68 to the right. The first G–G–C starts low. Its answer moves up an octave. After F–G–F, the right hand plays two Cs at 3:55.61 and the left echoes them an octave lower. At 4:02 the right hand reaches C6 and the left answers on C5. The G4–G5 exchange at 4:32 lifts the title call. |
 | 4:42.78 · Sviluppo | *Sviluppo* means *development*. Listen for D–E♭–C–G in the bass under the rising sixth. At 5:09.94 D–E♭–D–B♭ flickers through the triplets under the A♭ tune. After A1’s five strokes pass between the hands, the chords at 5:40.80 carry C–D–E♭–C in an inner voice. |
 | 5:50.37 · Lontano | The second idea moves to the bass. The cadenza takes C–D–E♭–C into the falling sextuplets of the prelude. The rising sixth contracts over low G at 6:13.14. |
 | 6:28.55 · IV | A1’s alternating Gs and high replies return. Listen for the rising sixth under the long B♭ at 6:45.22. The left hand takes the tune at 7:06.89. The last march starts at 7:26.89. At 7:33.55 the melody rises C–D–E♭–C and continues F–F–A♭–G. The title call at 7:40.22 leads to A1’s five Cs at 7:50.22. |
 
-On the [listening page](bby-a1-listen.html#signal-1), switch between the
-first edition and Signal during the prelude. [02](bby-a1-listen.html#signal-2)
-highlights D–E♭–C–G. The phrase starts at 0:39.70, 1:59.77, 3:35.15 and
-6:35.64 in the four statements. Passages 02–06 and 12 align TV and Signal.
-[15](bby-a1-listen.html#signal-15) follows the development. Passage 16 plays the whole piece. [21](bby-a1-listen.html#signal-21)
-isolates the return to the high register in II. In bar 77 the left hand
-holds E♭ across beat three and joins the upper C at 2:20.95. The pedal
-clears before D–B♭. [22](bby-a1-listen.html#signal-22) follows the falling
-inner voice from the fanfare into the opening G–G. In both passages, use
-*Previous take* when available to hear the earlier accompaniment.
-[18](bby-a1-listen.html#signal-18) shows which hand plays the tune in III
-and lets you switch to the previous invention and barcarola when their local
-recordings are present. In [20](bby-a1-listen.html#signal-20), switch between
-*BBY_A MP3* and *Signal* at the same beat. The two scores are 175.707 seconds
-apart during this return. IV fits the [last two instrumental lines](../build/yamato-ear/melodies/phrases.html#p12)
+On the [listening page](bby-a1-listen.html#signal-1), switch between A1 and
+Signal during the prelude. [02](bby-a1-listen.html#signal-2) highlights D–E♭–C–G.
+The phrase starts at 0:39.70, 1:59.77, 3:35.15 and 6:35.64 in the four statements.
+Passages 02–06, 12 and 22 align TV and Signal.
+
+[07](bby-a1-listen.html#signal-7) plays all of II. The bass begins with open
+fifths and octaves under the tenor. Listen for the descent C–B♭–A♭–G under
+the long C before the first march. [21](bby-a1-listen.html#signal-21) isolates
+the return to the high register in II. In bar 77 the left hand holds E♭ across
+beat three and joins the upper C at 2:20.95. The pedal clears before D–B♭.
+
+[15](bby-a1-listen.html#signal-15) follows the development.
+[16](bby-a1-listen.html#signal-16) plays the whole piece.
+[18](bby-a1-listen.html#signal-18) shows which hand plays the tune in III.
+In [20](bby-a1-listen.html#signal-20), switch between *BBY_A MP3* and *Signal*
+at the same beat. The two scores are 175.707 seconds apart during this return.
+IV fits the [last two instrumental lines](../build/yamato-ear/melodies/phrases.html#p12)
 to A1’s fifty bars. Both Fs sound before A♭–G, giving the lead one extra attack.
-In passages 15, 18 and 20, *Before revision* lets you hear the previous
-performance at the same beat when the local recording is available.
-
-For the earlier three-statement version, use *Earlier Signal* and *Signal*
-in these passages. The player starts the corresponding phrase in each take.
-
-| Earlier take | Passage | Revised take |
-| --- | --- | --- |
-| 1:42 | 17 · After the call | 1:39–1:55 |
-| 2:00 | 07 · Bass entry | 1:55–2:11 |
-| 3:00 | 08 · Scarlet Scarf | 2:57–3:26 |
-| 3:55 | 15 · Development | 4:43–6:29 |
-| 3:59 | 19 · Low G | 6:13–6:35 |

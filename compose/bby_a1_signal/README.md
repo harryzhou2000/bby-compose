@@ -2,7 +2,7 @@
 
 [Editable score](bby_a1_signal.ly) · [Piano PDF](../../build/bby_a1_signal/signal.pdf) · [MP3](../../build/audio/bby_a1-signal-and-answer.mp3) · [24-bit WAV](../../build/audio/bby_a1-signal-and-answer.wav)
 
-[Compare all 13 phrases in C minor](../../build/yamato-ear/melodies/phrases.html) · [III. Onde](../../build/bby_a1_signal/onde.mp3) · [Sviluppo](../../build/bby_a1_signal/development.mp3) · [IV. Ritorno](../../build/bby_a1_signal/come-in-a1.mp3)
+[Compare all 13 phrases in C minor](../../build/yamato-ear/melodies/phrases.html) · [II. Con moto](../../build/bby_a1_signal/con-moto.mp3) · [III. Onde](../../build/bby_a1_signal/onde.mp3) · [Sviluppo](../../build/bby_a1_signal/development.mp3) · [IV. Ritorno](../../build/bby_a1_signal/come-in-a1.mp3)
 
 [Hear the last call of III through the end of IV](../../build/bby_a1_signal/through-return.mp3)
 in a single excerpt, starting at bar 140.
@@ -21,8 +21,10 @@ sound on C in three octaves.
 | 9–18 | 0:16.03 | Give the trumpet to the top of the chord. Play the E♭–D turn in octaves. Let the inner D–C–B♭–A–G fall away under the trumpet’s last G. Release the bass before the two soft pickup Gs. |
 | 18–49 | 0:34.46 | **I.** Begin with both pickup Gs. Let the offbeats spring back and keep the triplets under the long G light. Shape D–E♭–C–G across bars 21–22 at 0:39.70. At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Keep the quick E♭ between the Ds clear in the exposed title call. |
 | 50–61 | 1:31.69 | Pass from the brass cadence into a descending phrase over moving bass. Bring the upper line down towards the tenor. |
-| 62–76 | 1:54.70 | **II.** Sing D–E♭–C–G an octave lower over the broken chords in bars 65–66. Play five Cs, F–G–F and C–E♭–G over a walking bass in bars 72–74. |
-| 77–93 | 2:19.85 | Hold the left E♭ across beat three. Strike C with both hands at 2:20.95. Clear the pedal before D–B♭ over the open B♭–F. Use the same rhythm in bar 79 under E♭–D–B♭. |
+| 62–71 | 1:53.38 | **II. Con moto.** Lean on the bottom note of the octaves. Keep the fifth quieter. Let the tenor carry D–E♭–C–G across bars 65–66. Under the held C descend through C–B♭–A♭–G. |
+| 72–76 | 2:11.02 | Play the march in two. Give the low chords weight and let the higher chords answer lightly. Clear the pedal each beat so the five Cs and F–G–F stay distinct. |
+| 77–85 | 2:19.85 | Hold the left E♭ across beat three. Strike C with both hands at 2:20.95. Clear the pedal before D–B♭ over the open B♭–F. Use the same rhythm in bar 79 under E♭–D–B♭. |
+| 86–93 | 2:35.73 | Delay the answering chords by an eighth in bars 86–87. Bring the bass up in octaves through A♭–B♭–C against C–D–E♭, then open the chords into a rolling C minor arpeggio. |
 | 94–97 | 2:49.85 | Answer the instrumental ending with A1’s high C–C–D–C–G. Let F♯ colour the D chord. |
 | 98–111 | 2:57.12 | Play *Scarlet Scarf* as one long phrase. Let the first chords ring through the rests, then move gently under the long notes. |
 | 112–121 | 3:26.08 | **III. Onde.** Play one even stream of sixteenths across the keyboard. Bring out the left hand’s G–G at 3:27.96. The right hand holds C while the bass rolls up under it. Answer C4 an octave lower with C3–D3–B♭2 in the left. Keep the next two Gs up with the reply on C5. |
@@ -49,34 +51,25 @@ lets you compare the title turn at all four tempos.
 The [complete phrase list](../space-battleship-yamato/melodies/#phrase-by-phrase)
 gives the pitches and the differences between the recordings.
 
-In the [A1 and TV comparison](../../notes/bby-a1-listen.html), choose
-*Before revision* in passages 15, 18 and 20 for the preceding performance at
-the same beat. This option uses the local copy in `bkp/local/bby_a1_signal/before-registri/`.
+The [listening page](../../notes/bby-a1-listen.html) has all six current recordings and a downloadable score.
 
-- [01](../../notes/bby-a1-listen.html#signal-1) compares the prelude with A1
-  and the first edition. At 0:14, listen to the transition into the fanfare.
+- [01](../../notes/bby-a1-listen.html#signal-1) compares the prelude with A1.
   [02](../../notes/bby-a1-listen.html#signal-2) highlights D–E♭–C–G.
   [06](../../notes/bby-a1-listen.html#signal-6) jumps to the C–D–E♭–C ascent.
-  [12](../../notes/bby-a1-listen.html#signal-12) and 02–06 align the TV
-  performance and the piano. The earlier invention is also available here
-  when its recording is on disk.
+  [12](../../notes/bby-a1-listen.html#signal-12), 02–06 and
+  [22](../../notes/bby-a1-listen.html#signal-22) align the TV performance and the piano.
+- [07](../../notes/bby-a1-listen.html#signal-7) plays all of II. Compare the
+  chord answers at 2:11 and 2:36. [21](../../notes/bby-a1-listen.html#signal-21)
+  isolates the repeated C at 2:20.
 - [15](../../notes/bby-a1-listen.html#signal-15) follows the two ideas through
-  the development. Choose *Into IV* to play through the return. [19](../../notes/bby-a1-listen.html#signal-19)
-  starts at the low G. Switching to the earlier eight-bar bridge restarts
-  the passage because the two versions have different lengths.
+  the development. Choose *Into IV* to play through the return.
+  [19](../../notes/bby-a1-listen.html#signal-19) starts at the low G.
 - [18](../../notes/bby-a1-listen.html#signal-18) shows the melody in III.
   Brown marks the left hand and teal marks the right. Select a note to hear
-  it in context. Switch between *Onde*, the [invention](../../bkp/bby_a1_signal/invention-v4/)
-  and the [barcarola](../../bkp/bby_a1_signal/barcarola-v3/) on the same beat.
+  it in context.
 - [20](../../notes/bby-a1-listen.html#signal-20) aligns IV with the third
   statement in the BBY_A MP3. Try the inner voice, the hand exchange and
-  the closing rolls. *Earlier IV* also lets you hear an older version of the
-  accompaniment when its local recording is present.
-- [21](../../notes/bby-a1-listen.html#signal-21) starts just before the
-  repeated C in II. [22](../../notes/bby-a1-listen.html#signal-22) plays the
-  end of the fanfare through the first line of the song. When the preceding
-  recording is available, switch between *Previous take* and *Signal* at
-  the same beat. Both use the same melody and tempo map.
+  the closing rolls.
 
 See the [pitch and rhythm comparison](../../notes/bby-a1-piano-and-voice.md)
 with [two instrumental readings](../space-battleship-yamato/melodies/) and the [earlier scores](../../bkp/README.md#earlier-music).
@@ -116,8 +109,8 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
   All simultaneous reaches stay within an octave. The wide leaps still
   need preparation, especially at the ends of the rising rolls.
 
-Playback uses 3,928 key strikes on the A1 Studio piano with extra resonance.
-The script writes the PDF, four excerpts and `signal-performance.midi` in
+Playback uses 4,082 key strikes on the A1 Studio piano with extra resonance.
+The script writes the PDF, five excerpts and `signal-performance.midi` in
 `build/bby_a1_signal/`, and the full WAV and MP3 in `build/audio/`. No
 recording is mixed into the performance. Run `python3 scripts/build_a1_listen.py`
 to refresh the offline player once the comparison recordings are present.

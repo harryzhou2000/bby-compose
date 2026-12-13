@@ -164,7 +164,7 @@ upper = \fixed c' {
   <ees g>4( c'8 bes <c aes>4 f8 ees) |
   <b, d>4.( ees8 f4 d8 b,) | \bar "||" \break
 
-  % 62–71. The tenor sings above the left hand. Save the weight for bar 68.
+  % 62–71. Sing above the bass octaves. Save the weight for the cadence.
   \barNumberCheck #62
   \tempo "II. Con moto" 4 = 136
   r2 r4 g,8-_\mp g,-_ |
@@ -176,7 +176,7 @@ upper = \fixed c' {
   <d g>2..--\< r8\! |
   d2--\mf bes,-- |
   c1~ | c2.-- r4 | \break
-  % 72–76. A1's five Cs over a walking bass. Keep the dotted turn light.
+  % 72–76. Keep A1's five Cs and the dotted turn light over the march.
   \barNumberCheck #72
   c8.\mp c16-. c8-. c-. c-_ ees-_ <ees g>8.-> r16 |
   <d f>8. g16 f8( ees) d-_ d-_ bes,8 r |
@@ -507,47 +507,51 @@ lower = \fixed c {
   c,8( g, c ees aes, ees aes c) |
   g,8( d g b d' b g d) |
   \barNumberCheck #62
-  g,8\mp( d g f) d( b, g, d) |
-  c,8( g, c ees) g( ees) bes,( f) |
-  f,8( c f aes) f( c) g,( d) |
-  c,8( g, c ees) g4 g,8( c) |
-  ees,8( bes, ees g) bes( g) f( ees) |
-  aes,8( ees aes ees) f( c aes, c) |
-  g,8( d g bes) g( d bes, g,) |
-  bes,,8( f, bes, d) g,( d g d) |
-  c,8( g, c ees g ees c ees) |
-  aes,8( ees aes ees) g,8( d f b,) |
+  % Give the tenor a low octave to lean on. Keep the answers above the fifth.
+  g,8\mp( d g f) <g, d f>4-- <g,, g,>8( d,) |
+  <c, g, c>4->\mf <g, ees g>8( ees) <c g>4-- <bes, f>8( d) |
+  <f,, f,>4-- <c f aes>8( f) <f, c>4 <g,, g,>8( d,) |
+  <c, g, c>4-> g,8( <c ees g>) <c, g, c>4-- <g, ees>8( c) |
+  <ees, bes, ees>4-- bes,8( <ees g bes>) <bes, g>4 <f, c f>8( <ees, bes, ees>) |
+  <aes,, ees, aes,>4-- <aes, ees aes>8( ees) <f, c f>4-- <c aes>8( f) |
+  <g,, d, g,>4->\< <bes, d g>8( d) <g, d g>4-- <bes, d f>8( d)\! |
+  <bes,, f, bes,>4->\f <f, bes, d>8( f,) <g,, d, g,>4-- <bes, d g>8( d) |
+  <c, g, c>4->\mf g,8( <c ees g>) <bes,, bes,>4-- <g, ees g>8( c) |
+  <aes,, ees, aes,>4-- <aes, c ees>8( c) <g,, g,>4-- <g, d f>8( b,) |
   \barNumberCheck #72
-  c4--\mp ees-- g-- c-- |
-  bes,4-- f-- d-- f,-- |
-  aes,4-- c-- ees-- g-- |
-  f4-- d-- bes,-- d-- |
-  ees,8( bes, ees g) g,8( d) <f b>8 r8 |
+  % March in two. Release the low octaves before the chord replies.
+  <c, g, c>4->\mf <c ees g>-- <g, c g>-- <c ees g>-. |
+  <bes,, f, bes,>4-> <bes, d f>-- <bes, f>-- <f, bes, d>-. |
+  <aes,, ees, aes,>4-> <aes, c ees>-- <ees, aes, ees>-- <aes, ees g>-. |
+  <bes,, f, bes,>4-> <bes, d f>-- <f, bes, f>-- <bes, d f>-. |
+  <ees, bes, ees>4-- bes,8( <ees g>) <g, d>8( b,) <g, d f>8 r8 |
   \barNumberCheck #77
-  % Leave beat three tied. Rearticulate with the tune, then D–B♭ over B♭.
-  c,8\p( g, c ees~ ees <c g>) <bes, f>4 |
-  c,8( g, c ees) g( ees) g,( d) |
-  aes,8( ees aes c'~ c' <ees aes>) <bes, f>4 |
-  ees8( aes c' aes) f( c) f( ees) |
-  des,8( aes, des f) aes( f aes c') |
-  c8( g c' g) ees( c) f( ees) |
-  d8\<( aes c' aes) f( c f aes) |
-  g,8\mf( c d g) b( g f d) |
-  g,8( d g b) d'( b g d) |
+  % More room above the bass. Keep the tied third beat and the shared pickup.
+  <c, g, c>8\mp( g, c ees~ ees <c g>) <bes, f>4 |
+  <c, c>8( g, c ees) <c g>8( ees) <g, d>8( d) |
+  <aes, ees aes>8( ees aes c'~ c' <ees aes>) <bes, f>4 |
+  <aes, ees>8( aes c' aes) <f, c f>8( c) f( ees) |
+  <des, aes, des>8( aes, des f) aes( f aes c') |
+  <c, g, c>8( g, c g) ees( c) <f, c>8( ees) |
+  <d, aes, d>8\<( aes c' aes) <f, c f>4 <c aes>8( f) |
+  <g,, d, g,>4->\mf <c g>8( d) <g, d f>4-- b,8( d) |
+  <g, d g>8( d g b) <f d'>8( b g d) |
   \barNumberCheck #86
-  c,8\mp( g, c ees g ees c g,) |
-  bes,8( f bes f) d( f bes, f,) |
-  aes,8( ees) bes,( f) c( g ees c) |
-  f,8( c f aes) g,( d f b,) |
-  g,8\mf( d g ees) bes,( f d bes,) |
-  aes,8( ees aes c') bes,( f bes d') |
-  c,8( g, c ees) g( c' g ees) |
-  c8( ees g c' g ees d bes,) |
+  % On the return, delay the answering chord by an eighth.
+  <c, g, c>4->\f g,8( <c ees g>) <g, c g>4-- <c ees g>8( g,) |
+  <bes,, f, bes,>4-> f,8( <bes, d f>) <bes, f>4-- <f, bes, d>8( f,) |
+  <aes,, ees, aes,>4-> <bes,, f, bes,>-- <c, g, c>-- <c ees g>8( ees) |
+  <f,, f,>4-- <c f aes>8( f) <g,, d, g,>4-> <g, b, f>8( d) |
+  <g,, d, g,>4-> <g, d g>8( <g, c ees>) <bes,, f, bes,>4-- <bes, d f>8( bes,) |
+  <aes,, ees, aes,>4-> <aes, c ees>8( aes,) <bes,, f, bes,>4-> <bes, d f>8( bes,) |
+  <c, g, c>4->\mf g,8( c) <ees g c'>4-- g8( ees) |
+  <c, c>8( g, c ees) g( ees d bes,) |
   \barNumberCheck #94
-  aes,8\mp( ees aes c' ees' c') bes( f) |
-  c,8( g, c ees g c' g ees) |
-  ees,8( bes, ees g) d,( a, d fis) |
-  c,8\p( g, c ees g c' g ees) |
+  % Let the bass rolls open out under A1's high answer, then release into Lontano.
+  <aes,, aes,>8\mp( ees aes c' ees' c') <bes, f>8( d) |
+  <c, g, c>8( g, c ees g c' g ees) |
+  <ees, bes, ees>4-- bes,8( g) <d, a, d>4-- a,8( fis) |
+  <c, c>8\p( g, c ees g c' g ees) |
   \barNumberCheck #98
   <c g>2\p( <ees g>4 g8 bes) |
   <c g>2( <c aes>4 <ees g>) |

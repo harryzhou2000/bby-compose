@@ -30,11 +30,13 @@ The [archive](bkp/README.md) holds earlier editions and the detailed render repo
 - [Compare the recordings locally](notes/bby-a1-listen.html) or read the
   [pitch, rhythm and performance comparison](notes/bby-a1-piano-and-voice.md).
 
-The local listening page embeds seven MP3s and the *Signal and Answer* PDF.
-The builder adds earlier takes of *Signal* when their archived MP3s are
-present in `bkp/local/`. [Passage 15](notes/bby-a1-listen.html#signal-15)
-follows the development. [Passage 18](notes/bby-a1-listen.html#signal-18)
-traces the tune between the hands and compares versions of III on the same beat.
+The listening page embeds six MP3s and the *Signal and Answer* PDF. It
+includes the TV and BBY_A originals, Studio v6, X, X1 and Signal. The builder
+uses 160 kbps copies of the four piano WAV masters when available. The original
+MP3s and the archived takes stay on disk.
+[Passage 07](notes/bby-a1-listen.html#signal-7) plays the full second statement.
+[Passage 15](notes/bby-a1-listen.html#signal-15) follows the development.
+[Passage 18](notes/bby-a1-listen.html#signal-18) traces the tune between the hands.
 [Passage 20](notes/bby-a1-listen.html#signal-20) aligns IV and the BBY_A MP3.
 Git ignores the assembled page and the rendered media. After changing a render or
 the [player template](notes/bby-a1-listen.template.html), run

@@ -4,21 +4,27 @@ import base64
 import json
 from pathlib import Path
 import re
+import subprocess
 import tempfile
 
 
 NOTES = Path(__file__).resolve().parents[1] / "notes"
 TEMPLATE = NOTES / "bby-a1-listen.template.html"
 OUTPUT = NOTES / "bby-a1-listen.html"
-FIRST = "../bkp/local/bby_a1_signal/short-v1/bby_a1-signal-and-answer.mp3"
-EARLIER = "../bkp/local/bby_a1_signal/three-statements-v2/bby_a1-signal-and-answer.mp3"
-BARCAROLA = "../bkp/local/bby_a1_signal/barcarola-v3/bby_a1-signal-and-answer.mp3"
-INVENTION = "../bkp/local/bby_a1_signal/invention-v4/bby_a1-signal-and-answer.mp3"
-BEFORE = "../bkp/local/bby_a1_signal/before-touch/bby_a1-signal-and-answer.mp3"
-SHORT_BRIDGE = "../bkp/local/bby_a1_signal/before-development/bby_a1-signal-and-answer.mp3"
-REGISTERS = "../bkp/local/bby_a1_signal/before-registri/bby_a1-signal-and-answer.mp3"
-ASSET = re.compile(r"""(['"])(\.\./(?:build/audio|BBY_A|build/bby_a1_signal|bkp/local/bby_a1_signal/[\w-]+)/[\w.-]+\.(mp3|pdf))\1""")
+ASSET = re.compile(r"""(['"])(\.\./(?:build/audio|BBY_A|build/bby_a1_signal)/[\w.-]+\.(mp3|pdf))\1""")
 MIME = {"mp3": "audio/mpeg", "pdf": "application/pdf"}
+
+
+def listening_copy(path, folder):
+    """Encode the current piano masters once, leaving both MP3 references intact."""
+    wav = path.with_suffix(".wav")
+    if path.suffix != ".mp3" or path.parent.name != "audio" or not wav.is_file():
+        return path
+    dest = folder / path.name
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", wav,
+                    "-map", "0:a:0", "-map_metadata", "-1", "-c:a", "libmp3lame",
+                    "-b:a", "160k", dest], check=True)
+    return dest
 
 
 def main():
@@ -27,18 +33,10 @@ def main():
     if len(onde) != 109 or any(not 21 <= key <= 108 or hand not in (0, 1) for key, hand in onde):
         raise ValueError("Rebuild the piano to refresh the Onde hand chart")
     page = page.replace("/* ONDE */", json.dumps(onde))
-    # Historical recordings are optional on a fresh checkout.
-    count = 7
-    for name, file in [('previousSignal', EARLIER), ('barcarola', BARCAROLA),
-                       ('invention', INVENTION), ('firstSignal', FIRST), ('beforeTouch', BEFORE),
-                       ('shortBridge', SHORT_BRIDGE), ('priorScore', REGISTERS)]:
-        if (NOTES / file).is_file():
-            page = page.replace(f"const {name}=null;", f"const {name}='{file}';")
-            count += 1
     assets = list(ASSET.finditer(page))
     tracks = {m[2] for m in assets if m[3] == "mp3"}
-    if len(tracks) != count or len(assets) != count + 1 or sum(m[3] == "pdf" for m in assets) != 1:
-        raise ValueError(f"Expected {count} distinct MP3s and one score PDF")
+    if len(tracks) != 6 or len(assets) != 7 or sum(m[3] == "pdf" for m in assets) != 1:
+        raise ValueError("Expected six distinct current MP3s and one score PDF")
 
     # Stream the assets one by one. Leave the previous page usable if a render is missing.
     with tempfile.TemporaryDirectory(dir=NOTES) as folder:
@@ -46,7 +44,7 @@ def main():
         with target.open("wb") as out:
             start = 0
             for match in assets:
-                path = NOTES / match[2]
+                path = listening_copy(NOTES / match[2], Path(folder))
                 if not path.is_file() or not path.stat().st_size:
                     raise FileNotFoundError(f"Missing or empty listening asset {path.resolve()}")
                 out.write(page[start:match.start(2)].encode())

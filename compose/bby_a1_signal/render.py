@@ -30,12 +30,12 @@ START = range(0, (LAST + 1) * BAR, BAR)
 PEDAL_GROUPS = {
     (2, 1, 1): (18, 19, 20, 21, 33, 34, 35, 45, 63, 64, 65, 67, 78, 93, 94),
     (2, 1, .5, .5): (22, 36, 38, 66, 80, 82),
-    (1.5, .5, 2): (39, 83, 87, 90),
-    (1, 1, 2): (40, 44, 49, 84, 88),
+    (1.5, .5, 2): (39, 83, 90),
+    (1, 1, 2): (40, 44, 49, 84),
     (3, 1): (77, 79),
 }
 PEDAL_BY_BAR = {bar: group for group, bars in PEDAL_GROUPS.items() for bar in bars}
-MARCH = (28, 29, 30, 31, 42, 43)
+MARCH = (28, 29, 30, 31, 42, 43, 72, 73, 74, 75, 86, 87, 88)
 
 
 def position(tick):
@@ -363,11 +363,11 @@ def fanfara(hand, bar, pos, key, top, melody, value):
 
 
 def con_moto(hand, bar, pos, key, top, melody, value):
-    """Let the tenor lead, then thin out the accompaniment when it rises."""
+    """Weight the foot of each octave and leave space around the tenor."""
     phrase = np.interp(bar + pos / BAR,
                        [62, 63, 64, 66, 67, 68, 70, 72, 75, 76.6, 77, 78, 79, 81,
                         82, 84, 85.9, 86, 88, 90, 92, 94, 96, 98],
-                       [53, 66, 59, 72, 65, 74, 62, 57, 67, 54, 67, 59, 70, 56,
+                       [53, 66, 59, 72, 65, 74, 62, 60, 67, 54, 67, 59, 70, 56,
                         58, 77, 55, 61, 66, 79, 67, 64, 59, 40])
     if melody:
         # Keep the extra Cs articulated. Give their last, rising pair direction.
@@ -376,18 +376,32 @@ def con_moto(hand, bar, pos, key, top, melody, value):
             pulse += -4 if 0 < pos < 2 * BEAT else 3 if pos > 2 * BEAT else 0
         if bar in (77, 79) and pos == 120:
             pulse = 1
-        return round(.82 * phrase + .18 * value + pulse + (5 if key <= 62 else 0))
+        return round(.82 * phrase + .18 * value + pulse + (8 if key <= 62 else 0))
     if not hand:
         if bar >= 94 and key == top:
             return round(phrase + (3 if pos == 0 else -2))
         return round(.48 * phrase + (3 if key == top else 0))
-    if 72 <= bar <= 75:
-        weight = .67 if pos == 0 else .56
-    elif bar in (77, 79) and pos in (120, 144):
-        weight = .55 if key == top else .44
+    # The octave roots take the stronger sample layer. Keep the upper
+    # notes of the chord quieter, especially under C4 and the repeated Gs.
+    if bar in (77, 79) and pos in (120, 144):
+        return round(phrase * (.55 if key == top else .44))
+    if 77 <= bar <= 83 or bar >= 94:
+        weight = .76 if pos == 0 else .59 if pos == 96 else .48 if pos % BEAT == 0 else .41
+        if pos == 0 and key < top:
+            weight = .87 if top - key == 12 else .58
+        return min(59, round(phrase * weight))
+    if top - key == 12:
+        weight = .94 if pos == 0 else .85
+    elif key <= 43 and key == top:
+        weight = .73 if pos % 96 == 0 else .53
+    elif key == top:
+        weight = .69 if pos == 0 else .63 if pos % BEAT == 0 else .48
     else:
-        weight = .72 if pos == 0 else .57 if pos == 96 else .49 if pos % BEAT == 0 else .41
-    return min(48, round(phrase * weight))
+        weight = .54 if pos % BEAT == 0 else .43
+    if key < 36:
+        # Give the lowest roots weight without masking the middle of the chord.
+        weight -= .06
+    return min(72, round(phrase * weight))
 
 
 def touch(hand, tick, key, top, velocity, leads, closing):
@@ -560,7 +574,7 @@ def render(piano, messages):
 
 
 def excerpts(midi):
-    """Cut III, the development and IV from the master at their score barlines."""
+    """Cut the piano excerpts from the master at their score barlines."""
     clock = list(tempos(midi))
 
     def seconds(bar):
@@ -573,6 +587,7 @@ def excerpts(midi):
         return total / (BEAT * 1_000_000)
 
     for name, title, bar, stop in [
+        ('con-moto', 'II. Con moto', 62, 98),
         ('onde', 'III. Onde', 112, 144),
         ('through-return', 'From the end of Onde through Ritorno', 140, None),
         ('development', 'Sviluppo', 144, RETURN),

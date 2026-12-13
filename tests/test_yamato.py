@@ -63,6 +63,24 @@ class YamatoTests(unittest.TestCase):
                 self.assertIn((hand, start + offset, tonic + step), attacks)
             self.assertFalse(any(t == start + 96 and key == tonic + 2 for _, t, key in attacks))
 
+    def test_con_moto_bass_and_march(self):
+        notes = events(self.midis["piano"])
+
+        def bass(bar, offset=0):
+            tick = (bar - 1) * 192 + offset
+            return {k for h, t, k, _, _ in notes if h == 1 and t == tick}
+
+        # Root, fifth, octave under the tenor and the ascending C–D–E♭.
+        self.assertEqual(bass(63), {36, 43, 48})
+        self.assertEqual([bass(88, t) for t in (0, 48, 96)],
+                         [{32, 39, 44}, {34, 41, 46}, {36, 43, 48}])
+        # The return delays the answering chord without delaying the tune.
+        for bar, root, chord in [(72, 36, {48, 51, 55}), (73, 34, {46, 50, 53})]:
+            self.assertEqual(bass(bar), {root, root + 7, root + 12})
+            self.assertEqual(bass(bar + 14), bass(bar))
+            self.assertEqual(bass(bar, 48), chord)
+            self.assertEqual(bass(bar + 14, 72), chord)
+
     def test_second_statement_hands_at_220(self):
         notes = events(self.midis["piano"])
         for bar, pickup, chord in [(77, 72, {48, 55}), (79, 75, {51, 56})]:
