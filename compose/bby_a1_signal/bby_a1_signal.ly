@@ -337,7 +337,7 @@ upper = \fixed c' {
   \barNumberCheck #176
   \tempo "Lontano" 4 = 80
   r8\pp ees'16( aes' c''8 ees''~ ees''4) <des' g'>8( bes') |
-  <c' f'>4.( g'8 f') c'16( f' aes'8 g') |
+  <c' f'>4.( g'8 f') c'16( f' ees'8 c') |
   <aes des' f'>4.( aes'8 <bes des'>4) r8 f8 |
   g8( ees'4. d'4 c'8 bes) | \break
   \barNumberCheck #180
@@ -447,11 +447,12 @@ lower = \fixed c {
   \barNumberCheck #9
   <bes, f>4--\mf <bes, f>-- <bes, g>-- <bes, f>8( <bes, g>) |
   bes,4-. <f bes d'>-. bes,-. <d f bes>-. |
-  bes,4-. <ees g bes>-. bes,-. <d f bes>8( <ees f bes>) |
+  % Keep the fifth open under the trumpet’s E-flat–D turn.
+  bes,4-. <ees g bes>-. bes,-. <bes, f>8( <f bes>) |
   <bes, f>4-. bes,8( f bes d') <g, d f>4-> |
   <aes, ees>4 <g, ees>8 <ges, ees> <g, d>4 <g, d> |
-  <g, f>4 <d f b>8 q <ees g>4 <c g> |
-  g,4 <c ees g>8-. <c f g>-. <g, d>8.-> <c d g>8. <g, d>8 |
+  <f, c>4 <g, d f>8 q <ees g>4 <c g> |
+  g,4 <c ees g>8-. <bes, f>-. <g, ees>8.-> <c ees g>8. <g, d>8 |
   <g, d>4-> <b, d g>-> <g, f>8.-> <b, f>8. <g, d>8 |
   c,8\mf( g, c ees) f,( c f a) |
   \barNumberCheck #18
@@ -468,7 +469,7 @@ lower = \fixed c {
   c16-. c-. c8-. c-. c-. <ees g>4-. d8( g,) |
   \barNumberCheck #28
   c,8--\mp <ees g>-. g,-- <ees g>-. c-- <g c'>-. g,-- <ees g>-. |
-  bes,8-- <f bes>-. f-- <bes d'>-. bes,-- <d f>-. f( d) |
+  bes,8-- <f bes>-. f-- <bes f'>-. bes,-- <d f>-. f( d) |
   aes,8-- <ees aes>-. ees-- <aes c'>-. aes,-- <c' ees'>-. ees-- <g c'>-. |
   bes,8-- <f bes>-. f-- <bes d'>-. bes,-- <d' f'>-. d( f) |
   ees,8( bes, ees g) g,( d) <b, f>4 |
@@ -484,7 +485,7 @@ lower = \fixed c {
   g,8( c d g) b4 d8( f) |
   g,8. d16 g8( b) d'4-- d8( b,) |
   c,8--\mp <ees g>-. g,-- <ees g>-. c-- <g c'>-. g,-- <ees g>-. |
-  bes,8-- <f bes>-. f-- <bes d'>-. bes,-- <d f>-. f( d) |
+  bes,8-- <f bes>-. f-- <bes f'>-. bes,-- <d f>-. f( d) |
   aes,8( ees) bes,( f) c( aes ees c) |
   f,8( c f aes) g,-- <b, f>-. d-- <b, f>-. |
   <g, g>2--\mf r2 |
@@ -493,7 +494,7 @@ lower = \fixed c {
   c8( g c' g) e( c d g,) |
   \barNumberCheck #50
   c,8\mp( g, c ees g ees c g,) |
-  c8( ees f g bes g ees d) |
+  c8( ees f g bes g f ees) |
   c,8( g, c e g e c g,) |
   c8( e g c' bes g e c) |
   f,8( c f aes bes, f bes aes) |
@@ -502,8 +503,8 @@ lower = \fixed c {
   g,8( d g a b g f d) |
 
   \barNumberCheck #58
-  ees,8\mp( bes, ees g bes g ees bes,) |
-  f,8( c f aes d f aes d) |
+  ees,8\mp( bes, ees f bes g ees bes,) |
+  f,8( c f aes d f bes d) |
   c,8( g, c ees aes, ees aes c) |
   g,8( d g b d' b g d) |
   \barNumberCheck #62
@@ -521,7 +522,7 @@ lower = \fixed c {
   \barNumberCheck #72
   % March in two. Release the low octaves before the chord replies.
   <c, g, c>4->\mf <c ees g>-- <g, c g>-- <c ees g>-. |
-  <bes,, f, bes,>4-> <bes, d f>-- <bes, f>-- <f, bes, d>-. |
+  <bes,, f, bes,>4-> <bes, f bes>-- <bes, d f>-- <f, bes, d>-. |
   <aes,, ees, aes,>4-> <aes, c ees>-- <ees, aes, ees>-- <aes, ees g>-. |
   <bes,, f, bes,>4-> <bes, d f>-- <f, bes, f>-- <bes, d f>-. |
   <ees, bes, ees>4-- bes,8( <ees g>) <g, d>8( b,) <g, d f>8 r8 |
@@ -539,34 +540,34 @@ lower = \fixed c {
   \barNumberCheck #86
   % On the return, delay the answering chord by an eighth.
   <c, g, c>4->\f g,8( <c ees g>) <g, c g>4-- <c ees g>8( g,) |
-  <bes,, f, bes,>4-> f,8( <bes, d f>) <bes, f>4-- <f, bes, d>8( f,) |
+  <bes,, f, bes,>4-> f,8( <bes, f bes>) <bes, d f>4-- <f, bes, d>8( f,) |
   <aes,, ees, aes,>4-> <bes,, f, bes,>-- <c, g, c>-- <c ees g>8( ees) |
   <f,, f,>4-- <c f aes>8( f) <g,, d, g,>4-> <g, b, f>8( d) |
   <g,, d, g,>4-> <g, d g>8( <g, c ees>) <bes,, f, bes,>4-- <bes, d f>8( bes,) |
   <aes,, ees, aes,>4-> <aes, c ees>8( aes,) <bes,, f, bes,>4-> <bes, d f>8( bes,) |
   <c, g, c>4->\mf g,8( c) <ees g c'>4-- g8( ees) |
-  <c, c>8( g, c ees) g( ees d bes,) |
+  <c, c>8( g, c ees) g( ees c bes,) |
   \barNumberCheck #94
   % Let the bass rolls open out under A1's high answer, then release into Lontano.
   <aes,, aes,>8\mp( ees aes c' ees' c') <bes, f>8( d) |
   <c, g, c>8( g, c ees g c' g ees) |
-  <ees, bes, ees>4-- bes,8( g) <d, a, d>4-- a,8( fis) |
+  <ees, bes, ees>4-- bes,8( aes) <d, a, d>4-- a,8( fis) |
   <c, c>8\p( g, c ees g c' g ees) |
   \barNumberCheck #98
   <c g>2\p( <ees g>4 g8 bes) |
-  <c g>2( <c aes>4 <ees g>) |
+  <c g>4( f <c aes> <ees g>) |
   <f, c>4( <ees g> <c ees g>2~ |
   q2) ees4( g8 ees) |
   aes,4\mp( ees8 aes c'4 aes8 ees) |
   f,4( c8 f <ees g>2) |
-  g,8( d g bes d4 ees8 d) |
+  g,8( d g bes f4 ees8 d) |
   f,4( c8 f aes4 f8 c) |
   aes,8( ees aes c' aes4 ees8 c) |
   g,8( d g bes g4 f8 ees) |
   g,8( d f d b,4 d8 b,) |
   c8( ees g bes g4 ees8 g) |
   c,8( g, c ees g4 ees8 c) |
-  g,8\>( d g bes f d b, g,)\! |
+  g,8\>( d g bes f d bes, g,)\! |
 
   \barNumberCheck #112
   <c, c>16\mp( g, c ees g c' g c') r4 g8-- g-- |
@@ -598,9 +599,10 @@ lower = \fixed c {
   \barNumberCheck #136
   <c, c>16\mf( g, c ees g bes g ees) c'8-- ees'-- g'8-- r8 |
   <bes,, bes,>16( f, bes, d f bes f bes) d'8-- d'-- bes-- r |
-  <aes,, aes,>16( ees, aes, c ees aes c' aes) ees'4.-- c'8-- |
+  % Answer C–D with the bass A-flat–B-flat. Leave E-flat to the thumb.
+  <aes,, aes,>16( ees, aes, c) bes,( d f bes) <ees aes ees'>4.-- c'8-- |
   <f, f>16( c f aes c' aes c' f') <g g'>4.-- r8 |
-  <g,, g,>16\f( d, g, d g b d' g') g16( f d b, bes, f, bes, d) |
+  <g,, g,>16\f( d, g, d g b c' g') g16( f d f bes, f, bes, d) |
   <aes,, aes,>16( ees, aes, c ees aes ees c) <bes,, bes,>( f, bes, d f bes f d) |
   <c, c>16( g, c ees g c' ees' g') <c g>2 |
   c4 c,16( g, c ees g bes c' bes g ees d g,) |
@@ -624,7 +626,7 @@ lower = \fixed c {
     g,( ees g bes g ees) bes,( ees g bes g ees) |
     f,( c f aes c' aes) f( g f ees c aes,) |
     % A compressed title turn among the triplets.
-    ees,( bes, ees g bes d'!) ees'( d' bes g ees bes,) |
+    ees,( bes, ees g bes d'!) ees'( d'-. bes g ees bes,) |
     des,( aes, des f aes des') f'( des' aes f des aes,) |
     c,( aes, c ees aes ees) c'( d'! ees' c' aes ees) |
     bes,,( f, bes, des f bes) des'( bes f des bes, f,) |
@@ -640,7 +642,7 @@ lower = \fixed c {
   des,16-.\mf des,-. des,8-. aes,-. des-. f4( ees8 des) |
   <b,, b,>4-> f8( aes) b,( d f aes) |
   <c, c>4-> g,8( c) <bes,, bes,>4-> g,8( c) |
-  aes,16( c f aes c' aes f c) g,( c f aes g e c g,) |
+  aes,16( c f aes c' aes f c) f,( c f aes g e c g,) |
 
   \barNumberCheck #168
   <f, f>16\f( c f aes c' f' c' aes) f( c aes, c f aes c' f') |
@@ -661,7 +663,7 @@ lower = \fixed c {
   f,8( c f aes) des( aes, f, aes,) |
   d,8( aes, d f) g,( d f b,) |
   <c, c>2\mp g,4 c, |
-  <g,, g,>4 d8( g) d4( b,8 g,) |
+  <g,, g,>4 d8( g) c4( b,8 g,) |
 
   \barNumberCheck #184
   g,,8\p( d, g, c) d( ees c g,) |
@@ -696,7 +698,7 @@ lower = \fixed c {
   <c, c>8 g, g c r g, g c |
   c8 g, bes, bes <g, g> c c' g |
   <bes,, bes,>8 f, f bes, d( f) g c |
-  bes,8 f, f bes, c g, g ees |
+  bes,8 f, f bes, c g, aes, ees |
   \barNumberCheck #213
   <g, c>1 |
   bes8\mf( aes16 g f8 ees16 f g2) |

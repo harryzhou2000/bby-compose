@@ -25,14 +25,19 @@ TV_OFFSET = 31 * BEAT
 RETURN = 192  # First bar of IV, corresponding to bar 145 in A1.
 LAST = RETURN + 49
 START = range(0, (LAST + 1) * BAR, BAR)
-# Lengths in quarter notes. Clear the pedal before each close neighbour.
-# In 77 and 79 the tune and the bass move to B-flat harmony on beat four.
+# Pedal spans in quarter notes. Leave the last beat of 11 dry for the
+# trumpet turn. In 77 and 79 both hands change harmony on beat four.
 PEDAL_GROUPS = {
-    (2, 1, 1): (18, 19, 20, 21, 33, 34, 35, 45, 63, 64, 65, 67, 78, 93, 94),
-    (2, 1, .5, .5): (22, 36, 38, 66, 80, 82),
-    (1.5, .5, 2): (39, 83, 90),
-    (1, 1, 2): (40, 44, 49, 84),
-    (3, 1): (77, 79),
+    (2, 1): (11,),
+    (2, 1, 1): (18, 19, 20, 21, 33, 34, 35, 45, 54, 59, 63, 64, 65, 67, 78, 93, 94,
+                104, 109, 126, 153, 159, 167, 183, 187, 217),
+    (2, 1, .5, .5): (9, 22, 36, 38, 51, 66, 80, 82, 116, 130, 132, 145),
+    (1.5, .5, 2): (39, 58, 83, 90, 140),
+    (1, 1, 2): (40, 44, 49, 84, 121, 138),
+    (3, 1): (12, 77, 79, 112, 113, 114, 115, 117, 127, 129),
+    (1, 1, 1, .5, .5): (124,),
+    (1, 1, .5, .5, 1): (155,),
+    (1.5, 1.5, .5, .5): (177,),
 }
 PEDAL_BY_BAR = {bar: group for group, bars in PEDAL_GROUPS.items() for bar in bars}
 MARCH = (28, 29, 30, 31, 42, 43, 72, 73, 74, 75, 86, 87, 88)
@@ -58,15 +63,15 @@ def pedal_track(midi):
             groups = (1, 1, 1, 1)
         elif 160 <= bar <= 163:
             groups = (1, 1, 2) if bar % 2 else (2, 1, 1)
-        elif bar in (168, 169, 176, 177, 180):
+        elif bar in (168, 169, 176, 180):
             groups = (1.5, 1.5, 1)
-        elif bar in (144, 149, 154, 155, 157, 179, 184, 185, 188, 189, 190, 191):
+        elif bar in (144, 149, 154, 157, 179, 182, 184, 185, 186, 188, 189, 190, 191):
             groups = (1, 1, 1, 1)
         elif bar in PEDAL_BY_BAR:
             groups = PEDAL_BY_BAR[bar]
-        elif bar in (112, 113, 114, 115, 119, 120, 127, 129, 130, 131, 132, 138, 142, 152, 156, 158, 175, 182, 237):
+        elif bar in (119, 120, 131, 142, 152, 156, 158, 175, 237):
             groups = (4,)
-        elif bar in MARCH or bar in (15, 16, 23, 25, 27, 122, 123, 124, 135, 136, 137, 148, 150, 164, 165, 170, 171, 174,
+        elif bar in MARCH or bar in (15, 16, 23, 25, 27, 122, 123, 135, 136, 137, 148, 150, 164, 165, 170, 171, 174,
                                       193, 196, 198, 199, 200, 204, 207, 208, 210, 212, 216, 219, 221, 222, 225, 226):
             groups = (1, 1, 1, 1)
         elif (9 <= bar <= 12 or 17 <= bar <= 22 or 26 <= bar <= 27

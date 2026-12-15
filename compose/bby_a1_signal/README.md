@@ -18,24 +18,24 @@ sound on C in three octaves.
 | Bars | Time | What to bring out |
 | --- | --- | --- |
 | 1–8 | 0:01.50 | Let the high sextuplet fall through the right hand. Keep the left hand’s five low Gs in bar 4 light. Leave space after the quiet C in bar 8. |
-| 9–18 | 0:16.03 | Give the trumpet to the top of the chord. Play the E♭–D turn in octaves. Let the inner D–C–B♭–A–G fall away under the trumpet’s last G. Release the bass before the two soft pickup Gs. |
+| 9–18 | 0:16.03 | Give the trumpet to the top of the chord. Lift the pedal before the E♭–D octaves in bar 11. Separate the B♭ and B natural in bar 12. Let the inner D–C–B♭–A–G fall away under the trumpet’s last G. Release the bass before the two soft pickup Gs. |
 | 18–49 | 0:34.46 | **I.** Begin with both pickup Gs. Let the offbeats spring back and keep the triplets under the long G light. Shape D–E♭–C–G across bars 21–22 at 0:39.70. At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Keep the quick E♭ between the Ds clear in the exposed title call. |
 | 50–61 | 1:31.69 | Pass from the brass cadence into a descending phrase over moving bass. Bring the upper line down towards the tenor. |
 | 62–71 | 1:53.38 | **II. Con moto.** Lean on the bottom note of the octaves. Keep the fifth quieter. Let the tenor carry D–E♭–C–G across bars 65–66. Under the held C descend through C–B♭–A♭–G. |
-| 72–76 | 2:11.02 | Play the march in two. Give the low chords weight and let the higher chords answer lightly. Clear the pedal each beat so the five Cs and F–G–F stay distinct. |
+| 72–76 | 2:11.02 | Play the march in two. Give the low chords weight and let the higher chords answer lightly. Clear the pedal each beat so the five Cs and F–G–F stay distinct. Keep the fifth open under the passing E♭ in bar 73. |
 | 77–85 | 2:19.85 | Hold the left E♭ across beat three. Strike C with both hands at 2:20.95. Clear the pedal before D–B♭ over the open B♭–F. Use the same rhythm in bar 79 under E♭–D–B♭. |
 | 86–93 | 2:35.73 | Delay the answering chords by an eighth in bars 86–87. Bring the bass up in octaves through A♭–B♭–C against C–D–E♭, then open the chords into a rolling C minor arpeggio. |
 | 94–97 | 2:49.85 | Answer the instrumental ending with A1’s high C–C–D–C–G. Let F♯ colour the D chord. |
-| 98–111 | 2:57.12 | Play *Scarlet Scarf* as one long phrase. Let the first chords ring through the rests, then move gently under the long notes. |
-| 112–121 | 3:26.08 | **III. Onde.** Play one even stream of sixteenths across the keyboard. Bring out the left hand’s G–G at 3:27.96. The right hand holds C while the bass rolls up under it. Answer C4 an octave lower with C3–D3–B♭2 in the left. Keep the next two Gs up with the reply on C5. |
+| 98–111 | 2:57.12 | Play *Scarlet Scarf* as one long phrase. Let the first chords ring through the rests. Echo the held B♭ an octave below at 3:25.57. |
+| 112–121 | 3:26.08 | **III. Onde.** Play one even stream of sixteenths across the keyboard. Lift just before the left hand’s G–G at 3:27.96. The right hand holds C while the bass rolls up under it. Answer C4 an octave lower with C3–D3–B♭2 in the left. Keep the next two Gs up with the reply on C5. |
 | 122–126 | 3:51.08 | Keep the first four Cs together in the right hand. At 3:53.35 play the dotted F–G–F. Split the next four Cs in pairs at 3:55.61, right on C5 and left on C4. Keep the pulse even across the drop. |
 | 127–135 | 4:02.41 | Play G5–G5–C6 as one gesture. Answer on C5 with the left thumb. At 4:08 let the left hand descend E♭4–D4–B♭3 and the right hand echo the B♭ an octave up. |
-| 136–143 | 4:22.78 | At 4:27.78 play C–D in the right hand and pass E♭–C to the left. Let the left hand sing G4 at 4:31.53, then lift to G5 in the right at 4:32.78 for the title call. |
+| 136–143 | 4:22.78 | At 4:27.78 play C–D in the right hand and pass E♭–C to the left. Clear D as the thumb lands on E♭ at the top of the chord. Let the left hand sing G4 at 4:31.53, then lift to G5 in the right at 4:32.78 for the title call. |
 | 144–151 | 4:42.78 | **Sviluppo** means *development*. Let the sixth G–E♭ rise over D–E♭–C–G in the bass. Answer with C–A♭. The five strokes begin quietly in bar 148. |
 | 152–159 | 5:02.46 | Sing the A♭ line in groups of three, three and two eighths. Tuck the title turn D–E♭–D–B♭ into the left-hand triplets at 5:09.94. |
 | 160–167 | 5:20.30 | Exchange five strokes and a running answer every bar. Let D–E♭–C–G and F–G–F emerge from the running notes in bars 162–163. |
 | 168–175 | 5:35.51 | Bring back the 3+3+2 rhythm in chords. At 5:40.80 let C–D–E♭–C rise inside them in even quarters. Lean into G7, then release onto A♭. |
-| 176–183 | 5:50.37 | Give the second idea to the left hand. Play the high reply softly. In the cadenza, pass through C–D–E♭–C on the way to the prelude’s falling sextuplets. |
+| 176–183 | 5:50.37 | Give the second idea to the left hand. Let the high E♭–C fall gently against G–A♭ at 5:55.62. In the cadenza, pass through C–D–E♭–C on the way to the prelude’s falling sextuplets. |
 | 184–191 | 6:13.14 | Fit the rising sixth into a bar, then half a bar, then one beat. Keep the low G clear. Let the last quiet chord go before IV. |
 | 192–214 | 6:28.55 | **IV. Ritorno.** Bring back A1’s alternating low Gs at 144 bpm. Let the upper D–B♭–C ring over the new inner line in bars 201–203. |
 | 215–226 | 7:06.89 | Sing A1’s F–F–A♭–C in the left hand. The right hand recalls the rising sixth in bar 217. Bring out the left-hand F–E♭–F across bars 224–225. |
@@ -104,12 +104,12 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
   50-bar form and pulse of IV. The renderer checks 170 leading notes by
   hand, pitch and onset, the bass link and the closing strokes. It takes the
   last two melodic lines from the edited song and fits them to A1’s broader
-  rhythm. Of A1’s 696 attacks, 575 remain at the same pitch, time and hand.
+  rhythm. Of A1’s 696 attacks, 574 remain at the same pitch, time and hand.
   IV now has 734 attacks.
   All simultaneous reaches stay within an octave. The wide leaps still
   need preparation, especially at the ends of the rising rolls.
 
-Playback uses 4,082 key strikes on the A1 Studio piano with extra resonance.
+Playback uses 4,084 key strikes on the A1 Studio piano with extra resonance.
 The script writes the PDF, five excerpts and `signal-performance.midi` in
 `build/bby_a1_signal/`, and the full WAV and MP3 in `build/audio/`. No
 recording is mixed into the performance. Run `python3 scripts/build_a1_listen.py`

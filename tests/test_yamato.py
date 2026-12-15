@@ -2,6 +2,7 @@
 
 from copy import deepcopy
 from pathlib import Path
+from runpy import run_path
 import tempfile
 import unittest
 
@@ -75,7 +76,7 @@ class YamatoTests(unittest.TestCase):
         self.assertEqual([bass(88, t) for t in (0, 48, 96)],
                          [{32, 39, 44}, {34, 41, 46}, {36, 43, 48}])
         # The return delays the answering chord without delaying the tune.
-        for bar, root, chord in [(72, 36, {48, 51, 55}), (73, 34, {46, 50, 53})]:
+        for bar, root, chord in [(72, 36, {48, 51, 55}), (73, 34, {46, 53, 58})]:
             self.assertEqual(bass(bar), {root, root + 7, root + 12})
             self.assertEqual(bass(bar + 14), bass(bar))
             self.assertEqual(bass(bar, 48), chord)
@@ -96,6 +97,44 @@ class YamatoTests(unittest.TestCase):
                 self.assertEqual(keys(0, 144), {74})  # D over B-flat and F
                 self.assertEqual(keys(1, 144), {46, 53})
                 self.assertEqual(keys(0, 168), {70})
+
+    def test_bass_under_sustained_notes(self):
+        notes = events(self.midis["piano"])
+
+        def sounding(bar, offset, hand):
+            at = (bar - 1) * 192 + offset
+            return {k for h, t, k, length, _ in notes if h == hand and t <= at < t + length}
+
+        # End Scarlet Scarf on the same B-flat in both registers.
+        self.assertEqual(sounding(111, 144, 0), {58})
+        self.assertEqual(sounding(111, 144, 1), {46})
+        # The thumb takes E-flat after D has left the right hand.
+        self.assertEqual(sounding(138, 96, 1), {51, 56, 63})
+        self.assertNotIn(62, sounding(138, 96, 0))
+        # A-flat supports the high E-flat just before A1's bass link.
+        self.assertEqual(sounding(212, 144, 1), {44})
+
+    def test_pedal_lifts_at_harmonic_changes(self):
+        player = run_path(str(ROOT / "compose/bby_a1_signal/render.py"))
+        midi = mido.MidiFile(ticks_per_beat=48)
+        player["pedal_track"](midi)
+        tick = 0
+        pedal = []
+        for msg in midi.tracks[-1]:
+            tick += msg.time
+            if msg.type == "control_change" and msg.control == 64 and msg.channel == 0:
+                pedal.append((tick, msg.value))
+
+        # Release before B-flat becomes B, the octave handoffs and F minor to C7.
+        for bar, offset in [(12, 144), (115, 144), (126, 144), (129, 144),
+                            (138, 96), (140, 72), (167, 144), (177, 168)]:
+            at = (bar - 1) * 192 + offset
+            with self.subTest(bar=bar):
+                self.assertEqual([v for t, v in pedal if at - 16 <= t <= at], [0])
+        # Carry the opening bass of III until just before beat four.
+        start = 111 * 192
+        self.assertEqual([(t - start, v) for t, v in pedal if start <= t < start + 144],
+                         [(3, 127), (139, 0)])
 
     def test_development_and_return(self):
         notes = events(self.midis["piano"])
