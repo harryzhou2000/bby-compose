@@ -64,6 +64,58 @@ class YamatoTests(unittest.TestCase):
                 self.assertIn((hand, start + offset, tonic + step), attacks)
             self.assertFalse(any(t == start + 96 and key == tonic + 2 for _, t, key in attacks))
 
+    def test_four_trumpet_calls_and_answers(self):
+        # Check against the stereo reading independently of either score.
+        trumpet = {(t, k): d for h, t, k, d, _ in events(self.midis["song"]) if h == 1}
+        right = {(t, k): d for h, t, k, d, _ in events(self.midis["piano"]) if h == 0}
+        for bar, pitches, fourth in [(15, (67, 72, 74), (132, 144, 168)),
+                                     (16, (74, 77, 79), (132, 156, 168))]:
+            with self.subTest(bar=bar):
+                tv = (bar - 9) * 192 + 48  # One beat of lead-in on the TV clock.
+                piano = (bar - 1) * 192
+                times = (0, 12, 24, 48, 60, 72, 96, 108, 120) + fourth
+                calls = list(zip(times, pitches * 4))
+                self.assertEqual(sorted((t - tv, k) for t, k in trumpet if tv <= t < tv + 192),
+                                 calls)
+                for t, k in calls:
+                    self.assertEqual(right[piano + t, k + 12], trumpet[tv + t, k])
+                    if bar == 16:
+                        self.assertEqual(right[piano + t, k], trumpet[tv + t, k])
+        # The fourth D sounds across the downstroke on beat four.
+        self.assertEqual(right[15 * 192 + 132, 74], 24)
+
+    def test_fanfare_run_and_march(self):
+        notes = events(self.midis["piano"])
+        start = 14 * 192
+        right = {(t - start, k) for h, t, k, _, _ in notes if h == 0}
+        # The rising inner voice meets the last D, then hands back to the brass.
+        run = [(132, 72), (144, 75), (150, 77), (156, 79), (162, 82),
+               (168, 86), (180, 87), (186, 89)]
+        self.assertTrue(set(run) <= right)
+        # A-flat and G in the spaces after the first two answers.
+        echoes = {(t - 192, k) for t, k in right if 192 <= t < 384 and t % 48 >= 36 and k >= 91}
+        self.assertEqual(echoes, {(36, 92), (42, 91), (84, 92), (90, 91)})
+        march = start + 2 * 192
+        bass = [min(k for h, t, k, _, _ in notes if h == 1 and t == march + i * 48)
+                for i in range(4)]
+        self.assertEqual(bass, [36, 43, 36, 43])
+        self.assertTrue({(3 * 192 + t, 67) for t in (144, 168)} <= right)
+
+    def test_drum_replies_under_the_brass(self):
+        notes = events(self.midis["piano"])
+        # Sixteenth positions from the kick at TV 0:12. In bar 16 the
+        # last snare stroke coincides with the F leading to the final G.
+        for bar, strokes in [(15, [0, 1, 2, 4, 6, 8, 10, 11, 13, 14]),
+                             (16, [0, 1, 4, 5, 8, 11, 13, 14])]:
+            with self.subTest(bar=bar):
+                start = (bar - 1) * 192
+                left = [(t - start, k, d) for hand, t, k, d, _ in notes
+                        if hand == 1 and start <= t < start + 192]
+                self.assertEqual(sorted({t for t, _, _ in left}), [12 * i for i in strokes])
+                self.assertEqual([t for t, k, _ in left if k == 43], [0, 48, 96, 132, 168])
+                self.assertEqual([t for t, k, _ in left if k == 31], [0, 96] if bar == 15 else [])
+                self.assertLess(max(d for t, _, d in left if t == 156), 12)
+
     def test_con_moto_bass_and_march(self):
         notes = events(self.midis["piano"])
 
@@ -97,6 +149,38 @@ class YamatoTests(unittest.TestCase):
                 self.assertEqual(keys(0, 144), {74})  # D over B-flat and F
                 self.assertEqual(keys(1, 144), {46, 53})
                 self.assertEqual(keys(0, 168), {70})
+
+    def test_sostenuto_catches_only_the_open_bass(self):
+        player = run_path(str(ROOT / "compose/bby_a1_signal/render.py"))
+        midi = deepcopy(self.midis["piano"])
+        player["pedal_track"](midi)
+        notes = events(midi)
+        tick = 0
+        catches = []
+        for msg in midi.tracks[-1]:
+            tick += msg.time * 48 / midi.ticks_per_beat
+            if msg.type == "control_change" and msg.channel == 0 and msg.control == 66:
+                catches.append((int(tick // 192) + 1, msg.value))
+                if msg.value:
+                    keys = {k for _, t, k, length, _ in notes if t <= tick < t + length}
+                    self.assertEqual(keys, {34, 41, 46})
+        self.assertEqual(catches, [(73, 127), (73, 0), (87, 127), (87, 0)])
+        self.assertEqual([v for _, k, v in player["schedule"](midi) if k == -66],
+                         [127, 0, 127, 0])
+
+    def test_largamente_cadence(self):
+        midi = self.midis["piano"]
+        notes = events(midi)
+        # Three equal half notes, each the length of a whole bar at 132.
+        cadence = [(t, k, length) for h, t, k, length, _ in notes
+                   if h == 0 and 95 * 192 <= t < 97 * 192 and k >= 84]
+        self.assertEqual(cadence, [(95 * 192 + i * 96, k, 96) for i, k in enumerate((87, 86, 84))])
+        tick, changes = 0, []
+        for msg in mido.merge_tracks(midi.tracks):
+            tick += msg.time
+            if msg.type == "set_tempo" and 93 * 4 <= tick / midi.ticks_per_beat <= 97 * 4:
+                changes.append((tick / midi.ticks_per_beat, round(mido.tempo2bpm(msg.tempo))))
+        self.assertEqual(changes, [(372, 132), (380, 66), (388, 116)])
 
     def test_bass_under_sustained_notes(self):
         notes = events(self.midis["piano"])

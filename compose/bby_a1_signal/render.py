@@ -29,18 +29,22 @@ START = range(0, (LAST + 1) * BAR, BAR)
 # trumpet turn. In 77 and 79 both hands change harmony on beat four.
 PEDAL_GROUPS = {
     (2, 1): (11,),
-    (2, 1, 1): (18, 19, 20, 21, 33, 34, 35, 45, 54, 59, 63, 64, 65, 67, 78, 93, 94,
+    (2, 1, 1): (19, 20, 21, 33, 34, 35, 45, 54, 59, 65, 67,
                 104, 109, 126, 153, 159, 167, 183, 187, 217),
-    (2, 1, .5, .5): (9, 22, 36, 38, 51, 66, 80, 82, 116, 130, 132, 145),
-    (1.5, .5, 2): (39, 58, 83, 90, 140),
-    (1, 1, 2): (40, 44, 49, 84, 121, 138),
-    (3, 1): (12, 77, 79, 112, 113, 114, 115, 117, 127, 129),
+    (2, 1, .5, .5): (9, 22, 36, 38, 51, 80, 116, 130, 132, 145),
+    (3, .5, .5): (66, 82),
+    (1.5, .5, 2): (39, 58, 75, 83, 90, 140),
+    (1, 1, 2): (40, 44, 49, 84, 88, 121, 138),
+    (3, 1): (12, 62, 63, 64, 77, 78, 79, 81, 93, 94, 112, 113, 114, 115, 117, 127, 129),
+    (4,): (68, 72, 74, 85, 86, 92, 95, 97, 119, 120, 131, 142, 152, 156, 158, 175, 237),
+    (.5,): (16,),  # Keep the drum strokes dry. Catch the last G.
+    (.5, 2): (73, 87),
     (1, 1, 1, .5, .5): (124,),
     (1, 1, .5, .5, 1): (155,),
     (1.5, 1.5, .5, .5): (177,),
 }
 PEDAL_BY_BAR = {bar: group for group, bars in PEDAL_GROUPS.items() for bar in bars}
-MARCH = (28, 29, 30, 31, 42, 43, 72, 73, 74, 75, 86, 87, 88)
+MARCH = (17, 18, 28, 29, 30, 31, 42, 43)
 
 
 def position(tick):
@@ -51,8 +55,8 @@ def position(tick):
 def pedal_track(midi):
     """Catch bass notes after the attack and lift before a change of harmony."""
     track = mido.MidiTrack()
-    track.name = 'Damper pedal'
-    previous = 0
+    track.name = 'Pedals'
+    changes = []
     # Scintillante uses the first edition's unpedalled articulation.
     for bar in range(9, len(START)):
         if bar in (192, 194, 195, 197, 213, 214, 240, LAST):
@@ -69,9 +73,7 @@ def pedal_track(midi):
             groups = (1, 1, 1, 1)
         elif bar in PEDAL_BY_BAR:
             groups = PEDAL_BY_BAR[bar]
-        elif bar in (119, 120, 131, 142, 152, 156, 158, 175, 237):
-            groups = (4,)
-        elif bar in MARCH or bar in (15, 16, 23, 25, 27, 122, 123, 135, 136, 137, 148, 150, 164, 165, 170, 171, 174,
+        elif bar in MARCH or bar in (23, 25, 27, 122, 123, 135, 136, 137, 148, 150, 164, 165, 170, 171, 174,
                                       193, 196, 198, 199, 200, 204, 207, 208, 210, 212, 216, 219, 221, 222, 225, 226):
             groups = (1, 1, 1, 1)
         elif (9 <= bar <= 12 or 17 <= bar <= 22 or 26 <= bar <= 27
@@ -81,23 +83,35 @@ def pedal_track(midi):
         else:
             continue
         start = START[bar-1]
+        if bar == 16:
+            start += 168
+        elif bar in (73, 87):
+            # F and D have left the keys by tick 32. Catch just the B-flat
+            # octave and its fifth with the middle pedal before G enters at 36.
+            changes.extend([(start + 34, 66, 127), (start + BAR - 5, 66, 0)])
+            start += 72
         for beats in groups:
             end = start + int(beats * BEAT)
-            if 160 <= bar <= 167 or 188 <= bar <= 190:
+            if 62 <= bar <= 97:
+                # Change late under the tenor. Leave air before the high D–B-flat.
+                lift = 9 if bar in (77, 79) and beats == 3 else 2
+            elif bar == 17:
+                lift = 6 if (start // BEAT) % 2 == 0 else 15
+            elif 160 <= bar <= 167 or 188 <= bar <= 190:
                 lift = 12
             elif bar in MARCH or 227 <= bar <= 235:
                 lift = 18  # Catch the march bass and let the offbeat go.
-            elif bar in (77, 79) and beats == 3:
-                lift = 9
             else:
                 lift = 5
-            for tick, value in [(start + 3, 127), (end - lift, 0)]:
-                at = round(tick * midi.ticks_per_beat / BEAT)
-                for ch in (0, 1):
-                    track.append(mido.Message('control_change', channel=ch, control=64,
-                                              value=value, time=at-previous))
-                    previous = at
+            changes.extend([(start + 3, 64, 127), (end - lift, 64, 0)])
             start = end
+    previous = 0
+    for tick, control, value in sorted(changes):
+        at = round(tick * midi.ticks_per_beat / BEAT)
+        for ch in (0, 1):
+            track.append(mido.Message('control_change', channel=ch, control=control,
+                                      value=value, time=at-previous))
+            previous = at
     midi.tracks.append(track)
 
 
@@ -124,7 +138,7 @@ def check_themes(midi, reference, notes, top):
         offset = START[pickup-1] - 9 * BAR - BEAT  # TV has a one-quarter lead-in.
         line = {t + offset: (key + transpose, length)
                 for ch, t, key, length, _ in tv if ch == channel}
-        if len(line) != (43 if channel else 109):
+        if len(line) != (56 if channel else 109):
             raise ValueError('Check the TV score and its lead channels')
         if pickup == 62:
             for (bar, pos), note in SECOND_STATEMENT.items():
@@ -331,17 +345,37 @@ def waves(tick, key, melody):
 
 
 def fanfara(hand, bar, pos, key, top, melody, value):
-    """Pass the long high G down through the inner part to the two pickups."""
-    if bar == 16:
-        strength = np.interp(pos, [0, 48, 96, 132, 168], [85, 79, 76, 72, 85])
-        return round(strength * (1 if melody else .62 if hand else .56))
+    """Let the march spring from the held G and keep it moving into the pickup."""
+    if hand and bar in (15, 16):
+        # Weight the kick at G2. The snare moves from two light taps in
+        # bar 15 to a sharp answer under the F in each of the first two calls.
+        pulse = {0: 82, 12: 67 if bar == 15 else 74, 24: 64, 48: 73, 60: 77, 72: 61,
+                 96: 84, 120: 56, 132: 80, 156: 74, 168: 77}
+        if key == 31:
+            return round(pulse[pos] * .84)
+        return pulse[pos] if key in (43, top) else round(pulse[pos] * .78)
+    if bar in (15, 16):
+        if bar == 16 and pos in (36, 42, 84, 90):
+            return 30 if key == 92 else 27
+        if bar == 15 and pos >= 132:
+            return 87 if melody else round(np.interp(pos, [132, 162, 186], [47, 55, 62]))
+        # Let each call grow towards its third note. The concert octave
+        # carries the tune, with lighter reinforcement an octave above.
+        strength = {0: 84, 12: 77, 24: 93, 48: 81, 60: 76, 72: 94,
+                    96: 82, 108: 78, 120: 89, 132: 90, 156: 78, 168: 95}
+        return round(strength[pos] * .78) if melody else strength[pos]
     if bar < 19:
         if melody:
             if bar == 17:
                 return 86
             return 57 if pos == 144 else 62
-        fall = np.interp(bar + pos / BAR, [17, 17.5, 18, 18.75], [52, 48, 42, 33])
-        return round(fall * (1 if not hand or pos == 0 else .82 if pos % BEAT == 0 else .62))
+        if not hand:
+            return 53 if bar == 17 else 36
+        beat = int(pos // BEAT)
+        bass = (74, 52, 61, 51) if bar == 17 else (54, 48, 47, 39)
+        if pos % BEAT:
+            return 45 if bar == 17 else 39
+        return round(bass[beat] * (.82 if key >= 43 else 1))
 
     phrase = np.interp(bar + pos / BAR,
                        [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 31.5, 32.6,
@@ -431,7 +465,7 @@ def touch(hand, tick, key, top, velocity, leads, closing):
         elif bar <= 7:
             value *= 1.20 if pos % BEAT == 0 else 1.06
         return min(127, max(1, round(value)))
-    if bar <= 15:
+    if bar <= 14:
         if melody:
             return round(np.clip(value * 1.07 + (4 if pos % BEAT == 0 else 0), 76 if key == 67 else 69, 99))
         if not hand:
@@ -510,9 +544,9 @@ def schedule(midi):
         elapsed += msg.time * tempo
         if msg.type == 'set_tempo':
             tempo = msg.tempo
-        elif msg.type == 'control_change' and msg.control == 64 and msg.channel == 0:
-            # Both staves share the same physical damper pedal.
-            yield round(elapsed * RATE / (midi.ticks_per_beat * 1_000_000)), -1, msg.value
+        elif msg.type == 'control_change' and msg.control in (64, 66) and msg.channel == 0:
+            # One piano. Negative keys carry the shared pedal controllers.
+            yield round(elapsed * RATE / (midi.ticks_per_beat * 1_000_000)), -msg.control, msg.value
         elif msg.type in ('note_on', 'note_off'):
             frame = round(elapsed * RATE / (midi.ticks_per_beat * 1_000_000))
             yield frame, msg.note, msg.velocity if msg.type == 'note_on' else 0
@@ -563,8 +597,8 @@ def render(piano, messages):
         for start in range(0, len(out), BLOCK):
             while index < len(messages) and messages[index][0] < start + BLOCK:
                 at, key, velocity = messages[index]
-                if key == -1:
-                    lib.sfizz_send_cc(synth, at - start, 64, velocity)
+                if key < 0:
+                    lib.sfizz_send_cc(synth, at - start, -key, velocity)
                 else:
                     send = lib.sfizz_send_note_on if velocity else lib.sfizz_send_note_off
                     send(synth, at - start, key, velocity)

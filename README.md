@@ -26,7 +26,9 @@ The [archive](bkp/README.md) holds earlier editions and the detailed render repo
   [IV](build/bby_a1_signal/come-in-a1.mp3) fits the instrumental closing
   phrases to the fifty-bar form of A1’s third statement.
   [Score](compose/bby_a1_signal/bby_a1_signal.ly) ·
-  [PDF](build/bby_a1_signal/signal.pdf) · [MP3](build/audio/bby_a1-signal-and-answer.mp3).
+  [PDF](build/bby_a1_signal/signal.pdf) · [MP3](build/audio/bby_a1-signal-and-answer.mp3) ·
+  [Follow the score on video](build/video/bby_a1_signal.mp4) ·
+  [Build and check the video](compose/bby_a1_signal/README.md#score-video).
 - [Compare the recordings locally](notes/bby-a1-listen.html) or read the
   [pitch, rhythm and performance comparison](notes/bby-a1-piano-and-voice.md).
 

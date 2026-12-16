@@ -10,6 +10,7 @@ bby = "bby_compose.cli:main"
 bby-production = "bby_compose.production:main"
 
 [project.optional-dependencies]
+video = ["Pillow>=11,<13", "PyMuPDF>=1.25,<1.27"]
 reference = [
     "yt-dlp[default]>=2026.8.19",
 ]

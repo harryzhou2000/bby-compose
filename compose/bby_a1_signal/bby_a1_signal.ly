@@ -95,14 +95,24 @@ upper = \fixed c' {
   <bes d' bes'>2->~ q8 r8 <b f' b'>4-> | \break
   <c' ees' c''>4-> <g' bes'>8-. <ees' aes'>-. <bes d' bes'>4-> <bes g'>-_ |
   <aes c' aes'>4-> <b g'>8-. <b f'>-. <g c' g'>4-> <g ees'>-_ |
-  <g d' g'>4-> <c' c''>8-. <d' d''>-. <c' g' c''>8.-> q8. <d' d''>8 |
-  \ottava #1 <g' g''>4->\mf q4-> <f' f''>8.-> <d' d''>8.\< <g' g''>8\! |
-  \tag #'print { \tempo 4 = 131 }
-  % Let the lower line fall from the trumpet into the singer's register.
-  << { \voiceOne g''1\f~ | \pageBreak
-       \barNumberCheck #18 g''4 \ottava #0 r4 r4 g8-_\mp g-_ }
-     \\ { \voiceTwo d''4\mp( c''8 bes' a'4 g'~ |
-          g'4) f'8\>( ees' d' b)\! s4 } >> \oneVoice |
+  % Four G–C–D calls, the last one over the rising inner part.
+  \barNumberCheck #15
+  \ottava #1
+  <g g'>16( <c' c''> <d' d''>->) r <g g'>( <c' c''> <d' d''>->) r
+  <g g'>( <c' c''> <d' d''>)
+  << { g'16( c''8 d''16->) ees''32[ f''] }
+     \\ { c'16[( ees'32 f' g' bes']) s8 } >> | \break
+  % Answer on D–F–G. Let the strings glint in the first two gaps only.
+  % Carry the fourth D across beat four.
+  \barNumberCheck #16
+  <d' d''>16\mf( <f' f''> <g' g''>->) \tiny aes''32( g'') \normalsize
+  <d' d''>16( <f' f''> <g' g''>->) \tiny aes''32( g'') \normalsize
+  <d' d''>16( <f' f''> <g' g''>) <d' d''>~ q( <f' f''>\< <g' g''>->\!) r |
+  \tag #'print { \tempo "Marziale" 4 = 131 }
+  % Hold the last G over the march. Leave the two pickups in the clear.
+  << { g''1\f~ | \pageBreak
+       \barNumberCheck #18 g''4 \ottava #0 r8 <ees g c'>-.\mp r <ees g c'>-. g8-_ g-_ }
+     \\ { <a' d''>1 | s1 } >> |
   <g c'>2-- r8 c'-_ <f d'>( bes) |
   <aes c'>2-- r4 g8-_ g-_ |
   <g c'>2-- r8 d'-_ <g ees'>-_ c' | \break
@@ -206,8 +216,10 @@ upper = \fixed c' {
   \tempo "Risposta" 4 = 132
   <c' c''>4--\mf c''2 <f' d''>4 |
   <g' c''>2 g'2 |
-  <aes' ees''>2--\> <fis' d''>-- |
-  <g' c''>2.\p g'8( ees') | \bar "||" \pageBreak
+  % Each half now lasts a whole bar of the preceding march.
+  \tempo "Largamente" 4 = 66
+  <aes' ees''>2--\> <fis' d''>2-- |
+  <g' c''>2--\p g'4( ees') | \bar "||" \pageBreak
   % 98–111. Scarlet Scarf in one unbroken arc.
   \barNumberCheck #98
   \tempo "Lontano, molto legato" 4 = 116
@@ -452,11 +464,15 @@ lower = \fixed c {
   <bes, f>4-. bes,8( f bes d') <g, d f>4-> |
   <aes, ees>4 <g, ees>8 <ges, ees> <g, d>4 <g, d> |
   <f, c>4 <g, d f>8 q <ees g>4 <c g> |
-  g,4 <c ees g>8-. <bes, f>-. <g, ees>8.-> <c ees g>8. <g, d>8 |
-  <g, d>4-> <b, d g>-> <g, f>8.-> <b, f>8. <g, d>8 |
-  c,8\mf( g, c ees) f,( c f a) |
+  % TV 0:12. Low G for the kick, short replies for the snare.
+  \barNumberCheck #15
+  <g,, g,>16->\f <c g>-. q-. r <g, c g>8-> <g d'>-.
+  <g,, g,>8-> <d g>16-. <g, d g>->~ q <g c'>-. <g, d g>8-. |
+  <g, d g>16-> <g b d'>-. r8 <g, g>16-> <g b d'>-. r8
+  <g, d f>8.-> <g, d g>8-> <d f b>16-. <g, d g>8-> |
+  <c, g, c>8->\f <ees g c'>-. <g, g>-- <c ees g>-. <c, c>-> <ees g c'>-. <g, g>-- <c ees g>-. |
   \barNumberCheck #18
-  ees,8\>( bes, ees g) g,( d) <f b>8\p r8 |
+  <c g>8-> <c ees g>-. g,4--\> <c g>-- <g, d>8\p r8 |
   c,8( g, c <ees g>) c-- <ees g>-. bes,-- <d f>-. |
   f,8( c c' bes) aes4 g,8( d) |
   c,8( g, c <ees g>) g,-- <d g>-. c-- <ees g>-. |
@@ -520,9 +536,9 @@ lower = \fixed c {
   <c, g, c>4->\mf g,8( <c ees g>) <bes,, bes,>4-- <g, ees g>8( c) |
   <aes,, ees, aes,>4-- <aes, c ees>8( c) <g,, g,>4-- <g, d f>8( b,) |
   \barNumberCheck #72
-  % March in two. Release the low octaves before the chord replies.
+  % March in two. Let the pedal carry the low octaves through the replies.
   <c, g, c>4->\mf <c ees g>-- <g, c g>-- <c ees g>-. |
-  <bes,, f, bes,>4-> <bes, f bes>-- <bes, d f>-- <f, bes, d>-. |
+  <bes,, f, bes,>4->_\markup \italic "sost. ped. B♭" <bes, f bes>-- <bes, d f>-- <f, bes, d>-. |
   <aes,, ees, aes,>4-> <aes, c ees>-- <ees, aes, ees>-- <aes, ees g>-. |
   <bes,, f, bes,>4-> <bes, d f>-- <f, bes, f>-- <bes, d f>-. |
   <ees, bes, ees>4-- bes,8( <ees g>) <g, d>8( b,) <g, d f>8 r8 |
@@ -540,7 +556,7 @@ lower = \fixed c {
   \barNumberCheck #86
   % On the return, delay the answering chord by an eighth.
   <c, g, c>4->\f g,8( <c ees g>) <g, c g>4-- <c ees g>8( g,) |
-  <bes,, f, bes,>4-> f,8( <bes, f bes>) <bes, d f>4-- <f, bes, d>8( f,) |
+  <bes,, f, bes,>4->_\markup \italic "sost. ped. B♭" f,8( <bes, f bes>) <bes, d f>4-- <f, bes, d>8( f,) |
   <aes,, ees, aes,>4-> <bes,, f, bes,>-- <c, g, c>-- <c ees g>8( ees) |
   <f,, f,>4-- <c f aes>8( f) <g,, d, g,>4-> <g, b, f>8( d) |
   <g,, d, g,>4-> <g, d g>8( <g, c ees>) <bes,, f, bes,>4-- <bes, d f>8( bes,) |
@@ -551,8 +567,8 @@ lower = \fixed c {
   % Let the bass rolls open out under A1's high answer, then release into Lontano.
   <aes,, aes,>8\mp( ees aes c' ees' c') <bes, f>8( d) |
   <c, g, c>8( g, c ees g c' g ees) |
-  <ees, bes, ees>4-- bes,8( aes) <d, a, d>4-- a,8( fis) |
-  <c, c>8\p( g, c ees g c' g ees) |
+  <ees, bes, ees>8-- bes,16( ees aes bes ees' bes) <d, a, d>8-- a,16( d fis a d' a) |
+  <c, c>16\p( g, c ees g c' g ees) g8( ees c g,) |
   \barNumberCheck #98
   <c g>2\p( <ees g>4 g8 bes) |
   <c g>4( f <c aes> <ees g>) |

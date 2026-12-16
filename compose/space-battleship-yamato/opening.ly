@@ -202,8 +202,11 @@ trumpetCall = \fixed c' {
   bes2->~ bes8 r8 b4-> |
   c'4-> bes8-. aes-. bes4-> g-_ |
   aes4-> g8-. f-. g4-> ees-_ |
-  g4-> c'8-. d'-. c'8.-> c'8. d'8 |
-  g'4->\mf g'4-> f'8.-> d'8. g'8\< |
+  % 0:11.985 and 0:13.845. The stereo opening of 3199 episode 23
+  % separates these brass figures from the high strings. Each fourth
+  % call starts on the last sixteenth of beat three.
+  g16( c' d'->) r g( c' d'->) r g( c' d') g( c'8 d'16->) r |
+  d'16\mf( f' g'->) r d'16( f' g'->) r d'16( f' g') d'~ d'( f' g'->) r |
   g'1\f~ | g'4\> r4\! r2 |
   R1*38 | r2
 }

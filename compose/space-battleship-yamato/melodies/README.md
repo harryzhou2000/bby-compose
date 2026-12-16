@@ -42,7 +42,7 @@ the first two attacks 72 and 24 ticks. *Sunset* gives almost the same 3:1
 proportion. The TV score uses a dotted eighth and a sixteenth on beat one,
 then two eighths on beat two. The restored G falls at 0:38.16 and 1:03.80
 in the score. In [*Onde*, bar 123](../../../notes/bby-a1-listen.html#signal-18)
-the right hand plays F4 at 3:53.35, G4 at 3:53.77 and F4 at 3:53.91.
+the right hand plays F4 at 3:56.98, G4 at 3:57.41 and F4 at 3:57.55.
 
 ## Phrase by phrase
 
@@ -85,7 +85,7 @@ the pickup and borrows the short upper neighbour from
 In IV the left hand plays F–E♭–F over the bar line at 224–225.
 Compare the [rise](../../../build/yamato-ear/melodies/phrases.html#p12)
 and the [title call](../../../build/yamato-ear/melodies/phrases.html#p13)
-in the *Signal IV* row. The rise begins at 7:33.55. Both lines keep A1’s
+in the *Signal IV* row. The rise begins at 7:37.19. Both lines keep A1’s
 longer pulse over the bass rolls and lead into its five closing Cs.
 
 The [comparison code](../../../src/bby_compose/yamato.py) follows the written

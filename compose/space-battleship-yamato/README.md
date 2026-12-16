@@ -12,6 +12,13 @@ for the short G in bars 21 and 35, the ascents in 22, 29 and 36, and the
 passing E♭ in the title call in 38. The TV singer can be heard separately
 in the [listening comparison](../../notes/bby-a1-listen.html#signal-6).
 
+In bars 7–8 the trumpet plays G–C–D four times, then D–F–G four times.
+The [stereo recording](https://www.bilibili.com/video/BV1HHkQzMEwf/?t=11)
+makes the third G and the early fourth D especially clear just before 0:15.
+The two bars begin at about 0:11.30 and 0:13.06 there. This score keeps
+the [TV opening](https://www.youtube.com/watch?v=TWpam4WgB9w&t=12s) timing
+of 0:11.985 and 0:13.845, with the sustained G at 0:15.725.
+
 ## Earlier draft score
 
 The score is edited in LilyPond at [reference.ly](reference.ly). It has been edited from the initial neural-model transcription into four parts.

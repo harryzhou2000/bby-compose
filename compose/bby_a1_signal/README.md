@@ -7,7 +7,7 @@
 [Hear the last call of III through the end of IV](../../build/bby_a1_signal/through-return.mp3)
 in a single excerpt, starting at bar 140.
 
-Four statements in 241 bars, about 7:55. The [first edition’s](../../bkp/bby_a1_signal/short-v1/)
+Four statements in 241 bars, about 7:59. The [first edition’s](../../bkp/bby_a1_signal/short-v1/)
 eight-bar *Scintillante* opens the piece. Listen for A1’s five closing
 strokes in the bass in bar 4. They return under a falling
 arpeggio in bar 135, pass between the hands in bars 160–163, and finally
@@ -18,35 +18,37 @@ sound on C in three octaves.
 | Bars | Time | What to bring out |
 | --- | --- | --- |
 | 1–8 | 0:01.50 | Let the high sextuplet fall through the right hand. Keep the left hand’s five low Gs in bar 4 light. Leave space after the quiet C in bar 8. |
-| 9–18 | 0:16.03 | Give the trumpet to the top of the chord. Lift the pedal before the E♭–D octaves in bar 11. Separate the B♭ and B natural in bar 12. Let the inner D–C–B♭–A–G fall away under the trumpet’s last G. Release the bass before the two soft pickup Gs. |
+| 9–14 | 0:16.03 | Give the trumpet to the top of the chord. Lift the pedal before the E♭–D octaves in bar 11. Separate the B♭ and B natural in bar 12. |
+| 15–16 | 0:27.49 | Play four G–C–D calls over the [drum entrance at 0:12](https://www.youtube.com/watch?v=TWpam4WgB9w&t=12s). At 0:29.35 answer with four D–F–G figures. Give the lower octave weight and keep the two small A♭–G echoes quiet. Start the fourth D a sixteenth early and hold it across beat four. |
+| 17–18 | 0:31.23 | Hold the final G over alternating C and G in the bass. Pass the offbeat chords to the right hand before the two pickup Gs. |
 | 18–49 | 0:34.46 | **I.** Begin with both pickup Gs. Let the offbeats spring back and keep the triplets under the long G light. Shape D–E♭–C–G across bars 21–22 at 0:39.70. At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Keep the quick E♭ between the Ds clear in the exposed title call. |
 | 50–61 | 1:31.69 | Pass from the brass cadence into a descending phrase over moving bass. Bring the upper line down towards the tenor. |
 | 62–71 | 1:53.38 | **II. Con moto.** Lean on the bottom note of the octaves. Keep the fifth quieter. Let the tenor carry D–E♭–C–G across bars 65–66. Under the held C descend through C–B♭–A♭–G. |
-| 72–76 | 2:11.02 | Play the march in two. Give the low chords weight and let the higher chords answer lightly. Clear the pedal each beat so the five Cs and F–G–F stay distinct. Keep the fifth open under the passing E♭ in bar 73. |
+| 72–76 | 2:11.02 | Let the C minor chord ring through the five Cs. In bars 73 and 87 catch B♭–F–B♭ with the sostenuto pedal just after the right hand releases D–F. Keep the F–G–F turn clear and lift the bass before the next downbeat. |
 | 77–85 | 2:19.85 | Hold the left E♭ across beat three. Strike C with both hands at 2:20.95. Clear the pedal before D–B♭ over the open B♭–F. Use the same rhythm in bar 79 under E♭–D–B♭. |
 | 86–93 | 2:35.73 | Delay the answering chords by an eighth in bars 86–87. Bring the bass up in octaves through A♭–B♭–C against C–D–E♭, then open the chords into a rolling C minor arpeggio. |
-| 94–97 | 2:49.85 | Answer the instrumental ending with A1’s high C–C–D–C–G. Let F♯ colour the D chord. |
-| 98–111 | 2:57.12 | Play *Scarlet Scarf* as one long phrase. Let the first chords ring through the rests. Echo the held B♭ an octave below at 3:25.57. |
-| 112–121 | 3:26.08 | **III. Onde.** Play one even stream of sixteenths across the keyboard. Lift just before the left hand’s G–G at 3:27.96. The right hand holds C while the bass rolls up under it. Answer C4 an octave lower with C3–D3–B♭2 in the left. Keep the next two Gs up with the reply on C5. |
-| 122–126 | 3:51.08 | Keep the first four Cs together in the right hand. At 3:53.35 play the dotted F–G–F. Split the next four Cs in pairs at 3:55.61, right on C5 and left on C4. Keep the pulse even across the drop. |
-| 127–135 | 4:02.41 | Play G5–G5–C6 as one gesture. Answer on C5 with the left thumb. At 4:08 let the left hand descend E♭4–D4–B♭3 and the right hand echo the B♭ an octave up. |
-| 136–143 | 4:22.78 | At 4:27.78 play C–D in the right hand and pass E♭–C to the left. Clear D as the thumb lands on E♭ at the top of the chord. Let the left hand sing G4 at 4:31.53, then lift to G5 in the right at 4:32.78 for the title call. |
-| 144–151 | 4:42.78 | **Sviluppo** means *development*. Let the sixth G–E♭ rise over D–E♭–C–G in the bass. Answer with C–A♭. The five strokes begin quietly in bar 148. |
-| 152–159 | 5:02.46 | Sing the A♭ line in groups of three, three and two eighths. Tuck the title turn D–E♭–D–B♭ into the left-hand triplets at 5:09.94. |
-| 160–167 | 5:20.30 | Exchange five strokes and a running answer every bar. Let D–E♭–C–G and F–G–F emerge from the running notes in bars 162–163. |
-| 168–175 | 5:35.51 | Bring back the 3+3+2 rhythm in chords. At 5:40.80 let C–D–E♭–C rise inside them in even quarters. Lean into G7, then release onto A♭. |
-| 176–183 | 5:50.37 | Give the second idea to the left hand. Let the high E♭–C fall gently against G–A♭ at 5:55.62. In the cadenza, pass through C–D–E♭–C on the way to the prelude’s falling sextuplets. |
-| 184–191 | 6:13.14 | Fit the rising sixth into a bar, then half a bar, then one beat. Keep the low G clear. Let the last quiet chord go before IV. |
-| 192–214 | 6:28.55 | **IV. Ritorno.** Bring back A1’s alternating low Gs at 144 bpm. Let the upper D–B♭–C ring over the new inner line in bars 201–203. |
-| 215–226 | 7:06.89 | Sing A1’s F–F–A♭–C in the left hand. The right hand recalls the rising sixth in bar 217. Bring out the left-hand F–E♭–F across bars 224–225. |
-| 227–241 | 7:26.89 | At 7:33.55 play C–D–E♭–C, then F–F–A♭–G over A1’s bass rhythm. Give the title turn room at 7:40.22. In bar 238 take F♯ down to F as D major gives way to G7. Lift for the five Cs at 7:50.22. |
+| 94–97 | 2:49.85 | Answer with A1’s high C–C–D–C–G. At 2:53.48 broaden to ♩ = 66. Give E♭–D–C one half note each, a whole bar at the earlier ♩ = 132. Keep the arpeggios moving, then let G–E♭ fall gently into the next song. |
+| 98–111 | 3:00.76 | Play *Scarlet Scarf* as one long phrase. Let the first chords ring through the rests. Echo the held B♭ an octave below at 3:29.20. |
+| 112–121 | 3:29.72 | **III. Onde.** Play one even stream of sixteenths across the keyboard. Lift just before the left hand’s G–G at 3:31.60. The right hand holds C while the bass rolls up under it. Answer C4 an octave lower with C3–D3–B♭2 in the left. Keep the next two Gs up with the reply on C5. |
+| 122–126 | 3:54.72 | Keep the first four Cs together in the right hand. At 3:56.98 play the dotted F–G–F. Split the next four Cs in pairs at 3:59.25, right on C5 and left on C4. Keep the pulse even across the drop. |
+| 127–135 | 4:06.04 | Play G5–G5–C6 as one gesture. Answer on C5 with the left thumb. At 4:12 let the left hand descend E♭4–D4–B♭3 and the right hand echo the B♭ an octave up. |
+| 136–143 | 4:26.42 | At 4:31.42 play C–D in the right hand and pass E♭–C to the left. Clear D as the thumb lands on E♭ at the top of the chord. Let the left hand sing G4 at 4:35.17, then lift to G5 in the right at 4:36.42 for the title call. |
+| 144–151 | 4:46.42 | **Sviluppo** means *development*. Let the sixth G–E♭ rise over D–E♭–C–G in the bass. Answer with C–A♭. The five strokes begin quietly in bar 148. |
+| 152–159 | 5:06.10 | Sing the A♭ line in groups of three, three and two eighths. Tuck the title turn D–E♭–D–B♭ into the left-hand triplets at 5:13.58. |
+| 160–167 | 5:23.93 | Exchange five strokes and a running answer every bar. Let D–E♭–C–G and F–G–F emerge from the running notes in bars 162–163. |
+| 168–175 | 5:39.14 | Bring back the 3+3+2 rhythm in chords. At 5:44.44 let C–D–E♭–C rise inside them in even quarters. Lean into G7, then release onto A♭. |
+| 176–183 | 5:54.01 | Give the second idea to the left hand. Let the high E♭–C fall gently against G–A♭ at 5:59.26. In the cadenza, pass through C–D–E♭–C on the way to the prelude’s falling sextuplets. |
+| 184–191 | 6:16.77 | Fit the rising sixth into a bar, then half a bar, then one beat. Keep the low G clear. Let the last quiet chord go before IV. |
+| 192–214 | 6:32.19 | **IV. Ritorno.** Bring back A1’s alternating low Gs at 144 bpm. Let the upper D–B♭–C ring over the new inner line in bars 201–203. |
+| 215–226 | 7:10.52 | Sing A1’s F–F–A♭–C in the left hand. The right hand recalls the rising sixth in bar 217. Bring out the left-hand F–E♭–F across bars 224–225. |
+| 227–241 | 7:30.52 | At 7:37.19 play C–D–E♭–C, then F–F–A♭–G over A1’s bass rhythm. Give the title turn room at 7:43.86. In bar 238 take F♯ down to F as D major gives way to G7. Lift for the five Cs at 7:53.86. |
 
 ## Listen side by side
 
 The [phrase player](../../build/yamato-ear/melodies/phrases.html#p12) puts
 both instrumental recordings in the piano’s key. Select a note in any row.
-In phrase 12 the E♭ comes at 1:21.64 in I, 2:40.14 in II, 4:29.03 in III
-and 7:35.22 in IV. [Phrase 13](../../build/yamato-ear/melodies/phrases.html#p13)
+In phrase 12 the E♭ comes at 1:21.64 in I, 2:40.14 in II, 4:32.67 in III
+and 7:38.86 in IV. [Phrase 13](../../build/yamato-ear/melodies/phrases.html#p13)
 lets you compare the title turn at all four tempos.
 The [complete phrase list](../space-battleship-yamato/melodies/#phrase-by-phrase)
 gives the pitches and the differences between the recordings.
@@ -91,7 +93,7 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
 - The [TV score](../space-battleship-yamato/opening.ly) supplies 51 tempo
   events starting 15.500 seconds into the piano piece. The opening trumpet
   plays an octave higher and the edited song melody two octaves higher. The
-  renderer checks all 43 trumpet notes and all 109 melody notes in I. II has
+  renderer checks all 56 trumpet notes and all 109 melody notes in I. II has
   111 notes with A1’s extra Cs. III carries all 109 through the hand changes
   at 96 and 106 bpm, with 41 in the left hand and 68 in the right.
   The renderer writes the verified pitches and hands to `onde-notes.json`
@@ -109,8 +111,60 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
   All simultaneous reaches stay within an octave. The wide leaps still
   need preparation, especially at the ends of the rising rolls.
 
-Playback uses 4,084 key strikes on the A1 Studio piano with extra resonance.
+Playback uses 4,163 key strikes on the A1 Studio piano with extra resonance.
+In II the damper pedal follows changes of harmony throughout bars 62–97.
+The middle pedal holds the low fifths in bars 73 and 87. Both hands share
+one piano and both pedals in the render.
 The script writes the PDF, five excerpts and `signal-performance.midi` in
 `build/bby_a1_signal/`, and the full WAV and MP3 in `build/audio/`. No
 recording is mixed into the performance. Run `python3 scripts/build_a1_listen.py`
 to refresh the offline player once the comparison recordings are present.
+
+## Score video
+
+[Full performance](../../build/video/bby_a1_signal.mp4) · [Fanfare into I](../../build/video/fanfare.mp4) · [March in II](../../build/video/march-ii.mp4) · [E♭–D–C into Scarlet Scarf](../../build/video/cadence-ii.mp4) · [III into Sviluppo](../../build/video/onde.mp4) · [Bar 138](../../build/video/bby_a1_signal-272.67.png)
+
+The copper cursor follows both hands. The active bar is shaded, and the
+next line of music stays in place as the cursor moves to it. The MP4 has
+nine chapters, including the fanfare, the four statements and the development.
+
+First render the piano [as above](#build-and-check). The video uses the WAV
+and `signal-performance.midi` from that run. Rebuild both after editing the
+score. The video also needs LilyPond 2.26, Fontconfig (`fc-match`), FFmpeg
+with libx264 and AAC, and FFprobe for verification. The reference fonts are
+Liberation Serif, Lato and DejaVu Sans Mono. Run from the repository root.
+
+```sh
+uv run --locked --extra video python scripts/build_score_video.py
+uv run --locked --extra video python scripts/check_score_video.py
+```
+
+The [builder](../../scripts/build_score_video.py) writes a 1080p, 30 fps MP4
+under `build/video/`. The [checker](../../scripts/check_score_video.py) compares
+the full movie's chapters to the tempo map, checks audio excerpts against the
+WAV and locates the cursor in the decoded frame of each distinct note onset.
+
+For a quick check, use seconds from the full recording. Clips retain the
+original on-screen clock and have their own chapter times.
+
+```sh
+uv run --locked --extra video python scripts/build_score_video.py --start 23.5 --duration 19 --output build/video/fanfare.mp4
+uv run --locked --extra video python scripts/build_score_video.py --start 129 --duration 14 --output build/video/march-ii.mp4
+uv run --locked --extra video python scripts/build_score_video.py --start 168 --duration 17 --output build/video/cadence-ii.mp4
+uv run --locked --extra video python scripts/build_score_video.py --start 266.1 --duration 26 --output build/video/onde.mp4
+uv run --locked --extra video python scripts/build_score_video.py --still 272.67
+```
+
+Use `--height 720` for a smaller picture or `--fps 60` for smoother motion.
+The [engraving template](../../scripts/score_cursor.ily) adds timing marks
+to a temporary PDF. The [cursor](../../src/bby_compose/score_sync.py) follows
+the printed note centres, including tuplets, and interpolates across held
+notes and rests. Video line breaks can differ from the print PDF.
+
+For another piece, pass `--score`, `--audio` and optionally `--midi`,
+`--title` and `--credit`. The builder expects a single linear, two-staff
+LilyPond score with both layout and MIDI blocks, complete 4/4 bars, and an
+audio render starting at score time zero. An external performance MIDI can
+change tempo and touch while keeping the same written pitches and onsets.
+The WAV must follow that clock, including any leading rests. Chapter names
+and the full-film checker are specific to *Signal and Answer*.
