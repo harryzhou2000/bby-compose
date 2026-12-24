@@ -141,7 +141,9 @@ The last bar brings the two hands together on C.
 | 3:29.72 · III | In *Onde*, 41 melody notes go to the left hand and 68 to the right. The first G–G–C starts low. Its answer moves up an octave. After F–G–F, the right hand plays two Cs at 3:59.25 and the left echoes them an octave lower. At 4:06 the right hand reaches C6 and the left answers on C5. The G4–G5 exchange at 4:36 lifts the title call. |
 | 4:46.42 · Sviluppo | *Sviluppo* means *development*. Listen for D–E♭–C–G in the bass under the rising sixth. At 5:13.58 D–E♭–D–B♭ flickers through the triplets under the A♭ tune. After A1’s five strokes pass between the hands, the chords at 5:44.44 carry C–D–E♭–C in an inner voice. |
 | 5:54.01 · Lontano | The second idea moves to the bass. The cadenza takes C–D–E♭–C into the falling sextuplets of the prelude. The rising sixth contracts over low G at 6:16.77. |
-| 6:32.19 · IV | A1’s alternating Gs and high replies return. Listen for the rising sixth under the long B♭ at 6:48.86. The left hand takes the tune at 7:10.52. The last march starts at 7:30.52. At 7:37.19 the melody rises C–D–E♭–C and continues F–F–A♭–G. The title call at 7:43.86 leads to A1’s five Cs at 7:53.86. |
+| 6:32.19 · IV | A1’s alternating Gs and high replies return. At 6:53.86 the left hand plays five Cs in the rolling bass. The right thumb joins on all but the third. The hands meet an octave apart on F–G–F–E♭. At 7:00.52 the Cs move up an octave and the right hand takes their rhythm on G. |
+| 7:10.52 · Hidden march | Where A1 holds G, both hands play the song’s G–G–C. The right thumb sustains C under the rocking fifth. At 7:15.52 the right hand picks out G–G–C in eighth notes while the left thumb takes the long C. Follow F–E♭–F in both hands on the way up to D. |
+| 7:30.52 · Last march | The right thumb takes four Cs under the longer upper line. At 7:37.19 the melody rises to the top for C–D–E♭–C and F–F–A♭–G. The sixth returns inside the high E♭ at 7:47.19. A1’s five closing Cs sound at 7:53.86. |
 
 On the [listening page](bby-a1-listen.html#signal-1), switch between A1 and
 Signal during the prelude. [02](bby-a1-listen.html#signal-2) highlights D–E♭–C–G.

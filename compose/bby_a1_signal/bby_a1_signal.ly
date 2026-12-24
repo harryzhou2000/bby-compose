@@ -381,66 +381,87 @@ upper = \fixed c' {
   <f' b' d''>4->\ff \tuplet 6/4 { b'16( aes' f' d' b aes) }
   <b, d f>4--\p r4 | \bar "||" \pageBreak
 
-  % 192–241. The fifty bars of A1 return, with the new inner voices.
+  % 192–200. Keep the two calls and their quick high answers distinct.
   \barNumberCheck #192
   \tempo "IV. Ritorno" 4 = 144
-  <g, g>4->\f q <c c'>2~ | q4 <c c'> <d d'> <bes, bes> |
-  <c c'>4-> c''8( bes' g'' f''16 ees'' d''8) d''16-. d''-. |
-  <g, g>4-> q <c c'>2~ | q4 <d d'> <ees ees'> <c c'> | \break
-  <g g'>4-> c''8( g' ees'' d''16 c'' bes'8) bes'16-. bes'-. |
-  <aes aes'>4 <g g'> <f f'> aes'8( f' |
-  aes'8 g'16 f') <f f'>4 <ees ees'> <f f'> |
+  <g, g>4->\mf q <c c'>2~ |
+  q4 << { \voiceOne c'4( d' bes) } \\ { \voiceTwo ees8( g f4 d) } >> \oneVoice |
+  <c c'>4-> c''8\p( bes' g'' f''16 ees'' d''8) d''16-. d''-. |
+  <g, g>4->\mf q <c c'>2~ |
+  q4 << { \voiceOne d'4( ees' c') } \\ { \voiceTwo f8( bes g4 ees) } >> \oneVoice | \break
+  <g g'>4-> c''8\p( g' ees'' d''16 c'' bes'8) bes'16-. bes'-. |
+  <c' aes'>4( <bes g'> <aes f'>) aes'8( f' |
+  aes'8 g'16 f') <c' f'>4( <bes ees'> <aes f'>) |
   <g g'>4-> f'8( ees' f' g' g') g'16-. g'-. | \break
   \barNumberCheck #201
-  % A1's held D–B-flat–C above a recollection of the opening sixth.
+  % The sixth under the held notes returns on beat three of 206.
   << { \voiceOne d'1-- | bes-- | c'-- }
      \\ { \voiceTwo d4\mp f8( bes a4 g) |
           bes,8( g4. f8 ees d bes,) | c4.( ees8~ ees4 g) } >> \oneVoice |
-  r2 r4 ees16\mp( g c' g') | \break
+  r2 r4 ees16\p( g c' g') | \break
+
+  % The thumb leaves the third C to the bass and rejoins on the fourth.
   \barNumberCheck #205
-  <c g>4.\mf <c g>8 c4 <c g> |
-  <c g c'>4 <ees ees'> <g c' g'> c''8-. c''-. |
-  <f f'>4. <g g'>8 <f c' f'>4 <ees g ees'> |
-  <d g d'>4 q <bes, f bes> bes'8( aes') | \break
-  <c g>4. <ees g>8 c4 <c g> |
-  <c g c'>4 <ees bes ees'> <g c' g'> c''8( ees'') |
-  <bes f' bes'>4 <bes f'>2 <c' ees' g' c''>4 |
-  <bes f' bes'>2 <f c'>4 <aes ees'> | \pageBreak
+  << { \voiceOne g4.^\markup \italic "ben ritmato"( g8~ g4 g) }
+     \\ { \voiceTwo c4.\mf( c8 ees4 c) } >> \oneVoice |
+  <c g c'>4( <ees bes> g8 ees') c''8-.\p c''-. |
+  << { \voiceOne d'4.( bes8~ bes4 g) }
+     \\ { \voiceTwo f4.\mp( g8 f4 ees) } >> \oneVoice |
+  <d f>4( <d f> <bes, f>8 d') bes'\p( aes') | \break
+  % The Gs take the rhythm of the Cs. Bring out C–E♭–G above them in 210.
+  \barNumberCheck #209
+  << { \voiceOne c'4.( ees'8~ ees'4 c') }
+     \\ { \voiceTwo g4.\mp( g8 g4 g) } >> \oneVoice |
+  <g c'>4( <bes ees'> <c' g'>8 ees') c''\p( ees'') |
+  <d' f'>4\mp( <d' bes'> f'8 d' <ees' g'>4) |
+  f'4( d'8 c'~ c'4 ees') | \break
   \barNumberCheck #213
-  <g d'>8 c16( g bes d' c' bes c' bes aes g f ees d c) |
-  r1 | \break
-  % A1's tenor with the F–E-flat–F turn restored under the answering sixth.
+  <g d'>8\mf c16( g bes d' c' bes c' bes aes g f ees d c) |
+  r2 r4 g8\pp( ees') | \break
+
+  % Both hands pick out G–G–C inside the rocking fifth.
   \barNumberCheck #215
-  c'8\mp( g' c' g' c' g' c'' g') |
-  g'8( c'' g' c' d' g' f' bes) |
-  g'8( c' g c') g( ees' d' c') |
-  c'8( g' c' g' c' c'' bes' c') | \break
-  g'8( f' ees' bes d' f' bes f') |
-  c'8( g c' g' ees' c' bes g) |
-  aes'8( c'' g' ees' f' c' f' aes') |
+  << { \voiceOne c'8( g' c' g' ees' g' c'' g') }
+     \\ { \voiceTwo g4\mf( g c'2) } >> \oneVoice |
+  << { \voiceOne g'8( c'' g'4~ g'4 f') }
+     \\ { \voiceTwo r4 c'4( d' bes) } >> \oneVoice |
+  <g c'>8( ees'4 d'16 c' bes8 g c' ees') |
+  << { \voiceOne g'4.( ees'8~ ees'4) c''8( bes') }
+     \\ { \voiceTwo g8( c' g bes c' g ees' c') } >> \oneVoice | \break
+  << { \voiceOne g'4( bes'8 g' f'4 d') }
+     \\ { \voiceTwo c'8( g ees' bes d' c' bes f) } >> \oneVoice |
+  c'8( g ees' g' ees'4 d'8 c') |
+  <c' aes'>8\mp( c'' g' ees' f'4 ees'8 c') |
   f'8( ees' f' c' aes' ees' c'' aes') | \break
   \barNumberCheck #223
-  g'8\<( f' g' c'' g' ees' aes' g'16 aes') |
-  g'8( ees' f' c' aes' f' ees' g') |
+  << { \voiceOne g'4.( c''8~ c''4) aes'8( g'16 aes') }
+     \\ { \voiceTwo c'8( bes c' ees' g' ees' c' ees') } >> \oneVoice |
+  g'8\<( ees' f' c' f' aes' ees' g') |
   f'8( c' f' g' aes' bes' c'' bes'16 c'') |
-  d''4->\f c''8( g' d'' a' d'' b') | \break
+  d''4->\mf c''8( g' d'' a' d'' b') | \break
+
+  % 227–230. The right thumb picks up the march. The descant folds into it.
   \barNumberCheck #227
-  <c c'>2 <c g c'>4 c' |
-  <c c'>4 ees' <g g'>2 |
-  <f f'>4. g'8 <f c' f'>4 ees' |
-  <d d'>4 d' <bes, f bes>2 | \pageBreak
+  << { \voiceOne c'4.\mp( bes8~ bes4 g) |
+       g8( c'4.~ c'8 bes c' ees') |
+       c'4.( bes8 d'4 g) |
+       f8( bes4. aes8 f d f) }
+     \\ { \voiceTwo c2-- c4-- c-- |
+          c4-- ees-- g2-- |
+          f4.-- g8-- f4-- ees-- |
+          d4-- d-- bes,2-- } >> \oneVoice | \pageBreak
   \barNumberCheck #231
-  % Give the instrumental ascent twice its length over A1's bass rhythm.
-  <ees g c'>2 <f bes d'> |
-  <ees bes ees'>2. <ees c'>4 |
-  <f aes f'>4 <aes f'> <aes c' aes'>2 |
-  <g b g'>1\< | \break
-  % G pickup, then the turn in octaves over the familiar rising rolls.
-  <g g'>4\ff <d' g' d''>2 <ees' ees''>4 |
-  <d' d''>2 <bes bes'> |
-  <ees' aes' ees''>1-- |
+  % Bring the tune to the surface. Let the suspended C resolve inside the G.
+  << { \voiceOne c'2--\mf d'-- | ees'2.-- c'4-- | f'4--\< f'-- aes'2-- | g'1--\! }
+     \\ { \voiceTwo ees4.( g8 f4 bes) | g8( bes4. g4 aes) |
+          aes4.( c'8~ c'4 ees') | <g c'>2( <g b>) } >> \oneVoice | \break
+  \barNumberCheck #235
+  <g g'>4\f( <d' g' d''>2 <ees' ees''>4 |
+  <d' d''>2 <bes bes'>) |
+  % One last sixth inside the high E-flat.
+  << { \voiceOne ees''1-- } \\ { \voiceTwo ees'8( c''4. bes'4 aes') } >> \oneVoice |
   << { \voiceOne d''1-- } \\ { \voiceTwo <d' fis'>2( <d' f'>) } >> \oneVoice | \break
-  <c' g' c''>1->~ | q1 |
+  <c' g' c''>1->\ff~ | q1 |
   <c' c''>16-> q q8-. q-. q-> r2 \bar "|."
 }
 
@@ -692,8 +713,8 @@ lower = \fixed c {
   g,,16( g, g,, g, g,, g, g,, g,) <g,, g,>8-. d-. f-. b-. |
   <g,, g,>2->\ff g,4--\p r4 |
   \barNumberCheck #192
-  g,,16\f( g, g,, g, g,, g, g,,8) <c, c>8 g, c g, |
-  c8( g,) <c, c> bes, <bes,, bes,>( f, f bes,) |
+  g,,16\mf( g, g,, g, g,, g, g,,8) <c, c>8 g, c g, |
+  ees8( g, c bes,) <bes,, bes,>( f, f bes,) |
   <c, c>4 r8 q8 r8 q16 r q r q r |
   g,,16( g, g,, g, g,, g, g,,8) <c, c>8 g, c g, |
   ees8( g, d bes,) <ees, ees>4 <c, c> |
@@ -706,34 +727,42 @@ lower = \fixed c {
   <bes,, bes,>4 ees, bes, ees, |
   <c, c>4 g,8 c f4 ees8 d |
   c8( ees g c') c16( ees g c') r4 |
+
+  % The third C starts a turn. Rise to G here, fall to G in 209.
   \barNumberCheck #205
-  <c, c>8\mp g, g c r g, g c |
-  c8 g, ees c <g, g> g, c g |
-  <f, f>8 bes, bes f bes, ees aes ees |
-  <d, d>8 bes, g d <bes,, bes,> f, f bes, |
-  <c, c>8 g, g c r g, g c |
-  c8 g, bes, bes <g, g> c c' g |
-  <bes,, bes,>8 f, f bes, d( f) g c |
-  bes,8 f, f bes, c g, aes, ees |
+  <c, c>8\mf( g, ees c) c16( ees g8 c g,) |
+  c8( g, ees c) g4( ees8 c) |
+  <f, f>8( bes, d g) f( bes, ees c) |
+  <g, d>8( bes, d f,) <bes,, bes,>4( f,8 bes,) |
+  \barNumberCheck #209
+  <c c'>8( g ees c') c'16( bes g8 c' bes) |
+  <ees c'>8( g ees' bes) g'4( ees'8 c') |
+  \clef treble <d' bes'>4( bes'8 f' d' f' c'' g') |
+  bes'8( f' d' bes f' c' aes' c') |
+  \clef bass
   \barNumberCheck #213
   <g, c>1 |
-  bes8\mf( aes16 g f8 ees16 f g2) |
+  bes8\mp( aes16 g f8 ees16 f g2) |
+
+  % G–G–C first falls inside the arpeggio. At 218 keep C under the thumb
+  % across the bar line while the lower fingers continue the figure.
   \barNumberCheck #215
-  <g, c g>2--\f <c g c'>~ |
-  q4 <c c'> <d d'> <bes, bes> |
-  <c g c'>1-- |
-  <g, g>2 <c g c'>~ |
-  q4 <ees ees'> <d d'> <bes, bes> |
-  <c g c'>1-- |
-  <aes aes'>4 <g g'> <f c' f'>2~ |
-  q4 <f f'> <aes aes'> <c' c''> |
+  <g, c g>8\mf( c g ees) <c c'>4.( g8 |
+  ees g <c c'> g) d'8( f bes d) |
+  << { \voiceOne c'1 } \\ { \voiceTwo c4( g8 ees c4 g) } >> \oneVoice |
+  << { \voiceOne g4( g c'2~ | c'4 ees' d' bes) }
+     \\ { \voiceTwo g,8( c ees c) c4( ees8 g) | c4( g f d) } >> \oneVoice |
+  <c c'>4( g8 ees c g ees c) |
+  \clef treble <aes aes'>8( ees' g' ees' f'4. c'8 |
+  aes c' f' c' aes' ees' c'' aes') |
   \barNumberCheck #223
-  <g g'>2. <aes aes'>4 |
-  <g g'>4 <f f'>2 <ees ees'>4 |
-  <f f'>2 <aes aes'>4 <c' c''> |
+  << { \voiceOne g'2.( aes'4) } \\ { \voiceTwo g8( c' ees' c' g c' aes ees') } >> \oneVoice |
+  <g g'>8( ees' <f f'> c' aes c' ees' bes) |
+  <f f'>4( c'8 f' aes' ees' c'' aes') |
   <d' g' d''>4 c' d'8 d' d' d' |
-  \barNumberCheck #227
-  c,8\mf( g, c bes,16 g,) c,8( g, c bes,16 g,) |
+
+  \clef bass \barNumberCheck #227
+  c,8\mp( g, c bes,16 g,) c,8( g, c bes,16 g,) |
   g,8( c ees f16 ees) g8( c' g f16 g) |
   f,8( c f g16 f) bes,8( f bes f16 ees) |
   d8( bes, d c16 d) bes,8( f, bes, c16 bes,) |
@@ -742,6 +771,7 @@ lower = \fixed c {
   c8( g, c ees16 g) aes,8( ees aes ees16 c) |
   f,8( c f aes16 f) aes,8( ees aes c'16 aes) |
   g,8( g d g16 g,) <g,, g,>8( d f b,) |
+  \barNumberCheck #235
   <c c'>4\f g8 c <bes, bes>4 <ees bes ees'> |
   bes,8( d f bes d' f' aes') f'-. |
   ees,8( aes, c ees aes c' ees') aes'-. |

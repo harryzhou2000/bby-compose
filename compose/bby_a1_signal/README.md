@@ -39,9 +39,13 @@ sound on C in three octaves.
 | 168–175 | 5:39.14 | Bring back the 3+3+2 rhythm in chords. At 5:44.44 let C–D–E♭–C rise inside them in even quarters. Lean into G7, then release onto A♭. |
 | 176–183 | 5:54.01 | Give the second idea to the left hand. Let the high E♭–C fall gently against G–A♭ at 5:59.26. In the cadenza, pass through C–D–E♭–C on the way to the prelude’s falling sextuplets. |
 | 184–191 | 6:16.77 | Fit the rising sixth into a bar, then half a bar, then one beat. Keep the low G clear. Let the last quiet chord go before IV. |
-| 192–214 | 6:32.19 | **IV. Ritorno.** Bring back A1’s alternating low Gs at 144 bpm. Let the upper D–B♭–C ring over the new inner line in bars 201–203. |
-| 215–226 | 7:10.52 | Sing A1’s F–F–A♭–C in the left hand. The right hand recalls the rising sixth in bar 217. Bring out the left-hand F–E♭–F across bars 224–225. |
-| 227–241 | 7:30.52 | At 7:37.19 play C–D–E♭–C, then F–F–A♭–G over A1’s bass rhythm. Give the title turn room at 7:43.86. In bar 238 take F♯ down to F as D major gives way to G7. Lift for the five Cs at 7:53.86. |
+| 192–204 | 6:32.19 | **IV. Ritorno.** Start the low Gs dry and catch the second beat with the pedal. Let the high replies die away. Under the long D–B♭–C, bring out the B♭–G sixth in bar 202. |
+| 205–208 | 6:53.86 | Give the five Cs a firm pulse. Let the right thumb play the first two beneath G, slip up to E♭ as the left hand turns on the third C, then rejoin on the fourth. Land the fifth on the downbeat of 206. In 207 play F–G–F–E♭ together an octave apart. |
+| 209–214 | 7:00.52 | Move the five Cs up to middle C. Tap their rhythm on G4 in the right hand, then let C–E♭–G rise to the top of the chords in 210. The left thumb climbs to C5 and comes down through B♭–F–A♭. Pass G to the right hand under D at 7:07.19. Echo G–E♭ above the end of A1’s bass run. |
+| 215–220 | 7:10.52 | Play G–G–C in both hands on beats one, two and three. Hold C with the right thumb under the rocking eighths. Let the upper G ring over C–D in 216. At 7:15.52 tuck the second G–G–C into the right-hand eighths and hold middle C across the bar line with the left thumb. |
+| 221–226 | 7:20.52 | Let the hands climb together. Give the low octaves in 224–225 some weight and keep the E♭ between the Fs clear in both hands. Follow A♭–C up to D. |
+| 227–234 | 7:30.52 | Follow the downward stems in the right hand. This time the thumb plays four Cs under the long upper notes. At 7:37.19 let the tune come to the top for C–D–E♭–C and F–F–A♭–G. |
+| 235–241 | 7:43.86 | Let the title call ring. The rising sixth sounds once more inside the long E♭ at 7:47.19. Take F♯ down to F as D major gives way to G7. Lift for the five Cs at 7:53.86. |
 
 ## Listen side by side
 
@@ -103,15 +107,21 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
   comparisons allow different syllable counts and the violin and brass
   replies. The piano check still verifies every repeated attack separately.
 - The [A1 performance](../bby_a1/bby_a1.performance.json) supplies the
-  50-bar form and pulse of IV. The renderer checks 170 leading notes by
-  hand, pitch and onset, the bass link and the closing strokes. It takes the
-  last two melodic lines from the edited song and fits them to A1’s broader
-  rhythm. Of A1’s 696 attacks, 574 remain at the same pitch, time and hand.
-  IV now has 734 attacks.
+  50 bars of IV at 144 bpm. The renderer checks 104 outer notes, 69 inner
+  notes, the bass link and the closing strokes. In the three marches it
+  reads the rhythm from A1’s right-hand chords and checks their lowest
+  pitches against the song. The first two marches add A1’s fifth C.
+  Bars 215 and 218 take both Gs from the song and keep A1’s arrival on C
+  on beat three. The last two lines fit the song to A1’s broader rhythm.
+  Of the original 696 attacks, 429 remain at the same pitch, time and hand.
+  IV now has 783 attacks.
   All simultaneous reaches stay within an octave. The wide leaps still
   need preparation, especially at the ends of the rising rolls.
 
-Playback uses 4,163 key strikes on the A1 Studio piano with extra resonance.
+Playback uses 4,212 key strikes on the A1 Studio piano with extra resonance.
+In bars 205–225, the tenor has the firmest touch. When the right hand
+doubles it an octave above, that note gets a lighter accent. The notes
+between the two voices stay soft enough for the pulse to carry.
 In II the damper pedal follows changes of harmony throughout bars 62–97.
 The middle pedal holds the low fifths in bars 73 and 87. Both hands share
 one piano and both pedals in the render.
@@ -122,7 +132,7 @@ to refresh the offline player once the comparison recordings are present.
 
 ## Score video
 
-[Full performance](../../build/video/bby_a1_signal.mp4) · [Fanfare into I](../../build/video/fanfare.mp4) · [March in II](../../build/video/march-ii.mp4) · [E♭–D–C into Scarlet Scarf](../../build/video/cadence-ii.mp4) · [III into Sviluppo](../../build/video/onde.mp4) · [Bar 138](../../build/video/bby_a1_signal-272.67.png)
+[Full performance](../../build/video/bby_a1_signal.mp4) · [Fanfare into I](../../build/video/fanfare.mp4) · [March in II](../../build/video/march-ii.mp4) · [E♭–D–C into Scarlet Scarf](../../build/video/cadence-ii.mp4) · [III into Sviluppo](../../build/video/onde.mp4) · [IV. Ritorno](../../build/video/ritorno.mp4) · [Bar 138](../../build/video/bby_a1_signal-272.67.png)
 
 The copper cursor follows both hands. The active bar is shaded, and the
 next line of music stays in place as the cursor moves to it. The MP4 has
@@ -152,6 +162,7 @@ uv run --locked --extra video python scripts/build_score_video.py --start 23.5 -
 uv run --locked --extra video python scripts/build_score_video.py --start 129 --duration 14 --output build/video/march-ii.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 168 --duration 17 --output build/video/cadence-ii.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 266.1 --duration 26 --output build/video/onde.mp4
+uv run --locked --extra video python scripts/build_score_video.py --start 392 --output build/video/ritorno.mp4
 uv run --locked --extra video python scripts/build_score_video.py --still 272.67
 ```
 

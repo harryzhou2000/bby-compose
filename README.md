@@ -23,8 +23,10 @@ The [archive](bkp/README.md) holds earlier editions and the detailed render repo
   In [III](build/bby_a1_signal/onde.mp3) the hands answer each other an
   octave apart. The 48-bar [development](build/bby_a1_signal/development.mp3)
   weaves fragments of the tune into bass, triplets and chords.
-  [IV](build/bby_a1_signal/come-in-a1.mp3) fits the instrumental closing
-  phrases to the fifty-bar form of A1’s third statement.
+  [IV](build/bby_a1_signal/come-in-a1.mp3) keeps the fifty-bar form of A1’s
+  third statement. Listen for the five Cs in the left hand under the repeated
+  G, then [follow the tune](build/video/ritorno.mp4) into the right
+  thumb and up to the title call.
   [Score](compose/bby_a1_signal/bby_a1_signal.ly) ·
   [PDF](build/bby_a1_signal/signal.pdf) · [MP3](build/audio/bby_a1-signal-and-answer.mp3) ·
   [Follow the score on video](build/video/bby_a1_signal.mp4) ·

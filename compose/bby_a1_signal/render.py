@@ -11,7 +11,9 @@ from bby_compose.a1_piano import encode, instrument, stereo_room
 from bby_compose.cli import compile_midi, events, run, tool
 from bby_compose.production import ROOT
 from bby_compose.timing import curve_values
-from bby_compose.yamato import SECOND_STATEMENT, check_instrumentals, onde_pitch, return_melody, theme
+from bby_compose.yamato import (
+    SECOND_STATEMENT, check_instrumentals, onde_pitch, passages, return_melody, theme,
+)
 
 SCORE = Path(__file__).with_name('bby_a1_signal.ly').resolve()
 A1 = ROOT / 'compose/bby_a1/bby_a1.performance.json'
@@ -30,7 +32,9 @@ START = range(0, (LAST + 1) * BAR, BAR)
 PEDAL_GROUPS = {
     (2, 1): (11,),
     (2, 1, 1): (19, 20, 21, 33, 34, 35, 45, 54, 59, 65, 67,
-                104, 109, 126, 153, 159, 167, 183, 187, 217),
+                104, 109, 126, 153, 159, 167, 183, 187, 205, 207, 209, 212, 217),
+    (1.5, 1.5, 1): (206, 208, 210, 211, 218, 223),
+    (1, 1, 1): (194, 197),
     (2, 1, .5, .5): (9, 22, 36, 38, 51, 80, 116, 130, 132, 145),
     (3, .5, .5): (66, 82),
     (1.5, .5, 2): (39, 58, 75, 83, 90, 140),
@@ -59,7 +63,7 @@ def pedal_track(midi):
     changes = []
     # Scintillante uses the first edition's unpedalled articulation.
     for bar in range(9, len(START)):
-        if bar in (192, 194, 195, 197, 213, 214, 240, LAST):
+        if bar in (213, 214, 240, LAST):
             continue
         if bar == 239:
             groups = (8,)  # Let the tonic ring through bar 240.
@@ -74,7 +78,7 @@ def pedal_track(midi):
         elif bar in PEDAL_BY_BAR:
             groups = PEDAL_BY_BAR[bar]
         elif bar in MARCH or bar in (23, 25, 27, 122, 123, 135, 136, 137, 148, 150, 164, 165, 170, 171, 174,
-                                      193, 196, 198, 199, 200, 204, 207, 208, 210, 212, 216, 219, 221, 222, 225, 226):
+                                      193, 196, 198, 199, 200, 204, 216, 219, 221, 222, 224, 225, 226):
             groups = (1, 1, 1, 1)
         elif (9 <= bar <= 12 or 17 <= bar <= 22 or 26 <= bar <= 27
               or 32 <= bar <= 41 or 47 <= bar <= 71 or 76 <= bar <= 110
@@ -83,7 +87,11 @@ def pedal_track(midi):
         else:
             continue
         start = START[bar-1]
-        if bar == 16:
+        if bar in (192, 195):
+            # Catch the end of the low tremolo and then the C octave.
+            start += BEAT
+            groups = (1, 2)
+        elif bar == 16:
             start += 168
         elif bar in (73, 87):
             # F and D have left the keys by tick 32. Catch just the B-flat
@@ -99,7 +107,13 @@ def pedal_track(midi):
                 lift = 6 if (start // BEAT) % 2 == 0 else 15
             elif 160 <= bar <= 167 or 188 <= bar <= 190:
                 lift = 12
-            elif bar in MARCH or 227 <= bar <= 235:
+            elif bar in (194, 197):
+                lift = 15
+            elif 205 <= bar <= 212:
+                lift = 9 if beats >= 1.5 else 6
+            elif 227 <= bar <= 234:
+                lift = 8
+            elif bar in MARCH or bar == 235:
                 lift = 18  # Catch the march bass and let the offbeat go.
             else:
                 lift = 5
@@ -190,8 +204,51 @@ def check_prelude(notes):
     print(f'Scintillante: {len(right)} right and {len(left)} left hand attacks')
 
 
+def inner_marches(closing, tv):
+    """Read A1's march rhythm from the chords, including the fifth C both times."""
+    # Sounding lengths at 48 ticks per beat. The left hand releases each
+    # note into the roll. The third C starts a sixteenth-note turn and
+    # LilyPond shortens the eighth at the end of a slur to 21 ticks.
+    left_lengths = {
+        205: (24, 21, 12, 24, 24, 24, 48, 24, 21, 24, 24, 24, 24, 48),
+        209: (24, 21, 12, 24, 24, 24, 48, 48, 24, 24, 24, 24, 24),
+    }
+    phrases = {name: [k for beat, k, _ in tv if first <= beat < last]
+               for name, first, last in passages('song')}
+    for name, bar, target_hand, shift in [('First march', 205, 1, 0), ('March answer', 209, 1, 12),
+                                          ('March reprise', 227, 0, 12)]:
+        # The bottom note of each A1 right-hand chord carries the pitch
+        # class. Leave out the short high replies on beat four.
+        chords = {}
+        for hand, t, k in closing:
+            measure, offset = position(t)
+            if hand or not bar <= measure < bar + 4:
+                continue
+            if measure in (206, 208, 210) and offset >= 3 * BEAT:
+                continue
+            chords[t] = min(k, chords.get(t, k))
+        pitches = phrases[name]
+        if bar in (205, 209):
+            pitches.insert(4, pitches[0])
+        end = START[bar - 1] + 4 * BAR
+        if bar == 209:
+            # Hand the last G to the right at the start of the run.
+            pitches, resolution = pitches[:-1], pitches[-1]
+        times = sorted(chords)
+        lengths = left_lengths.get(bar)
+        if lengths is None:
+            # In the reprise the right thumb holds through to the next note.
+            lengths = [stop - t for t, stop in zip(times, times[1:] + [end])]
+        for t, pitch, length in zip(times, pitches, lengths, strict=True):
+            if chords[t] % 12 != pitch % 12:
+                raise ValueError(f'A1 and the song disagree at {position(t)}')
+            yield target_hand, t, pitch + shift, length
+        if bar == 209:
+            yield 0, end, resolution + shift, None
+
+
 def a1_return(midi, notes, song, top):
-    """Recover the LMMS touch at shared attacks. Check the tune in both registers."""
+    """Follow A1's outer voices, then the inside of the three marches."""
     tracks = json.loads(A1.read_text())['tracks']
     closing = {}
     start = START[RETURN - 1]
@@ -201,7 +258,7 @@ def a1_return(midi, notes, song, top):
             t = n['tick']
             if t >= START[144]:
                 closing[hand, start + t - START[144], n['pitch']] = (n['velocity'], curve[t])
-    last = {(h, t, k) for h, t, k, _, _ in notes if t >= start}
+    last = {(h, t, k): length for h, t, k, length, _ in notes if t >= start}
     # In the middle twelve bars the left hand sings under a new counterpoint.
     voices = {}
     for h, t, k in closing:
@@ -209,15 +266,34 @@ def a1_return(midi, notes, song, top):
             voices[h, t] = max(k, voices.get((h, t), 0))
     if len(voices) != 169 or len(closing) != 696:
         raise ValueError('The source A1 part or its hand assignment has changed')
-    # The left hand now dips to E-flat between the Fs. In the final
-    # ascent, fit both Fs and the title turn to A1's longer note values.
     tv = theme(song, 'song')
+    # Split A1's held G into the two pickups in the song. Keep the
+    # arrival of C on A1's beat three in both phrases.
+    for bar, beat in [(215, 96), (218, 104)]:
+        first, second, arrival = [k for t, k, _ in tv if beat <= t <= beat + 1]
+        start_tick = START[bar - 1]
+        if (voices[1, start_tick], voices[1, start_tick + 2 * BEAT]) != (first, arrival):
+            raise ValueError(f'Check the A1 pickup and arrival in bar {bar}')
+        voices[1, start_tick + BEAT] = second
+    # Dip to E-flat between the Fs. In the final ascent fit both Fs and
+    # the title turn to A1's longer note values.
     voices[1, START[223] + 3 * BEAT] = next(k + 12 for t, k, _ in tv if t == 122.5)
     for _, beat, key in return_melody(tv):
         voices[0, beat * BEAT] = key
+    inner = set()
+    for h, t, k, duration in inner_marches(closing, tv):
+        # The short G at the start of the run also has an upper D,
+        # checked with the outer voices.
+        if duration is not None:
+            del voices[0, t]
+        if (h, t, k) not in last or (duration is not None and last[h, t, k] != duration):
+            raise ValueError(f'Check the inner march at {position(t)}, hand {h}, key {k}')
+        inner.add((t, k))
     for (h, t), k in voices.items():
         if top.get((h, t), (None,))[0] != k:
             raise ValueError(f'Check the A1 lead at {position(t)}, key {k}')
+        if h and START[214] <= t < START[225]:
+            inner.add((t, k))
     # The seven-note bass link before the tenor and the final taps belong to A1.
     for h, t, k in closing:
         if (START[213] <= t < START[214] or t >= START[LAST - 1]) and (h, t, k) not in last:
@@ -225,8 +301,10 @@ def a1_return(midi, notes, song, top):
     clock = [(t, v) for t, v in tempos(midi) if t <= start]
     if clock[-1][1] != 60000000 // 144 or any(t > start for t, _ in tempos(midi)):
         raise ValueError('A1 return should stay at 144 bpm')
-    print(f'IV: {len(voices)} lead attacks, {len(last & closing.keys())} of {len(closing)} A1 attacks retained')
-    return closing
+    outer = sum((t, k) not in inner for (_, t), k in voices.items())
+    print(f'IV: {outer} outer and {len(inner)} inner attacks, '
+          f'{len(last.keys() & closing.keys())} of {len(closing)} A1 attacks retained')
+    return closing, inner
 
 
 def sviluppo(hand, bar, pos, key, top):
@@ -270,22 +348,72 @@ def sviluppo(hand, bar, pos, key, top):
     return round(level * gain * accent)
 
 
-def ritorno(hand, bar, pos, key, top, original):
-    """Shape the A1 return around the octave calls, tenor and closing rolls."""
+def ritorno(hand, bar, pos, key, top, original, inner, octave):
+    """Bring the march out of the bass into the thumb, then the soprano."""
+    # Keep the last sixteenths of 204 light up to the first C octave.
     phrase = np.interp(bar + pos / BAR,
-                       [192, 194, 195, 197, 199, 201, 203, 204.6, 206, 209, 211, 213,
+                       [192, 194, 195, 197, 199, 201, 203, 204.6, 204.95, 205, 206, 207, 209, 211, 213,
                         214, 215, 218, 220, 222, 224, 226, 227, 231, 233, 235, 237, 239, 241],
-                       [80, 72, 82, 75, 66, 77, 64, 55, 68, 62, 75, 66,
-                        49, 77, 69, 63, 66, 71, 83, 74, 81, 86, 88, 84, 98, 80])
+                       [77, 68, 79, 71, 63, 71, 56, 48, 52.5, 64, 70, 72, 63, 70, 67,
+                        49, 69, 68, 62, 66, 70, 80, 63, 77, 84, 89, 83, 98, 80])
+    if 205 <= bar <= 212:
+        # Lean into the fifth C. The two close Cs stay distinct under
+        # the held right-hand note, even on the sixteenth-note turn.
+        pulse = pos % BEAT == 0
+        if inner:
+            if bar in (205, 209):
+                return round(phrase * .90 + {0: 3, 72: -5, 96: 0, 144: 1}[pos])
+            return round(phrase * (.90 if pulse else .82) + (3 if pos == 0 else 0))
+        if hand:
+            return round(phrase * (.86 if pos == 0 else .60 if pulse else .48))
+        if octave:
+            return round(phrase * (.79 if pulse else .73))
+        if bar in (206, 208, 210) and pos >= 144:
+            return round(phrase * (.54 if pos == 144 else .45))
+        if key != top:
+            return round(phrase * .52)
+        return round(phrase * (.72 if pulse else .59))
+    if bar == 213 and pos == 0:
+        return round(phrase * (.94 if inner else .76))
+    if bar == 214:
+        return round(48 + pos / 12 if hand else phrase * .6)
+    if 215 <= bar <= 226:
+        # G–G–C sits inside the right-hand fifth and at the top of
+        # the left hand. Keep the moving notes between beats lighter.
+        if hand:
+            if bar == 226:
+                return round(phrase * (.84 if key == top and pos % BEAT == 0 else .58))
+            if inner:
+                return round(phrase * (.95 if pos == 0 else .89))
+            return round(phrase * (.86 if pos == 0 and key <= 48 else .54))
+        if octave:
+            return round(phrase * (.80 if pos == 0 else .77))
+        strength = phrase * (.68 if pos % BEAT == 0 else .54)
+        if bar in (218, 219, 223):
+            strength = phrase * (.70 if key == top and (pos % BEAT == 0 or pos == 72) else .47)
+        elif bar == 217 and pos == 24:
+            strength = phrase * .74
+        elif bar == 226:
+            strength *= np.interp(pos, [0, 96, 168], [1.17, 1, .8])
+        return round(strength)
+    if 227 <= bar <= 230:
+        if inner:
+            return round(phrase + (4 if pos == 0 else -3 if pos % BEAT else 0))
+        if not hand:
+            return round(phrase * (.9 if pos % BEAT == 0 else .8))
+        return round(phrase * (.86 if pos % 96 == 0 else .62 if pos % BEAT == 0 else .5))
     source = phrase
     if original:
         v, volume = original
         source = v * (volume / 78) ** .86
-    tenor = 215 <= bar <= 226
-    if hand == int(tenor):
+    if not hand:
         # Sing out of the octave. The sixth beneath the held notes is an echo.
-        if (bar in (201, 202, 203) or bar == 238) and pos:
+        if bar in (201, 202, 203, 234, 237, 238) and pos:
             return round(phrase * .55)
+        if 231 <= bar <= 233 and key < (77 if bar == 233 else 72):
+            return round(phrase * .63)
+        if bar in (193, 196) and pos == 72:
+            return round(phrase * .49)
         strength = .7 * phrase + .3 * source
         if key != top:
             strength *= .70
@@ -293,20 +421,12 @@ def ritorno(hand, bar, pos, key, top, original):
             strength += 4
         elif pos % BEAT:
             strength *= .9
-        if bar in (194, 197, 200, 206, 208, 210) and key >= 82:
-            strength *= .83
+        if bar in (194, 197, 200) and pos:
+            strength *= np.interp(pos, [48, 96, 144, 180], [.8, .92, .78, .64])
         elif bar == 213 and pos:
             strength *= .78
-        elif bar == 226 and pos >= 96:
-            strength *= .88 if pos % BEAT == 0 else .73
         if bar == LAST:
             strength *= {0: 1.12, 12: .74, 24: .87, 48: .93, 72: 1.18}[pos]
-    elif tenor:
-        strength = phrase * (.62 if pos % BEAT == 0 else .51)
-        if bar == 226:
-            strength *= 1.14
-    elif bar == 214:
-        strength = 52 + pos / 12
     elif bar == LAST:
         strength = {0: 87, 12: 54, 24: 65, 48: 74, 72: 93}[pos]
     else:
@@ -452,7 +572,9 @@ def touch(hand, tick, key, top, velocity, leads, closing):
     if 144 <= bar < RETURN:
         return sviluppo(hand, bar, pos, key, top)
     if bar >= RETURN:
-        return ritorno(hand, bar, pos, key, top, closing.get((hand, tick, key)))
+        # Only the actual notes doubling the tenor get the extra weight.
+        octave = not hand and 205 <= bar <= 225 and (tick, key - 12) in leads
+        return ritorno(hand, bar, pos, key, top, closing.get((hand, tick, key)), melody, octave)
 
     value = np.interp(velocity, [55, 69, 77, 86, 95, 101, 121, 127],
                       [28, 43, 53, 65, 76, 82, 93, 98])
@@ -523,7 +645,8 @@ def prepare():
     check_instrumentals(song, TV.parent / 'melodies', WORK)
     leads = check_themes(midi, song, notes, top)
     check_prelude(notes)
-    closing = a1_return(midi, notes, song, top)
+    closing, inner = a1_return(midi, notes, song, top)
+    leads.update(inner)
     for track in midi.tracks:
         tick = 0
         for msg in track:

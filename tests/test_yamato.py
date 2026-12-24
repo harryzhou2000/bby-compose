@@ -195,8 +195,11 @@ class YamatoTests(unittest.TestCase):
         # The thumb takes E-flat after D has left the right hand.
         self.assertEqual(sounding(138, 96, 1), {51, 56, 63})
         self.assertNotIn(62, sounding(138, 96, 0))
-        # A-flat supports the high E-flat just before A1's bass link.
-        self.assertEqual(sounding(212, 144, 1), {44})
+        # The single A-flat reaches into the held E-flat, then the
+        # right hand catches G at the head of the run.
+        self.assertEqual(sounding(212, 144, 1), {68})
+        self.assertEqual(sounding(212, 144, 0), {75})
+        self.assertEqual(sounding(213, 0, 0), {67, 74})
 
     def test_pedal_lifts_at_harmonic_changes(self):
         player = run_path(str(ROOT / "compose/bby_a1_signal/render.py"))
@@ -244,6 +247,105 @@ class YamatoTests(unittest.TestCase):
                      if h == hand and t // 192 == 237]
             self.assertEqual({pc for t, pc in steps if t < 96} & {5, 6}, {6})
             self.assertEqual({pc for t, pc in steps if t >= 96} & {5, 6}, {5})
+
+    def test_ritorno_hidden_march(self):
+        notes = events(self.midis["piano"])
+        # Keep A1's onsets and turn the third C in opposite directions.
+        line = [(0, 0, 24), (72, 0, 21), (96, 0, 12), (144, 0, 24),
+                (192, 0, 24), (240, 3, 24), (288, 7, 48)]
+        for bar, tonic in [(205, 48), (209, 60)]:
+            with self.subTest(bar=bar):
+                start = (bar - 1) * 192
+                phrase = [(h, t - start, k, length) for h, t, k, length, _ in notes
+                          if start <= t < start + 384]
+                for t, step, length in line:
+                    self.assertIn((1, t, tonic + step, length), phrase)
+                self.assertIn((1, 24, tonic - 5, 24), phrase)
+                turn = [k for h, t, k, _ in sorted(phrase) if h == 1 and 96 <= t < 144]
+                self.assertEqual(turn, [48, 51, 55] if bar == 205 else [60, 58, 55])
+                # In 205 the thumb briefly leaves the Cs. In 209 it
+                # taps out their rhythm on G under the sustained E-flat.
+                thumb = [min(k for h, at, k, _ in phrase if not h and t == at)
+                         for t in (0, 72, 96, 144)]
+                self.assertEqual(thumb, [60, 60, 63, 60] if bar == 205 else [67] * 4)
+                self.assertIn((0, 72, 67 if bar == 205 else 75, 72), phrase)
+
+    def test_ritorno_octaves_inside_the_chords(self):
+        touch = run_path(str(ROOT / "compose/bby_a1_signal/render.py"))["touch"]
+        notes = events(self.midis["piano"])
+        keys = {}
+        for hand, t, k, _, _ in notes:
+            keys.setdefault((hand, t), set()).add(k)
+        # F–G–F–E-flat, the rising triad and both G–G–C calls.
+        for bar, offsets, pitches in [(207, (0, 72, 96, 144), (53, 55, 53, 51)),
+                                      (210, (0, 48, 96), (60, 63, 67)),
+                                      (215, (0, 48, 96), (55, 55, 60)),
+                                      (218, (0, 48, 96), (55, 55, 60))]:
+            for offset, pitch in zip(offsets, pitches):
+                t = (bar - 1) * 192 + offset
+                with self.subTest(bar=bar, offset=offset):
+                    self.assertIn(pitch, keys[1, t])
+                    self.assertIn(pitch + 12, keys[0, t])
+                    left = touch(1, t, pitch, max(keys[1, t]), 64, {(t, pitch)}, {})
+                    right = touch(0, t, pitch + 12, max(keys[0, t]), 64, {(t, pitch)}, {})
+                    plain = touch(0, t, pitch + 12, max(keys[0, t]), 64, set(), {})
+                    self.assertGreater(right, plain)
+                    self.assertGreater(left, right)
+                    self.assertGreaterEqual(left, 50)  # Firmer A1 piano layer.
+
+    def test_ritorno_answers_on_the_held_notes(self):
+        notes = events(self.midis["piano"])
+        touch = run_path(str(ROOT / "compose/bby_a1_signal/render.py"))["touch"]
+        # Give the right hand a sixth on beat three over the sustained
+        # tenor. The original high pairs answer on beat four.
+        for bar, held, sixth, reply in [(206, 55, (67, 75), (84, 84)),
+                                        (208, 46, (65, 74), (82, 80))]:
+            with self.subTest(bar=bar):
+                start = (bar - 1) * 192
+                self.assertIn((1, start + 96, held, 48), [n[:4] for n in notes])
+                right = [max(k for h, t, k, _, _ in notes if h == 0 and t == start + offset)
+                         for offset in (96, 120, 144, 168)]
+                self.assertEqual(tuple(right), sixth + reply)
+                leads = {(start + 96, held)}
+                tenor = touch(1, start + 96, held, held, 64, leads, {})
+                answers = [touch(0, start + 96 + i * 24, k, k, 64, leads, {})
+                           for i, k in enumerate(right)]
+                self.assertLess(max(answers), tenor)
+                self.assertLess(answers[-1], answers[-2])
+
+    def test_ritorno_two_pickups_inside_the_left_hand(self):
+        notes = events(self.midis["piano"])
+        for bar, lengths in [(215, [24, 24, 72]), (218, [48, 48, 144])]:
+            with self.subTest(bar=bar):
+                start = (bar - 1) * 192
+                roll = {(t - start, k): length for h, t, k, length, _ in notes
+                        if h == 1 and start <= t < start + 192}
+                self.assertEqual([roll[t, k] for t, k in [(0, 55), (48, 55), (96, 60)]], lengths)
+                self.assertIn((24, 48), roll)
+                self.assertIn((72, 51 if bar == 215 else 48), roll)
+
+    def test_ritorno_march_reaches_the_right_thumb(self):
+        player = run_path(str(ROOT / "compose/bby_a1_signal/render.py"))
+        notes = events(self.midis["piano"])
+        start = 226 * 192
+        top = {}
+        for h, t, k, d, _ in notes:
+            top[h, t] = max(top.get((h, t), (0, 0)), (k, d))
+
+        def check(performance):
+            return player["a1_return"](self.midis["piano"], performance, self.midis["song"], top)
+
+        _, inner = check(notes)
+        self.assertEqual(len(inner), 69)
+        for bar in (215, 218):
+            t = (bar - 1) * 192
+            self.assertTrue({(t, 55), (t + 48, 55), (t + 96, 60)} <= inner)
+        self.assertEqual([(t - start, k) for t, k in sorted(inner) if start <= t < start + 384],
+                         [(0, 60), (96, 60), (144, 60), (192, 60), (240, 63), (288, 67)])
+        # The C5 above it remains intact when the thumb's first C4 is lost.
+        self.assertEqual(top[0, start][0], 72)
+        with self.assertRaisesRegex(ValueError, "inner march"):
+            check([n for n in notes if n[:3] != (0, start, 60)])
 
     def test_onde_octaves(self):
         notes = events(self.midis["piano"])
