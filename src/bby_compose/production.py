@@ -44,10 +44,15 @@ def prepare(source, instrument, destination):
             container.remove(track)
             continue
         instrument_track = track.find("instrumenttrack")
+        # An existing adapter may already own the targets of CC automation.
+        state = instrument_track.find("instrument[@name='bbysfizz']/bbysfizz")
         for previous in list(instrument_track.findall("instrument")):
             instrument_track.remove(previous)
         plugin = ET.SubElement(instrument_track, "instrument", name="bbysfizz")
-        ET.SubElement(plugin, "bbysfizz", file=str(instrument.resolve()))
+        if state is None:
+            state = ET.Element("bbysfizz")
+        state.set("file", str(instrument.resolve()))
+        plugin.append(state)
         active.append(track.get("name"))
     ET.indent(root)
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -78,6 +83,18 @@ def environment(work):
     runtime.mkdir(exist_ok=True, mode=0o700)
     env["XDG_RUNTIME_DIR"] = str(runtime)
     return env
+
+
+def render_command(work, project, raw, rate):
+    """Export one native project with isolated LMMS settings and a float WAV."""
+    config = work / "lmmsrc.xml"
+    data = ROOT / ".tools/lmms-root/usr/share/lmms"
+    config.write_text(f'<lmms><paths artwork="{data}/themes/default/" '
+                      f'factorysamples="{data}/samples/" factorypresets="{data}/presets/" '
+                      f'workingdir="{work}/"/><mixer audiodev="Dummy" mididev="Dummy" '
+                      'framesperaudiobuffer="512"/></lmms>\n')
+    return [str(ROOT / ".tools/lmms-app/lmms"), "-c", str(config), "render", str(project),
+            "-o", str(raw), "-s", str(rate), "-a", "-i", "sincbest", "-x", "1"]
 
 
 def finish(raw, output, peak_db=-1.0):
@@ -145,15 +162,8 @@ def main():
     executable = ROOT / ".tools/lmms-app/lmms"
     if not executable.is_file():
         parser.error("Project-local LMMS missing; run scripts/bootstrap_lmms.py")
-    config = work / "lmmsrc.xml"
-    data = ROOT / ".tools/lmms-root/usr/share/lmms"
-    config.write_text(f'<lmms><paths artwork="{data}/themes/default/" '
-                      f'factorysamples="{data}/samples/" factorypresets="{data}/presets/" '
-                      f'workingdir="{work}/"/><mixer audiodev="Dummy" mididev="Dummy" '
-                      'framesperaudiobuffer="512"/></lmms>\n')
     raw = work / "raw-float.wav"
-    command = [str(executable), "-c", str(config), "render", str(project),
-               "-o", str(raw), "-s", str(args.rate), "-a", "-i", "sincbest", "-x", "1"]
+    command = render_command(work, project, raw, args.rate)
     report["command"] = command
     report["lmms_binary_sha256"] = sha256(executable)
     report["adapter_sha256"] = sha256(ROOT / ".tools/lmms-plugin-dir/libbbysfizz.so")

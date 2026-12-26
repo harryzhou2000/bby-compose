@@ -98,9 +98,15 @@ def prepare_source() -> None:
         run(["git", "-C", str(LMMS_SOURCE), "submodule", "update", "--init", "src/3rdparty/rpmalloc/rpmalloc"])
     mixer = LMMS_SOURCE / "src/core/Mixer.cpp"
     original = "m_numWorkers( QThread::idealThreadCount()-1 )"
-    patched = "m_numWorkers( renderOnly ? qMin(3, QThread::idealThreadCount()-1) : QThread::idealThreadCount()-1 )"
+    previous = "m_numWorkers( renderOnly ? qMin(3, QThread::idealThreadCount()-1) : QThread::idealThreadCount()-1 )"
+    # For host comparisons, let the mixer run all jobs inline in a stable
+    # order. sfizz's randomized regions share a generator across parts.
+    patched = ('m_numWorkers( renderOnly ? (qEnvironmentVariableIntValue("BBY_LMMS_SERIAL") ? 0 : '
+               'qMin(3, QThread::idealThreadCount()-1)) : QThread::idealThreadCount()-1 )')
     text = mixer.read_text()
-    if original in text:
+    if previous in text:
+        mixer.write_text(text.replace(previous, patched))
+    elif original in text:
         mixer.write_text(text.replace(original, patched))
     elif patched not in text:
         raise SystemExit("Pinned LMMS offline worker patch no longer matches")

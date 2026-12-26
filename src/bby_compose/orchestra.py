@@ -158,7 +158,7 @@ class Player:
         self.counts = Counter()
 
     def mix(self, start, bus):
-        while self.index < len(self.queue) and self.queue[self.index][0] < start + BLOCK:
+        while self.index < len(self.queue) and self.queue[self.index][0] < start + len(bus):
             frame, msg = self.queue[self.index]
             self.synth.send(frame - start, msg)
             kind = 'note_off' if msg.type == 'note_on' and not msg.velocity else msg.type
@@ -191,16 +191,17 @@ def check_vpo(patch, part, info):
                 raise ValueError(f'{patch}: no keyswitch for MIDI note {key}')
 
 
-def play(parts, queues, score_frames, folder, *, library=LIBRARY, bank=VPO, stems=False):
+def play(parts, queues, score_frames, folder, *, library=LIBRARY, bank=VPO, stems=False,
+         block_size=BLOCK):
     """Render all parts in lockstep. Only the stereo sum spans the whole performance."""
     lib = load_library(library)
     players, reports = [], {}
     limit = score_frames + MAX_RELEASE * RATE
-    bus = np.zeros((limit + BLOCK, 2), dtype=np.float32)
+    bus = np.zeros((limit + block_size, 2), dtype=np.float32)
     with ExitStack() as stack:
         for number, (name, part) in enumerate(parts.items(), 1):
             patch = (bank / part.sfz).resolve(strict=True)
-            synth = stack.enter_context(sampler(lib, patch))
+            synth = stack.enter_context(sampler(lib, patch, block_size=block_size))
             if (bank / 'VPO-install.json').is_file() and patch.is_relative_to(bank.resolve()):
                 check_vpo(patch, part, synth.info)
             stem = None
@@ -214,8 +215,8 @@ def play(parts, queues, score_frames, folder, *, library=LIBRARY, bank=VPO, stem
                                                        RATE, 2, subtype='FLOAT'))
             players.append(Player(name, synth, queues[name], part.balance(), stem))
 
-        for start in range(0, limit, BLOCK):
-            block = bus[start:start + BLOCK]
+        for start in range(0, limit, block_size):
+            block = bus[start:start + block_size]
             quiet = start >= score_frames
             for player in players:
                 if not player.mix(start, block):
@@ -230,7 +231,7 @@ def play(parts, queues, score_frames, folder, *, library=LIBRARY, bank=VPO, stem
                 raise ValueError(f'{p.name}: silent or unbalanced part')
             reports[p.name].update(peak=p.peak, peak_voices=p.voices, final_voices=p.synth.voices,
                                    events=dict(p.counts))
-    return bus[:start + BLOCK], reports
+    return bus[:start + block_size], reports
 
 
 @contextmanager

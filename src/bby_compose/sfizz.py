@@ -36,14 +36,14 @@ def load_library(path=LIBRARY):
 
 
 @contextmanager
-def sampler(lib, patch):
+def sampler(lib, patch, *, block_size=BLOCK):
     """Own one synth, including during partial setup and failed renders."""
     synth = lib.sfizz_create_synth()
     if not synth:
         raise RuntimeError(f'Cannot allocate sfizz for {patch}')
     try:
         lib.sfizz_set_sample_rate(synth, RATE)
-        lib.sfizz_set_samples_per_block(synth, BLOCK)
+        lib.sfizz_set_samples_per_block(synth, block_size)
         lib.sfizz_set_num_voices(synth, VOICES)
         lib.sfizz_set_preload_size(synth, 32768)
         lib.sfizz_set_sample_quality(synth, 1, 10)
@@ -63,17 +63,17 @@ def sampler(lib, patch):
         # VPO uses this display label on e.g. its snare and cymbal groups.
         if unknown and unknown != 'group_label':
             raise ValueError(f'Unsupported opcodes in {patch}: {unknown}')
-        yield Sampler(lib, synth, regions, preloaded, unknown)
+        yield Sampler(lib, synth, regions, preloaded, unknown, block_size)
     finally:
         lib.sfizz_free(synth)
 
 
 class Sampler:
-    def __init__(self, lib, synth, regions, preloaded, unknown):
+    def __init__(self, lib, synth, regions, preloaded, unknown, block_size=BLOCK):
         self.lib = lib
         self.synth = synth
         self.info = dict(regions=regions, preloaded=preloaded, ignored_opcodes=[unknown] if unknown else [])
-        self.buffer = np.empty((2, BLOCK), dtype=np.float32)
+        self.buffer = np.empty((2, block_size), dtype=np.float32)
         fp = c.POINTER(c.c_float)
         self.channels = (fp * 2)(*[row.ctypes.data_as(fp) for row in self.buffer])
 
@@ -102,5 +102,5 @@ class Sampler:
 
     def block(self):
         """Return a frames × channels view, valid until the next call."""
-        self.lib.sfizz_render_block(self.synth, self.channels, 2, BLOCK)
+        self.lib.sfizz_render_block(self.synth, self.channels, 2, self.buffer.shape[1])
         return self.buffer.T
