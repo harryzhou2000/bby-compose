@@ -1,8 +1,14 @@
 # BBY composition
 
-Compose in LilyPond and render audio first. PDF engraving is deferred.
+Compose in LilyPond and render scores and audio locally.
 
 ## Orchestra
+
+[Signal and Answer for orchestra](compose/bby_a1_signal_orchestra/) carries
+the 241-bar piano edition through four statements in one continuous movement.
+[Conductor’s score](build/bby_a1_signal_orchestra/score.pdf) ·
+[Listen](build/bby_a1_signal_orchestra/audio/mix.mp3) ·
+[Follow the score and players](build/bby_a1_signal_orchestra/signal-and-answer.mp4)
 
 [Breakwater](compose/breakwater/) is an eight-bar example for 20 independent
 parts. The [direct Python renderer](src/bby_compose/orchestra.py) routes each

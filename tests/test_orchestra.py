@@ -105,6 +105,25 @@ class ScheduleTests(unittest.TestCase):
 
 @unittest.skipUnless(LIBRARY.is_file(), 'Project-local sfizz not built')
 class NativeTests(unittest.TestCase):
+    def test_parallel_release_tails_match_serial_mix(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            sf.write(folder / 'sample.wav', .25 * np.sin(np.arange(RATE) * .1), RATE)
+            (folder / 'probe.sfz').write_text(
+                '<region> sample=sample.wav key=60 ampeg_release=0.2\n')
+            score = folder / 'notes.mid'
+            midi = mido.MidiFile()
+            midi.tracks.extend([phrase('Early', duration=64), phrase('Late', start=240)])
+            midi.save(score)
+            score.with_suffix('.orchestra.json').write_text(json.dumps({
+                'room': 0, 'parts': {t.name: {'sfz': 'probe.sfz'} for t in midi.tracks}}))
+            serial = render(score, folder / 'serial', bank=folder, stems=True, log_native=True)
+            parallel = render(score, folder / 'pool', bank=folder, stems=True, jobs=2, log_native=True)
+            self.assertEqual(serial['wav_sha256'], parallel['wav_sha256'])
+            for part in parallel['parts'].values():
+                stem = sf.info(folder / 'pool' / part['stem'])
+                self.assertEqual(stem.frames, serial['dry_frames'])
+
     @unittest.skipUnless((VPO / 'libs').is_dir(), 'VPO not installed')
     def test_installed_orchestra_stems_rebuild_the_master(self):
         try:

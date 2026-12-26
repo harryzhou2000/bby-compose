@@ -1,6 +1,7 @@
 """Play named LilyPond/MIDI parts on independent sfizz instruments."""
 import argparse
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from contextlib import ExitStack, contextmanager
 from dataclasses import dataclass
 import json
@@ -9,6 +10,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+from tempfile import TemporaryDirectory
 
 import mido
 import numpy as np
@@ -234,6 +236,41 @@ def play(parts, queues, score_frames, folder, *, library=LIBRARY, bank=VPO, stem
     return bus[:start + block_size], reports
 
 
+def _single_part(name, part, queue, frames, library, bank, path):
+    """Keep a player's entire phrase and release tail in one sfizz instance."""
+    bus, reports = play({name: part}, {name: queue}, frames, path.parent,
+                        library=library, bank=bank)
+    sf.write(path, bus, RATE, subtype='FLOAT')
+    return reports[name], len(bus)
+
+
+def play_parallel(parts, queues, score_frames, folder, *, library, bank, stems, jobs):
+    """Parallelize across players, preserving the summation order and common clock."""
+    with TemporaryDirectory(dir=folder) as tmp:
+        paths = {name: Path(tmp) / f'{i:02d}.wav' for i, name in enumerate(parts, 1)}
+        with ProcessPoolExecutor(max_workers=jobs) as pool:
+            tasks = {name: pool.submit(_single_part, name, part, queues[name], score_frames,
+                                       library, bank, paths[name]) for name, part in parts.items()}
+            results = {name: task.result() for name, task in tasks.items()}
+        frames = max(size for _, size in results.values())
+        bus = np.zeros((frames, 2), dtype=np.float32)
+        reports = {}
+        for name, (report, size) in results.items():
+            path = paths[name]
+            audio, _ = sf.read(path, dtype='float32')
+            bus[:size] += audio
+            if stems:
+                slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+                report['stem'] = f'{path.stem}-{slug}.wav'
+                if size < frames:
+                    with sf.SoundFile(path, 'r+') as f:
+                        f.seek(size)
+                        f.write(np.zeros((frames - size, 2), dtype=np.float32))
+                path.replace(folder / report['stem'])
+            reports[name] = report
+    return bus, reports
+
+
 @contextmanager
 def sampler_log(path):
     """Keep the native loader's thread-priority chatter out of a CLI session."""
@@ -246,7 +283,7 @@ def sampler_log(path):
 
 
 def render(score, folder, *, mapping=None, bank=VPO, library=LIBRARY, stems=False, mp3=False,
-           log_native=False):
+           log_native=False, jobs=1):
     mapping = mapping or score.with_suffix('.orchestra.json')
     config = json.loads(mapping.read_text())
     parts = {name: Part(**values) for name, values in config['parts'].items()}
@@ -265,7 +302,11 @@ def render(score, folder, *, mapping=None, bank=VPO, library=LIBRARY, stems=Fals
     with ExitStack() as stack:
         if log_native:
             stack.enter_context(sampler_log(folder / 'sfizz.log'))
-        bus, reports = play(parts, queues, score_frames, folder, bank=bank, library=library, stems=stems)
+        options = dict(bank=bank, library=library, stems=stems)
+        if jobs == 1:
+            bus, reports = play(parts, queues, score_frames, folder, **options)
+        else:
+            bus, reports = play_parallel(parts, queues, score_frames, folder, jobs=jobs, **options)
     # Include the entire 65,536-frame impulse response and a little silence.
     audio = stereo_room(np.pad(bus, ((0, RATE * 3 // 2), (0, 0))), width=1, wet=wet) if wet else bus
     peak = float(np.max(np.abs(audio)))
@@ -301,10 +342,11 @@ def main():
     parser.add_argument('--bank', type=Path, default=VPO, help='root for SFZ paths')
     parser.add_argument('--library', type=Path, default=LIBRARY, help='path to libsfizz')
     parser.add_argument('--stems', action='store_true', help='keep aligned stereo parts before room and master gain')
+    parser.add_argument('--jobs', type=int, default=1, help='parallel players using temporary float WAVs')
     parser.add_argument('--mp3', action='store_true', help='also encode a 320 kbps MP3 using ffmpeg')
     args = parser.parse_args()
     report = render(args.score, args.output, mapping=args.mapping, bank=args.bank, library=args.library,
-                    stems=args.stems, mp3=args.mp3, log_native=True)
+                    stems=args.stems, mp3=args.mp3, log_native=True, jobs=args.jobs)
     print(f"{len(report['parts'])} parts, {report['duration_seconds']:.3f} seconds, {args.output / 'mix.wav'}")
 
 

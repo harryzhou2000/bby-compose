@@ -1,0 +1,102 @@
+# Signal and Answer · Orchestra
+
+[Watch with the score](../../build/bby_a1_signal_orchestra/signal-and-answer.mp4) ·
+[Listen in MP3](../../build/bby_a1_signal_orchestra/audio/mix.mp3) ·
+[24-bit WAV](../../build/bby_a1_signal_orchestra/audio/mix.wav) ·
+[Conductor’s PDF](../../build/bby_a1_signal_orchestra/score.pdf) ·
+[Editable LilyPond](../../build/bby_a1_signal_orchestra/score.ly)
+
+One movement in C minor, after the [241-bar piano edition](../bby_a1_signal/)
+at `e85d0af`. Themes by Hiroshi Miyagawa. The four statements share one tempo
+map and a recurring five-note rhythm. Listen for that rhythm first in the
+plucked cellos in bar 4. It passes under the arpeggios in III, drives the
+exchanges in the development and closes the piece in bar 241.
+
+The orchestra has flute, oboe, clarinet, bassoon, two horns, trumpet,
+trombone, timpani, cymbals, glockenspiel, harp and five string sections.
+The string bass and glockenspiel use octave clefs in the concert score.
+At the quick changes between bow and pizzicato, alternate desks play the
+written gestures. The PDF has rehearsal bookmarks. The film follows the
+original piano reduction, with the current full-score page above the music
+and the playing instruments highlighted below. All audio comes from the
+orchestral players.
+
+## Listening guide
+
+| Time | Bar · PDF page | What to follow |
+| --- | --- | --- |
+| 0:01.50 | 1 · 1 | The harp falls through six notes. Flute joins it on the next wave. |
+| 0:16.03 | 9 · 2 | The trumpet sounds beneath the first violins. Timpani enter for the calls in 15–17 and drop out as the oboe picks up the tune. |
+| 0:34.46 | 18 · 2 | **I** starts with the two pickup Gs. Follow the oboe, the rising triplets in 24, then the exchange between clarinet and flute. |
+| 1:31.69 | 50 · 6 | The cellos hold C, B♭, A♭ and G under changing woodwind colours. |
+| 1:53.38 | 62 · 7 | **II. Con moto** puts the cellos in the foreground. Bowed basses and bassoon sustain the open intervals that the piano catches with its pedals. |
+| 2:53.48 | 96 · 11 | The pulse halves. Let the three long notes lead straight into the clarinet’s *Scarlet Scarf* at 3:00.76. |
+| 3:29.72 | 112 · 12 | **III. Onde** passes the octave changes among solo winds and strings. The harp and short bows keep the sixteenths moving beneath them. |
+| 4:46.42 | 144 · 16 | **Sviluppo** starts with a rising sixth. Hear the 3+3+2 rhythm against triplets, then the bassoon and cello answering the high winds. At 6:11 the flute hands the opening sextuplets back to the harp. |
+| 6:32.19 | 192 · 22 | **IV. Ritorno** opens with dry bass notes and high flute replies. At 6:53.86 find the five Cs in the cellos, then an octave higher in the violas. |
+| 7:10.52 | 215 · 24 | The clarinet’s G–G–C passes to viola in 218. A horn carries the inner tune in 227 before the high strings take over. |
+| 7:43.86 | 235 · 26 | Follow the rising sixth inside the final rolls. At 7:53.86 the second of the five strokes falls to winds and glockenspiel between the bows. |
+
+## Rebuild from the repository root
+
+Use the [local orchestra setup](../breakwater/README.md#render) for
+LilyPond 2.26, the pinned sfizz submodule and the VPO wave and SFZ packages.
+Install FFmpeg and FFprobe. The film also uses Fontconfig, Lato, Liberation
+Serif and DejaVu Sans Mono. The build compiles the piano, A1 and reference
+material from this checkout. It needs no prior piano audio or piano samples.
+
+```sh
+uv sync --locked --extra video
+uv run --locked --extra video python compose/bby_a1_signal_orchestra/render.py --jobs 8
+uv run --locked --extra video python compose/bby_a1_signal_orchestra/video.py
+```
+
+The first command after setup writes the score, MIDI, player map, WAV, MP3
+and render report under `build/bby_a1_signal_orchestra/`. The video command
+adds the chaptered MP4 there and checks the audio and cursor. All generated
+files stay outside Git. On a smaller machine omit `--jobs 8` to render
+serially. Parallel rendering uses about 6 GB of temporary disk for the full
+work. Each player keeps its own sfizz instance through the end of its
+release. The stereo sum receives one room response and one gain adjustment.
+VPO randomizes attack and tuning slightly between takes.
+
+For a score without audio use `--score-only`. For a single listening excerpt
+add `--section onde` to the render command. The other choices are `opening`,
+`tenor`, `development` and `ritorno`. Each excerpt starts on its own downbeat,
+uses the tempo already in force and gets its own peak normalization. Use the
+complete recording to judge transitions. Optional `--stems` retains the
+individual float WAVs.
+
+## Editing and verification
+
+| Source | Responsibility |
+| --- | --- |
+| [opening.py](opening.py) | Bars 1–49, prelude, fanfare and I |
+| [tenor.py](tenor.py) | Bars 50–111, interlude, II and *Scarlet Scarf* |
+| [onde.py](onde.py) | Bars 112–143, III |
+| [development.py](development.py) | Bars 144–191, *Sviluppo* |
+| [ritorno.py](ritorno.py) | Bars 192–241, IV and the coda |
+| [score.py](score.py) | Piano attacks, tune assignments, ranges and overlap checks |
+| [engrave.py](engrave.py) | Concert notation, page turns and LilyPond MIDI verification |
+| [render.py](render.py) | Desk placement, articulation, expression curves and performance MIDI |
+| [video.py](video.py) | Listening cues, score pages, instrument activity and synchronization |
+
+Edit the five section files for changes that should survive a rebuild.
+`s.play` assigns a piano note to a player. `s.add` writes a separate line.
+Positions and spans use 48 ticks per quarter and 192 ticks per bar.
+All 4,241 original attacks retain their exact pitches and positions.
+Doublings and independent voices bring the total to 5,373 notes. The
+compiled conductor MIDI must reproduce the full written duration of
+every note and all 83 tempo events. The player MIDI shortens releases by
+articulation and sends bow and breath dynamics to the Performance patches.
+
+The exported `score.ly` can also be edited and compiled on its own. Copy it
+elsewhere before making manual changes. The performance uses the named
+tracks of `players.midi` and `players.orchestra.json` through the repository’s
+[orchestra renderer](../../src/bby_compose/orchestra.py). A generic MIDI
+player may merge the instruments onto one channel.
+
+```sh
+uv run --locked --extra video python -m unittest tests/test_orchestra.py tests/test_signal_orchestra.py
+uv run --locked --extra video python compose/bby_a1_signal_orchestra/video.py --check-only
+```
