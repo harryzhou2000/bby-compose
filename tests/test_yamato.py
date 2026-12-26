@@ -222,6 +222,10 @@ class YamatoTests(unittest.TestCase):
         start = 111 * 192
         self.assertEqual([(t - start, v) for t, v in pedal if start <= t < start + 144],
                          [(3, 127), (139, 0)])
+        # Clear each of the six chromatic chords without releasing the high G.
+        start = 23 * 192
+        self.assertEqual([t - start for t, v in pedal if start <= t < start + 192 and v == 0],
+                         [26, 58, 90, 122, 154, 186])
 
     def test_development_and_return(self):
         notes = events(self.midis["piano"])
@@ -384,3 +388,50 @@ class YamatoTests(unittest.TestCase):
         tenor = [(t, k) for h, t, k, _, _ in notes if h == 1 and t // 192 in (223, 224)]
         self.assertEqual([max(k for t, k in tenor if t == 223 * 192 + offset)
                           for offset in (48, 144, 192)], [65, 63, 65])
+
+    def test_bar_24_chromatic_triplets(self):
+        notes = events(self.midis["piano"])
+        start = 23 * 192
+        slots = [start + i * 32 for i in range(6)]
+        # Hold G5 on beat one while the inner voice climbs B4–E5 over G–F–G♭–G–A♭–A.
+        right = [{k for h, t, k, _, _ in notes if h == 0 and t == at} for at in slots]
+        left = [{k for h, t, k, _, _ in notes if h == 1 and t == at} for at in slots]
+        self.assertEqual(right, [{71, 79}, {69, 72}, {70, 73}, {71, 74}, {72, 75}, {73, 76}])
+        self.assertEqual(left, [{43, 50}, {41, 48}, {42, 49}, {43, 50}, {44, 51}, {45, 52}])
+
+    def test_fanfare_inner_voice_and_replies_in_onde(self):
+        right = {(t, k): length for h, t, k, length, _ in events(self.midis["piano"]) if h == 0}
+        start = 16 * 192
+        self.assertGreater(right[start, 91], 192)  # G6 across the bar line.
+        for i, k in enumerate([87, 86, 84, 83, 84]):
+            self.assertIn((start + 48 * i, k), right)
+        # The lower octaves of the two calls return in the running voice.
+        for original, answer in [(15, 136), (16, 137)]:
+            for i in range(3):
+                at = (original - 1) * 192 + i * 12
+                call = min(k for t, k in right if t == at)
+                self.assertIn(((answer - 1) * 192 + 96 + i * 12, call), right)
+
+    def test_interlude_and_scarf_bass(self):
+        notes = events(self.midis["piano"])
+        # D–E-flat–C–G over the second step of the descent.
+        line = [max(k for h, t, k, _, _ in notes if h == 0 and t == 50 * 192 + offset)
+                for offset in (0, 72, 96, 144)]
+        self.assertEqual(line, [74, 75, 72, 67])
+        for start, step in [(49 * 192, 192), (99 * 192 + 96, 48)]:
+            bass = [min(k for h, t, k, _, _ in notes if h == 1 and t == start + i * step)
+                    for i in range(4)]
+            self.assertEqual(bass, [48, 46, 44, 43])
+
+    def test_left_hand_prepares_the_next_bass(self):
+        # Check movement between attacks as well as the span of each chord.
+        left = {}
+        for h, t, k, _, _ in events(self.midis["piano"]):
+            if h == 1:
+                left.setdefault(t, []).append(k)
+        for first, last, limit in [(168, 173, 12), (236, 238, 19)]:
+            attacks = sorted(t for t in left if (first - 1) * 192 <= t <= last * 192)
+            for t, u in zip(attacks, attacks[1:]):
+                if u - t <= 24:
+                    distance = min(abs(k - n) for k in left[t] for n in left[u])
+                    self.assertLessEqual(distance, limit, (t // 192 + 1, t % 192))

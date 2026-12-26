@@ -31,21 +31,24 @@ START = range(0, (LAST + 1) * BAR, BAR)
 # trumpet turn. In 77 and 79 both hands change harmony on beat four.
 PEDAL_GROUPS = {
     (2, 1): (11,),
-    (2, 1, 1): (19, 20, 21, 33, 34, 35, 45, 54, 59, 65, 67,
-                104, 109, 126, 153, 159, 167, 183, 187, 205, 207, 209, 212, 217),
+    (2 / 3,) * 6: (24,),  # Clear each chromatic step under the sustained G.
+    (1, 1, 1, 1): (20, 51, 68, 99, 100, 101),
+    (2, 1, 1): (19, 21, 33, 34, 35, 45, 50, 54, 55, 59, 65, 67, 74,
+                104, 109, 126, 131, 153, 159, 167, 183, 187, 205, 207, 209, 212, 217),
     (1.5, 1.5, 1): (206, 208, 210, 211, 218, 223),
     (1, 1, 1): (194, 197),
-    (2, 1, .5, .5): (9, 22, 36, 38, 51, 80, 116, 130, 132, 145),
+    (2, 1, .5, .5): (9, 22, 36, 38, 80, 116, 118, 130, 132, 145),
     (3, .5, .5): (66, 82),
     (1.5, .5, 2): (39, 58, 75, 83, 90, 140),
     (1, 1, 2): (40, 44, 49, 84, 88, 121, 138),
     (3, 1): (12, 62, 63, 64, 77, 78, 79, 81, 93, 94, 112, 113, 114, 115, 117, 127, 129),
-    (4,): (68, 72, 74, 85, 86, 92, 95, 97, 119, 120, 131, 142, 152, 156, 158, 175, 237),
+    (4,): (72, 85, 86, 92, 95, 97, 119, 120, 142, 152, 156, 158, 175, 237),
     (.5,): (16,),  # Keep the drum strokes dry. Catch the last G.
     (.5, 2): (73, 87),
     (1, 1, 1, .5, .5): (124,),
     (1, 1, .5, .5, 1): (155,),
     (1.5, 1.5, .5, .5): (177,),
+    (2, .5, .5, 1): (144, 179, 184),  # Separate D from E-flat in the bass.
 }
 PEDAL_BY_BAR = {bar: group for group, bars in PEDAL_GROUPS.items() for bar in bars}
 MARCH = (17, 18, 28, 29, 30, 31, 42, 43)
@@ -70,10 +73,11 @@ def pedal_track(midi):
         elif 227 <= bar <= 235:
             groups = (1, 1, 1, 1)
         elif 160 <= bar <= 163:
-            groups = (1, 1, 2) if bar % 2 else (2, 1, 1)
+            # Keep the repeated taps clear of the running sixteenths.
+            groups = (1, 1, 1, .5, .5) if bar % 2 else (.5, .5, 1, 1, 1)
         elif bar in (168, 169, 176, 180):
             groups = (1.5, 1.5, 1)
-        elif bar in (144, 149, 154, 157, 179, 182, 184, 185, 186, 188, 189, 190, 191):
+        elif bar in (149, 154, 157, 182, 185, 186, 188, 189, 190, 191):
             groups = (1, 1, 1, 1)
         elif bar in PEDAL_BY_BAR:
             groups = PEDAL_BY_BAR[bar]
@@ -103,10 +107,12 @@ def pedal_track(midi):
             if 62 <= bar <= 97:
                 # Change late under the tenor. Leave air before the high D–B-flat.
                 lift = 9 if bar in (77, 79) and beats == 3 else 2
+            elif bar == 24:
+                lift = 6
             elif bar == 17:
                 lift = 6 if (start // BEAT) % 2 == 0 else 15
             elif 160 <= bar <= 167 or 188 <= bar <= 190:
-                lift = 12
+                lift = 8 if beats == .5 else 12
             elif bar in (194, 197):
                 lift = 15
             elif 205 <= bar <= 212:
@@ -318,14 +324,20 @@ def sviluppo(hand, bar, pos, key, top):
     if 160 <= bar <= 163:
         # Five taps in one hand, a running reply in the other.
         taps = (bar % 2 == hand) if pos >= 96 else (bar % 2 != hand)
-        gain = .87 if taps else (.84 if pos % 48 == 0 else .59)
+        if taps:
+            # The two sixteenths lead to three eighths. Let the fifth
+            # strike hand off the pulse to the rising answer.
+            gain = {0: .96, 12: .80, 24: .92, 48: .89, 72: 1.04}.get(pos, .83)
+        else:
+            gain = .84 if pos % 48 == 0 else .59
     elif bar in (145, 176, 177, 178):
         gain = 1.02 if hand else .76
     elif hand:
         if 152 <= bar <= 159:
             gain = .74 if pos == 0 else .52 if pos % 48 == 0 else .44
         elif 168 <= bar <= 173:
-            gain = .84 if pos % 96 == 0 else .64 if pos % 48 == 0 else .49
+            # Phrase the roll in the same 3+3+2 groups as the chords.
+            gain = .85 if pos == 0 else .71 if pos in (72, 144) else .57 if pos % 48 == 0 else .46
         elif 184 <= bar <= 191:
             gain = .79 if pos % 96 == 0 else .56
         else:
@@ -340,7 +352,7 @@ def sviluppo(hand, bar, pos, key, top):
                  or (bar == 157 and 96 <= pos <= 144)):
         gain, accent = (.70 if 154 <= bar <= 157 else .83), .96
     elif not hand and bar == 171 and pos in (0, 48, 96, 144) and key <= 75:
-        gain, accent = .84, 1
+        gain, accent = .91, 1
     elif not hand and bar in (162, 163, 182) and (bar == 182 or pos % 96 >= 48):
         gain = .85
     elif key != top:
@@ -433,7 +445,9 @@ def ritorno(hand, bar, pos, key, top, original, inner, octave):
         # The alternating low Gs and the three last rolls retain A1's weight.
         strength = .48 * source + .52 * phrase
         if 237 <= bar <= 240:
-            strength *= 1.03 if pos == 0 else .76 if pos % BEAT == 0 else .64
+            strength *= .94 if pos == 0 else .76 if pos % BEAT == 0 else .64
+            if bar in (237, 238) and pos == 168:
+                strength *= .76
         elif bar in (192, 195) and pos < 96:
             strength *= .94 if pos % BEAT == 0 else .77 if key < 40 else .63
         else:
@@ -448,6 +462,10 @@ def waves(tick, key, melody):
                       [.72, .84, .95, .78, .9, 1.06, .89, 1.08, .90, 1.1, .66])
     if melody:
         value = 85 if pos % BEAT == 0 else 78
+        if bar in (122, 124, 136) and key in (60, 72):
+            value += 4
+        if bar in (123, 137) and pos in (36, 96, 120, 144):
+            value += 6
         if key < 55:
             value += 4
         elif key <= 62:
@@ -455,12 +473,17 @@ def waves(tick, key, melody):
         elif key >= 77:
             value -= 8
     elif key <= 48 and pos % (2 * BEAT) == 0:
-        value = 74 if key <= 41 else 57
+        value = 68 if key <= 41 else 52
         if bar in (122, 124) and pos == 2 * BEAT:
             value -= 13
     else:
-        value = 43 if key < 60 else 33
+        value = 41 if key < 60 else 33
         value += (4, -4, 0, -2)[int(pos // 12) % 4]
+        # G–C–D and D–F–G answer the left thumb in the second half of the bar.
+        if bar in (136, 137) and pos in (96, 108, 120):
+            value = {96: 47, 108: 41, 120: 45 if bar == 136 else 51}[pos]
+        elif bar in (124, 127, 131, 136, 137, 138) and pos >= 72 and key >= 72:
+            value -= 5
     return round(value * swell)
 
 
@@ -488,19 +511,23 @@ def fanfara(hand, bar, pos, key, top, melody, value):
         if melody:
             if bar == 17:
                 return 86
-            return 57 if pos == 144 else 62
+            return 64 if pos == 144 else 70
         if not hand:
-            return 53 if bar == 17 else 36
+            # Let the inner part descend under the high G. Release C
+            # before the two offbeat chords and the first two pickups.
+            if bar == 17:
+                return (58, 52, 49, 52)[int(pos // BEAT)]
+            return 55 if pos == 0 else 43 if key == top else 36
         beat = int(pos // BEAT)
-        bass = (74, 52, 61, 51) if bar == 17 else (54, 48, 47, 39)
+        bass = (75, 63, 69, 60) if bar == 17 else (62, 53, 49, 41)
         if pos % BEAT:
-            return 45 if bar == 17 else 39
+            return 42 if bar == 17 else 35
         return round(bass[beat] * (.82 if key >= 43 else 1))
 
     phrase = np.interp(bar + pos / BAR,
                        [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 31.5, 32.6,
                         33, 34, 35.5, 37, 38, 40.25, 42, 44, 46, 47, 48, 50],
-                       [66, 58, 65, 72, 62, 74, 69, 62, 53, 60, 64, 72, 57,
+                       [68, 62, 66, 72, 62, 74, 69, 62, 53, 62, 66, 72, 57,
                         70, 64, 75, 56, 60, 80, 64, 68, 84, 78, 70, 54])
     if melody:
         pulse = 3 if pos == 0 else -3 if pos % BEAT else 0
@@ -509,13 +536,21 @@ def fanfara(hand, bar, pos, key, top, melody, value):
         return round(phrase * .8 + value * .2 + pulse)
     if not hand:
         # A moving inner line gets more weight than a chord beneath the tune.
+        if bar == 20:
+            return round(phrase * (.68 if pos == 0 else .65))
+        if bar == 24:
+            swell = np.interp(pos, [0, 160], [.92, 1.18])
+            base = .52 if pos == 0 else .65 if key == top else .50
+            return round(phrase * base * swell)
+        if bar in (19, 21, 28, 30, 42) and pos == 0:
+            return round(phrase * .59)
         return round(phrase * (.65 if key == top else .50 if key >= 60 else .43))
     if bar in MARCH:
         weight = .70 if pos == 0 else .58 if pos % BEAT == 0 else .38
     elif bar == 24:
-        weight = .57 if pos % 96 == 0 else .46
+        weight = np.interp(pos, [0, 160], [.52, .68]) + (.04 if pos % 96 == 0 else 0)
     elif bar in (46, 47):
-        weight = .58 if pos % 96 == 0 else .38
+        weight = .64 if pos % 96 == 0 else .48 if pos % BEAT == 0 else .39
     else:
         weight = .73 if pos == 0 else .59 if pos == 96 else .52 if pos % BEAT == 0 else .44
     return round(phrase * weight * (1 if key == top else .87))
@@ -535,10 +570,18 @@ def con_moto(hand, bar, pos, key, top, melody, value):
             pulse += -4 if 0 < pos < 2 * BEAT else 3 if pos > 2 * BEAT else 0
         if bar in (77, 79) and pos == 120:
             pulse = 1
-        return round(.82 * phrase + .18 * value + pulse + (8 if key <= 62 else 0))
+        # Carry the tenor above the low roots, especially the two
+        # quiet pickups and the run of repeated Cs.
+        if bar in (62, 64) and pos >= 144:
+            pulse += 5 if pos == 144 else 9
+        if bar in (72, 74, 86) and key == 60:
+            pulse += 4
+        return round(.82 * phrase + .18 * value + pulse + (11 if key <= 62 else 0))
     if not hand:
         if bar >= 94 and key == top:
             return round(phrase + (3 if pos == 0 else -2))
+        if bar == 68:
+            return round(phrase * .65)
         return round(.48 * phrase + (3 if key == top else 0))
     # The octave roots take the stronger sample layer. Keep the upper
     # notes of the chord quieter, especially under C4 and the repeated Gs.
@@ -549,6 +592,8 @@ def con_moto(hand, bar, pos, key, top, melody, value):
         if pos == 0 and key < top:
             weight = .87 if top - key == 12 else .58
         return min(59, round(phrase * weight))
+    if bar in (70, 71) and pos in (48, 72, 144) and key == top:
+        return round(phrase * .79)
     if top - key == 12:
         weight = .94 if pos == 0 else .85
     elif key <= 43 and key == top:
@@ -557,6 +602,8 @@ def con_moto(hand, bar, pos, key, top, melody, value):
         weight = .69 if pos == 0 else .63 if pos % BEAT == 0 else .48
     else:
         weight = .54 if pos % BEAT == 0 else .43
+    if bar in (72, 73, 74, 75, 86, 87, 88) and 0 < pos < 144 and key != top and top - key < 12:
+        weight *= .86
     if key < 36:
         # Give the lowest roots weight without masking the middle of the chord.
         weight -= .06
@@ -598,22 +645,24 @@ def touch(hand, tick, key, top, velocity, leads, closing):
         return fanfara(hand, bar, pos, key, top, melody, value)
     if 62 <= bar <= 97:
         return con_moto(hand, bar, pos, key, top, melody, value)
-    if key != top:
-        value *= .76 if hand == 0 else .88
-    if hand:
-        if 50 <= bar <= 61:
-            value *= .76 if pos % 96 == 0 else .60 if pos % BEAT == 0 else .50
-        elif 98 <= bar <= 111:
-            value *= .70 if pos % 96 == 0 else .50
-        else:
-            value *= .85 if pos % 96 == 0 else .71
-    elif 98 <= bar <= 111:
-        value *= 1.13
-
-    value *= np.interp(bar + pos / BAR,
-                       [50, 55, 58, 62, 65, 71, 77, 96, 98, 102, 109, 112],
-                       [1, .90, .98, 1.02, 1.09, .97, 1, 1, .86, .96, 1, .88])
-    return min(127, max(1, round(value)))
+    if 50 <= bar <= 61:
+        # A single arc from the high answer into the low Gs of II.
+        phrase = np.interp(bar + pos / BAR, [50, 51, 52, 53, 54, 56, 58, 59.5, 60, 61, 62],
+                           [65, 61, 56, 53, 60, 48, 56, 64, 57, 60, 44])
+        if hand:
+            return round(phrase * (.80 if pos == 0 else .62 if pos % 96 == 0 else .49))
+        return round(phrase * (.61 if key != top else .94 if pos % BEAT else 1))
+    if 98 <= bar <= 111:
+        # One breath across the ties, with a smaller reply before the last B-flat.
+        phrase = np.interp(bar + pos / BAR,
+                           [98, 99, 100, 101, 102, 103, 105, 106, 108, 109, 110, 111, 112],
+                           [44, 50, 46, 43, 52, 59, 49, 53, 57, 66, 54, 47, 36])
+        if hand:
+            if bar in (100, 101):
+                return round(phrase * (.47 if key == top else .53))
+            return round(phrase * (.67 if pos == 0 else .58 if pos % BEAT == 0 else .45))
+        return round(phrase * (.69 if key != top else .96 if pos % 96 else 1))
+    raise ValueError(f'Unexpected bar {bar}')
 
 
 def prepare():

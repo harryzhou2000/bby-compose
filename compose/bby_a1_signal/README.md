@@ -20,23 +20,23 @@ sound on C in three octaves.
 | 1–8 | 0:01.50 | Let the high sextuplet fall through the right hand. Keep the left hand’s five low Gs in bar 4 light. Leave space after the quiet C in bar 8. |
 | 9–14 | 0:16.03 | Give the trumpet to the top of the chord. Lift the pedal before the E♭–D octaves in bar 11. Separate the B♭ and B natural in bar 12. |
 | 15–16 | 0:27.49 | Play four G–C–D calls over the [drum entrance at 0:12](https://www.youtube.com/watch?v=TWpam4WgB9w&t=12s). At 0:29.35 answer with four D–F–G figures. Give the lower octave weight and keep the two small A♭–G echoes quiet. Start the fourth D a sixteenth early and hold it across beat four. |
-| 17–18 | 0:31.23 | Hold the final G over alternating C and G in the bass. Pass the offbeat chords to the right hand before the two pickup Gs. |
-| 18–49 | 0:34.46 | **I.** Begin with both pickup Gs. Let the offbeats spring back and keep the triplets under the long G light. Shape D–E♭–C–G across bars 21–22 at 0:39.70. At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Keep the quick E♭ between the Ds clear in the exposed title call. |
-| 50–61 | 1:31.69 | Pass from the brass cadence into a descending phrase over moving bass. Bring the upper line down towards the tenor. |
-| 62–71 | 1:53.38 | **II. Con moto.** Lean on the bottom note of the octaves. Keep the fifth quieter. Let the tenor carry D–E♭–C–G across bars 65–66. Under the held C descend through C–B♭–A♭–G. |
+| 17–18 | 0:31.23 | Hold the high G with the fifth finger while the lower fingers play E♭–D–C–B–C. Release both voices before the two offbeat chords. Let the second pickup G lead into C. |
+| 18–49 | 0:34.46 | **I.** Begin with both pickup Gs. Let the offbeats spring back and let the chromatic triplets in bar 24 climb under the long G into B♭. Shape D–E♭–C–G across bars 21–22 at 0:39.70. At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Keep the quick E♭ between the Ds clear in the exposed title call. |
+| 50–61 | 1:31.69 | Trace C–B♭–A♭–G on the four downbeats. Sing D–E♭–C–G above the B♭ in bar 51. Let the last B♭ over G in bar 53 lead into F minor. |
+| 62–71 | 1:53.38 | **II. Con moto.** Lean on the bottom of each bass octave. Keep the fifth quieter. Let the tenor carry D–E♭–C–G across bars 65–66. In 68 sustain G over D–E♭–D–C. In 70–71 bring back the descending bass from the bridge in half notes. |
 | 72–76 | 2:11.02 | Let the C minor chord ring through the five Cs. In bars 73 and 87 catch B♭–F–B♭ with the sostenuto pedal just after the right hand releases D–F. Keep the F–G–F turn clear and lift the bass before the next downbeat. |
 | 77–85 | 2:19.85 | Hold the left E♭ across beat three. Strike C with both hands at 2:20.95. Clear the pedal before D–B♭ over the open B♭–F. Use the same rhythm in bar 79 under E♭–D–B♭. |
 | 86–93 | 2:35.73 | Delay the answering chords by an eighth in bars 86–87. Bring the bass up in octaves through A♭–B♭–C against C–D–E♭, then open the chords into a rolling C minor arpeggio. |
 | 94–97 | 2:49.85 | Answer with A1’s high C–C–D–C–G. At 2:53.48 broaden to ♩ = 66. Give E♭–D–C one half note each, a whole bar at the earlier ♩ = 132. Keep the arpeggios moving, then let G–E♭ fall gently into the next song. |
-| 98–111 | 3:00.76 | Play *Scarlet Scarf* as one long phrase. Let the first chords ring through the rests. Echo the held B♭ an octave below at 3:29.20. |
+| 98–111 | 3:00.76 | Play *Scarlet Scarf* as one long phrase. The same bass descent now moves in quiet quarter notes under the tied chord in bars 100–101. Echo the held B♭ an octave below at 3:29.20. |
 | 112–121 | 3:29.72 | **III. Onde.** Play one even stream of sixteenths across the keyboard. Lift just before the left hand’s G–G at 3:31.60. The right hand holds C while the bass rolls up under it. Answer C4 an octave lower with C3–D3–B♭2 in the left. Keep the next two Gs up with the reply on C5. |
 | 122–126 | 3:54.72 | Keep the first four Cs together in the right hand. At 3:56.98 play the dotted F–G–F. Split the next four Cs in pairs at 3:59.25, right on C5 and left on C4. Keep the pulse even across the drop. |
 | 127–135 | 4:06.04 | Play G5–G5–C6 as one gesture. Answer on C5 with the left thumb. At 4:12 let the left hand descend E♭4–D4–B♭3 and the right hand echo the B♭ an octave up. |
-| 136–143 | 4:26.42 | At 4:31.42 play C–D in the right hand and pass E♭–C to the left. Clear D as the thumb lands on E♭ at the top of the chord. Let the left hand sing G4 at 4:35.17, then lift to G5 in the right at 4:36.42 for the title call. |
+| 136–143 | 4:26.42 | On beat three of 136 and 137, let G–C–D and D–F–G emerge from the right-hand runs beneath the main line’s accents. At 4:31.42 play C–D in the right hand and pass E♭–C to the left. Clear D as the thumb lands on E♭. Let the left hand sing G4 at 4:35.17, then lift to G5 in the right at 4:36.42 for the title call. |
 | 144–151 | 4:46.42 | **Sviluppo** means *development*. Let the sixth G–E♭ rise over D–E♭–C–G in the bass. Answer with C–A♭. The five strokes begin quietly in bar 148. |
 | 152–159 | 5:06.10 | Sing the A♭ line in groups of three, three and two eighths. Tuck the title turn D–E♭–D–B♭ into the left-hand triplets at 5:13.58. |
 | 160–167 | 5:23.93 | Exchange five strokes and a running answer every bar. Let D–E♭–C–G and F–G–F emerge from the running notes in bars 162–163. |
-| 168–175 | 5:39.14 | Bring back the 3+3+2 rhythm in chords. At 5:44.44 let C–D–E♭–C rise inside them in even quarters. Lean into G7, then release onto A♭. |
+| 168–175 | 5:39.14 | Let the left hand lean into the same 3+3+2 accents as the chords. Turn the runs down towards the next bass entry. At 5:44.44 bring out C–D–E♭–C in even quarters. Lean into G7, then release onto A♭. |
 | 176–183 | 5:54.01 | Give the second idea to the left hand. Let the high E♭–C fall gently against G–A♭ at 5:59.26. In the cadenza, pass through C–D–E♭–C on the way to the prelude’s falling sextuplets. |
 | 184–191 | 6:16.77 | Fit the rising sixth into a bar, then half a bar, then one beat. Keep the low G clear. Let the last quiet chord go before IV. |
 | 192–204 | 6:32.19 | **IV. Ritorno.** Start the low Gs dry and catch the second beat with the pedal. Let the high replies die away. Under the long D–B♭–C, bring out the B♭–G sixth in bar 202. |
@@ -45,7 +45,7 @@ sound on C in three octaves.
 | 215–220 | 7:10.52 | Play G–G–C in both hands on beats one, two and three. Hold C with the right thumb under the rocking eighths. Let the upper G ring over C–D in 216. At 7:15.52 tuck the second G–G–C into the right-hand eighths and hold middle C across the bar line with the left thumb. |
 | 221–226 | 7:20.52 | Let the hands climb together. Give the low octaves in 224–225 some weight and keep the E♭ between the Fs clear in both hands. Follow A♭–C up to D. |
 | 227–234 | 7:30.52 | Follow the downward stems in the right hand. This time the thumb plays four Cs under the long upper notes. At 7:37.19 let the tune come to the top for C–D–E♭–C and F–F–A♭–G. |
-| 235–241 | 7:43.86 | Let the title call ring. The rising sixth sounds once more inside the long E♭ at 7:47.19. Take F♯ down to F as D major gives way to G7. Lift for the five Cs at 7:53.86. |
+| 235–241 | 7:43.86 | Let the title call ring. In bars 236–238 crest each roll on beat four, then turn back towards the bass on the last eighth. The rising sixth sounds inside the long E♭ at 7:47.19. Take F♯ down to F in both hands as D major gives way to G7. Lift for the five Cs at 7:53.86. |
 
 ## Listen side by side
 
@@ -113,12 +113,12 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
   pitches against the song. The first two marches add A1’s fifth C.
   Bars 215 and 218 take both Gs from the song and keep A1’s arrival on C
   on beat three. The last two lines fit the song to A1’s broader rhythm.
-  Of the original 696 attacks, 429 remain at the same pitch, time and hand.
+  Of the original 696 attacks, 427 remain at the same pitch, time and hand.
   IV now has 783 attacks.
-  All simultaneous reaches stay within an octave. The wide leaps still
-  need preparation, especially at the ends of the rising rolls.
+  All simultaneous reaches stay within an octave. In bars 236–238 the
+  left hand still has to cover up to a twelfth in an eighth note.
 
-Playback uses 4,212 key strikes on the A1 Studio piano with extra resonance.
+Playback uses 4,241 key strikes on the A1 Studio piano with extra resonance.
 In bars 205–225, the tenor has the firmest touch. When the right hand
 doubles it an octave above, that note gets a lighter accent. The notes
 between the two voices stay soft enough for the pulse to carry.
@@ -159,6 +159,7 @@ original on-screen clock and have their own chapter times.
 
 ```sh
 uv run --locked --extra video python scripts/build_score_video.py --start 23.5 --duration 19 --output build/video/fanfare.mp4
+uv run --locked --extra video python scripts/build_score_video.py --start 39.5 --duration 11.5 --output build/video/bar24.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 129 --duration 14 --output build/video/march-ii.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 168 --duration 17 --output build/video/cadence-ii.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 266.1 --duration 26 --output build/video/onde.mp4
