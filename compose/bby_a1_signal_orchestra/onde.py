@@ -5,23 +5,23 @@ def arrange(s):
     # Keep each breath of the tune together, even where it crosses hands.
     # Answers specify when to hand over and who takes the next phrase.
     calls = {
-        112: ('vc', 85), 113: ('vc', 82), 114: ('vc', 81), 115: ('ob', 78),
-        116: ('cl', 80), 117: ('ob', 80), 118: ('cl', 78), 119: ('h1', 89),
+        112: ('vc', 85), 113: ('vc', 82), 114: ('vc', 81), 115: ('ob', 72),
+        116: ('cl', 80), 117: ('ob', 73), 118: ('cl', 78), 119: ('h1', 89),
         120: ('v1', 76),
-        122: ('va', 90), 123: ('va', 88), 124: ('ob', 84), 125: ('ob', 83),
-        126: ('ob', 85), 127: ('v1', 86), 128: ('cl', 83), 129: ('h1', 87),
-        130: ('ob', 79), 131: ('fl', 80), 132: ('cl', 80), 133: ('v1', 87),
-        134: ('v1', 89),
-        136: ('v2', 85), 137: ('v2', 86), 138: ('vc', 91), 139: ('vc', 92),
-        140: ('v1', 93), 141: ('v1', 90), 142: ('v1', 84),
+        122: ('va', 90), 123: ('va', 88), 124: ('ob', 76), 125: ('ob', 77),
+        126: ('ob', 79), 127: ('v1', 84), 128: ('cl', 79), 129: ('h1', 94),
+        130: ('ob', 79), 131: ('fl', 80), 132: ('cl', 80), 133: ('v1', 84),
+        134: ('v1', 79),
+        136: ('v2', 85), 137: ('v2', 86), 138: ('vc', 91), 139: ('vc', 88),
+        140: ('v1', 85), 141: ('v1', 83), 142: ('v1', 81),
     }
     answers = {
-        114: (144, 'ob', 78), 115: (120, 'cl', 80), 117: (120, 'cl', 81),
+        114: (144, 'ob', 72), 115: (120, 'cl', 80), 117: (120, 'cl', 81),
         119: (96, 'bn', 90), 123: (96, 'cl', 88), 124: (72, 'va', 88),
-        126: (144, 'v1', 87), 127: (120, 'cl', 87), 128: (144, 'h1', 80),
+        126: (144, 'v1', 87), 127: (120, 'cl', 78), 128: (144, 'h1', 91),
         129: (120, 'va', 86), 131: (120, 'ob', 80), 132: (144, 'ob', 83),
         136: (96, 'vc', 88), 137: (96, 'vc', 88), 138: (96, 'h1', 88),
-        139: (96, 'h1', 91),
+        139: (96, 'h1', 86),
     }
 
     # The pedal in the piano edition lets these notes carry across a change
@@ -55,16 +55,16 @@ def arrange(s):
         elif (b == 126 and p >= 144) or (b == 127 and p == 0):
             s.play(n, 'fl', level - 15, length=d)
         elif (b == 128 and p >= 144) or (b == 129 and p == 0):
-            s.play(n, 'v2', level - 7, length=d)
+            s.play(n, 'v2', level - 21, length=d)
         elif (b == 133 and p >= 96) or b == 134:
-            s.play(n, 'fl', level - 15, length=min(144, d))
+            s.play(n, 'fl', level - 22, length=min(48, d))
         elif b in (136, 137) and part == 'v2':
             s.play(n, 'ob', level - 18, length=d)
         elif b in (138, 139):
             s.play(n, 'va', level - 14, length=d)
         elif b == 140:
-            s.play(n, 'fl', level - 14, length=d)
             if p < 96:
+                s.play(n, 'fl', level - 24, length=d)
                 s.play(n, 'v2', level - 14, -12, length=d)
         elif b == 142:
             s.play(n, 'v2', level - 12, -12, length=d)
@@ -83,8 +83,8 @@ def arrange(s):
         112: 'hp', 113: 'v2', 114: 'hp', 115: 'v2', 116: 'fl', 117: 'hp',
         118: 'v2', 119: 'v2', 120: 'hp', 121: 'v2',
         123: 'v2', 124: 'hp', 125: 'hp', 126: 'v2', 127: 'hp', 128: 'v2',
-        129: 'fl', 130: 'hp', 131: 'v2', 132: 'v2', 135: 'hp',
-        136: 'hp', 137: 'hp', 138: 'v2', 139: 'fl', 142: 'hp', 143: 'hp',
+        129: 'hp', 130: 'hp', 131: 'v2', 132: 'v2', 135: 'hp',
+        136: 'hp', 137: 'hp', 138: 'v2', 139: 'hp', 142: 'hp', 143: 'hp',
     }
     # Follow each swell through both hands, even when the strings above
     # them open out into several octaves.
@@ -105,7 +105,7 @@ def arrange(s):
             s.play(n, 'cl' if n.top else 'va', (58 if b == 121 else 56 - p // 12),
                    length=48)
         elif b == 134 and not n.hand:
-            s.play(n, 'v2', 79, length=240)
+            s.play(n, 'v2', 73, length=240)
         elif b == 135 and n.hand and p >= 96:
             # Five strokes from the prelude, under the falling arpeggio.
             level = {96: 85, 108: 73, 120: 79, 144: 81, 168: 85}[p]
@@ -113,7 +113,7 @@ def arrange(s):
                    length=12 if p < 120 else 24)
         elif b in (136, 137) and not n.hand and 96 <= p <= 120:
             # Leave the remainder of each arpeggio to the harp.
-            s.play(n, 'tpt', {96: 85, 108: 89, 120: 91}[p], style='short', length=12)
+            s.play(n, 'tpt', {96: 76, 108: 79, 120: 82}[p], style='short', length=12)
         elif b in (140, 141) and not n.hand:
             s.play(n, 'v2', 78 if b == 140 else 74)
         elif n.hand and p == 0 and not n.top:
@@ -133,7 +133,11 @@ def arrange(s):
             s.play(n, 'bn' if b == 114 else 'vc', 50 if b < 122 or b == 143 else 59)
         elif not n.hand:
             part = upper[b]
+            # The pluck is most exposed as the line crosses above the
+            # singer. Keep the surge in the lower stream of sixteenths.
             level = ripple[b - 112]
+            if part == 'hp':
+                level -= 12 if k >= 72 else 6
             if b in (120, 138, 142) and p >= 96:
                 level -= (p - 96) // 6
             if part == 'v2':

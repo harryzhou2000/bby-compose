@@ -67,6 +67,28 @@ class SignalOrchestraTests(unittest.TestCase):
         expected = Counter((PLAYERS[n.part][0], n.tick, n.key) for n in self.notes)
         self.assertEqual(actual, expected)
 
+    def test_violin_entry_and_brass_handoff(self):
+        opening = [n for n in self.notes if n.bar == 1]
+        self.assertEqual([n.part for n in opening], ['sv'] * 6)
+        self.assertEqual(min(n.bar for n in self.notes if n.part == 'hp'), 5)
+        echo = [n for n in self.notes if n.part == 'sv' and n.bar == 182 and 96 <= n.pos < 144]
+        self.assertEqual([(n.key, n.length) for n in echo], [(n.key, n.length) for n in opening])
+        self.assertTrue(all(n.style != 'pizz' for n in self.notes if n.bar < 50))
+        for bar in (15, 16):
+            parts = {n.part for n in self.notes if n.bar == bar}
+            self.assertTrue({'tpt', 'tbn', 'sn', 'tim'} <= parts)
+        for part in ('h1', 'v1'):
+            pickup = [n for n in self.notes if n.part == part and n.bar == 18 and n.lead]
+            self.assertEqual([n.pos for n in pickup], [144, 168])
+        self.assertFalse(any(n.bar >= 50 and n.part == 'sn' for n in self.notes))
+
+    def test_held_chord_yields_before_the_five_strokes(self):
+        from render import expression
+        for part in ('tpt', 'v1', 'v2', 'cb'):
+            line = [n for n in self.notes if n.part == part and n.bar == 239]
+            levels = [value for _, value in expression(line, 0)]
+            self.assertGreater(levels[0] - levels[-1], 30)
+
     def test_recurrences_in_the_inner_parts(self):
         for part, bar, positions, key in [
                 ('vc', 4, [96, 108, 120, 144, 168], 43),

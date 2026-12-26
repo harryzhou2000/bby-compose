@@ -23,17 +23,17 @@ import check_score_video as check
 
 # The short cues refer to musical events rather than changes of camera angle.
 CUES = {
-    1: 'Harp sextuplets and a flute echo',
-    4: 'Five plucked notes in the cellos',
-    5: 'Pizzicato under the harp',
-    9: 'Trumpet below the first violins',
-    15: 'Two calls over the low strings',
-    18: 'The oboe picks up the song',
+    1: 'Solo violin, six notes in one bow',
+    4: 'Five short strokes in the cellos',
+    5: 'Harp joins the solo violin',
+    9: 'The trumpets lead the brass',
+    15: 'Trumpets over snare and timpani',
+    18: 'Horn and violins pick up the song',
     24: 'Rising triplets under a held note',
-    28: 'Clarinet and flute over pizzicato',
-    32: 'The song passes to the violins',
-    42: 'Oboe and viola in octaves',
-    46: 'The trumpet returns beneath the tune',
+    28: 'Trumpets under the violin line',
+    32: 'The second horn takes the lower octave',
+    42: 'Trumpets and violas in octaves',
+    46: 'The brass open out under the violins',
     50: 'A falling bass under the woodwinds',
     58: 'Listen for the lower register',
     62: 'The cellos take the melody',
@@ -55,9 +55,9 @@ CUES = {
     160: 'Five strokes pass between registers',
     168: 'The rising sixth expands into chords',
     176: 'Listen for the bassoon under the flute',
-    182: 'The harp catches the falling sextuplets',
+    182: 'The solo violin recalls the opening',
     184: 'The rising sixth comes closer together',
-    192: 'Low strings against a high reply',
+    192: 'Low strings and a solo violin reply',
     198: 'A rising sixth inside the held notes',
     205: 'Five Cs tucked into the cellos',
     209: 'The same pulse an octave higher',
@@ -66,14 +66,15 @@ CUES = {
     227: 'A horn carries the inner voice',
     231: 'The tune comes back to the surface',
     235: 'A last rising sixth inside the cadence',
-    239: 'Five closing strokes on C',
+    239: 'Let the chord fade',
+    241: 'Five closing strokes on C',
 }
 # Desk order follows the conductor's score. Illuminate the written durations
 # with a short visual release so fast figures read as one gesture.
 LABELS = {
     'fl': 'Fl', 'ob': 'Ob', 'cl': 'Cl', 'bn': 'Bn',
-    'h1': 'Hn I', 'h2': 'Hn II', 'tpt': 'Tpt', 'tbn': 'Tbn',
-    'tim': 'Timp', 'bd': 'BD', 'cym': 'Cym', 'gl': 'Glock', 'hp': 'Harp',
+    'h1': 'Hn I', 'h2': 'Hn II', 'tpt': 'Tpts', 'tbn': 'Tbn',
+    'tim': 'Timp', 'sn': 'Sn', 'bd': 'BD', 'cym': 'Cym', 'hp': 'Harp', 'sv': 'Solo',
     'v1': 'Vln I', 'v2': 'Vln II', 'va': 'Vla', 'vc': 'Vc', 'cb': 'Cb',
 }
 

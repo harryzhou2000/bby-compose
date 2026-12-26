@@ -4,16 +4,13 @@
 def _call(s, n):
     b, p, k = n.bar, n.pos, n.key
     if b in (194, 197):
-        # Leave the whole upper register to the flute after each downbeat.
+        # Leave the whole upper register to the soloist after each downbeat.
         if n.hand:
-            s.play(n, 'vc' if n.top else 'cb', 68 if not p else 46, style='pizz')
+            s.play(n, 'vc' if n.top else 'cb', 74 if not p else 56, style='short')
         elif not p:
             s.play(n, 'v1' if n.top else 'h1', 81 if n.top else 66)
         else:
-            s.play(n, 'fl', 72 - abs(p - 96) // 10, style='short' if p >= 168 else 'arco',
-                   length=12 if p >= 168 else None)
-            if p == 96:
-                s.play(n, 'gl', 42, length=24)
+            s.play(n, 'sv', 71 - abs(p - 96) // 9, length=12 if p >= 168 else None)
     elif n.hand:
         if b in (192, 195) and p < 96:
             # Interlock basses and cellos, with the weight on the lower G.
@@ -79,7 +76,8 @@ def _march(s, n):
             desk = 'vc' if b < 209 else 'va' if b < 211 else 'v2'
             pulse = {0: 3, 72: -1, 96: 0, 144: 2}.get(p, 0)
             stroke = 'short' if b in (205, 209) and p else 'arco'
-            s.play(n, desk, 80 + pulse, style=stroke, length=_MARCH_LENGTHS[b].get(p, 48))
+            level = 74 if desk == 'vc' and stroke == 'arco' else 80
+            s.play(n, desk, level + pulse, style=stroke, length=_MARCH_LENGTHS[b].get(p, 48))
             if b in (205, 209) or (b in (206, 210) and not p):
                 s.play(n, 'hp', 69 + pulse, length=12 if p == 96 else 24)
         elif k <= 41 and p % 96 == 0:
@@ -95,7 +93,7 @@ def _march(s, n):
         if b == 206 and p == 0 and k == 67:
             s.play(n, 'v2', 45)
         elif n.top and (b == 208 or p != 96):
-            s.play(n, 'cl', 48)
+            s.play(n, 'cl', 52)
         else:
             s.play(n, 'va', 62)
     elif b < 211:
@@ -134,19 +132,23 @@ def _inner_call(s, n):
             # Change colour at the rests in the cantilena. Carry the
             # last four notes of the ascent right into the violin tips.
             part = 'cl' if b <= 217 else 'va' if b <= 220 else 'v2'
-            level = 81 if b <= 217 else 77 if b <= 220 else 75 + (b - 221) * 3
+            level = 85 if b <= 217 else 77 if b <= 220 else 75 + (b - 221) * 3
             s.play(n, part, level + (2 if p == 0 else 0),
                    length=_CANTILENA.get((b, p), 48))
+            # Give the clarinet's low pickup a core, then let the horn
+            # fall away while C still sounds inside the rocking figure.
+            if b == 215:
+                s.play(n, 'h1', 61 if p < 96 else 55, length=48)
         elif b == 226:
             s.play(n, 'va' if k <= 62 else 'cl', 65 if p % 48 == 0 else 51)
         elif k <= 48 and p == 0:
             s.play(n, 'cb' if k == 43 else 'vc', 59, length=96 if k == 43 else 48)
         else:
-            s.play(n, 'hp', 55 if p % 48 == 0 else 47)
+            s.play(n, 'hp', 59 if p % 48 == 0 else 51)
     elif b <= 216:
         # The upper octave of the call sits under the rocking fifth.
         s.play(n, 'v2' if n.length > 24 and k <= 74 else 'v1',
-               61 if n.length > 24 else 52)
+               58 if n.length > 24 else 49)
     elif b == 217:
         s.play(n, 'v2' if k == 67 and not p else 'fl', 57)
     elif b <= 220 or b == 223:
@@ -175,7 +177,7 @@ def _rise(s, n):
     elif b < 231:
         if n.lead:
             repeat = b == 227 and p > 0
-            s.play(n, 'h1', level + (12 if b == 227 else 7))
+            s.play(n, 'h1', level + (17 if b == 227 else 7))
             s.play(n, 'va', level + 5, style='short' if repeat else 'arco')
         else:
             s.play(n, 'ob', level - 14, length=12 if (b, p) == (230, 168) else None)
@@ -191,7 +193,7 @@ def _finale(s, n):
     if b == 241:
         # Bring the winds in on the second sixteenth, so that two quick
         # attacks have distinct colours through the resonance of the hall.
-        level = {0: 91, 12: 85, 24: 85, 48: 90, 72: 105}[p]
+        level = {0: 86, 12: 104, 24: 85, 48: 90, 72: 105}[p]
         bowed, wind = {60: ('vc', 'h1'), 72: ('v2', 'tpt'), 84: ('v1', 'fl')}[k]
         length = 12 if p < 24 else 24
         if p != 12:
@@ -202,8 +204,8 @@ def _finale(s, n):
         if b == 235:
             s.play(n, 'v2' if k == 63 else 'va' if k >= 58 else 'vc', 78)
         elif b == 240:
-            s.play(n, 'va', 86)
-            s.play(n, 'h1', 81)
+            s.play(n, 'va', 66)
+            s.play(n, 'h1', 62)
         else:
             # Crest each roll on four, then let the short low note turn
             # back. Harp connects the bow changes as the figure climbs.
@@ -211,8 +213,8 @@ def _finale(s, n):
             s.play(n, 'va' if 96 <= p <= 144 else 'vc', level)
             s.play(n, 'hp', level - 7)
     elif n.lead:
-        s.play(n, 'v1', 87 if b != 239 else 91)
-        s.play(n, 'fl', 71 if b != 239 else 76)
+        s.play(n, 'v1', 83 if b != 239 else 86)
+        s.play(n, 'fl', 63 if b != 239 else 68)
     elif b == 235 and k == 79:
         s.play(n, 'cl', 68)
     elif b == 237:
@@ -241,7 +243,7 @@ def arrange(s):
             _finale(s, n)
 
     # The lower horn opens into the third on the second call. The
-    # answering flute should have no sustained sound beneath it.
+    # answering soloist should have no sustained sound beneath it.
     s.add('h2', 192, 96, 51, 144, 52)
     s.add('h2', 193, 48, 55, 48, 55)
     s.add('h2', 193, 96, 53, 96, 53)
@@ -341,7 +343,7 @@ def arrange(s):
     s.add('cb', 237, 0, 39, 192, 88)
     s.add('cb', 238, 0, 38, 96, 90)
     s.add('cb', 238, 96, 31, 96, 94)
-    s.add('cb', 239, 0, 36, 336, 101)
+    s.add('cb', 239, 0, 36, 336, 94)
     s.add('h2', 235, 0, 60, 96, 70)
     s.add('h2', 235, 96, 58, 48, 72)
     s.add('h2', 235, 144, 63, 48, 77)
@@ -363,14 +365,11 @@ def arrange(s):
     s.add('tim', 238, 96, 43, 96, 86)
     s.add('tim', 239, 0, 36, 144, 94)
     s.add('cym', 239, 0, 60, 192, 74)
-    s.add('gl', 239, 0, 84, 192, 70)
-    for p, length, level in [(0, 12, 91), (12, 12, 83), (24, 24, 80),
+    for p, length, level in [(0, 12, 86), (12, 12, 97), (24, 24, 80),
                              (48, 24, 86), (72, 24, 103)]:
         s.add('va', 241, p, 60, length, level, 'short')
         s.add('cb', 241, p, 36, length, level, 'short')
         s.add('tbn', 241, p, 48, length, level, 'short')
         s.add('hp', 241, p, 72, length, level)
-    s.add('gl', 241, 12, 84, 12, 82)
-    s.add('gl', 241, 72, 84, 24, 90)
     s.add('tim', 241, 0, 36, 24, 79)
     s.add('tim', 241, 72, 36, 24, 92)

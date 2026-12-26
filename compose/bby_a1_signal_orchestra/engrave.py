@@ -43,28 +43,20 @@ BOOKMARKS = {
 }
 # Longer arcs underneath the local accents, from the first attack in each bar.
 HAIRPINS = {
+    'sv': [(1, 4), (5, 7)],
     'v1': [(3, 4), (6, 7), (94, 97), (152, 156), (156, 159)],
     'v2': [(5, 7), (221, 225)], 'va': [(105, 108)],
     'vc': [(184, 188), (188, 191)], 'cb': [(235, 239)],
 }
-# Leave one group ready to pluck when there is no rest to change technique.
-DESKS = {
-    'vc': {26: 'odd desks', 27: 'pizz. (even desks)', 32: 'tutti arco'},
-}
-for _part in ('vc', 'cb'):
-    DESKS.setdefault(_part, {}).update({
-        192: 'odd desks', 194: 'pizz. (even desks)', 195: 'arco (odd desks)',
-        197: 'pizz. (even desks)', 198: 'tutti arco',
-    })
 # Cues for individual desks. Give the hidden voice in IV a succession of entries.
 CUES = {
-    ('hp', 1): 'leggiero', ('fl', 3): 'con l’arpa', ('tpt', 9): 'sonoro',
-    ('tpt', 15): 'brillante', ('ob', 18): 'cantando', ('cl', 28): 'leggiero',
+    ('sv', 1): 'dolce, legato', ('tpt', 9): 'sonoro',
+    ('tpt', 15): 'brillante', ('h1', 18): 'cantando', ('tpt', 28): 'marcato',
     ('v1', 32): 'espressivo', ('ob', 50): 'dolce', ('vc', 62): 'in rilievo',
     ('va', 77): 'cantando', ('cl', 98): 'dolcissimo',
     ('vc', 112): 'il canto', ('va', 122): 'il canto', ('v1', 140): 'sonoro',
     ('ob', 144): 'semplice', ('v1', 152): 'cantando', ('bn', 160): 'incisivo',
-    ('fl', 182): 'liberamente', ('v1', 192): 'deciso', ('cl', 202): 'dolce',
+    ('sv', 182): 'come prima', ('v1', 192): 'deciso', ('cl', 202): 'dolce',
     ('vc', 205): 'il canto', ('va', 209): 'il canto', ('cl', 215): 'cantando',
     ('va', 218): 'risposta', ('h1', 227): 'in rilievo',
     ('v1', 235): 'a piena voce',
@@ -72,18 +64,19 @@ CUES = {
 GROUPS = [
     [('fl', 'Flute', 'treble'), ('ob', 'Oboe', 'treble'), ('cl', 'Clarinet', 'treble'),
      ('bn', 'Bassoon', 'bass')],
-    [('h1', 'Horn I', 'treble'), ('h2', 'Horn II', 'treble'), ('tpt', 'Trumpet', 'treble'),
+    [('h1', 'Horn I', 'treble'), ('h2', 'Horn II', 'treble'), ('tpt', 'Trumpets', 'treble'),
      ('tbn', 'Trombone', 'bass')],
-    [('tim', 'Timpani', 'bass'), ('bd', 'Bass drum', 'percussion'), ('cym', 'Cymbals', 'percussion'),
-     ('gl', 'Glockenspiel', 'treble^15')],
+    [('tim', 'Timpani', 'bass'), ('sn', 'Snare', 'percussion'), ('bd', 'Bass drum', 'percussion'),
+     ('cym', 'Cymbals', 'percussion')],
     [('hp', '', 'treble'), ('hpBass', '', 'bass')],
-    [('v1', 'Violins I', 'treble'), ('v2', 'Violins II', 'treble'), ('va', 'Violas', 'alto'),
+    [('sv', 'Solo violin', 'treble'), ('v1', 'Violins I', 'treble'), ('v2', 'Violins II', 'treble'),
+     ('va', 'Violas', 'alto'),
      ('vc', 'Cellos', 'bass'), ('cb', 'Basses', 'bass_8')],
 ]
 
 HEADER = r'''\version "2.26.0"
 \language "english"
-% All pitches sound as encoded. The octave clefs show conventional bass and glockenspiel parts.
+% All pitches sound as encoded. The octave clef shows the conventional bass part.
 % The two staves of the harp share a single rhythm. MIDI reproduces written lengths before releases.
 \header {
   title = "Signal and Answer"
@@ -205,11 +198,7 @@ def directions(line):
     for t, chord in sorted(line.items()):
         n = max(chord, key=lambda x: x.level)
         entry = previous is None or n.bar != previous.bar
-        desks = DESKS.get(n.part, {}).get(n.bar)
-        if entry and desks:
-            marks[t] += fr'^\markup \small \italic "{desks}"'
-            pizz = n.style == 'pizz'
-        elif (n.style == 'pizz') != pizz:
+        if (n.style == 'pizz') != pizz:
             pizz = not pizz
             marks[t] += r'^\pizz' if pizz else r'^\arco'
         if n.part in STRINGS and (len(chord) > 1) != divisi:
@@ -217,6 +206,8 @@ def directions(line):
             marks[t] += r'^\divisi' if divisi else r'^\unison'
         if n.style == 'short':
             marks[t] += r"-\tag #'print -."
+        if n.bar == 239 and n.length > BAR:
+            marks[t] += r'^\markup \small \italic "dim. molto"'
         if entry:
             cue = CUES.get((n.part, n.bar))
             if cue:
@@ -246,7 +237,7 @@ def directions(line):
                 marks[group[0].tick] += '('
                 marks[group[-1].tick] += ')'
             group = []
-        if n and n.style == 'arco' and n.part in (*STRINGS, 'ob', 'cl', 'fl', 'bn', 'tpt'):
+        if n and n.style == 'arco' and n.part in (*STRINGS, 'sv', 'ob', 'cl', 'fl', 'bn', 'tpt'):
             group.append(n)
     return marks
 
@@ -333,6 +324,9 @@ def staff(part, label, clef, line):
     if part == 'fl':
         setup.append(r'    \clock')
     setup.append(fr'    {{ \clef "{clef}"')
+    if part == 'sn':
+        # Keep the SFZ's C3 in the MIDI while printing on the one line.
+        setup.append(r'      \set Staff.middleCPosition = #7')
     by_bar = defaultdict(list)
     for chord in line.values():
         n = chord[0]

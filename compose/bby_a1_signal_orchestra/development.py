@@ -30,7 +30,7 @@ def _sixth(s, n):
         if b in (148, 149) and p < 96:
             # Five strokes in bassoon and cello. The cellos keep the last
             # note to sing F–G–F while the first violins descend.
-            level = (68 if not p else 59) + p // 10 + 4 * (b - 148)
+            level = (76 if not p else 68) + p // 10 + 4 * (b - 148)
             _five(s, n, 'bn', level)
             _five(s, n, 'vc', level - 5)
         else:
@@ -57,7 +57,7 @@ def _cantabile(s, n):
     b, p = n.bar, n.pos
     swell = (58, 61, 64, 67, 72, 67, 62, 58)[b - 152]
     if n.hand:
-        s.play(n, 'hp', swell - (7 if p % 48 == 0 else 16), length=16)
+        s.play(n, 'hp', swell - (5 if p % 48 == 0 else 12), length=16)
         # Float fragments of the title call up through the triplets.
         if (b == 155 and 80 <= p <= 144) or (b == 157 and 96 <= p <= 144):
             s.play(n, 'va', 75 if p in (96, 128) else 70, length=16)
@@ -78,9 +78,9 @@ def _exchange(s, n):
         level = 64 + 3 * (b - 160)
         if strokes and p < 96:
             part = 'bn' if low else 'ob' if n.top else 'cl'
-            _five(s, n, part, level + (6 if n.top else -7))
+            _five(s, n, part, level + (11 if low else 6 if n.top else -7))
             if low:
-                _five(s, n, 'vc', level + 3)
+                _five(s, n, 'vc', level + 11)
         else:
             s.play(n, 'vc' if low else 'v1' if n.top else 'v2', level - (5 if n.top else 16))
             if b == 162 and 48 <= p < 96:
@@ -89,8 +89,8 @@ def _exchange(s, n):
                 s.play(n, 'cl', 70)  # Answer the D–E-flat–C–G with F–G–F.
     elif low:
         if b == 164 and p < 96:
-            _five(s, n, 'bn', 76)
-            _five(s, n, 'vc', 78)
+            _five(s, n, 'bn', 84)
+            _five(s, n, 'vc', 84)
         else:
             s.play(n, 'vc' if n.top else 'cb', 75 if p % 48 == 0 else 65)
     elif n.top:
@@ -154,7 +154,7 @@ def _lontano(s, n):
     if b < 179:
         if n.hand:
             # A low singing line in the bassoon inverts the earlier balance.
-            s.play(n, 'bn' if n.top else 'vc', (54 if n.top else 42) + 3 * (b - 176))
+            s.play(n, 'bn' if n.top else 'vc', (63 if n.top else 42) + 3 * (b - 176))
         elif b == 178 and n.key == 68:
             s.play(n, 'va', 40)
         else:
@@ -170,14 +170,14 @@ def _lontano(s, n):
         if n.hand:
             s.play(n, 'vc' if n.top else 'cb', 63 - p // 9, length=96 if not p else 48)
         else:
-            # Whirl out of C–D–E-flat–C. The harp catches the flute at
-            # the summit and carries both sextuplets back to the low G.
-            if p < 144:
-                s.play(n, 'fl', 70 - p // 8)
-            if p >= 96:
-                # Ease in under the flute. The top octave rings especially
-                # brightly here and can obscure the rest of the cascade.
-                s.play(n, 'hp', 42 if p < 120 else 54 - (p - 120) // 5)
+            # The violin returns at the top with the opening six notes.
+            # Follow it down to the open G, with harp on the last beat.
+            if p < 96:
+                s.play(n, 'fl', 66 - p // 10)
+            else:
+                s.play(n, 'sv', 72 - (p - 96) // 4)
+                if p >= 144:
+                    s.play(n, 'hp', 46 - (p - 144) // 5)
     elif n.hand:
         s.play(n, 'vc' if n.top else 'cb', 48)
     else:

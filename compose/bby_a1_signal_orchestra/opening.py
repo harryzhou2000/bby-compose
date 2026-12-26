@@ -14,7 +14,7 @@ def arrange(s):
         else:
             _responses(s, n)
 
-    # Let notes of the harp figure persist in the bows. Hold E-flat
+    # Let notes of the solo figure persist in the bows. Hold E-flat
     # through the A-flat, then let it fall to D over the bass B-flat.
     s.add('v2', 2, 0, 63, 192, 44)
     s.add('v1', 2, 48, 72, 144, 46)
@@ -31,19 +31,44 @@ def arrange(s):
     s.add('v1', 7, 0, 80, 96, 65)
     s.add('v2', 7, 0, 72, 96, 62)
 
-    # A pedal under the first two calls. The lower G at 15 is the only
-    # percussion in the fanfare before the resolution onto C.
+    # A B-flat pedal under the opening calls. The snare borrows the
+    # piano's left-hand rhythm and rests when the melody enters.
     s.add('cb', 9, 0, 34, 168, 72)
     s.add('cb', 10, 0, 34, 144, 65)
     s.add('cb', 11, 0, 34, 144, 65)
     s.add('cb', 12, 0, 34, 120, 72)
-    s.add('tim', 15, 0, 43, 48, 74)
-    s.add('tim', 15, 96, 43, 48, 68)
-    s.add('tim', 17, 0, 36, 72, 79)
+    for b in (9, 11):
+        s.add('tbn', b, 0, 46, 48, 78)
+    for b in (10, 11):
+        s.add('sn', b, 144, 48, 24, 64)
+        s.add('sn', b, 168, 48, 24, 57)
+    for p in (48, 72, 96, 120):
+        s.add('sn', 12, p, 48, 24, 48 + p // 6)
+    for b in (15, 16):
+        for p in (0, 48, 96, 132, 168):
+            s.add('tbn', b, p, 43, 24, 84 if not p else 75)
+        for p in (0, 96):
+            s.add('tim', b, p, 43, 48, 83 if not p else 74)
+        for p in (0, 12, 24, 48, 60, 72, 96, 108, 120, 132, 156, 168):
+            s.add('sn', b, p, 48, 12, 76 if p % 48 == 0 else 55 if p % 48 == 12 else 63)
+    s.add('tim', 17, 0, 36, 72, 88)
+    s.add('cym', 17, 0, 60, 96, 76)
     s.add('h1', 17, 0, 67, 192, 72)
 
-    # Arco shadows that appear only after the exposed oboe. Answer the
-    # two-note pickup in contrary motion beneath the G of bar 22.
+    # Answer the pickup in contrary motion beneath the G of bar 22.
+    # The trombone takes the stronger beats from the moving string bass.
+    for b, p, key in [(19, 0, 48), (19, 144, 46), (21, 0, 48), (23, 0, 44),
+                      (28, 0, 48), (30, 0, 48), (33, 0, 48), (35, 0, 48),
+                      (41, 0, 43), (42, 0, 48), (44, 0, 44), (44, 48, 46),
+                      (45, 0, 41), (45, 96, 43), (46, 0, 43), (46, 144, 46)]:
+        s.add('tbn', b, p, key, 48, 60 if b < 41 else 71)
+    for p in (0, 12, 24, 48, 72):
+        s.add('sn', 27, p, 48, 12 if p < 24 else 24, 68 if not p else 56)
+    for p in (96, 144, 168):
+        s.add('sn', 41, p, 48, 24, 52 + (p - 96) // 5)
+    for b in (24, 46):
+        s.add('tim', b, 0, 43, 48, 76)
+    s.add('cym', 46, 0, 60, 96, 72)
     s.add('v2', 21, 0, 63, 96, 45)
     s.add('v2', 21, 96, 62, 48, 46)
     s.add('v2', 21, 144, 63, 48, 48)
@@ -56,7 +81,7 @@ def arrange(s):
     s.add('bn', 22, 144, 48, 48, 54)
     s.add('bn', 23, 0, 44, 96, 57)
     s.add('bn', 23, 96, 41, 96, 59)
-    # Submerge the strings for the first repeated Cs. Opening the
+    # The horns support the first repeated Cs. Opening the
     # offbeats into long notes towards 32 gives the second phrase lift.
     s.add('h1', 30, 0, 60, 96, 49)
     s.add('h1', 30, 96, 63, 96, 54)
@@ -66,7 +91,7 @@ def arrange(s):
     s.add('va', 32, 96, 62, 96, 50)
 
     # Bind the two falls of E-flat–C in the seconds with a quiet
-    # clarinet, leaving the Neapolitan at 37 to the flute.
+    # clarinet, leaving the Neapolitan at 37 to the violins.
     s.add('cl', 33, 0, 67, 96, 57)
     s.add('cl', 33, 96, 63, 48, 52)
     s.add('cl', 33, 144, 62, 48, 54)
@@ -104,27 +129,27 @@ def _scintillante(s, n):
     b, p, k = n.bar, n.pos, n.key
     if n.hand:
         if b == 4 and p >= 96:
-            s.play(n, 'vc', 72 if p == 96 else 64, style='pizz',
+            s.play(n, 'vc', 68 if p == 96 else 60, style='short',
                    length=12 if p < 120 else 24)
         elif b == 4 or (b == 7 and p < 96):
-            s.play(n, 'vc', 53 + p // 6, style='pizz')
+            s.play(n, 'vc', 52 + p // 6)
         elif b in (2, 3, 5, 6):
-            s.play(n, 'va' if k >= 48 and n.top else 'vc', 51 + b, style='pizz')
+            viola = k >= 48 and n.top
+            s.play(n, 'va' if viola else 'vc', 39 + 2 * b,
+                   length=48 if b == 6 and viola else 96)
         else:
-            s.play(n, 'bn' if n.top else 'cb', 71 if b == 7 else 47)
+            s.play(n, 'bn' if n.top else 'cb', 67 if b == 7 else 47)
     elif b in (1, 2, 3, 5, 6) or (b == 7 and p < 96):
-        # The high notes of the harp ring through a second group of
-        # sixteenths. Let the flute take over on the crest of each wave.
-        s.play(n, 'hp', n.velocity + (6 if k >= 80 else 12))
-        if b in (3, 6) or (b == 7 and p < 48):
-            s.play(n, 'fl', n.velocity + 11)
-        elif b == 7:
-            s.play(n, 'cl', n.velocity + 1)
+        # One bow per group. The harp joins only the second wave,
+        # an octave or two below the crests of the violin.
+        s.play(n, 'sv', n.velocity + 15 + (4 if b == 3 else 0))
+        if b in (5, 6) and p % 48 == 0:
+            s.play(n, 'hp', 44 + p // 24, shift=-12)
     elif b == 7:
         s.play(n, 'v1' if n.top else 'v2' if k > 62 else 'va',
-               81 if p == 96 else 69, style='arco' if p == 96 else 'short')
+               69 if p == 96 else 57)
     elif n.top:
-        s.play(n, 'cl', 68 if b == 4 else 54 - p // 12)
+        s.play(n, 'sv', 72 if b == 4 else 52 - p // 7)
     else:
         s.play(n, 'v2' if k == 67 else 'va', 59 if b == 4 else 43)
 
@@ -138,7 +163,7 @@ def _call(s, n):
             # its upper octave and takes flight in the rising arpeggio.
             level = 76 + (n.velocity - 78) // 2
             s.play(n, 'tpt', level, shift=-12, length=half)
-            s.play(n, 'v1', level - 9, length=half)
+            s.play(n, 'v1', level - 16, length=half)
         elif n.hand:
             if b == 12 and 48 <= p < 144:
                 s.play(n, 'vc', 65)
@@ -165,11 +190,11 @@ def _call(s, n):
             # octaves, even when the last call loses its doubling.
             attack = max(q.velocity for q in s.notes
                          if not q.hand and q.bar == b and q.pos == p)
-            s.play(n, 'tpt', attack + 2, shift=-12)
-            s.play(n, 'v1', attack - 28)
+            s.play(n, 'tpt', min(103, attack + 5), shift=-12)
+            s.play(n, 'v1', attack - 34)
         elif not n.hand:
             if b == 15 and p >= 132:
-                s.play(n, 'hp', 52)
+                s.play(n, 'hp', 46)
             elif b == 16 and p in (36, 42, 84, 90):
                 s.play(n, 'fl', 60)
             else:
@@ -197,31 +222,27 @@ def _call(s, n):
 
 
 def _song(s, n):
-    b, p, level = n.bar, n.pos, n.velocity + 9
-    if b < 24:
-        s.play(n, 'ob', level - 8)
-    elif b < 28:
-        s.play(n, 'v1', level - (16 if b == 26 else 8))
-    elif b < 30:
-        s.play(n, 'cl', level + 2)
+    b, p, level = n.bar, n.pos, n.velocity
+    # The same bow carries the song across the changes in brass colour.
+    # Give the two low pickup Gs to the horns with the first violins.
+    if b <= 27:
+        s.play(n, 'v1', level + (6 if b <= 23 else -4))
+        s.play(n, 'h1', level + (4 if b <= 23 else -10), shift=-12)
     elif b < 32 or (b == 32 and p == 0):
-        s.play(n, 'fl', level)
-        if b == 31:
-            s.play(n, 'cl', level - 10, shift=-12)
-    elif (b == 36 and p >= 144) or b == 37 or (b == 38 and p == 0):
-        s.play(n, 'fl', level + 2)
-    elif b in (42, 43):
-        s.play(n, 'ob', level - 4)
-        s.play(n, 'va', level - 12, shift=-12)
+        s.play(n, 'v1', level + 8)
+        s.play(n, 'tpt', level + 7, shift=-12)
+    elif b <= 41:
+        s.play(n, 'v1', level + (1 if b == 40 else 7))
+        s.play(n, 'h2', level + 5, shift=-12)
+    elif b <= 43:
+        s.play(n, 'tpt', level + 3)
+        s.play(n, 'va', level + 6, shift=-12)
     else:
-        # A held high C needs less pressure than its approach. The
-        # moving second violins and harp become the line at the close.
-        held = {40: 9, 47: 7, 48: 27}.get(b, 0)
-        s.play(n, 'v1', level - held)
-        if b in (33, 35, 39, 40, 44, 45):
-            s.play(n, 'ob', level - (22 if b == 40 else 16), shift=-12)
-        elif b in (46, 47):
-            s.play(n, 'tpt', level - 9, shift=-12)
+        # Open the distance between brass and strings at the title.
+        # Leave the final high C suspended above the interlude.
+        s.play(n, 'v1', level + (4 if b < 46 else -2 if b < 48 else -13))
+        if b < 48:
+            s.play(n, 'tpt', level + (5 if b >= 46 else -6), shift=-12 if b >= 46 else 0)
 
 
 def _responses(s, n):
@@ -252,18 +273,18 @@ def _responses(s, n):
 def _undercurrent(s, n):
     b, p, k = n.bar, n.pos, n.key
     if b in (28, 29, 30, 31, 42, 43):
-        # Detached offbeats pass to the harp on the return of this idea.
+        # Bowed downbeats against the offbeat chords.
         if p % 48 == 0:
-            s.play(n, 'cb' if k <= 46 else 'vc', 59 if p == 0 else 54, style='pizz')
+            s.play(n, 'cb' if k <= 46 else 'vc', 79 if p == 0 else 71, style='short')
         elif b < 32 and k <= 55 and not n.top:
-            s.play(n, 'vc', 46, style='pizz')
+            s.play(n, 'vc', 56, style='short')
         else:
-            s.play(n, 'hp', 55 if b < 32 else 62)
+            s.play(n, 'hp', 50 if b < 32 else 54)
     elif b == 24:
         s.play(n, 'vc' if n.top else 'cb', 57 + p // 10)
     elif b == 27:
         if p < 96:
-            s.play(n, 'vc', 58 if p == 0 else 49, style='pizz', length=12 if p < 24 else 24)
+            s.play(n, 'vc', 72 if p == 0 else 62, style='short', length=12 if p < 24 else 24)
         else:
             s.play(n, 'hp', 51)
     elif b == 46:

@@ -129,8 +129,8 @@ def _bridge(s, n):
         else:
             s.play(n, 'hp' if b < 58 or b == 61 else 'bn', n.velocity + 20)
     elif n.top:
-        lead = 'ob' if b < 52 or b in (58, 59) else 'fl' if b in (54, 55) else 'cl'
-        s.play(n, lead, n.velocity + (6 if lead == 'ob' else 10))
+        lead = 'ob' if b < 54 else 'cl'
+        s.play(n, lead, n.velocity + (3 if lead == 'ob' else 10))
     else:
         s.play(n, 'cl' if b in (50, 51) else 'va', n.velocity // 2 + 24)
 
@@ -161,9 +161,15 @@ def _tenor(s, n):
                 s.play(n, 'hp', 67 if p == 36 else 58,
                        length=48 if (b, p) == (73, 48) else None)
     elif b < 90:
-        s.play(n, 'va', level)
-        if b < 80 or b >= 83:
-            s.play(n, 'ob' if b < 80 else 'v1', level - 15)
+        # Sound the pickups distinctly, then let the viola carry the
+        # long notes on its own after the reed's initial breath.
+        pickup = b in (76, 78) and p >= 144
+        s.play(n, 'va', level + (9 if pickup else 0))
+        if b < 80:
+            s.play(n, 'ob', level - (5 if pickup else 21),
+                   length=72 if not p else None)
+        elif b >= 83:
+            s.play(n, 'v1', level - 15)
     else:
         s.play(n, 'va', level)
         s.play(n, 'v1', level - 14, shift=12)
@@ -172,7 +178,7 @@ def _tenor(s, n):
 def _resonance(s, b, p, chord):
     # The bass sustains the roots below a moving bassoon and second horn.
     # The short answers sit inside that sound, with no drum reinforcement.
-    weight = 5 if b >= 86 else 0
+    weight = 5 if b >= 86 or 72 <= b <= 75 else 2
     root = chord[0]
     low_root = root.key <= 39 and p != 168 and (b, p) != (74, 96)
     if low_root or (p == 96 and b in (62, 64, 67, 76)):
@@ -186,7 +192,7 @@ def _resonance(s, b, p, chord):
         s.play(root, 'cb', 44 + root.velocity // 2 + weight, length=hold)
         chord = chord[1:]
     for index, n in enumerate(chord):
-        level = 35 + n.velocity // 2 + weight
+        level = 38 + n.velocity // 2 + weight
         if index == 2:
             s.play(n, 'hp' if b in (68, 84) else 'cl', level - 4)
         elif index == 1:
@@ -215,7 +221,7 @@ def _rolling(s, b, p, chord):
         if not n.top:
             s.play(n, 'bn', 34 + n.velocity // 2)
         else:
-            s.play(n, 'vc', 40 + n.velocity // 2)
+            s.play(n, 'vc', 44 + n.velocity // 2)
             if b in (77, 79, 81, 85, 93):
                 s.play(n, 'hp', n.velocity // 2 + 42, shift=12 if b == 85 else 0)
 
@@ -230,11 +236,11 @@ def _risposta(s, n):
         elif b == 94 and p == 144 and not n.top:
             s.play(n, 'vc', 49, length=48)
         else:
-            s.play(n, 'hp', n.velocity + 35)
+            s.play(n, 'hp', n.velocity + 38)
     elif n.top:
         s.play(n, 'v1' if b < 97 or p == 0 else 'v2', n.velocity + 8)
-        if b < 97:
-            s.play(n, 'fl', n.velocity - 6)
+        if b == 94 or (b == 95 and not p):
+            s.play(n, 'fl', n.velocity - 12)
     else:
         s.play(n, 'v2', n.velocity // 2 + 25)
 
@@ -244,7 +250,7 @@ def _scarf(s, n):
     if not n.hand:
         if n.top:
             part = 'cl' if b < 102 or b >= 109 else 'ob' if b < 105 else 'va'
-            lift = 10 if b >= 110 else 4 if part == 'ob' else 7
+            lift = {'cl': 2 if b == 109 else 10 if b >= 110 else 7, 'ob': -3, 'va': 12}[part]
             s.play(n, part, n.velocity + lift)
         elif b == 102 and k == 63:
             s.play(n, 'cl', 44)

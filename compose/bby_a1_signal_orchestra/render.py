@@ -15,20 +15,21 @@ OUTPUT = ROOT / 'build/bby_a1_signal_orchestra'
 
 # Instrument name, VPO base patch, stage position, balance in dB.
 PLAYERS = {
-    'fl': ('Flute', 'Woodwinds/flute-SOLO', -.22, -2),
+    'fl': ('Flute', 'Woodwinds/flute-SOLO', -.22, -3.5),
     'ob': ('Oboe', 'Woodwinds/oboe-SOLO', .10, -3),
     'cl': ('Clarinet', 'Woodwinds/clarinet-SOLO', -.08, -4),
-    'bn': ('Bassoon', 'Woodwinds/bassoon-SOLO', .24, -7),
-    'h1': ('Horn I', 'Brass/french-horn-SOLO', -.40, -5),
-    'h2': ('Horn II', 'Brass/french-horn-SOLO', -.30, -6),
-    'tpt': ('Trumpet', 'Brass/trumpet-SOLO', .18, -2),
-    'tbn': ('Trombone', 'Brass/trombone-SOLO', .34, -2),
+    'bn': ('Bassoon', 'Woodwinds/bassoon-SOLO', .24, -5.5),
+    'h1': ('Horn I', 'Brass/french-horn-SOLO', -.40, -3),
+    'h2': ('Horn II', 'Brass/french-horn-SOLO', -.30, -4),
+    'tpt': ('Trumpets', 'Brass/trumpet-SEC', .18, -1),
+    'tbn': ('Trombone', 'Brass/trombone-SOLO', .34, 1),
     'tim': ('Timpani', 'Percussion/timpani-hit.sfz', -.14, -6),
     'bd': ('Bass drum', 'Percussion/bassdrum.sfz', .1, -10),
-    'cym': ('Cymbals', 'Percussion/cymbals.sfz', -.34, -11),
-    'gl': ('Glockenspiel', 'Percussion/glockenspiel.sfz', .42, -10),
-    'hp': ('Harp', 'Strings/harp-dampened.sfz', -.48, -10),
-    'v1': ('Violins I', 'Strings/1st-violin-SEC', -.58, 2),
+    'cym': ('Cymbals', 'Percussion/cymbals.sfz', -.34, -9),
+    'sn': ('Snare', 'Percussion/snare.sfz', .32, -4),
+    'hp': ('Harp', 'Strings/harp-dampened.sfz', -.48, -8),
+    'sv': ('Solo violin', 'Strings/2nd-violin-SOLO', -.25, 4),
+    'v1': ('Violins I', 'Strings/1st-violin-SEC', -.58, 0),
     'v2': ('Violins II', 'Strings/2nd-violin-SEC', -.32, 1),
     'va': ('Violas', 'Strings/viola-SEC', .08, -1),
     'vc': ('Cellos', 'Strings/cello-SEC', .36, -1),
@@ -53,8 +54,15 @@ def expression(notes, start):
         target = min(121, max(48, n.level + 20))
         curve[t] = max(target, curve.get(t, 0))
         if n.length >= 48:
-            curve[t + n.length // 2] = target + (5 if n.lead else 3)
-            curve[t + n.length - 6] = target - (6 if n.length >= 96 else 2)
+            # Let the attack bloom, then yield to the moving voices. At the
+            # last fermata make space for the five strokes that follow.
+            held = n.length >= 96
+            curve[t + (24 if held else 16)] = target + (4 if n.lead else 2)
+            release = 12 if held else 4
+            if n.bar in (239, 240):
+                release = 40
+                curve[t + n.length * 2 // 3] = target - 20
+            curve[t + n.length - 6] = target - release
     return [(t / BEAT, v) for t, v in sorted(curve.items())]
 
 
@@ -85,12 +93,21 @@ def performance(notes, tempos, first, last, folder):
         if style == 'arco':
             parts[name]['cc1'] = expression(line, start)
         messages = []
+        attacks = {(n.tick, n.key) for n in line}
         for n in line:
             t = n.tick - start
             velocity = n.level
             if style == 'arco':
                 velocity = round(50 + .52 * n.level) + (10 if n.length <= 24 else 0)
             gate = .62 if n.style == 'short' else .93 if n.part not in STRINGS else .98
+            if part == 'sv':
+                # Keep the patch's fast attack light. Shape the phrase with CC1.
+                velocity = 62 + n.level // 6
+                gate = .93
+            elif part == 'hp' and n.key >= 79:
+                velocity -= min(12, n.key - 76)
+            elif n.lead and n.length <= BEAT and (n.tick + n.length, n.key) in attacks:
+                gate = .80
             release = t + max(1, round(n.length * gate))
             messages.append((t, mido.Message('note_on', note=n.key, velocity=min(125, velocity))))
             messages.append((release, mido.Message('note_off', note=n.key, velocity=0)))

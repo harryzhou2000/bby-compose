@@ -9,33 +9,32 @@
 One movement in C minor, after the [241-bar piano edition](../bby_a1_signal/)
 at `e85d0af`. Themes by Hiroshi Miyagawa. The four statements share one tempo
 map and a recurring five-note rhythm. Listen for that rhythm first in the
-plucked cellos in bar 4. It passes under the arpeggios in III, drives the
+short cello bows in bar 4. It passes under the arpeggios in III, drives the
 exchanges in the development and closes the piece in bar 241.
 
-The orchestra has flute, oboe, clarinet, bassoon, two horns, trumpet,
-trombone, timpani, cymbals, glockenspiel, harp and five string sections.
-The string bass and glockenspiel use octave clefs in the concert score.
-At the quick changes between bow and pizzicato, alternate desks play the
-written gestures. The PDF has rehearsal bookmarks. The film follows the
-original piano reduction, with the current full-score page above the music
-and the playing instruments highlighted below. All audio comes from the
-orchestral players.
+A solo violin opens the piece and returns in the development and IV.
+The rest of the orchestra comprises flute, oboe, clarinet, bassoon, two
+horns, trumpets, trombone, timpani, snare, cymbals, harp and five string
+sections. The string bass uses an octave clef. The PDF has rehearsal
+bookmarks. The film follows the piano reduction, with the current
+full-score page above the music and the playing instruments highlighted
+below. All audio comes from the orchestral players.
 
 ## Listening guide
 
 | Time | Bar · PDF page | What to follow |
 | --- | --- | --- |
-| 0:01.50 | 1 · 1 | The harp falls through six notes. Flute joins it on the next wave. |
-| 0:16.03 | 9 · 2 | The trumpet sounds beneath the first violins. Timpani enter for the calls in 15–17 and drop out as the oboe picks up the tune. |
-| 0:34.46 | 18 · 2 | **I** starts with the two pickup Gs. Follow the oboe, the rising triplets in 24, then the exchange between clarinet and flute. |
+| 0:01.50 | 1 · 1 | *Scintillante* means “shimmering.” Hear six notes in one bow on solo violin. The other strings enter in bar 2 and the harp in bar 5. |
+| 0:16.03 | 9 · 2 | In *Fanfara* the trumpets lead the calls over two horns. The trombone, snare and timpani pick up the piano’s bass rhythm in bars 15–16. |
+| 0:34.46 | 18 · 2 | **I** opens with two Gs in horn and first violins. Hear the triplets rising under them in 24, then the trumpets take the lower octave in 28. |
 | 1:31.69 | 50 · 6 | The cellos hold C, B♭, A♭ and G under changing woodwind colours. |
 | 1:53.38 | 62 · 7 | **II. Con moto** puts the cellos in the foreground. Bowed basses and bassoon sustain the open intervals that the piano catches with its pedals. |
 | 2:53.48 | 96 · 11 | The pulse halves. Let the three long notes lead straight into the clarinet’s *Scarlet Scarf* at 3:00.76. |
 | 3:29.72 | 112 · 12 | **III. Onde** passes the octave changes among solo winds and strings. The harp and short bows keep the sixteenths moving beneath them. |
-| 4:46.42 | 144 · 16 | **Sviluppo** starts with a rising sixth. Hear the 3+3+2 rhythm against triplets, then the bassoon and cello answering the high winds. At 6:11 the flute hands the opening sextuplets back to the harp. |
-| 6:32.19 | 192 · 22 | **IV. Ritorno** opens with dry bass notes and high flute replies. At 6:53.86 find the five Cs in the cellos, then an octave higher in the violas. |
-| 7:10.52 | 215 · 24 | The clarinet’s G–G–C passes to viola in 218. A horn carries the inner tune in 227 before the high strings take over. |
-| 7:43.86 | 235 · 26 | Follow the rising sixth inside the final rolls. At 7:53.86 the second of the five strokes falls to winds and glockenspiel between the bows. |
+| 4:46.42 | 144 · 16 | **Sviluppo** starts with a rising sixth. Hear the 3+3+2 rhythm against triplets, then the bassoon and cello answering the high winds. At 6:11 the flute climbs to the solo violin’s opening sextuplet. |
+| 6:32.19 | 192 · 22 | **IV. Ritorno** opens with short bass strokes and a reply from the solo violin. At 6:53.86 find the five Cs in the cellos, then an octave higher in the violas. |
+| 7:10.52 | 215 · 24 | A horn shades the clarinet’s G–G–C before the violas answer in 218. A horn carries the inner tune in 227 before the high strings take over. |
+| 7:43.86 | 235 · 26 | Follow the horn’s rising sixth inside the final rolls. The chord fades before the five closing strokes at 7:53.86. Winds and brass catch the second stroke between bows. |
 
 ## Rebuild from the repository root
 
@@ -85,7 +84,7 @@ Edit the five section files for changes that should survive a rebuild.
 `s.play` assigns a piano note to a player. `s.add` writes a separate line.
 Positions and spans use 48 ticks per quarter and 192 ticks per bar.
 All 4,241 original attacks retain their exact pitches and positions.
-Doublings and independent voices bring the total to 5,373 notes. The
+Doublings and independent voices bring the total to 5,464 notes. The
 compiled conductor MIDI must reproduce the full written duration of
 every note and all 83 tempo events. The player MIDI shortens releases by
 articulation and sends bow and breath dynamics to the Performance patches.
