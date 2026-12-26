@@ -1,0 +1,69 @@
+{
+  "room": 0.32,
+  "parts": {
+    "Flute": {
+      "sfz": "Woodwinds/flute-SOLO-PERF.sfz", "pan": -0.24, "gain_db": -3,
+      "cc1": [[0, 79], [6, 95], [9, 86], [15, 100], [20, 103], [23, 89], [28, 107], [31, 78]]
+    },
+    "Oboe": {
+      "sfz": "Woodwinds/oboe-SOLO-PERF.sfz", "pan": 0.1, "gain_db": -2,
+      "cc1": [[0, 94], [3.5, 110], [5.5, 94], [10, 109], [15, 73], [19, 95], [23, 82], [28, 98], [31, 76]]
+    },
+    "Clarinet": {
+      "sfz": "Woodwinds/clarinet-SOLO-PERF.sfz", "pan": -0.12, "gain_db": -4,
+      "cc1": [[0, 75], [6.8, 98], [11, 78], [16, 93], [20, 86], [27, 105], [32, 70]]
+    },
+    "Bassoon": {
+      "sfz": "Woodwinds/bassoon-SOLO-PERF.sfz", "pan": 0.23, "gain_db": -7,
+      "cc1": [[0, 76], [11, 88], [16, 98], [22, 93], [28, 104], [32, 72]]
+    },
+    "Horn I": {
+      "sfz": "Brass/french-horn-SOLO-PERF.sfz", "pan": -0.4, "gain_db": -2,
+      "cc1": [[0, 72], [9, 84], [13, 77], [16, 113], [19, 96], [20, 110], [23, 98], [28, 116], [32, 81]]
+    },
+    "Horn II": {
+      "sfz": "Brass/french-horn-SOLO-PERF.sfz", "pan": -0.28, "gain_db": -5,
+      "cc1": [[0, 74], [10, 78], [15, 90], [18, 99], [22, 87], [28, 104], [32, 74]]
+    },
+    "Trumpets": {
+      "sfz": "Brass/trumpet-SEC-PERF.sfz", "pan": 0.18, "gain_db": 0,
+      "cc1": [[0, 82], [15, 90], [16, 112], [20, 105], [22, 84], [24, 111], [26, 98], [28, 118], [31, 88]]
+    },
+    "Trombones": {
+      "sfz": "Brass/trombone-SEC-PERF.sfz", "pan": 0.36, "gain_db": 0,
+      "cc1": [[0, 83], [16, 101], [22, 91], [27, 105], [29, 113], [32, 71]]
+    },
+    "Tuba": {
+      "sfz": "Brass/tuba-SOLO-PERF.sfz", "pan": 0.45, "gain_db": -4,
+      "cc1": [[0, 90], [16, 102], [21, 91], [28, 108], [32, 75]]
+    },
+    "Timpani": {"sfz": "Percussion/timpani-hit.sfz", "pan": -0.15, "gain_db": -4},
+    "Snare": {"sfz": "Percussion/snare.sfz", "pan": 0.34, "gain_db": -6},
+    "Bass drum": {"sfz": "Percussion/bassdrum.sfz", "pan": 0.08, "gain_db": -8},
+    "Cymbals": {"sfz": "Percussion/cymbals.sfz", "pan": -0.34, "gain_db": -10},
+    "Glockenspiel": {"sfz": "Percussion/glockenspiel.sfz", "pan": 0.58, "gain_db": -10},
+    "Harp": {"sfz": "Strings/harp-dampened.sfz", "pan": -0.56, "gain_db": -9},
+    "Violins I": {
+      "sfz": "Strings/1st-violin-SEC-PERF.sfz", "pan": -0.55, "gain_db": 3,
+      "cc1": [[0, 78], [2, 88], [4, 80], [6.7, 94], [8, 97], [11.5, 110], [14, 95], [16, 118], [19, 104], [20, 116], [23, 106], [24, 119], [26, 105], [28, 121], [30, 110], [32, 77]]
+    },
+    "Violins II": {
+      "sfz": "Strings/2nd-violin-SEC-KS-C2.sfz", "pan": -0.31, "gain_db": -5,
+      "switches": [[0, 41], [8, 40], [16, 36]]
+    },
+    "Violas": {
+      "sfz": "Strings/viola-SEC-PERF-KS-C2.sfz", "pan": 0.08, "gain_db": -1,
+      "switches": [[0, 40], [16, 36]],
+      "cc1": [[0, 86], [8, 99], [16, 107], [21, 96], [28, 114], [32, 85]]
+    },
+    "Cellos": {
+      "sfz": "Strings/cello-SEC-PERF.sfz", "pan": 0.39, "gain_db": -1,
+      "cc1": [[0, 94], [3, 82], [8, 99], [12, 92], [16, 114], [20, 104], [24, 110], [28, 116], [32, 83]]
+    },
+    "Basses": {
+      "sfz": "Strings/bass-SEC-PERF-KS-C6.sfz", "pan": 0.51, "gain_db": -4,
+      "switches": [[0, 89], [16, 84]],
+      "cc1": [[0, 95], [12, 105], [16, 113], [21, 96], [28, 116], [32, 85]]
+    }
+  }
+}

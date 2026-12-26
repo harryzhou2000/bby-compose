@@ -2,6 +2,14 @@
 
 Compose in LilyPond and render audio first. PDF engraving is deferred.
 
+## Orchestra
+
+[Breakwater](compose/breakwater/) is an eight-bar example for 20 independent
+parts. The [direct Python renderer](src/bby_compose/orchestra.py) routes each
+named MIDI track to its own sfizz instance using Virtual Playing Orchestra.
+See the [score and render instructions](compose/breakwater/README.md) for
+articulation changes, modulation curves and individual stereo exports.
+
 ## Current piano scores and renders
 
 | Composition | Edition | Editable score | Audio |
