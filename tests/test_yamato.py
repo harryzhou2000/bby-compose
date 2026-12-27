@@ -27,6 +27,7 @@ class YamatoTests(unittest.TestCase):
                 ("sunset", project / "melodies/sunset.ly"),
                 ("sorrow", project / "melodies/sorrow.ly"),
                 ("piano", ROOT / "compose/bby_a1_signal/bby_a1_signal.ly"),
+                ("reduction", ROOT / "compose/bby_a1_signal_orchestra/reduction.ly"),
             ]:
                 path = Path(folder) / f"{part}.midi"
                 compile_midi(score, path)
@@ -100,6 +101,35 @@ class YamatoTests(unittest.TestCase):
                 for i in range(4)]
         self.assertEqual(bass, [36, 43, 36, 43])
         self.assertTrue({(3 * 192 + t, 67) for t in (144, 168)} <= right)
+
+    def test_first_statement_piano_replies(self):
+        piano = events(self.midis["piano"])
+        # Keep the gaps at the end of 27 and 41. No F-sharp over the
+        # open fifths in 26 or the dominant seventh in 45.
+        for bar, start, end, expected in [
+                (22, 48, 144, [(48, 75), (72, 74), (96, 73)]),
+                (26, 1, 120, [(72, 65), (96, 64)]),
+                (27, 0, 192, [(0, 63), (48, 62), (72, 67), (96, 65), (120, 63)]),
+                (32, 48, 144, [(48, 70), (84, 70), (96, 71)]),
+                (38, 96, 144, [(96, 72), (108, 75), (120, 77), (132, 79)]),
+                (41, 0, 192, [(0, 79), (48, 77), (72, 75), (96, 74)]),
+                (45, 96, 192, [(96, 71), (96, 79), (144, 74), (168, 77)]),
+                (47, 0, 192, [(0, 75), (0, 87), (48, 80), (96, 74), (96, 86), (144, 77)])]:
+            with self.subTest(bar=bar):
+                actual = sorted((t % 192, k) for h, t, k, _, _ in piano
+                                if h == 0 and t // 192 == bar - 1 and start <= t % 192 < end)
+                self.assertEqual(actual, expected)
+
+    def test_replies_preserve_bass_and_melody_dynamics(self):
+        # A temporary LilyPond voice can reset the main voice's dynamic.
+        # Compare velocities as well as pitches, onsets and releases.
+        melody = {(t + 31 * 48, k + 24) for h, t, k, _, _ in events(self.midis["song"]) if h == 0}
+
+        def unchanged(name):
+            return sorted((h, t, k, d, v) for h, t, k, d, v in events(self.midis[name])
+                          if h == 1 or (t, k) in melody or not 17 * 192 <= t < 49 * 192)
+
+        self.assertEqual(unchanged("piano"), unchanged("reduction"))
 
     def test_drum_replies_under_the_brass(self):
         notes = events(self.midis["piano"])

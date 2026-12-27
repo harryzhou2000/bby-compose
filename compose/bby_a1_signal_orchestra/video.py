@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw
 from bby_compose.production import ROOT, sha256
 from bby_compose.score_sync import Performance
 from render import OUTPUT
-from score import BEAT, Note
+from score import BEAT, REDUCTION, Note
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 import build_score_video as video
@@ -174,7 +174,7 @@ def main():
     length = sf.info(check.AUDIO).duration
     target = folder / 'signal-and-answer.mp4'
     with TemporaryDirectory(dir=folder) as tmp:
-        clock, rows = video.engrave(video.SOURCE, check.MIDI, Path(tmp))
+        clock, rows = video.engrave(REDUCTION, check.MIDI, Path(tmp))
         if (audio.end != clock.end or audio.tempos != clock.tempos or
                 audio.starts != [s * audio.ppq // clock.ppq for s in clock.starts]):
             raise ValueError('Piano and orchestra clocks disagree')

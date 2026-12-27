@@ -80,6 +80,7 @@ individual float WAVs.
 
 | Source | Responsibility |
 | --- | --- |
+| [reduction.ly](reduction.ly) | Shared piano source for the orchestra and the score cursor |
 | [opening.py](opening.py) | Bars 1–49, prelude, fanfare and I |
 | [tenor.py](tenor.py) | Bars 50–111, interlude, II and *Scarlet Scarf* |
 | [onde.py](onde.py) | Bars 112–143, III |
@@ -93,7 +94,10 @@ individual float WAVs.
 Edit the five section files for changes that should survive a rebuild.
 `s.play` assigns a piano note to a player. `s.add` writes a separate line.
 Positions and spans use 48 ticks per quarter and 192 ticks per bar.
-All 4,241 original attacks retain their exact pitches and positions.
+The reduction selects the second reading of each `\withReply` in the piano
+score. This keeps all 4,241 original attacks at their exact pitches and
+positions. In I, `opening.py` assigns the intervening phrases to the players
+so the solo piano’s new inner voices would double them.
 Doublings and independent voices bring the total to 6,079 notes. The
 compiled conductor MIDI must reproduce the full written duration of
 every note and all 83 tempo events. The player MIDI shortens releases by

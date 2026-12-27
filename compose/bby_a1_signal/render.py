@@ -59,7 +59,29 @@ def position(tick):
     return int(bar) + 1, offset
 
 
-def pedal_track(midi):
+# In the piano edition, clear the passing notes under the held melody.
+REPLY_PEDAL = {
+    22: (1, .5, .5, 1, .5, .5),
+    26: (1, 1, 1, 1),
+    38: (2, .5, .5, .5, .5),
+    41: (1, .5, .5, 1, 1),
+}
+# An inner note can be the highest new attack under a held melody.
+# Taper the falling answers, and lean into the two ascending pickups.
+# Each pair gives the tick within the bar and a fraction of normal touch.
+REPLY_TOUCH = {
+    22: {48: .90, 72: .80, 96: .70},
+    26: {72: .71, 96: .90, 120: .84, 144: .78, 168: .71},
+    27: {48: .78, 72: .71, 96: .90, 120: .84},
+    32: {48: .85, 84: .65, 96: .85},
+    38: {96: .67, 108: .73, 120: .80, 132: .86},
+    41: {48: .90, 72: .80, 96: .70},
+    45: {144: .72, 168: .84},
+    47: {48: .78, 144: .70},
+}
+
+
+def pedal_track(midi, *, solo=True):
     """Catch bass notes after the attack and lift before a change of harmony."""
     track = mido.MidiTrack()
     track.name = 'Pedals'
@@ -68,7 +90,9 @@ def pedal_track(midi):
     for bar in range(9, len(START)):
         if bar in (213, 214, 240, LAST):
             continue
-        if bar == 239:
+        if solo and bar in REPLY_PEDAL:
+            groups = REPLY_PEDAL[bar]
+        elif bar == 239:
             groups = (8,)  # Let the tonic ring through bar 240.
         elif 227 <= bar <= 235:
             groups = (1, 1, 1, 1)
@@ -665,9 +689,9 @@ def touch(hand, tick, key, top, velocity, leads, closing):
     raise ValueError(f'Unexpected bar {bar}')
 
 
-def prepare():
+def prepare(*, reduction=None):
     WORK.mkdir(exist_ok=True, parents=True)
-    run([tool('lilypond'), '-dno-point-and-click', '-o', WORK / 'signal', SCORE],
+    run([tool('lilypond'), '-dno-point-and-click', '-o', WORK / 'signal', reduction or SCORE],
         WORK / 'signal.lilypond.log')
     compile_midi(TV, WORK / 'tv.midi')
     midi = mido.MidiFile(WORK / 'signal.midi')
@@ -704,7 +728,11 @@ def prepare():
                 t = tick * BEAT / midi.ticks_per_beat
                 msg.velocity = touch(msg.channel, t, msg.note, top[msg.channel, t][0],
                                      msg.velocity, leads, closing)
-    pedal_track(midi)
+                if reduction is None and msg.channel == 0 and (t, msg.note) not in leads:
+                    bar, pos = position(t)
+                    if bar in REPLY_TOUCH and pos in REPLY_TOUCH[bar]:
+                        msg.velocity = round(msg.velocity * REPLY_TOUCH[bar][pos])
+    pedal_track(midi, solo=reduction is None)
     midi.save(WORK / 'signal-performance.midi')
     return midi
 

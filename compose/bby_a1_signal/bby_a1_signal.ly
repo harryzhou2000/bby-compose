@@ -71,6 +71,11 @@ tvClock = {
   \set Score.tempoWholesPerMinute = #(/ 30000 891) s2
 }
 
+% The second reading leaves the replies to the orchestra's other players.
+withReply =
+#(define-music-function (solo reduction) (ly:music? ly:music?)
+   (if (defined? 'bby-reduction) reduction solo))
+
 global = { \key c \minor \time 4/4 }
 upper = \fixed c' {
   \global
@@ -117,14 +122,22 @@ upper = \fixed c' {
   << { \voiceOne c'2-- r4 g8-_ g-_ }
      \\ { \voiceTwo aes4.( g8 f4) r4 } >> \oneVoice |
   <g c'>2-- r8 d'-_ <g ees'>-_ c' | \break
-  <bes g'>2\mf~ q8 r8 <c' aes'>( <bes g'>) |
+  % Echo the left hand's C–B-flat–A-flat in 20 under the long G.
+  \withReply {
+    << { \voiceOne g'2\mf~ g'8 r8 }
+       \new Voice { \voiceTwo bes4 ees'8( d' des'4) } >> \oneVoice
+  } { <bes g'>2\mf~ q8 r8 }
+  <c' aes'>( <bes g'>) |
   <aes f'>2~ q8 f'( ees') <aes f'> |
   % The two triplets climb chromatically under the long G, matching TV bar 16.
   << { \voiceOne g'2..--\< r8\! }
      \\ { \voiceTwo \tuplet 3/2 { b4( <a c'> <bes des'> } \tuplet 3/2 { <b d'> <c' ees'> <cis' e'>) } } >> \oneVoice |
   <bes d'>2--\mf <d bes>-- |
   << { \voiceOne c'1~ | c'2.-- r4 }
-     \\ { \voiceTwo g2\mp e8( g bes g) | ees4 g8( ees c4) r4 } >>
+     \\ { \voiceTwo \withReply {
+            % Let the same F resolve to E, then E-flat, under the pedal point.
+            g4.\mp( f8 e g bes g) | ees4 d8( g f ees) r4 }
+          { g2\mp e8( g bes g) | ees4 g8( ees c4) r4 } } >>
   \oneVoice \break
   % 28–32. Shape the dotted turns above the gently rising offbeats.
   \barNumberCheck #28
@@ -132,7 +145,11 @@ upper = \fixed c' {
   <bes f'>8. g'16 f'8( ees') <f d'>-_ q-_ bes8 r |
   c'4-- c'8-_ c'-. c'-_ <aes ees'>-_ <g g'>8.-> r16 |
   <d' bes'>8-_ <f' bes'>4-> <g' c''>8-. <d' bes'>4-_ f'8( aes') |
-  <bes ees' g'>2-- r4 g'8-_\mf g'-_ | \break
+  \withReply {
+    << { \voiceOne g'2-- r4 }
+       \new Voice { \voiceTwo <bes ees'>4 bes8.( bes16 b4) } >> \oneVoice
+  } { <bes ees' g'>2-- r4 }
+  g'8-_\mf g'-_ | \break
   \barNumberCheck #33
   << { \voiceOne c''2->~ c''8 c''-_ d''-_ bes' }
      \\ { \voiceTwo ees'4\mp( g'8 ees' c'4) f'4 } >> \oneVoice |
@@ -141,18 +158,26 @@ upper = \fixed c' {
   bes'8( <ees' c''>4.--) r4 <c' aes'>8\mp g' |
   <aes f'>8-_ <aes f'>4.-- r8 aes'-. <f' c''>4 | \pageBreak
   \barNumberCheck #38
-  <ees' g'>2-- g8( c') <c' aes'>8 g' |
+  <ees' g'>2-- \withReply { c'16( ees' f' g') } { g8( c') }
+  <c' aes'>8 g' |
   <aes f'>4.-- ees'8-_ <aes f'>4-_
   << { \voiceOne aes'8(\< c''~ | c''4 d''2.\f)~ | d''2-- r2 }
      \\ { \voiceTwo c'8 ees'~ | ees'4 g'4\mp f'8. g'8. f'8 |
-          g'4 f' d'8-. r8 r4 } >> \oneVoice | \break
+          \withReply { g'4( f'8 ees' d'4) r4 } { g'4 f' d'8-. r8 r4 } } >> \oneVoice | \break
   % Leave the title turn clear, then bring the bass back under B-flat.
   <ees c'>4\mf c'8-_ c'-. c'-_ <g ees'>-_ <g g'>8.-> r16 |
   <bes f'>8. g'16 f'8( ees') <f d'>-_ q-_ bes8 r |
   <ees c'>4 d' <aes ees'>4.-- c'8 |
-  <aes f'>4 f'8 <c' aes'> <b g'>2--\< | \break
+  <aes f'>4 f'8 <c' aes'>
+  \withReply {
+    << { \voiceOne g'2-- }
+       \new Voice { \voiceTwo b4\<( d'8 f'\!) } >> \oneVoice
+  } { <b g'>2--\< } | \break
   <g g'>8\f <d' d''>4 <ees' ees''>8 <d' d''>4-_ <bes bes'>8. r16 |
-  <ees' ees''>2-- <d' d''>-- |
+  \withReply {
+    << { \voiceOne ees''2-- d''-- }
+       \new Voice { \voiceTwo ees'4( aes' d' f') } >> \oneVoice
+  } { <ees' ees''>2-- <d' d''>-- } |
   << { \voiceOne c''1~ | c''2..-- r8 }
      \\ { \voiceTwo <e' g'>4.\mp g'8~ g'2 | e'4.( d'8 c'2) } >>
   \oneVoice \break

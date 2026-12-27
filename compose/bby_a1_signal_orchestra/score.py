@@ -10,6 +10,7 @@ from bby_compose.cli import events
 from bby_compose.production import ROOT
 
 PIANO = ROOT / 'compose/bby_a1_signal'
+REDUCTION = ROOT / 'compose/bby_a1_signal_orchestra/reduction.ly'
 BEAT, BAR = 48, 192
 SECTIONS = {
     'opening': (1, 49), 'tenor': (50, 111), 'onde': (112, 143),
@@ -60,7 +61,7 @@ def read_piano(work):
     spec.loader.exec_module(piano)
     work.mkdir(parents=True, exist_ok=True)
     piano.WORK = work
-    midi = piano.prepare()
+    midi = piano.prepare(reduction=REDUCTION)
     song = mido.MidiFile(work / 'tv.midi')
     notes = events(midi)
     top = {}

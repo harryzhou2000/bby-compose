@@ -21,7 +21,10 @@ sound on C in three octaves.
 | 9–14 | 0:16.03 | Give the trumpet to the top of the chord. Lift the pedal before the E♭–D octaves in bar 11. Separate the B♭ and B natural in bar 12. |
 | 15–16 | 0:27.49 | Play four G–C–D calls over the [drum entrance at 0:12](https://www.youtube.com/watch?v=TWpam4WgB9w&t=12s). At 0:29.35 answer with four D–F–G figures. Give the lower octave weight and keep the two small A♭–G echoes quiet. Start the fourth D a sixteenth early and hold it across beat four. |
 | 17–18 | 0:31.23 | Hold the high G with the fifth finger while the lower fingers play E♭–D–C–B–C. Release both voices before the two offbeat chords. Let the second pickup G lead into C. |
-| 18–49 | 0:34.46 | **I.** Begin with both pickup Gs. Let the offbeats spring back and let the chromatic triplets in bar 24 climb under the long G into B♭. Shape D–E♭–C–G across bars 21–22 at 0:39.70. At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Keep the quick E♭ between the Ds clear in the exposed title call. |
+| 18–24 | 0:34.46 | [**I.** Watch the first statement](../../build/video/statement-i.mp4). Let the two pickup Gs lead into C. Trace C–B♭–A♭ in the left hand in bar 20. Sing D–E♭–C–G across bars 21–22 at 0:39.70, then echo the falling bass with E♭–D–D♭ under the long G. Let the triplets in 24 climb into B♭. |
+| 26–32 | 0:47.81 | Hold C with the fifth finger. Let F fall to E in bar 26 and to E♭ in 27. Leave the last beat to the bass. In 32, play the second B♭ lightly as a pickup to B natural. |
+| 37–41 | 1:08.01 | Leave a breath before A♭ in 37. The next time, let C–E♭–F–G lead into A♭. In 41, keep D ringing while the lower fingers play G–F–E♭. Drop the thumb onto D as the fifth finger lifts, then give the last beat to the left hand. |
+| 42–49 | 1:17.15 | At 1:20.75 play C–D–E♭–C, then F–F–A♭–G. Under G, let B–D–F rise gently into the octave. Keep the quick E♭ between the Ds clear in the title call. In 47, answer the two octaves with a quiet A♭ and F on beats two and four. |
 | 50–61 | 1:31.69 | Trace C–B♭–A♭–G on the four downbeats. Sing D–E♭–C–G above the B♭ in bar 51. Let the last B♭ over G in bar 53 lead into F minor. |
 | 62–71 | 1:53.38 | **II. Con moto.** Lean on the bottom of each bass octave. Keep the fifth quieter. Let the tenor carry D–E♭–C–G across bars 65–66. In 68 sustain G over D–E♭–D–C. In 70–71 bring back the descending bass from the bridge in half notes. |
 | 72–76 | 2:11.02 | Let the C minor chord ring through the five Cs. In bars 73 and 87 catch B♭–F–B♭ with the sostenuto pedal just after the right hand releases D–F. Keep the F–G–F turn clear and lift the bass before the next downbeat. |
@@ -118,7 +121,11 @@ The [renderer](render.py) checks the LilyPond MIDI before playback.
   All simultaneous reaches stay within an octave. In bars 236–238 the
   left hand still has to cover up to a twelfth in an eighth note.
 
-Playback uses 4,241 key strikes on the A1 Studio piano with extra resonance.
+Playback uses 4,256 key strikes on the A1 Studio piano with extra resonance.
+In I the piano keeps the original left hand. The right hand takes short
+replies from the [orchestral parts](../bby_a1_signal_orchestra/opening.py)
+in bars 22, 26–27, 32, 38, 41, 45 and 47. The shared pedal clears the
+passing notes while the fingers sustain the tune.
 In bars 205–225, the tenor has the firmest touch. When the right hand
 doubles it an octave above, that note gets a lighter accent. The notes
 between the two voices stay soft enough for the pulse to carry.
@@ -132,7 +139,7 @@ to refresh the offline player once the comparison recordings are present.
 
 ## Score video
 
-[Full performance](../../build/video/bby_a1_signal.mp4) · [Fanfare into I](../../build/video/fanfare.mp4) · [March in II](../../build/video/march-ii.mp4) · [E♭–D–C into Scarlet Scarf](../../build/video/cadence-ii.mp4) · [III into Sviluppo](../../build/video/onde.mp4) · [IV. Ritorno](../../build/video/ritorno.mp4) · [Bar 138](../../build/video/bby_a1_signal-272.67.png)
+[Full performance](../../build/video/bby_a1_signal.mp4) · [Fanfare into I](../../build/video/fanfare.mp4) · [I. Yamato](../../build/video/statement-i.mp4) · [March in II](../../build/video/march-ii.mp4) · [E♭–D–C into Scarlet Scarf](../../build/video/cadence-ii.mp4) · [III into Sviluppo](../../build/video/onde.mp4) · [IV. Ritorno](../../build/video/ritorno.mp4) · [Bar 138](../../build/video/bby_a1_signal-272.67.png)
 
 The copper cursor follows both hands. The active bar is shaded, and the
 next line of music stays in place as the cursor moves to it. The MP4 has
@@ -158,6 +165,8 @@ For a quick check, use seconds from the full recording. Clips retain the
 original on-screen clock and have their own chapter times.
 
 ```sh
+ffmpeg -v error -y -i build/audio/bby_a1-signal-and-answer.wav -af 'afade=t=in:st=34.30:d=0.14,afade=t=out:st=90.98:d=0.68' -c:a pcm_s24le build/video/statement-i.wav
+uv run --locked --extra video python scripts/build_score_video.py --audio build/video/statement-i.wav --start 34.3 --duration 57.36 --output build/video/statement-i.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 23.5 --duration 19 --output build/video/fanfare.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 39.5 --duration 11.5 --output build/video/bar24.mp4
 uv run --locked --extra video python scripts/build_score_video.py --start 129 --duration 14 --output build/video/march-ii.mp4
