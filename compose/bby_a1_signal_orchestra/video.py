@@ -28,12 +28,18 @@ CUES = {
     5: 'Harp joins the solo violin',
     9: 'The trumpets lead the brass',
     15: 'Trumpets over snare and timpani',
-    18: 'Horn and violins pick up the song',
-    24: 'Rising triplets under a held note',
-    28: 'Trumpets under the violin line',
-    32: 'The second horn takes the lower octave',
-    42: 'Trumpets and violas in octaves',
-    46: 'The brass open out under the violins',
+    18: 'Violas and horn enter over the snare',
+    20: 'Trombone answers the held notes',
+    24: 'The brass climb in triplets',
+    26: 'Listen for the turn under the woodwinds',
+    28: 'The strings take up the repeated Cs',
+    32: 'Horn and oboe lead into the high strings',
+    37: 'Flute answers the oboe',
+    40: 'Four quick replies and a sudden break',
+    42: 'The low march returns',
+    45: 'The flute climbs into the call',
+    46: 'The solo trumpet comes forward',
+    47: 'The orchestra returns on beat two',
     50: 'A falling bass under the woodwinds',
     58: 'Listen for the lower register',
     62: 'The cellos take the melody',
@@ -73,8 +79,8 @@ CUES = {
 # with a short visual release so fast figures read as one gesture.
 LABELS = {
     'fl': 'Fl', 'ob': 'Ob', 'cl': 'Cl', 'bn': 'Bn',
-    'h1': 'Hn I', 'h2': 'Hn II', 'tpt': 'Tpts', 'tbn': 'Tbn',
-    'tim': 'Timp', 'sn': 'Sn', 'bd': 'BD', 'cym': 'Cym', 'hp': 'Harp', 'sv': 'Solo',
+    'h1': 'Hn I', 'h2': 'Hn II', 'tpt': 'Tpts', 'solo': 'Tpt', 'tbn': 'Tbn',
+    'tim': 'Timp', 'sn': 'Sn', 'bd': 'BD', 'cym': 'Cym', 'hp': 'Harp', 'sv': 'Vln',
     'v1': 'Vln I', 'v2': 'Vln II', 'va': 'Vla', 'vc': 'Vc', 'cb': 'Cb',
 }
 
@@ -93,12 +99,12 @@ class ListeningFilm(video.Film):
             if line:
                 tiles = []
                 for step in range(9):
-                    tile = Image.new('RGB', (69, 42), video.PAPER)
+                    tile = Image.new('RGB', (61, 42), video.PAPER)
                     draw = ImageDraw.Draw(tile)
                     color = tuple(round(a + (b - a) * step / 8)
                                   for a, b in zip((252, 250, 244), (0, 102, 102)))
-                    draw.rounded_rectangle((0, 0, 68, 41), 6, color)
-                    draw.text((34, 20), label, video.PAPER if step >= 5 else video.INK,
+                    draw.rounded_rectangle((0, 0, 60, 41), 6, color)
+                    draw.text((30, 20), label, video.PAPER if step >= 5 else video.INK,
                               self.label, anchor='mm')
                     tiles.append(tile)
                 self.desks[label] = ([n.tick for n in line],
@@ -123,7 +129,7 @@ class ListeningFilm(video.Film):
             j = bisect_right(ticks, beat * BEAT + 1e-4) - 1
             strength = max(0, min(1, 1 - (t - ends[j]) / .26)) if j >= 0 else 0
             x = round(970 + (i - (len(self.desks) - 1) / 2) * spacing)
-            image.paste(tiles[round(8*strength)], (x-34, 1001))
+            image.paste(tiles[round(8*strength)], (x-30, 1001))
         draw.line((340, 1060, 1600, 1060), video.RULE, 4)
         draw.line((340, 1060, 340 + round(1260*t/self.length), 1060), video.TEAL, 4)
         for boundary in self.times[1:]:

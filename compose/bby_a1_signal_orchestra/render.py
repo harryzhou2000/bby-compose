@@ -22,6 +22,7 @@ PLAYERS = {
     'h1': ('Horn I', 'Brass/french-horn-SOLO', -.40, -3),
     'h2': ('Horn II', 'Brass/french-horn-SOLO', -.30, -4),
     'tpt': ('Trumpets', 'Brass/trumpet-SEC', .18, -1),
+    'solo': ('Solo trumpet', 'Brass/trumpet-SOLO', .12, -2.5),
     'tbn': ('Trombone', 'Brass/trombone-SOLO', .34, 1),
     'tim': ('Timpani', 'Percussion/timpani-hit.sfz', -.14, -6),
     'bd': ('Bass drum', 'Percussion/bassdrum.sfz', .1, -10),

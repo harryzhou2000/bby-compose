@@ -51,7 +51,9 @@ HAIRPINS = {
 # Cues for individual desks. Give the hidden voice in IV a succession of entries.
 CUES = {
     ('sv', 1): 'dolce, legato', ('tpt', 9): 'sonoro',
-    ('tpt', 15): 'brillante', ('h1', 18): 'cantando', ('tpt', 28): 'marcato',
+    ('tpt', 15): 'brillante', ('h1', 18): 'cantando', ('va', 28): 'marcato',
+    ('cym', 25): 'piatti', ('cym', 239): 'roll',
+    ('fl', 37): 'leggiero', ('solo', 46): 'solo, ben marcato',
     ('v1', 32): 'espressivo', ('ob', 50): 'dolce', ('vc', 62): 'in rilievo',
     ('va', 77): 'cantando', ('cl', 98): 'dolcissimo',
     ('vc', 112): 'il canto', ('va', 122): 'il canto', ('v1', 140): 'sonoro',
@@ -65,6 +67,7 @@ GROUPS = [
     [('fl', 'Flute', 'treble'), ('ob', 'Oboe', 'treble'), ('cl', 'Clarinet', 'treble'),
      ('bn', 'Bassoon', 'bass')],
     [('h1', 'Horn I', 'treble'), ('h2', 'Horn II', 'treble'), ('tpt', 'Trumpets', 'treble'),
+     ('solo', 'Solo trumpet', 'treble'),
      ('tbn', 'Trombone', 'bass')],
     [('tim', 'Timpani', 'bass'), ('sn', 'Snare', 'percussion'), ('bd', 'Bass drum', 'percussion'),
      ('cym', 'Cymbals', 'percussion')],
@@ -319,14 +322,15 @@ def staff(part, label, clef, line):
                      for key in ('instrumentName', 'shortInstrumentName'))
     if clef == 'percussion':
         setup.extend([r'    \override StaffSymbol.line-count = #1',
+                      r'    \omit Accidental',
                       r'    \override NoteHead.staff-position = #0'])
     setup.append('  } <<')
     if part == 'fl':
         setup.append(r'    \clock')
     setup.append(fr'    {{ \clef "{clef}"')
-    if part == 'sn':
-        # Keep the SFZ's C3 in the MIDI while printing on the one line.
-        setup.append(r'      \set Staff.middleCPosition = #7')
+    if part in ('sn', 'bd'):
+        # Preserve the SFZ trigger pitches while printing on the one line.
+        setup.append(fr'      \set Staff.middleCPosition = #{7 if part == "sn" else 14}')
     by_bar = defaultdict(list)
     for chord in line.values():
         n = chord[0]

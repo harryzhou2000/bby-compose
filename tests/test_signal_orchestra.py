@@ -82,6 +82,22 @@ class SignalOrchestraTests(unittest.TestCase):
             self.assertEqual([n.pos for n in pickup], [144, 168])
         self.assertFalse(any(n.bar >= 50 and n.part == 'sn' for n in self.notes))
 
+    def test_first_statement_replies_and_trumpet_break(self):
+        def pitches(part, bar):
+            return [n.key for n in self.notes if n.part == part and n.bar == bar]
+
+        self.assertEqual(pitches('tbn', 20), [60, 58, 57])
+        self.assertEqual(pitches('tbn', 22), [63, 62, 61])
+        for bar, high in ((26, 88), (27, 87)):
+            self.assertEqual(pitches('fl', bar), [high])
+            self.assertEqual(pitches('bn', bar), [62, 67, 66])
+        self.assertEqual(pitches('fl', 40), [84, 86] * 4)
+        self.assertEqual(pitches('solo', 46), [67, 74, 75, 74, 70])
+        self.assertEqual(pitches('solo', 47), [75])
+        for part in ('sn', 'tim', 'bd', 'cym', 'tpt'):
+            self.assertFalse(pitches(part, 46))
+        self.assertEqual([n.pos for n in self.notes if n.bar == 47 and n.part == 'cym'], [48, 96])
+
     def test_held_chord_yields_before_the_five_strokes(self):
         from render import expression
         for part in ('tpt', 'v1', 'v2', 'cb'):
